@@ -1,6 +1,6 @@
 # Automatischer offizieller Personalstand
 
-Pruefzeit UTC: 2026-11-28T21:56:55.241208+00:00
+Pruefzeit UTC: 2026-11-28T22:20:31.747631+00:00
 Erfassung: captured_raw
 Keine Personalkorrektur, Empfehlung oder Wettfreigabe.
 
@@ -8,8 +8,8 @@ Tagesbericht ergaenzt: True
 
 [Letzter gesicherter Stand, nicht als neuer Abruf zu verstehen](last_good.json)
 
-Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-28_04_45PM.pdf
-Berichtszeit UTC: 2026-11-28T21:45:00+00:00
+Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-28_05_15PM.pdf
+Berichtszeit UTC: 2026-11-28T22:15:00+00:00
 
 ## 2026-11-28 ORL@WAS ORL
 Quellenstatus: reported_raw
@@ -187,7 +187,7 @@ Two-
 Way
 Allen,
 Grayson
-Probable
+Available
 Concussion
 Protocol
 Boswell,
@@ -683,9 +683,71 @@ Quellenstatus: not_submitted
 <pre>NOT YET SUBMITTED</pre>
 
 ## 2026-11-29 ATL@NYK ATL
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Castro,
+Rafael
+Doubtful
+G
+League
+-
+Two-
+Way
+Gueye,
+Mouhamed
+Out
+Injury/Illness
+-
+Left
+Foot
+Fracture
+Landale,
+Jock
+Out
+Injury/Illness
+-
+Right
+Great
+Toe
+Sprain
+
+
+
+McCollum,
+CJ
+Out
+Injury/Illness
+-
+Left
+Calf
+Strain
+Newell,
+Asa
+Out
+Injury/Illness
+-
+Left
+Great
+Toe
+Surgery
+Veesaar,
+Henri
+Out
+Injury/Illness
+-
+Right
+ACL
+Repair
+/
+Surgery
+Wilson,
+Jalen
+Doubtful
+G
+League
+-
+Two-
+Way</pre>
 
 ## 2026-11-29 ATL@NYK NYK
 Quellenstatus: not_submitted
@@ -704,9 +766,6 @@ League
 -
 On
 Assignment
-
-
-
 Hopkins,
 Bryce
 Out
@@ -842,9 +901,6 @@ League
 -
 Two-
 Way
-
-
-
 Prince,
 Taurean
 Out

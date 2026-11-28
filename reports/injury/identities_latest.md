@@ -1,11 +1,11 @@
 # Spieler-ID-Zuordnungen
 
-Verarbeitungszeit UTC: 2026-11-28T21:56:58.384659+00:00
+Verarbeitungszeit UTC: 2026-11-28T22:20:35.584707+00:00
 Ausfuehrung erfolgreich: True
 Datenbankabgleich, keine sportliche Bewertung und keine Wettfreigabe.
 
-Datensaetze: 86; zugeordnet: 82; offen: 4
-Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 15
+Datensaetze: 93; zugeordnet: 89; offen: 4
+Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 14
 [Quellen und Abgleichdetails](identities_latest.json) | [Spielerstatus](players_latest.md)
 
 | Spieltag ET / Partie / Team | Namenskandidat | Datenbankname | Spieler-ID (DB) | Abgleichstatus | Kaderdatum |
@@ -80,6 +80,13 @@ Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 15
 | 2026-11-29 MIA CLE CLE | Mobley, Evan | Evan Mobley | 1630596 | unique_exact_name_and_prior_team_reference | 2026-11-27 |
 | 2026-11-29 MIA CLE CLE | Tomlin, Nae&#x27;Qwan | Nae&#x27;Qwan Tomlin | 1641772 | unique_exact_name_and_prior_team_reference | 2026-11-27 |
 | 2026-11-29 MIA CLE CLE | Udeh Jr., Ernest | Ernest Udeh Jr. | 1643640 | unique_exact_name_and_prior_team_reference | 2026-11-27 |
+| 2026-11-29 ATL NYK ATL | Castro, Rafael | Rafael Castro | 1643572 | unique_exact_name_and_prior_team_reference | 2026-11-27 |
+| 2026-11-29 ATL NYK ATL | Gueye, Mouhamed | Mouhamed Gueye | 1631243 | unique_exact_name_and_prior_team_reference | 2026-11-27 |
+| 2026-11-29 ATL NYK ATL | Landale, Jock | Jock Landale | 1629111 | unique_exact_name_and_prior_team_reference | 2026-11-27 |
+| 2026-11-29 ATL NYK ATL | McCollum, CJ | CJ McCollum | 203468 | unique_exact_name_and_prior_team_reference | 2026-11-27 |
+| 2026-11-29 ATL NYK ATL | Newell, Asa | Asa Newell | 1642854 | unique_exact_name_and_prior_team_reference | 2026-11-27 |
+| 2026-11-29 ATL NYK ATL | Veesaar, Henri | Henri Veesaar | 1643539 | unique_exact_name_and_prior_team_reference | 2026-11-27 |
+| 2026-11-29 ATL NYK ATL | Wilson, Jalen | Jalen Wilson | 1630592 | unique_exact_name_and_prior_team_reference | 2026-11-27 |
 | 2026-11-29 DEN TOR DEN | Holmes II, DaRon | DaRon Holmes II | 1641747 | unique_exact_name_and_prior_team_reference | 2026-11-27 |
 | 2026-11-29 DEN TOR DEN | Hopkins, Bryce | Bryce Hopkins | 1643624 | unique_exact_name_and_prior_team_reference | 2026-11-27 |
 | 2026-11-29 DEN TOR DEN | Whitmore, Cam | Cam Whitmore | 1641715 | unique_exact_name_and_prior_team_reference | 2026-11-27 |

@@ -1,11 +1,11 @@
 # Strukturierte Spielerstatus-Daten
 
-Verarbeitungszeit UTC: 2026-11-28T21:56:55.776195+00:00
+Verarbeitungszeit UTC: 2026-11-28T22:20:33.000544+00:00
 Ausfuehrung erfolgreich: True
 Namenskandidaten ohne verifizierte Spieler-ID. Keine Rollenbewertung oder Wettfreigabe.
 
-Quellenzeit UTC: 2026-11-28T21:45:00+00:00
-Datensaetze: 86; ungeklaerte Abschnitte: 0
+Quellenzeit UTC: 2026-11-28T22:15:00+00:00
+Datensaetze: 93; ungeklaerte Abschnitte: 0
 [Vollstaendige Datensaetze und Originaltext](players_latest.json) | [Quellbericht](latest.json)
 
 ## 2026-11-28 ORL WAS ORL
@@ -54,7 +54,7 @@ Offene Parserbefunde: keine
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
 | Ajayi, Michael | Out | G League -Two-Way |
-| Allen, Grayson | Probable | Concussion Protocol |
+| Allen, Grayson | Available | Concussion Protocol |
 | Boswell, Kylan | Out | G League -Two-Way |
 | Hall, PJ | Out | G League -Two-Way |
 | Kalkbrenner, Ryan | Available | Injury/Illness -Left Hip Soreness / Tightness |
@@ -205,11 +205,18 @@ Offene Parserbefunde: keine
 |---|---|---|
 
 ## 2026-11-29 ATL NYK ATL
-Quellenstatus: not_submitted; Parser vollstaendig: True
+Quellenstatus: reported_raw; Parser vollstaendig: True
 Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Castro, Rafael | Doubtful | G League -Two-Way |
+| Gueye, Mouhamed | Out | Injury/Illness -Left Foot Fracture |
+| Landale, Jock | Out | Injury/Illness -Right Great Toe Sprain |
+| McCollum, CJ | Out | Injury/Illness -Left Calf Strain |
+| Newell, Asa | Out | Injury/Illness -Left Great Toe Surgery |
+| Veesaar, Henri | Out | Injury/Illness -Right ACL Repair / Surgery |
+| Wilson, Jalen | Doubtful | G League -Two-Way |
 
 ## 2026-11-29 ATL NYK NYK
 Quellenstatus: not_submitted; Parser vollstaendig: True
