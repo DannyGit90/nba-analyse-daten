@@ -1,11 +1,11 @@
 # Spieler-ID-Zuordnungen
 
-Verarbeitungszeit UTC: 2026-11-28T22:20:35.584707+00:00
+Verarbeitungszeit UTC: 2026-11-28T22:55:28.787156+00:00
 Ausfuehrung erfolgreich: True
 Datenbankabgleich, keine sportliche Bewertung und keine Wettfreigabe.
 
-Datensaetze: 93; zugeordnet: 89; offen: 4
-Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 14
+Datensaetze: 98; zugeordnet: 94; offen: 4
+Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 13
 [Quellen und Abgleichdetails](identities_latest.json) | [Spielerstatus](players_latest.md)
 
 | Spieltag ET / Partie / Team | Namenskandidat | Datenbankname | Spieler-ID (DB) | Abgleichstatus | Kaderdatum |
@@ -87,6 +87,11 @@ Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 14
 | 2026-11-29 ATL NYK ATL | Newell, Asa | Asa Newell | 1642854 | unique_exact_name_and_prior_team_reference | 2026-11-27 |
 | 2026-11-29 ATL NYK ATL | Veesaar, Henri | Henri Veesaar | 1643539 | unique_exact_name_and_prior_team_reference | 2026-11-27 |
 | 2026-11-29 ATL NYK ATL | Wilson, Jalen | Jalen Wilson | 1630592 | unique_exact_name_and_prior_team_reference | 2026-11-27 |
+| 2026-11-29 ATL NYK NYK | Anunoby, OG | OG Anunoby | 1628384 | unique_exact_name_and_prior_team_reference | 2026-11-27 |
+| 2026-11-29 ATL NYK NYK | Clarkson, Jordan | Jordan Clarkson | 203903 | unique_exact_name_and_prior_team_reference | 2026-11-27 |
+| 2026-11-29 ATL NYK NYK | Drummond, Andre | Andre Drummond | 203083 | unique_exact_name_and_prior_team_reference | 2026-11-27 |
+| 2026-11-29 ATL NYK NYK | Hart, Josh | Josh Hart | 1628404 | unique_exact_name_and_prior_team_reference | 2026-11-27 |
+| 2026-11-29 ATL NYK NYK | McBride, Miles | Miles McBride | 1630540 | unique_exact_name_and_prior_team_reference | 2026-11-27 |
 | 2026-11-29 DEN TOR DEN | Holmes II, DaRon | DaRon Holmes II | 1641747 | unique_exact_name_and_prior_team_reference | 2026-11-27 |
 | 2026-11-29 DEN TOR DEN | Hopkins, Bryce | Bryce Hopkins | 1643624 | unique_exact_name_and_prior_team_reference | 2026-11-27 |
 | 2026-11-29 DEN TOR DEN | Whitmore, Cam | Cam Whitmore | 1641715 | unique_exact_name_and_prior_team_reference | 2026-11-27 |

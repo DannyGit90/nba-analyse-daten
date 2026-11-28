@@ -1,11 +1,11 @@
 # Strukturierte Spielerstatus-Daten
 
-Verarbeitungszeit UTC: 2026-11-28T22:20:33.000544+00:00
+Verarbeitungszeit UTC: 2026-11-28T22:55:26.537746+00:00
 Ausfuehrung erfolgreich: True
 Namenskandidaten ohne verifizierte Spieler-ID. Keine Rollenbewertung oder Wettfreigabe.
 
-Quellenzeit UTC: 2026-11-28T22:15:00+00:00
-Datensaetze: 93; ungeklaerte Abschnitte: 0
+Quellenzeit UTC: 2026-11-28T22:45:00+00:00
+Datensaetze: 98; ungeklaerte Abschnitte: 0
 [Vollstaendige Datensaetze und Originaltext](players_latest.json) | [Quellbericht](latest.json)
 
 ## 2026-11-28 ORL WAS ORL
@@ -219,11 +219,16 @@ Offene Parserbefunde: keine
 | Wilson, Jalen | Doubtful | G League -Two-Way |
 
 ## 2026-11-29 ATL NYK NYK
-Quellenstatus: not_submitted; Parser vollstaendig: True
+Quellenstatus: reported_raw; Parser vollstaendig: True
 Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Anunoby, OG | Questionable | Injury/Illness -Left Left Calf Strain |
+| Clarkson, Jordan | Questionable | Injury/Illness -Right Plantar Fasciitis |
+| Drummond, Andre | Out | Injury/Illness -Concussion |
+| Hart, Josh | Questionable | Injury/Illness -Left Calf Tightness |
+| McBride, Miles | Questionable | Injury/Illness -Left Athletic Pubalgia |
 
 ## 2026-11-29 DEN TOR DEN
 Quellenstatus: reported_raw; Parser vollstaendig: True

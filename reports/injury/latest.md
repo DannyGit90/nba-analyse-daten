@@ -1,6 +1,6 @@
 # Automatischer offizieller Personalstand
 
-Pruefzeit UTC: 2026-11-28T22:20:31.747631+00:00
+Pruefzeit UTC: 2026-11-28T22:55:25.588673+00:00
 Erfassung: captured_raw
 Keine Personalkorrektur, Empfehlung oder Wettfreigabe.
 
@@ -8,8 +8,8 @@ Tagesbericht ergaenzt: True
 
 [Letzter gesicherter Stand, nicht als neuer Abruf zu verstehen](last_good.json)
 
-Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-28_05_15PM.pdf
-Berichtszeit UTC: 2026-11-28T22:15:00+00:00
+Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-28_05_45PM.pdf
+Berichtszeit UTC: 2026-11-28T22:45:00+00:00
 
 ## 2026-11-28 ORL@WAS ORL
 Quellenstatus: reported_raw
@@ -750,9 +750,47 @@ Two-
 Way</pre>
 
 ## 2026-11-29 ATL@NYK NYK
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Anunoby,
+OG
+Questionable
+Injury/Illness
+-
+Left
+Left
+Calf
+Strain
+Clarkson,
+Jordan
+Questionable
+Injury/Illness
+-
+Right
+Plantar
+Fasciitis
+Drummond,
+Andre
+Out
+Injury/Illness
+-
+Concussion
+Hart,
+Josh
+Questionable
+Injury/Illness
+-
+Left
+Calf
+Tightness
+McBride,
+Miles
+Questionable
+Injury/Illness
+-
+Left
+Athletic
+Pubalgia</pre>
 
 ## 2026-11-29 DEN@TOR DEN
 Quellenstatus: reported_raw
@@ -839,6 +877,9 @@ Injury/Illness
 -
 Right
 Foot
+
+
+
 Inflammation
 /
 Soreness
