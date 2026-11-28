@@ -4,7 +4,7 @@
   "archive_root": "paper_log",
   "status": "complete",
   "execution_ok": true,
-  "files_read": 90,
+  "files_read": 91,
   "unreadable_files": [],
   "games": [
     {
@@ -2242,7 +2242,7 @@
     },
     {
       "game_id": "0022600298",
-      "valid_candidate_count": 5,
+      "valid_candidate_count": 6,
       "status": "selected",
       "source_path": "paper_log/20261128T023340697931Z.json",
       "generated_at_utc": "2026-11-28T02:33:40.697931+00:00",
@@ -2271,7 +2271,7 @@
     },
     {
       "game_id": "0022600299",
-      "valid_candidate_count": 5,
+      "valid_candidate_count": 6,
       "status": "selected",
       "source_path": "paper_log/20261128T023340697931Z.json",
       "generated_at_utc": "2026-11-28T02:33:40.697931+00:00",
@@ -2300,7 +2300,7 @@
     },
     {
       "game_id": "0022600300",
-      "valid_candidate_count": 5,
+      "valid_candidate_count": 6,
       "status": "selected",
       "source_path": "paper_log/20261128T023340697931Z.json",
       "generated_at_utc": "2026-11-28T02:33:40.697931+00:00",
@@ -2329,7 +2329,7 @@
     },
     {
       "game_id": "0022600301",
-      "valid_candidate_count": 5,
+      "valid_candidate_count": 6,
       "status": "selected",
       "source_path": "paper_log/20261128T023340697931Z.json",
       "generated_at_utc": "2026-11-28T02:33:40.697931+00:00",
@@ -2355,9 +2355,125 @@
         "baseline_home_probability": 0.5480984340044742,
         "betting_release": false
       }
+    },
+    {
+      "game_id": "0022600302",
+      "valid_candidate_count": 1,
+      "status": "selected",
+      "source_path": "paper_log/20261128T221946471260Z.json",
+      "generated_at_utc": "2026-11-28T22:19:46.471260+00:00",
+      "forecast": {
+        "game_id": "0022600302",
+        "start_time_utc": "2026-11-29T21:00:00+00:00",
+        "home_team_id": "1610612763",
+        "away_team_id": "1610612747",
+        "home": "MEM",
+        "away": "LAL",
+        "p_home_experimental": 0.6045531197301856,
+        "p_away_experimental": 0.39544688026981445,
+        "home_margin_point": 3.65739479147281,
+        "total_point": 229.59613297913003,
+        "margin_interval80": [
+          -15.335385059687503,
+          22.208877126858617
+        ],
+        "total_interval80": [
+          204.0043812729893,
+          252.340244106932
+        ],
+        "baseline_home_probability": 0.5480984340044742,
+        "betting_release": false
+      }
+    },
+    {
+      "game_id": "0022600303",
+      "valid_candidate_count": 1,
+      "status": "selected",
+      "source_path": "paper_log/20261128T221946471260Z.json",
+      "generated_at_utc": "2026-11-28T22:19:46.471260+00:00",
+      "forecast": {
+        "game_id": "0022600303",
+        "start_time_utc": "2026-11-29T21:00:00+00:00",
+        "home_team_id": "1610612759",
+        "away_team_id": "1610612738",
+        "home": "SAS",
+        "away": "BOS",
+        "p_home_experimental": 0.6104553119730185,
+        "p_away_experimental": 0.3895446880269815,
+        "home_margin_point": 3.851606461630455,
+        "total_point": 211.78250468443343,
+        "margin_interval80": [
+          -15.14117338952986,
+          22.40308879701626
+        ],
+        "total_interval80": [
+          186.1907529782927,
+          234.52661581223538
+        ],
+        "baseline_home_probability": 0.5480984340044742,
+        "betting_release": false
+      }
+    },
+    {
+      "game_id": "0022600304",
+      "valid_candidate_count": 1,
+      "status": "selected",
+      "source_path": "paper_log/20261128T221946471260Z.json",
+      "generated_at_utc": "2026-11-28T22:19:46.471260+00:00",
+      "forecast": {
+        "game_id": "0022600304",
+        "start_time_utc": "2026-11-29T22:00:00+00:00",
+        "home_team_id": "1610612762",
+        "away_team_id": "1610612756",
+        "home": "UTA",
+        "away": "PHX",
+        "p_home_experimental": 0.37352445193929174,
+        "p_away_experimental": 0.6264755480607083,
+        "home_margin_point": -4.158296634856626,
+        "total_point": 225.07972376899247,
+        "margin_interval80": [
+          -23.15107648601694,
+          14.39318570052918
+        ],
+        "total_interval80": [
+          199.48797206285172,
+          247.82383489679444
+        ],
+        "baseline_home_probability": 0.5480984340044742,
+        "betting_release": false
+      }
+    },
+    {
+      "game_id": "0022600305",
+      "valid_candidate_count": 1,
+      "status": "selected",
+      "source_path": "paper_log/20261128T221946471260Z.json",
+      "generated_at_utc": "2026-11-28T22:19:46.471260+00:00",
+      "forecast": {
+        "game_id": "0022600305",
+        "start_time_utc": "2026-11-29T20:30:00+00:00",
+        "home_team_id": "1610612739",
+        "away_team_id": "1610612748",
+        "home": "CLE",
+        "away": "MIA",
+        "p_home_experimental": 0.5792580101180439,
+        "p_away_experimental": 0.4207419898819561,
+        "home_margin_point": 2.7781259820574,
+        "total_point": 237.93225440066297,
+        "margin_interval80": [
+          -16.214653869102914,
+          21.329608317443206
+        ],
+        "total_interval80": [
+          212.34050269452223,
+          260.67636552846494
+        ],
+        "baseline_home_probability": 0.5480984340044742,
+        "betting_release": false
+      }
     }
   ],
-  "selected_count": 81,
+  "selected_count": 85,
   "conflict_count": 0,
   "no_valid_forecast_count": 0,
   "forecasts_without_game_id": 0,
@@ -2365,12 +2481,12 @@
   "outcomes_used": false,
   "forecast_validation": "not_assessed",
   "betting_release": false,
-  "source_commit": "2ee140059f3e2bf8195952a85d256107e9dd282f",
-  "workflow_run_id": "46175187468",
+  "source_commit": "5209e9a44c51e8c1104cfbb7e677020991c46447",
+  "workflow_run_id": "46196129449",
   "trigger_event": "workflow_run",
   "tests_status": "success",
   "earliest_by_filename_comparison": {
-    "games_with_legacy_first_forecast": 81,
+    "games_with_legacy_first_forecast": 85,
     "selected_with_different_source": [],
     "legacy_first_without_selection": []
   },
