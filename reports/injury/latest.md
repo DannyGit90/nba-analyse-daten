@@ -1,6 +1,6 @@
 # Automatischer offizieller Personalstand
 
-Pruefzeit UTC: 2026-11-28T22:55:25.588673+00:00
+Pruefzeit UTC: 2026-11-28T23:53:34.642124+00:00
 Erfassung: captured_raw
 Keine Personalkorrektur, Empfehlung oder Wettfreigabe.
 
@@ -8,8 +8,8 @@ Tagesbericht ergaenzt: True
 
 [Letzter gesicherter Stand, nicht als neuer Abruf zu verstehen](last_good.json)
 
-Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-28_05_45PM.pdf
-Berichtszeit UTC: 2026-11-28T22:45:00+00:00
+Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-28_06_45PM.pdf
+Berichtszeit UTC: 2026-11-28T23:45:00+00:00
 
 ## 2026-11-28 ORL@WAS ORL
 Quellenstatus: reported_raw
@@ -293,15 +293,11 @@ Way
 
 Essengue,
 Noa
-Probable
-Injury/Illness
+Available
 -
-Right
-Thumb
-Sprain
 Giddey,
 Josh
-Questionable
+Out
 Injury/Illness
 -
 Right
@@ -325,19 +321,12 @@ Two-
 Way
 Smith,
 Jalen
-Probable
-Injury/Illness
+Available
 -
-Gastrointestinal
-Illness
 Swain,
 Dailyn
-Questionable
-G
-League
+Available
 -
-On
-Assignment
 Wilson,
 Caleb
 Out
@@ -653,24 +642,160 @@ Two-
 Way</pre>
 
 ## 2026-11-29 BOS@SAS BOS
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Carter,
+Devin
+Out
+G
+League
+-
+Two-
+Way
+Mitchell,
+Dillon
+Out
+G
+League
+-
+Two-
+Way
+Robinson,
+Mitchell
+Questionable
+Injury/Illness
+-
+Illness
+Williams,
+Amari
+Questionable
+G
+League
+-
+Two-
+Way</pre>
 
 ## 2026-11-29 BOS@SAS SAS
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Harris,
+Tobias
+Out
+Injury/Illness
+-
+Left
+Calf
+Strain
+Johnson,
+Keldon
+Questionable
+Injury/Illness
+-
+Left
+Knee
+Soreness
+Quaintance,
+Jayden
+Out
+Injury/Illness
+-
+Right
+Knee
+Surgery</pre>
 
 ## 2026-11-29 LAL@MEM LAL
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Grimes,
+Quentin
+Available
+Injury/Illness
+-
+Right
+Finger
+Splint
+James,
+Bronny
+Out
+G
+League
+-
+On
+Assignment</pre>
 
 ## 2026-11-29 LAL@MEM MEM
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Boozer,
+Cameron
+Out
+Injury/Illness
+-
+Right
+Medial
+Ankle
+
+
+
+Sprain
+Edey,
+Zach
+Doubtful
+Injury/Illness
+-
+Left
+Ankle
+Soreness
+Grant,
+Jerami
+Out
+Injury/Illness
+-
+Left
+Calf
+Strain
+Jackson,
+GG
+Out
+Injury/Illness
+-
+Left
+5th
+Metatarsal
+Fracture
+Lopez,
+Karim
+Out
+G
+League
+-
+On
+Assignment
+Pippen
+Jr.,
+Scotty
+Out
+Injury/Illness
+-
+Lumbar
+Disc
+Herniation
+Saunders,
+Richie
+Out
+Injury/Illness
+-
+Right
+Knee
+Surgery
+Stewart,
+Isaiah
+Questionable
+Injury/Illness
+-
+Right
+Hip
+Soreness</pre>
 
 ## 2026-11-29 PHX@UTA PHX
 Quellenstatus: not_submitted
@@ -710,9 +835,6 @@ Right
 Great
 Toe
 Sprain
-
-
-
 McCollum,
 CJ
 Out
@@ -761,6 +883,9 @@ Left
 Left
 Calf
 Strain
+
+
+
 Clarkson,
 Jordan
 Questionable
@@ -877,9 +1002,6 @@ Injury/Illness
 -
 Right
 Foot
-
-
-
 Inflammation
 /
 Soreness

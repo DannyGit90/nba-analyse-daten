@@ -1,11 +1,11 @@
 # Strukturierte Spielerstatus-Daten
 
-Verarbeitungszeit UTC: 2026-11-28T22:55:26.537746+00:00
+Verarbeitungszeit UTC: 2026-11-28T23:53:35.611610+00:00
 Ausfuehrung erfolgreich: True
 Namenskandidaten ohne verifizierte Spieler-ID. Keine Rollenbewertung oder Wettfreigabe.
 
-Quellenzeit UTC: 2026-11-28T22:45:00+00:00
-Datensaetze: 98; ungeklaerte Abschnitte: 0
+Quellenzeit UTC: 2026-11-28T23:45:00+00:00
+Datensaetze: 115; ungeklaerte Abschnitte: 0
 [Vollstaendige Datensaetze und Originaltext](players_latest.json) | [Quellbericht](latest.json)
 
 ## 2026-11-28 ORL WAS ORL
@@ -80,12 +80,12 @@ Offene Parserbefunde: keine
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
 | Awaka, Tobe | Out | G League -Two-Way |
-| Essengue, Noa | Probable | Injury/Illness -Right Thumb Sprain |
-| Giddey, Josh | Questionable | Injury/Illness -Right Ankle Soreness |
+| Essengue, Noa | Available | - |
+| Giddey, Josh | Out | Injury/Illness -Right Ankle Soreness |
 | Powell, Norman | Out | Injury/Illness -Right Hamstring Strain |
 | Sellers, Jaylin | Out | G League -Two-Way |
-| Smith, Jalen | Probable | Injury/Illness -Gastrointestinal Illness |
-| Swain, Dailyn | Questionable | G League -On Assignment |
+| Smith, Jalen | Available | - |
+| Swain, Dailyn | Available | - |
 | Wilson, Caleb | Out | Injury/Illness -Right Metacarpal Fracture |
 
 ## 2026-11-28 OKC MIL OKC
@@ -163,32 +163,49 @@ Offene Parserbefunde: keine
 | Udeh Jr., Ernest | Out | G League -Two-Way |
 
 ## 2026-11-29 BOS SAS BOS
-Quellenstatus: not_submitted; Parser vollstaendig: True
+Quellenstatus: reported_raw; Parser vollstaendig: True
 Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Carter, Devin | Out | G League -Two-Way |
+| Mitchell, Dillon | Out | G League -Two-Way |
+| Robinson, Mitchell | Questionable | Injury/Illness -Illness |
+| Williams, Amari | Questionable | G League -Two-Way |
 
 ## 2026-11-29 BOS SAS SAS
-Quellenstatus: not_submitted; Parser vollstaendig: True
+Quellenstatus: reported_raw; Parser vollstaendig: True
 Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Harris, Tobias | Out | Injury/Illness -Left Calf Strain |
+| Johnson, Keldon | Questionable | Injury/Illness -Left Knee Soreness |
+| Quaintance, Jayden | Out | Injury/Illness -Right Knee Surgery |
 
 ## 2026-11-29 LAL MEM LAL
-Quellenstatus: not_submitted; Parser vollstaendig: True
+Quellenstatus: reported_raw; Parser vollstaendig: True
 Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Grimes, Quentin | Available | Injury/Illness -Right Finger Splint |
+| James, Bronny | Out | G League -On Assignment |
 
 ## 2026-11-29 LAL MEM MEM
-Quellenstatus: not_submitted; Parser vollstaendig: True
+Quellenstatus: reported_raw; Parser vollstaendig: True
 Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Boozer, Cameron | Out | Injury/Illness -Right Medial Ankle Sprain |
+| Edey, Zach | Doubtful | Injury/Illness -Left Ankle Soreness |
+| Grant, Jerami | Out | Injury/Illness -Left Calf Strain |
+| Jackson, GG | Out | Injury/Illness -Left 5th Metatarsal Fracture |
+| Lopez, Karim | Out | G League -On Assignment |
+| Pippen Jr., Scotty | Out | Injury/Illness -Lumbar Disc Herniation |
+| Saunders, Richie | Out | Injury/Illness -Right Knee Surgery |
+| Stewart, Isaiah | Questionable | Injury/Illness -Right Hip Soreness |
 
 ## 2026-11-29 PHX UTA PHX
 Quellenstatus: not_submitted; Parser vollstaendig: True

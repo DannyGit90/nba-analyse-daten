@@ -1,11 +1,11 @@
 # Spieler-ID-Zuordnungen
 
-Verarbeitungszeit UTC: 2026-11-28T22:55:28.787156+00:00
+Verarbeitungszeit UTC: 2026-11-28T23:53:38.253978+00:00
 Ausfuehrung erfolgreich: True
 Datenbankabgleich, keine sportliche Bewertung und keine Wettfreigabe.
 
-Datensaetze: 98; zugeordnet: 94; offen: 4
-Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 13
+Datensaetze: 115; zugeordnet: 110; offen: 5
+Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 9
 [Quellen und Abgleichdetails](identities_latest.json) | [Spielerstatus](players_latest.md)
 
 | Spieltag ET / Partie / Team | Namenskandidat | Datenbankname | Spieler-ID (DB) | Abgleichstatus | Kaderdatum |
@@ -80,6 +80,23 @@ Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 13
 | 2026-11-29 MIA CLE CLE | Mobley, Evan | Evan Mobley | 1630596 | unique_exact_name_and_prior_team_reference | 2026-11-27 |
 | 2026-11-29 MIA CLE CLE | Tomlin, Nae&#x27;Qwan | Nae&#x27;Qwan Tomlin | 1641772 | unique_exact_name_and_prior_team_reference | 2026-11-27 |
 | 2026-11-29 MIA CLE CLE | Udeh Jr., Ernest | Ernest Udeh Jr. | 1643640 | unique_exact_name_and_prior_team_reference | 2026-11-27 |
+| 2026-11-29 BOS SAS BOS | Carter, Devin | Devin Carter | 1642269 | unique_exact_name_and_prior_team_reference | 2026-11-27 |
+| 2026-11-29 BOS SAS BOS | Mitchell, Dillon | Dillon Mitchell | 1641759 | unique_exact_name_and_prior_team_reference | 2026-11-27 |
+| 2026-11-29 BOS SAS BOS | Robinson, Mitchell | Mitchell Robinson | 1629011 | unique_exact_name_and_prior_team_reference | 2026-11-27 |
+| 2026-11-29 BOS SAS BOS | Williams, Amari | Amari Williams | 1642873 | unique_exact_name_and_prior_team_reference | 2026-11-27 |
+| 2026-11-29 BOS SAS SAS | Harris, Tobias | Tobias Harris | 202699 | unique_exact_name_and_prior_team_reference | 2026-11-27 |
+| 2026-11-29 BOS SAS SAS | Johnson, Keldon | Keldon Johnson | 1629640 | unique_exact_name_and_prior_team_reference | 2026-11-27 |
+| 2026-11-29 BOS SAS SAS | Quaintance, Jayden | Jayden Quaintance | 1643519 | unique_exact_name_and_prior_team_reference | 2026-11-27 |
+| 2026-11-29 LAL MEM LAL | Grimes, Quentin | Quentin Grimes | 1629656 | unique_exact_name_and_prior_team_reference | 2026-11-27 |
+| 2026-11-29 LAL MEM LAL | James, Bronny | Bronny James | 1642355 | unique_exact_name_and_prior_team_reference | 2026-11-27 |
+| 2026-11-29 LAL MEM MEM | Boozer, Cameron | Cameron Boozer | 1643409 | unique_exact_name_and_prior_team_reference | 2026-11-27 |
+| 2026-11-29 LAL MEM MEM | Edey, Zach | Zach Edey | 1641744 | unique_exact_name_and_prior_team_reference | 2026-11-27 |
+| 2026-11-29 LAL MEM MEM | Grant, Jerami | Jerami Grant | 203924 | unique_exact_name_and_prior_team_reference | 2026-11-27 |
+| 2026-11-29 LAL MEM MEM | Jackson, GG | GG Jackson | 1641713 | unique_exact_name_and_prior_team_reference | 2026-11-27 |
+| 2026-11-29 LAL MEM MEM | Lopez, Karim | Karim Lopez | - | prior_roster_missing | - |
+| 2026-11-29 LAL MEM MEM | Pippen Jr., Scotty | Scotty Pippen Jr. | 1630590 | unique_exact_name_and_prior_team_reference | 2026-11-27 |
+| 2026-11-29 LAL MEM MEM | Saunders, Richie | Richie Saunders | 1643563 | unique_exact_name_and_prior_team_reference | 2026-11-27 |
+| 2026-11-29 LAL MEM MEM | Stewart, Isaiah | Isaiah Stewart | 1630191 | unique_exact_name_and_prior_team_reference | 2026-11-27 |
 | 2026-11-29 ATL NYK ATL | Castro, Rafael | Rafael Castro | 1643572 | unique_exact_name_and_prior_team_reference | 2026-11-27 |
 | 2026-11-29 ATL NYK ATL | Gueye, Mouhamed | Mouhamed Gueye | 1631243 | unique_exact_name_and_prior_team_reference | 2026-11-27 |
 | 2026-11-29 ATL NYK ATL | Landale, Jock | Jock Landale | 1629111 | unique_exact_name_and_prior_team_reference | 2026-11-27 |
