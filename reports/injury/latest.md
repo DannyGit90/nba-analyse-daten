@@ -1,6 +1,6 @@
 # Automatischer offizieller Personalstand
 
-Pruefzeit UTC: 2026-11-28T20:58:35.302690+00:00
+Pruefzeit UTC: 2026-11-28T21:56:55.241208+00:00
 Erfassung: captured_raw
 Keine Personalkorrektur, Empfehlung oder Wettfreigabe.
 
@@ -8,8 +8,8 @@ Tagesbericht ergaenzt: True
 
 [Letzter gesicherter Stand, nicht als neuer Abruf zu verstehen](last_good.json)
 
-Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-28_03_45PM.pdf
-Berichtszeit UTC: 2026-11-28T20:45:00+00:00
+Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-28_04_45PM.pdf
+Berichtszeit UTC: 2026-11-28T21:45:00+00:00
 
 ## 2026-11-28 ORL@WAS ORL
 Quellenstatus: reported_raw
@@ -95,7 +95,7 @@ Foot
 Surgery
 Davis,
 Anthony
-Questionable
+Out
 Injury/Illness
 -
 Illness
@@ -559,9 +559,51 @@ Two-
 Way</pre>
 
 ## 2026-11-29 MIA@CLE MIA
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Antetokounmpo,
+Giannis
+Available
+Injury/Illness
+-
+Right
+Groin
+Tendinitis
+Donaldson,
+Tre
+Out
+G
+League
+-
+Two-
+Way
+
+
+
+Fontecchio,
+Simone
+Available
+Injury/Illness
+-
+Bilateral
+Foot
+Soreness
+Goldin,
+Vladislav
+Out
+G
+League
+-
+Two-
+Way
+Wiggins,
+Andrew
+Available
+Injury/Illness
+-
+Right
+Ankle
+Impingement</pre>
 
 ## 2026-11-29 MIA@CLE CLE
 Quellenstatus: reported_raw
@@ -574,9 +616,6 @@ League
 -
 Two-
 Way
-
-
-
 Diop,
 Khalifa
 Out
@@ -654,14 +693,104 @@ Quellenstatus: not_submitted
 <pre>NOT YET SUBMITTED</pre>
 
 ## 2026-11-29 DEN@TOR DEN
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Holmes
+II,
+DaRon
+Out
+G
+League
+-
+On
+Assignment
+
+
+
+Hopkins,
+Bryce
+Out
+G
+League
+-
+Two-
+Way
+Whitmore,
+Cam
+Out
+G
+League
+-
+Two-
+Way</pre>
 
 ## 2026-11-29 DEN@TOR TOR
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Barrett,
+RJ
+Out
+Injury/Illness
+-
+Right
+Hamstring
+Strain
+Bittle,
+Nate
+Out
+G
+League
+-
+Two-
+Way
+Leonard,
+Kawhi
+Out
+Injury/Illness
+-
+Left
+Knee
+Injury
+Management
+McCullar
+Jr.,
+Kevin
+Out
+G
+League
+-
+Two-
+Way
+Murray-
+Boyles,
+Collin
+Questionable
+Injury/Illness
+-
+Left
+Knee
+Contusion
+/
+Bone
+Bruise
+Quickley,
+Immanuel
+Questionable
+Injury/Illness
+-
+Right
+Foot
+Inflammation
+/
+Soreness
+Walter,
+Ja&#x27;Kobe
+Questionable
+Injury/Illness
+-
+Right
+Quadriceps
+Contusion</pre>
 
 ## 2026-11-29 NOP@POR NOP
 Quellenstatus: not_submitted
@@ -679,9 +808,59 @@ Quellenstatus: not_submitted
 <pre>NOT YET SUBMITTED</pre>
 
 ## 2026-11-29 ORL@DET DET
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Cunningham,
+Cade
+Out
+Injury/Illness
+-
+Right
+Knee
+Tendinopathy
+Duren,
+Jalen
+Out
+Injury/Illness
+-
+Right
+Hamstring
+Strain
+Okorie,
+Ebuka
+Out
+Injury/Illness
+-
+Left
+Oblique
+Strain
+Onyenso,
+Ugonna
+Out
+G
+League
+-
+Two-
+Way
+
+
+
+Prince,
+Taurean
+Out
+Injury/Illness
+-
+Right
+Knee
+Arthroscopy
+Robinson,
+Duncan
+Doubtful
+Injury/Illness
+-
+Left
+Quadriceps
+Strain</pre>
 
 ## 2026-11-29 LAC@GSW LAC
 Quellenstatus: not_submitted

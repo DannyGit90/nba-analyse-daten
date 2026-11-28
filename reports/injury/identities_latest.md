@@ -1,11 +1,11 @@
 # Spieler-ID-Zuordnungen
 
-Verarbeitungszeit UTC: 2026-11-28T20:58:38.430386+00:00
+Verarbeitungszeit UTC: 2026-11-28T21:56:58.384659+00:00
 Ausfuehrung erfolgreich: True
 Datenbankabgleich, keine sportliche Bewertung und keine Wettfreigabe.
 
-Datensaetze: 65; zugeordnet: 61; offen: 4
-Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 19
+Datensaetze: 86; zugeordnet: 82; offen: 4
+Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 15
 [Quellen und Abgleichdetails](identities_latest.json) | [Spielerstatus](players_latest.md)
 
 | Spieltag ET / Partie / Team | Namenskandidat | Datenbankname | Spieler-ID (DB) | Abgleichstatus | Kaderdatum |
@@ -70,11 +70,32 @@ Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 19
 | 2026-11-28 PHI HOU HOU | Adams, Steven | Steven Adams | 203500 | unique_exact_name_and_prior_team_reference | 2026-11-27 |
 | 2026-11-28 PHI HOU HOU | Copeland, Quadir | Quadir Copeland | 1643595 | unique_exact_name_and_prior_team_reference | 2026-11-27 |
 | 2026-11-28 PHI HOU HOU | Phillips, Julian | Julian Phillips | 1641763 | unique_exact_name_and_prior_team_reference | 2026-11-27 |
+| 2026-11-29 MIA CLE MIA | Antetokounmpo, Giannis | Giannis Antetokounmpo | 203507 | unique_exact_name_and_prior_team_reference | 2026-11-27 |
+| 2026-11-29 MIA CLE MIA | Donaldson, Tre | Tre Donaldson | 1643621 | unique_exact_name_and_prior_team_reference | 2026-11-27 |
+| 2026-11-29 MIA CLE MIA | Fontecchio, Simone | Simone Fontecchio | 1631323 | unique_exact_name_and_prior_team_reference | 2026-11-27 |
+| 2026-11-29 MIA CLE MIA | Goldin, Vladislav | Vladislav Goldin | 1642884 | unique_exact_name_and_prior_team_reference | 2026-11-27 |
+| 2026-11-29 MIA CLE MIA | Wiggins, Andrew | Andrew Wiggins | 203952 | unique_exact_name_and_prior_team_reference | 2026-11-27 |
 | 2026-11-29 MIA CLE CLE | Austin, Zack | Zack Austin | 1643113 | unique_exact_name_and_prior_team_reference | 2026-11-27 |
 | 2026-11-29 MIA CLE CLE | Diop, Khalifa | Khalifa Diop | 1631215 | unique_exact_name_and_prior_team_reference | 2026-11-27 |
 | 2026-11-29 MIA CLE CLE | Mobley, Evan | Evan Mobley | 1630596 | unique_exact_name_and_prior_team_reference | 2026-11-27 |
 | 2026-11-29 MIA CLE CLE | Tomlin, Nae&#x27;Qwan | Nae&#x27;Qwan Tomlin | 1641772 | unique_exact_name_and_prior_team_reference | 2026-11-27 |
 | 2026-11-29 MIA CLE CLE | Udeh Jr., Ernest | Ernest Udeh Jr. | 1643640 | unique_exact_name_and_prior_team_reference | 2026-11-27 |
+| 2026-11-29 DEN TOR DEN | Holmes II, DaRon | DaRon Holmes II | 1641747 | unique_exact_name_and_prior_team_reference | 2026-11-27 |
+| 2026-11-29 DEN TOR DEN | Hopkins, Bryce | Bryce Hopkins | 1643624 | unique_exact_name_and_prior_team_reference | 2026-11-27 |
+| 2026-11-29 DEN TOR DEN | Whitmore, Cam | Cam Whitmore | 1641715 | unique_exact_name_and_prior_team_reference | 2026-11-27 |
+| 2026-11-29 DEN TOR TOR | Barrett, RJ | RJ Barrett | 1629628 | unique_exact_name_and_prior_team_reference | 2026-11-27 |
+| 2026-11-29 DEN TOR TOR | Bittle, Nate | Nate Bittle | 1642927 | unique_exact_name_and_prior_team_reference | 2026-11-27 |
+| 2026-11-29 DEN TOR TOR | Leonard, Kawhi | Kawhi Leonard | 202695 | unique_exact_name_and_prior_team_reference | 2026-11-27 |
+| 2026-11-29 DEN TOR TOR | McCullar Jr., Kevin | Kevin McCullar Jr. | 1641755 | unique_exact_name_and_prior_team_reference | 2026-11-27 |
+| 2026-11-29 DEN TOR TOR | Murray-Boyles, Collin | Collin Murray-Boyles | 1642867 | unique_exact_name_and_prior_team_reference | 2026-11-27 |
+| 2026-11-29 DEN TOR TOR | Quickley, Immanuel | Immanuel Quickley | 1630193 | unique_exact_name_and_prior_team_reference | 2026-11-27 |
+| 2026-11-29 DEN TOR TOR | Walter, Ja&#x27;Kobe | Ja&#x27;Kobe Walter | 1642266 | unique_exact_name_and_prior_team_reference | 2026-11-27 |
+| 2026-11-29 ORL DET DET | Cunningham, Cade | Cade Cunningham | 1630595 | unique_exact_name_and_prior_team_reference | 2026-11-27 |
+| 2026-11-29 ORL DET DET | Duren, Jalen | Jalen Duren | 1631105 | unique_exact_name_and_prior_team_reference | 2026-11-27 |
+| 2026-11-29 ORL DET DET | Okorie, Ebuka | Ebuka Okorie | 1643536 | unique_exact_name_and_prior_team_reference | 2026-11-27 |
+| 2026-11-29 ORL DET DET | Onyenso, Ugonna | Ugonna Onyenso | 1642391 | unique_exact_name_and_prior_team_reference | 2026-11-27 |
+| 2026-11-29 ORL DET DET | Prince, Taurean | Taurean Prince | 1627752 | unique_exact_name_and_prior_team_reference | 2026-11-27 |
+| 2026-11-29 ORL DET DET | Robinson, Duncan | Duncan Robinson | 1629130 | unique_exact_name_and_prior_team_reference | 2026-11-27 |
 
 Only named source records are matched, not all roster players. Missing source entries do not mean healthy.
 Database matches use the exact policy from 5a and earlier dated team references; not independent identity-registry or historical publication verification.

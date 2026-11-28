@@ -1,11 +1,11 @@
 # Strukturierte Spielerstatus-Daten
 
-Verarbeitungszeit UTC: 2026-11-28T20:58:36.172797+00:00
+Verarbeitungszeit UTC: 2026-11-28T21:56:55.776195+00:00
 Ausfuehrung erfolgreich: True
 Namenskandidaten ohne verifizierte Spieler-ID. Keine Rollenbewertung oder Wettfreigabe.
 
-Quellenzeit UTC: 2026-11-28T20:45:00+00:00
-Datensaetze: 65; ungeklaerte Abschnitte: 0
+Quellenzeit UTC: 2026-11-28T21:45:00+00:00
+Datensaetze: 86; ungeklaerte Abschnitte: 0
 [Vollstaendige Datensaetze und Originaltext](players_latest.json) | [Quellbericht](latest.json)
 
 ## 2026-11-28 ORL WAS ORL
@@ -30,7 +30,7 @@ Offene Parserbefunde: keine
 |---|---|---|
 | Beekman, Reece | Out | G League -Two-Way |
 | Champagnie, Justin | Out | Injury/Illness -Right Foot Surgery |
-| Davis, Anthony | Questionable | Injury/Illness -Illness |
+| Davis, Anthony | Out | Injury/Illness -Illness |
 | Okpara, Felix | Out | G League -Two-Way |
 | Vukcevic, Tristan | Out | Injury/Illness -Left Hip Impingement |
 | Watkins, Jamir | Out | Injury/Illness -Left ACL Repair / Surgery |
@@ -139,11 +139,16 @@ Offene Parserbefunde: keine
 | Phillips, Julian | Out | G League -Two-Way |
 
 ## 2026-11-29 MIA CLE MIA
-Quellenstatus: not_submitted; Parser vollstaendig: True
+Quellenstatus: reported_raw; Parser vollstaendig: True
 Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Antetokounmpo, Giannis | Available | Injury/Illness -Right Groin Tendinitis |
+| Donaldson, Tre | Out | G League -Two-Way |
+| Fontecchio, Simone | Available | Injury/Illness -Bilateral Foot Soreness |
+| Goldin, Vladislav | Out | G League -Two-Way |
+| Wiggins, Andrew | Available | Injury/Illness -Right Ankle Impingement |
 
 ## 2026-11-29 MIA CLE CLE
 Quellenstatus: reported_raw; Parser vollstaendig: True
@@ -214,18 +219,28 @@ Offene Parserbefunde: keine
 |---|---|---|
 
 ## 2026-11-29 DEN TOR DEN
-Quellenstatus: not_submitted; Parser vollstaendig: True
+Quellenstatus: reported_raw; Parser vollstaendig: True
 Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Holmes II, DaRon | Out | G League -On Assignment |
+| Hopkins, Bryce | Out | G League -Two-Way |
+| Whitmore, Cam | Out | G League -Two-Way |
 
 ## 2026-11-29 DEN TOR TOR
-Quellenstatus: not_submitted; Parser vollstaendig: True
+Quellenstatus: reported_raw; Parser vollstaendig: True
 Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Barrett, RJ | Out | Injury/Illness -Right Hamstring Strain |
+| Bittle, Nate | Out | G League -Two-Way |
+| Leonard, Kawhi | Out | Injury/Illness -Left Knee Injury Management |
+| McCullar Jr., Kevin | Out | G League -Two-Way |
+| Murray-Boyles, Collin | Questionable | Injury/Illness -Left Knee Contusion / Bone Bruise |
+| Quickley, Immanuel | Questionable | Injury/Illness -Right Foot Inflammation / Soreness |
+| Walter, Ja&#x27;Kobe | Questionable | Injury/Illness -Right Quadriceps Contusion |
 
 ## 2026-11-29 NOP POR NOP
 Quellenstatus: not_submitted; Parser vollstaendig: True
@@ -249,11 +264,17 @@ Offene Parserbefunde: keine
 |---|---|---|
 
 ## 2026-11-29 ORL DET DET
-Quellenstatus: not_submitted; Parser vollstaendig: True
+Quellenstatus: reported_raw; Parser vollstaendig: True
 Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Cunningham, Cade | Out | Injury/Illness -Right Knee Tendinopathy |
+| Duren, Jalen | Out | Injury/Illness -Right Hamstring Strain |
+| Okorie, Ebuka | Out | Injury/Illness -Left Oblique Strain |
+| Onyenso, Ugonna | Out | G League -Two-Way |
+| Prince, Taurean | Out | Injury/Illness -Right Knee Arthroscopy |
+| Robinson, Duncan | Doubtful | Injury/Illness -Left Quadriceps Strain |
 
 ## 2026-11-29 LAC GSW LAC
 Quellenstatus: not_submitted; Parser vollstaendig: True
