@@ -1,6 +1,6 @@
 # Automatischer offizieller Personalstand
 
-Pruefzeit UTC: 2026-11-29T20:05:08.738582+00:00
+Pruefzeit UTC: 2026-11-29T20:59:46.382438+00:00
 Erfassung: captured_raw
 Keine Personalkorrektur, Empfehlung oder Wettfreigabe.
 
@@ -8,8 +8,8 @@ Tagesbericht ergaenzt: True
 
 [Letzter gesicherter Stand, nicht als neuer Abruf zu verstehen](last_good.json)
 
-Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_03_00PM.pdf
-Berichtszeit UTC: 2026-11-29T20:00:00+00:00
+Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_03_45PM.pdf
+Berichtszeit UTC: 2026-11-29T20:45:00+00:00
 
 ## 2026-11-29 MIA@CLE MIA
 Quellenstatus: reported_raw
@@ -276,7 +276,7 @@ Knee
 Surgery
 Stewart,
 Isaiah
-Questionable
+Available
 Injury/Illness
 -
 Right
@@ -308,7 +308,7 @@ Two-
 Way
 Bamba,
 Mo
-Questionable
+Available
 Injury/Illness
 -
 Illness
@@ -350,7 +350,7 @@ Hand
 Fracture
 Mykhailiuk,
 Svi
-Questionable
+Out
 Injury/Illness
 -
 Left

@@ -1,10 +1,10 @@
 # Strukturierte Spielerstatus-Daten
 
-Verarbeitungszeit UTC: 2026-11-29T20:05:09.458549+00:00
+Verarbeitungszeit UTC: 2026-11-29T20:59:47.403855+00:00
 Ausfuehrung erfolgreich: True
 Namenskandidaten ohne verifizierte Spieler-ID. Keine Rollenbewertung oder Wettfreigabe.
 
-Quellenzeit UTC: 2026-11-29T20:00:00+00:00
+Quellenzeit UTC: 2026-11-29T20:45:00+00:00
 Datensaetze: 107; ungeklaerte Abschnitte: 0
 [Vollstaendige Datensaetze und Originaltext](players_latest.json) | [Quellbericht](latest.json)
 
@@ -79,7 +79,7 @@ Offene Parserbefunde: keine
 | Lopez, Karim | Out | G League -On Assignment |
 | Pippen Jr., Scotty | Out | Injury/Illness -Lumbar Disc Herniation |
 | Saunders, Richie | Out | Injury/Illness -Right Knee Surgery |
-| Stewart, Isaiah | Questionable | Injury/Illness -Right Hip Soreness |
+| Stewart, Isaiah | Available | Injury/Illness -Right Hip Soreness |
 
 ## 2026-11-29 PHX UTA PHX
 Quellenstatus: reported_raw; Parser vollstaendig: True
@@ -96,12 +96,12 @@ Offene Parserbefunde: keine
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
 | Aidoo, Jonas | Out | G League -Two-Way |
-| Bamba, Mo | Questionable | Injury/Illness -Illness |
+| Bamba, Mo | Available | Injury/Illness -Illness |
 | Bufkin, Kobe | Out | G League -Two-Way |
 | Ingram, Harrison | Out | G League -Two-Way |
 | Jackson Jr., Jaren | Out | Injury/Illness -Right MCL Tear |
 | Markkanen, Lauri | Out | Injury/Illness -Right Hand Fracture |
-| Mykhailiuk, Svi | Questionable | Injury/Illness -Left Calf Strain |
+| Mykhailiuk, Svi | Out | Injury/Illness -Left Calf Strain |
 
 ## 2026-11-29 ATL NYK ATL
 Quellenstatus: reported_raw; Parser vollstaendig: True

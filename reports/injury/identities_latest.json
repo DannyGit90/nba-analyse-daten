@@ -1,6 +1,6 @@
 {
   "schema": "personnel-identities-v1",
-  "generated_at_utc": "2026-11-29T20:05:11.099511+00:00",
+  "generated_at_utc": "2026-11-29T20:59:49.695125+00:00",
   "execution_ok": true,
   "database_source": "https://basketball-data.billmill.org/nba/nba.duckdb",
   "database_read_only": true,
@@ -982,7 +982,7 @@
       "section_index": 5,
       "source_record_index": 7,
       "name_candidate": "Stewart, Isaiah",
-      "status": "Questionable",
+      "status": "Available",
       "match": {
         "player_id": "1630191",
         "match_verified": true,
@@ -1078,7 +1078,7 @@
       "section_index": 7,
       "source_record_index": 1,
       "name_candidate": "Bamba, Mo",
-      "status": "Questionable",
+      "status": "Available",
       "match": {
         "player_id": "1628964",
         "match_verified": true,
@@ -1238,7 +1238,7 @@
       "section_index": 7,
       "source_record_index": 6,
       "name_candidate": "Mykhailiuk, Svi",
-      "status": "Questionable",
+      "status": "Out",
       "match": {
         "player_id": "1629004",
         "match_verified": true,
@@ -3447,8 +3447,8 @@
   },
   "unresolved_source_sections": 0,
   "not_submitted_source_sections": 14,
-  "source_published_at_utc": "2026-11-29T20:00:00+00:00",
-  "parser_generated_at_utc": "2026-11-29T20:05:09.458549+00:00",
+  "source_published_at_utc": "2026-11-29T20:45:00+00:00",
+  "parser_generated_at_utc": "2026-11-29T20:59:47.403855+00:00",
   "historical_publication_verified": false,
   "player_level_assessment_complete": false,
   "model_input_approved": false,
@@ -3458,10 +3458,10 @@
     "Database matches use the exact policy from 5a and earlier dated team references; not independent identity-registry or historical publication verification.",
     "Resource limits reject the lookup instead of silently omitting records. No probabilities, injury weights or recommendations."
   ],
-  "source": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_03_00PM.pdf",
-  "source_pdf_sha256": "e98893085e08407482f0c73fdbc04317e6eb8865beaaa190e547801be3f1feb0",
-  "source_checked_at_utc": "2026-11-29T20:05:08.738582+00:00",
-  "raw_snapshot_sha256": "647915eb2731a90c642429e8467590b6da68e8ea0ba97ea1f82cd8b424ec7010",
-  "player_snapshot_sha256": "ec66417da1d8f6f3bf3dc95632b9036f11577f69956a004665e7ad6b0444df95",
+  "source": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_03_45PM.pdf",
+  "source_pdf_sha256": "82a6c0010fb2ea8e1173fe2040c6595641f39400f0f50ce51a993c6e42181388",
+  "source_checked_at_utc": "2026-11-29T20:59:46.382438+00:00",
+  "raw_snapshot_sha256": "1d6d675641092a382b65062f4cb99cccd4067bd030a6819a7768b6489fe54414",
+  "player_snapshot_sha256": "9dbb0f8d477258fab6439619c7e32138a75f87326282dbb772e17cb8342ce61c",
   "player_report_linked": true
 }

@@ -1,12 +1,12 @@
 {
   "schema": "personnel-records-v1",
-  "generated_at_utc": "2026-11-29T20:05:09.458549+00:00",
+  "generated_at_utc": "2026-11-29T20:59:47.403855+00:00",
   "execution_ok": true,
-  "source": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_03_00PM.pdf",
-  "source_checked_at_utc": "2026-11-29T20:05:08.738582+00:00",
-  "source_published_at_utc": "2026-11-29T20:00:00+00:00",
-  "source_retrieved_at_utc": "2026-11-29T20:05:08.738582+00:00",
-  "source_pdf_sha256": "e98893085e08407482f0c73fdbc04317e6eb8865beaaa190e547801be3f1feb0",
+  "source": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_03_45PM.pdf",
+  "source_checked_at_utc": "2026-11-29T20:59:46.382438+00:00",
+  "source_published_at_utc": "2026-11-29T20:45:00+00:00",
+  "source_retrieved_at_utc": "2026-11-29T20:59:46.382438+00:00",
+  "source_pdf_sha256": "82a6c0010fb2ea8e1173fe2040c6595641f39400f0f50ce51a993c6e42181388",
   "sections": [
     {
       "game_date_et": "2026-11-29",
@@ -401,7 +401,7 @@
       "home": "MEM",
       "team": "MEM",
       "status": "reported_raw",
-      "raw_text": "Boozer,\nCameron\nOut\nInjury/Illness\n-\nRight\nMedial\nAnkle\nSprain\nEdey,\nZach\nOut\nInjury/Illness\n-\nLeft\nAnkle\nSoreness\nGrant,\nJerami\nOut\nInjury/Illness\n-\nLeft\nCalf\nStrain\nJackson,\nGG\nOut\nInjury/Illness\n-\nLeft\n5th\nMetatarsal\nFracture\nLopez,\nKarim\nOut\nG\nLeague\n-\nOn\nAssignment\nPippen\nJr.,\nScotty\nOut\nInjury/Illness\n-\nLumbar\nDisc\nHerniation\nSaunders,\nRichie\nOut\nInjury/Illness\n-\nRight\nKnee\nSurgery\nStewart,\nIsaiah\nQuestionable\nInjury/Illness\n-\nRight\nHip\nSoreness",
+      "raw_text": "Boozer,\nCameron\nOut\nInjury/Illness\n-\nRight\nMedial\nAnkle\nSprain\nEdey,\nZach\nOut\nInjury/Illness\n-\nLeft\nAnkle\nSoreness\nGrant,\nJerami\nOut\nInjury/Illness\n-\nLeft\nCalf\nStrain\nJackson,\nGG\nOut\nInjury/Illness\n-\nLeft\n5th\nMetatarsal\nFracture\nLopez,\nKarim\nOut\nG\nLeague\n-\nOn\nAssignment\nPippen\nJr.,\nScotty\nOut\nInjury/Illness\n-\nLumbar\nDisc\nHerniation\nSaunders,\nRichie\nOut\nInjury/Illness\n-\nRight\nKnee\nSurgery\nStewart,\nIsaiah\nAvailable\nInjury/Illness\n-\nRight\nHip\nSoreness",
       "players": [
         {
           "name_candidate": "Boozer, Cameron",
@@ -503,8 +503,8 @@
         },
         {
           "name_candidate": "Stewart, Isaiah",
-          "status": "Questionable",
-          "status_raw": "Questionable",
+          "status": "Available",
+          "status_raw": "Available",
           "reason_text": "Injury/Illness -Right Hip Soreness",
           "source_line_start": 60,
           "source_status_line": 62,
@@ -553,7 +553,7 @@
       "home": "UTA",
       "team": "UTA",
       "status": "reported_raw",
-      "raw_text": "Aidoo,\nJonas\nOut\nG\nLeague\n-\nTwo-\nWay\nBamba,\nMo\nQuestionable\nInjury/Illness\n-\nIllness\n\n\n\nBufkin,\nKobe\nOut\nG\nLeague\n-\nTwo-\nWay\nIngram,\nHarrison\nOut\nG\nLeague\n-\nTwo-\nWay\nJackson\nJr.,\nJaren\nOut\nInjury/Illness\n-\nRight\nMCL\nTear\nMarkkanen,\nLauri\nOut\nInjury/Illness\n-\nRight\nHand\nFracture\nMykhailiuk,\nSvi\nQuestionable\nInjury/Illness\n-\nLeft\nCalf\nStrain",
+      "raw_text": "Aidoo,\nJonas\nOut\nG\nLeague\n-\nTwo-\nWay\nBamba,\nMo\nAvailable\nInjury/Illness\n-\nIllness\n\n\n\nBufkin,\nKobe\nOut\nG\nLeague\n-\nTwo-\nWay\nIngram,\nHarrison\nOut\nG\nLeague\n-\nTwo-\nWay\nJackson\nJr.,\nJaren\nOut\nInjury/Illness\n-\nRight\nMCL\nTear\nMarkkanen,\nLauri\nOut\nInjury/Illness\n-\nRight\nHand\nFracture\nMykhailiuk,\nSvi\nOut\nInjury/Illness\n-\nLeft\nCalf\nStrain",
       "players": [
         {
           "name_candidate": "Aidoo, Jonas",
@@ -571,8 +571,8 @@
         },
         {
           "name_candidate": "Bamba, Mo",
-          "status": "Questionable",
-          "status_raw": "Questionable",
+          "status": "Available",
+          "status_raw": "Available",
           "reason_text": "Injury/Illness -Illness",
           "source_line_start": 9,
           "source_status_line": 11,
@@ -641,8 +641,8 @@
         },
         {
           "name_candidate": "Mykhailiuk, Svi",
-          "status": "Questionable",
-          "status_raw": "Questionable",
+          "status": "Out",
+          "status_raw": "Out",
           "reason_text": "Injury/Illness -Left Calf Strain",
           "source_line_start": 51,
           "source_status_line": 53,
@@ -1948,6 +1948,6 @@
     "Parsing completeness is not roster coverage, verified identity, personal impact assessment or recommendation.",
     "Only statuses explicitly present in the official source are represented. An omitted player is not inferred healthy."
   ],
-  "source_snapshot_sha256": "647915eb2731a90c642429e8467590b6da68e8ea0ba97ea1f82cd8b424ec7010",
+  "source_snapshot_sha256": "1d6d675641092a382b65062f4cb99cccd4067bd030a6819a7768b6489fe54414",
   "raw_report_linked": true
 }
