@@ -1,6 +1,6 @@
 {
   "schema": "personnel-identities-v1",
-  "generated_at_utc": "2026-11-29T14:27:16.241653+00:00",
+  "generated_at_utc": "2026-11-29T16:59:37.648685+00:00",
   "execution_ok": true,
   "database_source": "https://basketball-data.billmill.org/nba/nba.duckdb",
   "database_read_only": true,
@@ -10,9 +10,9 @@
     {
       "season": 2027,
       "cutoff_exclusive": "2026-11-29",
-      "player_ids_requested": 93,
-      "rows_read": 92,
-      "rows_sha256": "5983f722f42345b1f29010593b34e4a9910d1b64041993998f7239567a2dc230"
+      "player_ids_requested": 94,
+      "rows_read": 93,
+      "rows_sha256": "bfb7c585d5eb8e1e2644a7d4fefd38e3096dc119da229ae33a0eb22f685c7ef1"
     }
   ],
   "records": [
@@ -184,7 +184,7 @@
       "section_index": 1,
       "source_record_index": 0,
       "name_candidate": "Austin, Zack",
-      "status": "Out",
+      "status": "Questionable",
       "match": {
         "player_id": "1643113",
         "match_verified": true,
@@ -216,7 +216,7 @@
       "section_index": 1,
       "source_record_index": 1,
       "name_candidate": "Diop, Khalifa",
-      "status": "Out",
+      "status": "Available",
       "match": {
         "player_id": "1631215",
         "match_verified": true,
@@ -279,6 +279,38 @@
       "team": "CLE",
       "section_index": 1,
       "source_record_index": 3,
+      "name_candidate": "Omier, Norchad",
+      "status": "Questionable",
+      "match": {
+        "player_id": "1641807",
+        "match_verified": true,
+        "match_status": "unique_exact_name_and_prior_team_reference",
+        "lookup_name": "norchad omier",
+        "database_name": "Norchad Omier",
+        "name_match_count": 1,
+        "candidate_player_ids": [
+          "1641807"
+        ],
+        "roster_as_of_date": "2026-11-28",
+        "roster_team_id": "1610612739",
+        "roster_cutoff_date_exclusive": "2026-11-29",
+        "normalization_policy": "NFKC; casefold; whitespace; typographic apostrophe/hyphen equivalents; periods removed. No accents, suffixes or name components removed; no fuzzy or nickname matching.",
+        "match_scope": "Supplied complete database catalog and supplied dated team references only.",
+        "reference_provenance_verified": false,
+        "historical_publication_verified": false,
+        "model_input_approved": false,
+        "betting_release": false
+      },
+      "team_mapping_status": "unique",
+      "expected_team_id": "1610612739"
+    },
+    {
+      "game_date_et": "2026-11-29",
+      "away": "MIA",
+      "home": "CLE",
+      "team": "CLE",
+      "section_index": 1,
+      "source_record_index": 4,
       "name_candidate": "Tomlin, Nae'Qwan",
       "status": "Out",
       "match": {
@@ -310,7 +342,7 @@
       "home": "CLE",
       "team": "CLE",
       "section_index": 1,
-      "source_record_index": 4,
+      "source_record_index": 5,
       "name_candidate": "Udeh Jr., Ernest",
       "status": "Out",
       "match": {
@@ -664,7 +696,7 @@
       "section_index": 5,
       "source_record_index": 1,
       "name_candidate": "Edey, Zach",
-      "status": "Doubtful",
+      "status": "Out",
       "match": {
         "player_id": "1641744",
         "match_verified": true,
@@ -3085,20 +3117,20 @@
       "expected_team_id": "1610612758"
     }
   ],
-  "record_count": 96,
-  "matched_records": 92,
+  "record_count": 97,
+  "matched_records": 93,
   "unmatched_records": 4,
   "all_reported_records_matched": false,
   "match_status_counts": {
-    "unique_exact_name_and_prior_team_reference": 91,
+    "unique_exact_name_and_prior_team_reference": 92,
     "prior_roster_missing": 1,
     "unique_explicit_alias_and_prior_team_reference": 1,
     "name_not_found": 3
   },
   "unresolved_source_sections": 0,
   "not_submitted_source_sections": 15,
-  "source_published_at_utc": "2026-11-29T14:15:00+00:00",
-  "parser_generated_at_utc": "2026-11-29T14:27:14.420342+00:00",
+  "source_published_at_utc": "2026-11-29T16:45:00+00:00",
+  "parser_generated_at_utc": "2026-11-29T16:59:34.862835+00:00",
   "historical_publication_verified": false,
   "player_level_assessment_complete": false,
   "model_input_approved": false,
@@ -3108,10 +3140,10 @@
     "Database matches use the exact policy from 5a and earlier dated team references; not independent identity-registry or historical publication verification.",
     "Resource limits reject the lookup instead of silently omitting records. No probabilities, injury weights or recommendations."
   ],
-  "source": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_09_15AM.pdf",
-  "source_pdf_sha256": "af3eb6c393f54b36fbe521e108cbec5e11a1b8c8204a3f2dd632101586560022",
-  "source_checked_at_utc": "2026-11-29T14:27:13.725947+00:00",
-  "raw_snapshot_sha256": "17266c195b594a3d18bbfeee9cac4d8be5722f2820f4c23e08d7489d8ad0fde6",
-  "player_snapshot_sha256": "d35c852e51e38188bedbcb66645580e814b0a61eece0f7fe5dd60fc241b7820d",
+  "source": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_11_45AM.pdf",
+  "source_pdf_sha256": "069f9a52924e6eaac0875d0f636075bd62bfa57e9d7f402bcd0886b7997b305a",
+  "source_checked_at_utc": "2026-11-29T16:59:34.000819+00:00",
+  "raw_snapshot_sha256": "5ae2a4afa541bc77728909b12b11845cb2ff2b4fa5289cb0f981fa3763a54c57",
+  "player_snapshot_sha256": "29c17523d37cbf3835753d90a48789c9dbdc242a523b5c0483e8b763ab181970",
   "player_report_linked": true
 }

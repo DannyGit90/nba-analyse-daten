@@ -1,11 +1,11 @@
 # Strukturierte Spielerstatus-Daten
 
-Verarbeitungszeit UTC: 2026-11-29T14:27:14.420342+00:00
+Verarbeitungszeit UTC: 2026-11-29T16:59:34.862835+00:00
 Ausfuehrung erfolgreich: True
 Namenskandidaten ohne verifizierte Spieler-ID. Keine Rollenbewertung oder Wettfreigabe.
 
-Quellenzeit UTC: 2026-11-29T14:15:00+00:00
-Datensaetze: 96; ungeklaerte Abschnitte: 0
+Quellenzeit UTC: 2026-11-29T16:45:00+00:00
+Datensaetze: 97; ungeklaerte Abschnitte: 0
 [Vollstaendige Datensaetze und Originaltext](players_latest.json) | [Quellbericht](latest.json)
 
 ## 2026-11-29 MIA CLE MIA
@@ -26,9 +26,10 @@ Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
-| Austin, Zack | Out | G League -Two-Way |
-| Diop, Khalifa | Out | G League -On Assignment |
+| Austin, Zack | Questionable | G League -Two-Way |
+| Diop, Khalifa | Available | - |
 | Mobley, Evan | Out | Injury/Illness -Left Great Toe Sprain |
+| Omier, Norchad | Questionable | G League -Two-Way |
 | Tomlin, Nae&#x27;Qwan | Out | Injury/Illness -Low Back Stress Reaction |
 | Udeh Jr., Ernest | Out | G League -Two-Way |
 
@@ -69,7 +70,7 @@ Offene Parserbefunde: keine
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
 | Boozer, Cameron | Out | Injury/Illness -Right Medial Ankle Sprain |
-| Edey, Zach | Doubtful | Injury/Illness -Left Ankle Soreness |
+| Edey, Zach | Out | Injury/Illness -Left Ankle Soreness |
 | Grant, Jerami | Out | Injury/Illness -Left Calf Strain |
 | Jackson, GG | Out | Injury/Illness -Left 5th Metatarsal Fracture |
 | Lopez, Karim | Out | G League -On Assignment |

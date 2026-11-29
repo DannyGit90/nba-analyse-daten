@@ -1,6 +1,6 @@
 # Automatischer offizieller Personalstand
 
-Pruefzeit UTC: 2026-11-29T14:27:13.725947+00:00
+Pruefzeit UTC: 2026-11-29T16:59:34.000819+00:00
 Erfassung: captured_raw
 Keine Personalkorrektur, Empfehlung oder Wettfreigabe.
 
@@ -8,8 +8,8 @@ Tagesbericht ergaenzt: True
 
 [Letzter gesicherter Stand, nicht als neuer Abruf zu verstehen](last_good.json)
 
-Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_09_15AM.pdf
-Berichtszeit UTC: 2026-11-29T14:15:00+00:00
+Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_11_45AM.pdf
+Berichtszeit UTC: 2026-11-29T16:45:00+00:00
 
 ## 2026-11-29 MIA@CLE MIA
 Quellenstatus: reported_raw
@@ -60,7 +60,7 @@ Quellenstatus: reported_raw
 
 <pre>Austin,
 Zack
-Out
+Questionable
 G
 League
 -
@@ -68,12 +68,8 @@ Two-
 Way
 Diop,
 Khalifa
-Out
-G
-League
+Available
 -
-On
-Assignment
 Mobley,
 Evan
 Out
@@ -83,6 +79,14 @@ Left
 Great
 Toe
 Sprain
+Omier,
+Norchad
+Questionable
+G
+League
+-
+Two-
+Way
 Tomlin,
 Nae&#x27;Qwan
 Out
@@ -147,6 +151,9 @@ Injury/Illness
 Left
 Calf
 Strain
+
+
+
 Johnson,
 Keldon
 Questionable
@@ -155,9 +162,6 @@ Injury/Illness
 Left
 Knee
 Soreness
-
-
-
 Quaintance,
 Jayden
 Out
@@ -201,7 +205,7 @@ Ankle
 Sprain
 Edey,
 Zach
-Doubtful
+Out
 Injury/Illness
 -
 Left
@@ -312,6 +316,9 @@ Injury/Illness
 Right
 MCL
 Tear
+
+
+
 Markkanen,
 Lauri
 Out
@@ -320,9 +327,6 @@ Injury/Illness
 Right
 Hand
 Fracture
-
-
-
 Mykhailiuk,
 Svi
 Questionable
@@ -487,6 +491,9 @@ League
 -
 Two-
 Way
+
+
+
 Leonard,
 Kawhi
 Out
@@ -495,9 +502,6 @@ Injury/Illness
 Left
 Knee
 Injury
-
-
-
 Management
 McCullar
 Jr.,
@@ -638,6 +642,9 @@ Right
 Heel
 Contusion
 /
+
+
+
 Bone
 Bruise</pre>
 
@@ -778,15 +785,15 @@ Tendon
 Repair
 /
 Surgery
+
+
+
 Porzingis,
 Kristaps
 Out
 Not
 With
 Team
-
-
-
 Santos,
 Gui
 Questionable

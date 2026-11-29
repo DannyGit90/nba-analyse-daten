@@ -1,10 +1,10 @@
 # Spieler-ID-Zuordnungen
 
-Verarbeitungszeit UTC: 2026-11-29T14:27:16.241653+00:00
+Verarbeitungszeit UTC: 2026-11-29T16:59:37.648685+00:00
 Ausfuehrung erfolgreich: True
 Datenbankabgleich, keine sportliche Bewertung und keine Wettfreigabe.
 
-Datensaetze: 96; zugeordnet: 92; offen: 4
+Datensaetze: 97; zugeordnet: 93; offen: 4
 Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 15
 [Quellen und Abgleichdetails](identities_latest.json) | [Spielerstatus](players_latest.md)
 
@@ -18,6 +18,7 @@ Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 15
 | 2026-11-29 MIA CLE CLE | Austin, Zack | Zack Austin | 1643113 | unique_exact_name_and_prior_team_reference | 2026-11-28 |
 | 2026-11-29 MIA CLE CLE | Diop, Khalifa | Khalifa Diop | 1631215 | unique_exact_name_and_prior_team_reference | 2026-11-28 |
 | 2026-11-29 MIA CLE CLE | Mobley, Evan | Evan Mobley | 1630596 | unique_exact_name_and_prior_team_reference | 2026-11-28 |
+| 2026-11-29 MIA CLE CLE | Omier, Norchad | Norchad Omier | 1641807 | unique_exact_name_and_prior_team_reference | 2026-11-28 |
 | 2026-11-29 MIA CLE CLE | Tomlin, Nae&#x27;Qwan | Nae&#x27;Qwan Tomlin | 1641772 | unique_exact_name_and_prior_team_reference | 2026-11-28 |
 | 2026-11-29 MIA CLE CLE | Udeh Jr., Ernest | Ernest Udeh Jr. | 1643640 | unique_exact_name_and_prior_team_reference | 2026-11-28 |
 | 2026-11-29 BOS SAS BOS | Carter, Devin | Devin Carter | 1642269 | unique_exact_name_and_prior_team_reference | 2026-11-28 |
