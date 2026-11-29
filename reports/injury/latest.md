@@ -1,6 +1,6 @@
 # Automatischer offizieller Personalstand
 
-Pruefzeit UTC: 2026-11-29T20:59:46.382438+00:00
+Pruefzeit UTC: 2026-11-29T21:58:35.195245+00:00
 Erfassung: captured_raw
 Keine Personalkorrektur, Empfehlung oder Wettfreigabe.
 
@@ -8,8 +8,8 @@ Tagesbericht ergaenzt: True
 
 [Letzter gesicherter Stand, nicht als neuer Abruf zu verstehen](last_good.json)
 
-Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_03_45PM.pdf
-Berichtszeit UTC: 2026-11-29T20:45:00+00:00
+Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_04_45PM.pdf
+Berichtszeit UTC: 2026-11-29T21:45:00+00:00
 
 ## 2026-11-29 MIA@CLE MIA
 Quellenstatus: reported_raw
@@ -286,7 +286,23 @@ Soreness</pre>
 ## 2026-11-29 PHX@UTA PHX
 Quellenstatus: reported_raw
 
-<pre>Williams,
+<pre>Reath,
+Duop
+Out
+G
+League
+-
+Two-
+Way
+Timme,
+Drew
+Out
+G
+League
+-
+Two-
+Way
+Williams,
 Mark
 Out
 Injury/Illness
@@ -312,9 +328,6 @@ Available
 Injury/Illness
 -
 Illness
-
-
-
 Bufkin,
 Kobe
 Out
@@ -362,7 +375,7 @@ Quellenstatus: reported_raw
 
 <pre>Castro,
 Rafael
-Doubtful
+Out
 G
 League
 -
@@ -414,7 +427,7 @@ Repair
 Surgery
 Wilson,
 Jalen
-Doubtful
+Out
 G
 League
 -
@@ -426,7 +439,7 @@ Quellenstatus: reported_raw
 
 <pre>Anunoby,
 OG
-Questionable
+Available
 Injury/Illness
 -
 Left
@@ -435,7 +448,7 @@ Calf
 Strain
 Clarkson,
 Jordan
-Probable
+Available
 Injury/Illness
 -
 Right
@@ -449,7 +462,7 @@ Injury/Illness
 Concussion
 Hart,
 Josh
-Questionable
+Out
 Injury/Illness
 -
 Left
@@ -457,7 +470,7 @@ Calf
 Tightness
 McBride,
 Miles
-Probable
+Available
 Injury/Illness
 -
 Left
@@ -484,9 +497,6 @@ League
 -
 Two-
 Way
-
-
-
 Whitmore,
 Cam
 Out
@@ -536,7 +546,7 @@ Way
 Murray-
 Boyles,
 Collin
-Questionable
+Available
 Injury/Illness
 -
 Left
@@ -547,7 +557,7 @@ Bone
 Bruise
 Quickley,
 Immanuel
-Questionable
+Available
 Injury/Illness
 -
 Right
@@ -557,7 +567,7 @@ Inflammation
 Soreness
 Walter,
 Ja&#x27;Kobe
-Questionable
+Available
 Injury/Illness
 -
 Right
@@ -607,7 +617,17 @@ G
 League
 -
 Two-
-Way</pre>
+Way
+Williamson,
+Zion
+Questionable
+Injury/Illness
+-
+Left
+Thigh
+Contusion
+Injury
+Management</pre>
 
 ## 2026-11-29 NOP@POR POR
 Quellenstatus: reported_raw
@@ -632,15 +652,12 @@ Tightness
 Soreness
 Morant,
 Ja
-Questionable
+Available
 Injury/Illness
 -
 Left
 Hamstring
 Strain
-
-
-
 Sharpe,
 Shaedon
 Out
@@ -649,6 +666,13 @@ Injury/Illness
 Right
 Meniscus
 Surgery
+Williams
+III,
+Robert
+Questionable
+Injury/Illness
+-
+Illness
 Yang,
 Hansen
 Out
@@ -683,7 +707,7 @@ Ankle
 Sprain
 Black,
 Anthony
-Questionable
+Available
 Injury/Illness
 -
 Back
@@ -774,9 +798,6 @@ Injury/Illness
 -
 Right
 Knee
-
-
-
 Arthroscopy
 Robinson,
 Duncan
@@ -827,7 +848,7 @@ Surgery
 Niederhauser,
 Yanic
 Konan
-Questionable
+Out
 Injury/Illness
 -
 Right
@@ -919,9 +940,6 @@ Tendon
 Repair
 /
 Surgery
-
-
-
 Edwards,
 Anthony
 Out
