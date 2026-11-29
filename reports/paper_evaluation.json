@@ -1,6 +1,6 @@
 {
   "protocol": "season-prior10-paper-v1",
-  "checked_at_utc": "2026-11-28T22:20:04.820664+00:00",
+  "checked_at_utc": "2026-11-29T02:32:53.694854+00:00",
   "execution_ok": true,
   "status": "prospective_paper_only",
   "betting_release": false,
@@ -16,17 +16,17 @@
   "results_source_files": [
     "data/nba/team_game_logs/season=2027.jsonl"
   ],
-  "results_rows_read": 562,
-  "games_scored": 76,
-  "games_waiting_for_results": 9,
+  "results_rows_read": 564,
+  "games_scored": 77,
+  "games_waiting_for_results": 8,
   "invalid_result_pairs": [],
   "metrics": {
-    "model_brier": 0.23237595452000673,
-    "baseline_brier": 0.2523134593536827,
-    "margin_abs_error": 9.86081756376039,
-    "total_abs_error": 16.514859717486466,
-    "margin_coverage80": 0.8552631578947368,
-    "total_coverage80": 0.7894736842105263
+    "model_brier": 0.2314271742437185,
+    "baseline_brier": 0.2529381143407538,
+    "margin_abs_error": 10.01405279137439,
+    "total_abs_error": 16.4937017278,
+    "margin_coverage80": 0.8441558441558441,
+    "total_coverage80": 0.7922077922077922
   },
   "calibration_home": [
     {
@@ -43,15 +43,15 @@
       "hi": 0.2
     },
     {
-      "n": 18,
-      "mean_probability": 0.3215486859968714,
-      "observed_win_rate": 0.3333333333333333,
-      "mean_probability_minus_observed": -0.011784647336461895,
+      "n": 19,
+      "mean_probability": 0.32563290969020514,
+      "observed_win_rate": 0.3157894736842105,
+      "mean_probability_minus_observed": 0.009843436005994632,
       "observed_rate_wilson95": [
-        0.1627877475083369,
-        0.5625053270405489
+        0.1536437908779228,
+        0.5398959232467253
       ],
-      "brier": 0.22475136649630492,
+      "brier": 0.22130760369364744,
       "lo": 0.2,
       "hi": 0.4
     },
@@ -126,8 +126,8 @@
       0.7,
       0.75
     ],
-    "games_scored": 76,
-    "games_below_profile": 27,
+    "games_scored": 77,
+    "games_below_profile": 28,
     "selected": {
       "n": 49,
       "mean_probability": 0.7534554401792353,
