@@ -1,6 +1,6 @@
 # Automatischer offizieller Personalstand
 
-Pruefzeit UTC: 2026-11-29T16:59:34.000819+00:00
+Pruefzeit UTC: 2026-11-29T17:56:53.794495+00:00
 Erfassung: captured_raw
 Keine Personalkorrektur, Empfehlung oder Wettfreigabe.
 
@@ -8,8 +8,8 @@ Tagesbericht ergaenzt: True
 
 [Letzter gesicherter Stand, nicht als neuer Abruf zu verstehen](last_good.json)
 
-Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_11_45AM.pdf
-Berichtszeit UTC: 2026-11-29T16:45:00+00:00
+Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_12_45PM.pdf
+Berichtszeit UTC: 2026-11-29T17:45:00+00:00
 
 ## 2026-11-29 MIA@CLE MIA
 Quellenstatus: reported_raw
@@ -414,7 +414,7 @@ Calf
 Strain
 Clarkson,
 Jordan
-Questionable
+Probable
 Injury/Illness
 -
 Right
@@ -436,7 +436,7 @@ Calf
 Tightness
 McBride,
 Miles
-Questionable
+Probable
 Injury/Illness
 -
 Left
@@ -556,7 +556,7 @@ Two-
 Way
 Mathurin,
 Bennedict
-Questionable
+Out
 Injury/Illness
 -
 Left
@@ -649,9 +649,67 @@ Bone
 Bruise</pre>
 
 ## 2026-11-29 ORL@DET ORL
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Banchero,
+Paolo
+Out
+Injury/Illness
+-
+Right
+High
+Ankle
+Sprain
+Black,
+Anthony
+Questionable
+Injury/Illness
+-
+Back
+soreness
+Castleton,
+Colin
+Out
+G
+League
+-
+Two-
+Way
+Isaac,
+Jonathan
+Out
+Injury/Illness
+-
+Left
+Knee
+Injury
+Management
+Nelson,
+Izaiyah
+Out
+Injury/Illness
+-
+Left
+Ankle
+injury
+recovery
+Penda,
+Noah
+Out
+Injury/Illness
+-
+Right
+Partially
+torn
+hamstring
+Porter
+Jr.,
+Kevin
+Out
+Return
+to
+Competition
+Reconditioning</pre>
 
 ## 2026-11-29 ORL@DET DET
 Quellenstatus: reported_raw
@@ -698,7 +756,7 @@ Knee
 Arthroscopy
 Robinson,
 Duncan
-Doubtful
+Out
 Injury/Illness
 -
 Left
@@ -717,6 +775,9 @@ Right
 Knee
 Injury
 Management
+
+
+
 Christie,
 Cam
 Out
@@ -785,9 +846,6 @@ Tendon
 Repair
 /
 Surgery
-
-
-
 Porzingis,
 Kristaps
 Out

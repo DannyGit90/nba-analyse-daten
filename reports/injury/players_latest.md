@@ -1,11 +1,11 @@
 # Strukturierte Spielerstatus-Daten
 
-Verarbeitungszeit UTC: 2026-11-29T16:59:34.862835+00:00
+Verarbeitungszeit UTC: 2026-11-29T17:56:54.650058+00:00
 Ausfuehrung erfolgreich: True
 Namenskandidaten ohne verifizierte Spieler-ID. Keine Rollenbewertung oder Wettfreigabe.
 
-Quellenzeit UTC: 2026-11-29T16:45:00+00:00
-Datensaetze: 97; ungeklaerte Abschnitte: 0
+Quellenzeit UTC: 2026-11-29T17:45:00+00:00
+Datensaetze: 104; ungeklaerte Abschnitte: 0
 [Vollstaendige Datensaetze und Originaltext](players_latest.json) | [Quellbericht](latest.json)
 
 ## 2026-11-29 MIA CLE MIA
@@ -121,10 +121,10 @@ Offene Parserbefunde: keine
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
 | Anunoby, OG | Questionable | Injury/Illness -Left Left Calf Strain |
-| Clarkson, Jordan | Questionable | Injury/Illness -Right Plantar Fasciitis |
+| Clarkson, Jordan | Probable | Injury/Illness -Right Plantar Fasciitis |
 | Drummond, Andre | Out | Injury/Illness -Concussion |
 | Hart, Josh | Questionable | Injury/Illness -Left Calf Tightness |
-| McBride, Miles | Questionable | Injury/Illness -Left Athletic Pubalgia |
+| McBride, Miles | Probable | Injury/Illness -Left Athletic Pubalgia |
 
 ## 2026-11-29 DEN TOR DEN
 Quellenstatus: reported_raw; Parser vollstaendig: True
@@ -157,7 +157,7 @@ Offene Parserbefunde: keine
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
 | Dia, Malik | Out | G League -Two-Way |
-| Mathurin, Bennedict | Questionable | Injury/Illness -Left Plantar Fasciitis |
+| Mathurin, Bennedict | Out | Injury/Illness -Left Plantar Fasciitis |
 | Murray, Dejounte | Out | Injury/Illness -Left Ankle Sprain |
 | Pierre Jr., Jaron | Out | G League -Two-Way |
 | Reese, Julian | Out | G League -Two-Way |
@@ -176,11 +176,18 @@ Offene Parserbefunde: keine
 | Youngblood, Chris | Out | Injury/Illness -Right Heel Contusion / Bone Bruise |
 
 ## 2026-11-29 ORL DET ORL
-Quellenstatus: not_submitted; Parser vollstaendig: True
+Quellenstatus: reported_raw; Parser vollstaendig: True
 Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Banchero, Paolo | Out | Injury/Illness -Right High Ankle Sprain |
+| Black, Anthony | Questionable | Injury/Illness -Back soreness |
+| Castleton, Colin | Out | G League -Two-Way |
+| Isaac, Jonathan | Out | Injury/Illness -Left Knee Injury Management |
+| Nelson, Izaiyah | Out | Injury/Illness -Left Ankle injury recovery |
+| Penda, Noah | Out | Injury/Illness -Right Partially torn hamstring |
+| Porter Jr., Kevin | Out | Return to Competition Reconditioning |
 
 ## 2026-11-29 ORL DET DET
 Quellenstatus: reported_raw; Parser vollstaendig: True
@@ -193,7 +200,7 @@ Offene Parserbefunde: keine
 | Okorie, Ebuka | Out | Injury/Illness -Left Oblique Strain |
 | Onyenso, Ugonna | Out | G League -Two-Way |
 | Prince, Taurean | Out | Injury/Illness -Right Knee Arthroscopy |
-| Robinson, Duncan | Doubtful | Injury/Illness -Left Quadriceps Strain |
+| Robinson, Duncan | Out | Injury/Illness -Left Quadriceps Strain |
 
 ## 2026-11-29 LAC GSW LAC
 Quellenstatus: reported_raw; Parser vollstaendig: True

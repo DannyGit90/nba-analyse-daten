@@ -1,11 +1,11 @@
 # Spieler-ID-Zuordnungen
 
-Verarbeitungszeit UTC: 2026-11-29T16:59:37.648685+00:00
+Verarbeitungszeit UTC: 2026-11-29T17:56:56.796209+00:00
 Ausfuehrung erfolgreich: True
 Datenbankabgleich, keine sportliche Bewertung und keine Wettfreigabe.
 
-Datensaetze: 97; zugeordnet: 93; offen: 4
-Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 15
+Datensaetze: 104; zugeordnet: 100; offen: 4
+Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 14
 [Quellen und Abgleichdetails](identities_latest.json) | [Spielerstatus](players_latest.md)
 
 | Spieltag ET / Partie / Team | Namenskandidat | Datenbankname | Spieler-ID (DB) | Abgleichstatus | Kaderdatum |
@@ -79,6 +79,13 @@ Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 15
 | 2026-11-29 NOP POR POR | Sharpe, Shaedon | Shaedon Sharpe | 1631101 | unique_exact_name_and_prior_team_reference | 2026-11-28 |
 | 2026-11-29 NOP POR POR | Yang, Hansen | - | - | name_not_found | - |
 | 2026-11-29 NOP POR POR | Youngblood, Chris | Chris Youngblood | 1642959 | unique_exact_name_and_prior_team_reference | 2026-11-28 |
+| 2026-11-29 ORL DET ORL | Banchero, Paolo | Paolo Banchero | 1631094 | unique_exact_name_and_prior_team_reference | 2026-11-28 |
+| 2026-11-29 ORL DET ORL | Black, Anthony | Anthony Black | 1641710 | unique_exact_name_and_prior_team_reference | 2026-11-28 |
+| 2026-11-29 ORL DET ORL | Castleton, Colin | Colin Castleton | 1630658 | unique_exact_name_and_prior_team_reference | 2026-11-28 |
+| 2026-11-29 ORL DET ORL | Isaac, Jonathan | Jonathan Isaac | 1628371 | unique_exact_name_and_prior_team_reference | 2026-11-28 |
+| 2026-11-29 ORL DET ORL | Nelson, Izaiyah | Izaiyah Nelson | 1643593 | unique_exact_name_and_prior_team_reference | 2026-11-28 |
+| 2026-11-29 ORL DET ORL | Penda, Noah | Noah Penda | 1642869 | unique_exact_name_and_prior_team_reference | 2026-11-28 |
+| 2026-11-29 ORL DET ORL | Porter Jr., Kevin | Kevin Porter Jr. | 1629645 | unique_exact_name_and_prior_team_reference | 2026-11-28 |
 | 2026-11-29 ORL DET DET | Cunningham, Cade | Cade Cunningham | 1630595 | unique_exact_name_and_prior_team_reference | 2026-11-28 |
 | 2026-11-29 ORL DET DET | Duren, Jalen | Jalen Duren | 1631105 | unique_exact_name_and_prior_team_reference | 2026-11-28 |
 | 2026-11-29 ORL DET DET | Okorie, Ebuka | Ebuka Okorie | 1643536 | unique_exact_name_and_prior_team_reference | 2026-11-28 |
