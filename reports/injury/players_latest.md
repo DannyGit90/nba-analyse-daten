@@ -1,11 +1,11 @@
 # Strukturierte Spielerstatus-Daten
 
-Verarbeitungszeit UTC: 2026-11-29T21:58:36.078018+00:00
+Verarbeitungszeit UTC: 2026-11-29T22:24:46.600775+00:00
 Ausfuehrung erfolgreich: True
 Namenskandidaten ohne verifizierte Spieler-ID. Keine Rollenbewertung oder Wettfreigabe.
 
-Quellenzeit UTC: 2026-11-29T21:45:00+00:00
-Datensaetze: 111; ungeklaerte Abschnitte: 0
+Quellenzeit UTC: 2026-11-29T22:15:00+00:00
+Datensaetze: 133; ungeklaerte Abschnitte: 0
 [Vollstaendige Datensaetze und Originaltext](players_latest.json) | [Quellbericht](latest.json)
 
 ## 2026-11-29 MIA CLE MIA
@@ -166,7 +166,7 @@ Offene Parserbefunde: keine
 | Murray, Dejounte | Out | Injury/Illness -Left Ankle Sprain |
 | Pierre Jr., Jaron | Out | G League -Two-Way |
 | Reese, Julian | Out | G League -Two-Way |
-| Williamson, Zion | Questionable | Injury/Illness -Left Thigh Contusion Injury Management |
+| Williamson, Zion | Out | Injury/Illness -Left Thigh Contusion Injury Management |
 
 ## 2026-11-29 NOP POR POR
 Quellenstatus: reported_raw; Parser vollstaendig: True
@@ -178,7 +178,7 @@ Offene Parserbefunde: keine
 | Lillard, Damian | Out | Injury/Illness -Right Calf Tightness / Soreness |
 | Morant, Ja | Available | Injury/Illness -Left Hamstring Strain |
 | Sharpe, Shaedon | Out | Injury/Illness -Right Meniscus Surgery |
-| Williams III, Robert | Questionable | Injury/Illness -Illness |
+| Williams III, Robert | Out | Injury/Illness -Illness |
 | Yang, Hansen | Out | Injury/Illness -Left Ankle Sprain |
 | Youngblood, Chris | Out | Injury/Illness -Right Heel Contusion / Bone Bruise |
 
@@ -274,18 +274,28 @@ Offene Parserbefunde: keine
 |---|---|---|
 
 ## 2026-11-30 WAS CHA WAS
-Quellenstatus: not_submitted; Parser vollstaendig: True
+Quellenstatus: reported_raw; Parser vollstaendig: True
 Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Beekman, Reece | Out | G League -Two-Way |
+| Champagnie, Justin | Out | Injury/Illness -Right Foot Surgery |
+| Okpara, Felix | Out | League Suspension |
+| Vukcevic, Tristan | Out | Injury/Illness -Left Hip Impingement |
+| Watkins, Jamir | Out | Injury/Illness -Left ACL Repair / Surgery |
 
 ## 2026-11-30 WAS CHA CHA
-Quellenstatus: not_submitted; Parser vollstaendig: True
+Quellenstatus: reported_raw; Parser vollstaendig: True
 Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Ajayi, Michael | Out | G League -Two-Way |
+| Boswell, Kylan | Out | G League -Two-Way |
+| Hall, PJ | Out | G League -Two-Way |
+| Knueppel, Kon | Out | Injury/Illness -Left Hamstring Strain |
+| Schroder, Dennis | Out | Injury/Illness -Left Hamstring Strain |
 
 ## 2026-11-30 LAL HOU LAL
 Quellenstatus: not_submitted; Parser vollstaendig: True
@@ -295,25 +305,37 @@ Offene Parserbefunde: keine
 |---|---|---|
 
 ## 2026-11-30 LAL HOU HOU
-Quellenstatus: not_submitted; Parser vollstaendig: True
+Quellenstatus: reported_raw; Parser vollstaendig: True
 Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Adams, Steven | Out | Injury/Illness -Right Patellofemoral Pain |
+| Copeland, Quadir | Out | G League -Two-Way |
+| Phillips, Julian | Out | G League -Two-Way |
 
 ## 2026-11-30 OKC BKN OKC
-Quellenstatus: not_submitted; Parser vollstaendig: True
+Quellenstatus: reported_raw; Parser vollstaendig: True
 Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Holmgren, Chet | Out | Injury/Illness -Right Knee/ Injury Recovery |
+| Mara, Aday | Out | Injury/Illness -Right Shin Contusion |
+| Sorber, Thomas | Out | Injury/Illness -Right Knee Surgery |
+| Topic, Nikola | Out | Injury/Illness -Left Hip Strain |
+| Wallace, Cason | Out | Injury/Illness -Left Shoulder Surgery |
+| Williams, Jalen | Out | Injury/Illness -Left Ankle Surgery |
+| Williams, Jaylin | Out | Injury/Illness -Low Back Spasms |
 
 ## 2026-11-30 OKC BKN BKN
-Quellenstatus: not_submitted; Parser vollstaendig: True
+Quellenstatus: reported_raw; Parser vollstaendig: True
 Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Traore, Nolan | Out | Injury/Illness -Right Hamstring Strain |
+| Wagner, Moritz | Out | Injury/Illness -Left Knee Injury Management |
 
 ## 2026-11-30 BOS DAL BOS
 Quellenstatus: not_submitted; Parser vollstaendig: True

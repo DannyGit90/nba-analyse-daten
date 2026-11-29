@@ -1,11 +1,11 @@
 # Spieler-ID-Zuordnungen
 
-Verarbeitungszeit UTC: 2026-11-29T21:58:38.205227+00:00
+Verarbeitungszeit UTC: 2026-11-29T22:24:48.640434+00:00
 Ausfuehrung erfolgreich: True
 Datenbankabgleich, keine sportliche Bewertung und keine Wettfreigabe.
 
-Datensaetze: 111; zugeordnet: 106; offen: 5
-Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 14
+Datensaetze: 133; zugeordnet: 126; offen: 7
+Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 9
 [Quellen und Abgleichdetails](identities_latest.json) | [Spielerstatus](players_latest.md)
 
 | Spieltag ET / Partie / Team | Namenskandidat | Datenbankname | Spieler-ID (DB) | Abgleichstatus | Kaderdatum |
@@ -121,6 +121,28 @@ Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 14
 | 2026-11-29 MIN SAC SAC | Pedulla, Sean | Sean Pedulla | 1642951 | unique_exact_name_and_prior_team_reference | 2026-11-28 |
 | 2026-11-29 MIN SAC SAC | Raynaud, Maxime | Maxime Raynaud | 1642875 | unique_exact_name_and_prior_team_reference | 2026-11-28 |
 | 2026-11-29 MIN SAC SAC | Simmons, Ben | Ben Simmons | 1627732 | unique_exact_name_and_prior_team_reference | 2026-11-28 |
+| 2026-11-30 WAS CHA WAS | Beekman, Reece | Reece Beekman | 1641736 | unique_exact_name_and_prior_team_reference | 2026-11-28 |
+| 2026-11-30 WAS CHA WAS | Champagnie, Justin | Justin Champagnie | 1630551 | unique_exact_name_and_prior_team_reference | 2026-11-28 |
+| 2026-11-30 WAS CHA WAS | Okpara, Felix | Felix Okpara | 1643590 | unique_exact_name_and_prior_team_reference | 2026-11-28 |
+| 2026-11-30 WAS CHA WAS | Vukcevic, Tristan | - | - | name_not_found | - |
+| 2026-11-30 WAS CHA WAS | Watkins, Jamir | Jamir Watkins | 1642364 | unique_exact_name_and_prior_team_reference | 2026-11-28 |
+| 2026-11-30 WAS CHA CHA | Ajayi, Michael | Michael Ajayi | 1642369 | unique_exact_name_and_prior_team_reference | 2026-11-28 |
+| 2026-11-30 WAS CHA CHA | Boswell, Kylan | Kylan Boswell | 1643573 | unique_exact_name_and_prior_team_reference | 2026-11-28 |
+| 2026-11-30 WAS CHA CHA | Hall, PJ | PJ Hall | 1641790 | unique_exact_name_and_prior_team_reference | 2026-11-28 |
+| 2026-11-30 WAS CHA CHA | Knueppel, Kon | Kon Knueppel | 1642851 | unique_exact_name_and_prior_team_reference | 2026-11-28 |
+| 2026-11-30 WAS CHA CHA | Schroder, Dennis | Dennis Schröder | 203471 | unique_explicit_alias_and_prior_team_reference | 2026-11-28 |
+| 2026-11-30 LAL HOU HOU | Adams, Steven | Steven Adams | 203500 | unique_exact_name_and_prior_team_reference | 2026-11-28 |
+| 2026-11-30 LAL HOU HOU | Copeland, Quadir | Quadir Copeland | 1643595 | unique_exact_name_and_prior_team_reference | 2026-11-28 |
+| 2026-11-30 LAL HOU HOU | Phillips, Julian | Julian Phillips | 1641763 | unique_exact_name_and_prior_team_reference | 2026-11-28 |
+| 2026-11-30 OKC BKN OKC | Holmgren, Chet | Chet Holmgren | 1631096 | unique_exact_name_and_prior_team_reference | 2026-11-28 |
+| 2026-11-30 OKC BKN OKC | Mara, Aday | Aday Mara | 1643530 | unique_exact_name_and_prior_team_reference | 2026-11-28 |
+| 2026-11-30 OKC BKN OKC | Sorber, Thomas | Thomas Sorber | 1642850 | unique_exact_name_and_prior_team_reference | 2026-11-28 |
+| 2026-11-30 OKC BKN OKC | Topic, Nikola | Nikola Topić | 1642260 | unique_explicit_alias_and_prior_team_reference | 2026-11-28 |
+| 2026-11-30 OKC BKN OKC | Wallace, Cason | Cason Wallace | 1641717 | unique_exact_name_and_prior_team_reference | 2026-11-28 |
+| 2026-11-30 OKC BKN OKC | Williams, Jalen | Jalen Williams | 1631114 | unique_exact_name_and_prior_team_reference | 2026-11-28 |
+| 2026-11-30 OKC BKN OKC | Williams, Jaylin | Jaylin Williams | 1631119 | unique_exact_name_and_prior_team_reference | 2026-11-28 |
+| 2026-11-30 OKC BKN BKN | Traore, Nolan | Nolan Traore | 1642849 | unique_exact_name_and_prior_team_reference | 2026-11-28 |
+| 2026-11-30 OKC BKN BKN | Wagner, Moritz | - | - | ambiguous_name | - |
 
 Only named source records are matched, not all roster players. Missing source entries do not mean healthy.
 Database matches use the exact policy from 5a and earlier dated team references; not independent identity-registry or historical publication verification.

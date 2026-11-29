@@ -1,6 +1,6 @@
 # Automatischer offizieller Personalstand
 
-Pruefzeit UTC: 2026-11-29T21:58:35.195245+00:00
+Pruefzeit UTC: 2026-11-29T22:24:45.475225+00:00
 Erfassung: captured_raw
 Keine Personalkorrektur, Empfehlung oder Wettfreigabe.
 
@@ -8,8 +8,8 @@ Tagesbericht ergaenzt: True
 
 [Letzter gesicherter Stand, nicht als neuer Abruf zu verstehen](last_good.json)
 
-Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_04_45PM.pdf
-Berichtszeit UTC: 2026-11-29T21:45:00+00:00
+Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_05_15PM.pdf
+Berichtszeit UTC: 2026-11-29T22:15:00+00:00
 
 ## 2026-11-29 MIA@CLE MIA
 Quellenstatus: reported_raw
@@ -620,7 +620,7 @@ Two-
 Way
 Williamson,
 Zion
-Questionable
+Out
 Injury/Illness
 -
 Left
@@ -669,7 +669,7 @@ Surgery
 Williams
 III,
 Robert
-Questionable
+Out
 Injury/Illness
 -
 Illness
@@ -1025,14 +1025,94 @@ Quellenstatus: not_submitted
 <pre>NOT YET SUBMITTED</pre>
 
 ## 2026-11-30 WAS@CHA WAS
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Beekman,
+Reece
+Out
+G
+League
+-
+Two-
+Way
+Champagnie,
+Justin
+Out
+Injury/Illness
+-
+Right
+Foot
+Surgery
+
+
+
+Okpara,
+Felix
+Out
+League
+Suspension
+Vukcevic,
+Tristan
+Out
+Injury/Illness
+-
+Left
+Hip
+Impingement
+Watkins,
+Jamir
+Out
+Injury/Illness
+-
+Left
+ACL
+Repair
+/
+Surgery</pre>
 
 ## 2026-11-30 WAS@CHA CHA
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Ajayi,
+Michael
+Out
+G
+League
+-
+Two-
+Way
+Boswell,
+Kylan
+Out
+G
+League
+-
+Two-
+Way
+Hall,
+PJ
+Out
+G
+League
+-
+Two-
+Way
+Knueppel,
+Kon
+Out
+Injury/Illness
+-
+Left
+Hamstring
+Strain
+Schroder,
+Dennis
+Out
+Injury/Illness
+-
+Left
+Hamstring
+Strain</pre>
 
 ## 2026-11-30 LAL@HOU LAL
 Quellenstatus: not_submitted
@@ -1040,19 +1120,117 @@ Quellenstatus: not_submitted
 <pre>NOT YET SUBMITTED</pre>
 
 ## 2026-11-30 LAL@HOU HOU
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Adams,
+Steven
+Out
+Injury/Illness
+-
+Right
+Patellofemoral
+Pain
+Copeland,
+Quadir
+Out
+G
+League
+-
+Two-
+Way
+Phillips,
+Julian
+Out
+G
+League
+-
+Two-
+Way</pre>
 
 ## 2026-11-30 OKC@BKN OKC
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Holmgren,
+Chet
+Out
+Injury/Illness
+-
+Right
+Knee/
+Injury
+Recovery
+Mara,
+Aday
+Out
+Injury/Illness
+-
+Right
+Shin
+Contusion
+Sorber,
+Thomas
+Out
+Injury/Illness
+-
+Right
+Knee
+Surgery
+Topic,
+Nikola
+Out
+Injury/Illness
+-
+Left
+Hip
+Strain
+Wallace,
+Cason
+Out
+Injury/Illness
+-
+Left
+Shoulder
+Surgery
+Williams,
+Jalen
+Out
+Injury/Illness
+-
+Left
+Ankle
+Surgery
+
+
+
+Williams,
+Jaylin
+Out
+Injury/Illness
+-
+Low
+Back
+Spasms</pre>
 
 ## 2026-11-30 OKC@BKN BKN
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Traore,
+Nolan
+Out
+Injury/Illness
+-
+Right
+Hamstring
+Strain
+Wagner,
+Moritz
+Out
+Injury/Illness
+-
+Left
+Knee
+Injury
+Management</pre>
 
 ## 2026-11-30 BOS@DAL BOS
 Quellenstatus: not_submitted
