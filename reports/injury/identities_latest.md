@@ -1,11 +1,11 @@
 # Spieler-ID-Zuordnungen
 
-Verarbeitungszeit UTC: 2026-11-28T23:53:38.253978+00:00
+Verarbeitungszeit UTC: 2026-11-29T01:25:42.651317+00:00
 Ausfuehrung erfolgreich: True
 Datenbankabgleich, keine sportliche Bewertung und keine Wettfreigabe.
 
-Datensaetze: 115; zugeordnet: 110; offen: 5
-Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 9
+Datensaetze: 157; zugeordnet: 149; offen: 8
+Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 1
 [Quellen und Abgleichdetails](identities_latest.json) | [Spielerstatus](players_latest.md)
 
 | Spieltag ET / Partie / Team | Namenskandidat | Datenbankname | Spieler-ID (DB) | Abgleichstatus | Kaderdatum |
@@ -35,6 +35,7 @@ Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 9
 | 2026-11-28 BKN CHA CHA | Kalkbrenner, Ryan | Ryan Kalkbrenner | 1641750 | unique_exact_name_and_prior_team_reference | 2026-11-27 |
 | 2026-11-28 BKN CHA CHA | Knueppel, Kon | Kon Knueppel | 1642851 | unique_exact_name_and_prior_team_reference | 2026-11-27 |
 | 2026-11-28 BKN CHA CHA | Schroder, Dennis | Dennis Schröder | 203471 | unique_explicit_alias_and_prior_team_reference | 2026-11-27 |
+| 2026-11-28 IND CHI IND | Brown, Kobe | Kobe Brown | 1641738 | unique_exact_name_and_prior_team_reference | 2026-11-27 |
 | 2026-11-28 IND CHI IND | Furphy, Johnny | Johnny Furphy | 1642277 | unique_exact_name_and_prior_team_reference | 2026-11-27 |
 | 2026-11-28 IND CHI IND | Haliburton, Tyrese | Tyrese Haliburton | 1630169 | unique_exact_name_and_prior_team_reference | 2026-11-27 |
 | 2026-11-28 IND CHI IND | Jackson, Quenton | Quenton Jackson | 1631245 | unique_exact_name_and_prior_team_reference | 2026-11-27 |
@@ -97,6 +98,14 @@ Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 9
 | 2026-11-29 LAL MEM MEM | Pippen Jr., Scotty | Scotty Pippen Jr. | 1630590 | unique_exact_name_and_prior_team_reference | 2026-11-27 |
 | 2026-11-29 LAL MEM MEM | Saunders, Richie | Richie Saunders | 1643563 | unique_exact_name_and_prior_team_reference | 2026-11-27 |
 | 2026-11-29 LAL MEM MEM | Stewart, Isaiah | Isaiah Stewart | 1630191 | unique_exact_name_and_prior_team_reference | 2026-11-27 |
+| 2026-11-29 PHX UTA PHX | Williams, Mark | Mark Williams | 1631109 | unique_exact_name_and_prior_team_reference | 2026-11-27 |
+| 2026-11-29 PHX UTA UTA | Aidoo, Jonas | Jonas Aidoo | 1643265 | unique_exact_name_and_prior_team_reference | 2026-11-27 |
+| 2026-11-29 PHX UTA UTA | Bamba, Mo | Mo Bamba | 1628964 | unique_exact_name_and_prior_team_reference | 2026-11-27 |
+| 2026-11-29 PHX UTA UTA | Bufkin, Kobe | Kobe Bufkin | 1641723 | unique_exact_name_and_prior_team_reference | 2026-11-27 |
+| 2026-11-29 PHX UTA UTA | Ingram, Harrison | Harrison Ingram | 1631127 | unique_exact_name_and_prior_team_reference | 2026-11-27 |
+| 2026-11-29 PHX UTA UTA | Jackson Jr., Jaren | Jaren Jackson Jr. | 1628991 | unique_exact_name_and_prior_team_reference | 2026-11-27 |
+| 2026-11-29 PHX UTA UTA | Markkanen, Lauri | Lauri Markkanen | 1628374 | unique_exact_name_and_prior_team_reference | 2026-11-27 |
+| 2026-11-29 PHX UTA UTA | Mykhailiuk, Svi | Svi Mykhailiuk | 1629004 | unique_exact_name_and_prior_team_reference | 2026-11-27 |
 | 2026-11-29 ATL NYK ATL | Castro, Rafael | Rafael Castro | 1643572 | unique_exact_name_and_prior_team_reference | 2026-11-27 |
 | 2026-11-29 ATL NYK ATL | Gueye, Mouhamed | Mouhamed Gueye | 1631243 | unique_exact_name_and_prior_team_reference | 2026-11-27 |
 | 2026-11-29 ATL NYK ATL | Landale, Jock | Jock Landale | 1629111 | unique_exact_name_and_prior_team_reference | 2026-11-27 |
@@ -119,12 +128,45 @@ Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 9
 | 2026-11-29 DEN TOR TOR | Murray-Boyles, Collin | Collin Murray-Boyles | 1642867 | unique_exact_name_and_prior_team_reference | 2026-11-27 |
 | 2026-11-29 DEN TOR TOR | Quickley, Immanuel | Immanuel Quickley | 1630193 | unique_exact_name_and_prior_team_reference | 2026-11-27 |
 | 2026-11-29 DEN TOR TOR | Walter, Ja&#x27;Kobe | Ja&#x27;Kobe Walter | 1642266 | unique_exact_name_and_prior_team_reference | 2026-11-27 |
+| 2026-11-29 NOP POR NOP | Dia, Malik | Malik Dia | 1643738 | unique_exact_name_and_prior_team_reference | 2026-11-27 |
+| 2026-11-29 NOP POR NOP | Mathurin, Bennedict | Bennedict Mathurin | 1631097 | unique_exact_name_and_prior_team_reference | 2026-11-27 |
+| 2026-11-29 NOP POR NOP | Murray, Dejounte | Dejounte Murray | 1627749 | unique_exact_name_and_prior_team_reference | 2026-11-27 |
+| 2026-11-29 NOP POR NOP | Pierre Jr., Jaron | Jaron Pierre Jr. | 1643555 | unique_exact_name_and_prior_team_reference | 2026-11-27 |
+| 2026-11-29 NOP POR NOP | Reese, Julian | Julian Reese | 1642882 | unique_exact_name_and_prior_team_reference | 2026-11-27 |
+| 2026-11-29 NOP POR POR | Krejci, Vit | Vít Krejčí | 1630249 | unique_explicit_alias_and_prior_team_reference | 2026-11-27 |
+| 2026-11-29 NOP POR POR | Lillard, Damian | Damian Lillard | 203081 | unique_exact_name_and_prior_team_reference | 2026-11-27 |
+| 2026-11-29 NOP POR POR | Morant, Ja | Ja Morant | 1629630 | unique_exact_name_and_prior_team_reference | 2026-11-27 |
+| 2026-11-29 NOP POR POR | Sharpe, Shaedon | Shaedon Sharpe | 1631101 | unique_exact_name_and_prior_team_reference | 2026-11-27 |
+| 2026-11-29 NOP POR POR | Yang, Hansen | - | - | name_not_found | - |
+| 2026-11-29 NOP POR POR | Youngblood, Chris | Chris Youngblood | 1642959 | unique_exact_name_and_prior_team_reference | 2026-11-27 |
 | 2026-11-29 ORL DET DET | Cunningham, Cade | Cade Cunningham | 1630595 | unique_exact_name_and_prior_team_reference | 2026-11-27 |
 | 2026-11-29 ORL DET DET | Duren, Jalen | Jalen Duren | 1631105 | unique_exact_name_and_prior_team_reference | 2026-11-27 |
 | 2026-11-29 ORL DET DET | Okorie, Ebuka | Ebuka Okorie | 1643536 | unique_exact_name_and_prior_team_reference | 2026-11-27 |
 | 2026-11-29 ORL DET DET | Onyenso, Ugonna | Ugonna Onyenso | 1642391 | unique_exact_name_and_prior_team_reference | 2026-11-27 |
 | 2026-11-29 ORL DET DET | Prince, Taurean | Taurean Prince | 1627752 | unique_exact_name_and_prior_team_reference | 2026-11-27 |
 | 2026-11-29 ORL DET DET | Robinson, Duncan | Duncan Robinson | 1629130 | unique_exact_name_and_prior_team_reference | 2026-11-27 |
+| 2026-11-29 LAC GSW LAC | Beal, Bradley | Bradley Beal | 203078 | unique_exact_name_and_prior_team_reference | 2026-11-27 |
+| 2026-11-29 LAC GSW LAC | Christie, Cam | Cam Christie | 1642353 | unique_exact_name_and_prior_team_reference | 2026-11-27 |
+| 2026-11-29 LAC GSW LAC | Martinelli, Nick | Nick Martinelli | 1643568 | unique_exact_name_and_prior_team_reference | 2026-11-27 |
+| 2026-11-29 LAC GSW LAC | Miller, Jordan | Jordan Miller | 1641757 | unique_exact_name_and_prior_team_reference | 2026-11-27 |
+| 2026-11-29 LAC GSW LAC | Niederhauser, Yanic Konan | - | - | name_not_found | - |
+| 2026-11-29 LAC GSW GSW | Butler III, Jimmy | Jimmy Butler III | 202710 | unique_exact_name_and_prior_team_reference | 2026-11-27 |
+| 2026-11-29 LAC GSW GSW | Curry, Stephen | Stephen Curry | 201939 | unique_exact_name_and_prior_team_reference | 2026-11-27 |
+| 2026-11-29 LAC GSW GSW | Moody, Moses | Moses Moody | 1630541 | unique_exact_name_and_prior_team_reference | 2026-11-27 |
+| 2026-11-29 LAC GSW GSW | Porzingis, Kristaps | - | - | name_not_found | - |
+| 2026-11-29 LAC GSW GSW | Santos, Gui | Gui Santos | 1630611 | unique_exact_name_and_prior_team_reference | 2026-11-27 |
+| 2026-11-29 MIN SAC MIN | Ball, LaMelo | LaMelo Ball | 1630163 | unique_exact_name_and_prior_team_reference | 2026-11-27 |
+| 2026-11-29 MIN SAC MIN | Beringer, Joan | Joan Beringer | 1642866 | unique_exact_name_and_prior_team_reference | 2026-11-27 |
+| 2026-11-29 MIN SAC MIN | Clark, Jaylen | Jaylen Clark | 1641740 | unique_exact_name_and_prior_team_reference | 2026-11-27 |
+| 2026-11-29 MIN SAC MIN | DiVincenzo, Donte | Donte DiVincenzo | 1628978 | unique_exact_name_and_prior_team_reference | 2026-11-27 |
+| 2026-11-29 MIN SAC MIN | Edwards, Anthony | Anthony Edwards | 1630162 | unique_exact_name_and_prior_team_reference | 2026-11-27 |
+| 2026-11-29 MIN SAC MIN | Gobert, Rudy | Rudy Gobert | 203497 | unique_exact_name_and_prior_team_reference | 2026-11-27 |
+| 2026-11-29 MIN SAC MIN | Zikarsky, Rocco | Rocco Zikarsky | 1642911 | unique_exact_name_and_prior_team_reference | 2026-11-27 |
+| 2026-11-29 MIN SAC SAC | LaVine, Zach | Zach LaVine | 203897 | unique_exact_name_and_prior_team_reference | 2026-11-27 |
+| 2026-11-29 MIN SAC SAC | Mogbo, Jonathan | Jonathan Mogbo | 1642367 | unique_exact_name_and_prior_team_reference | 2026-11-27 |
+| 2026-11-29 MIN SAC SAC | Pedulla, Sean | Sean Pedulla | 1642951 | unique_exact_name_and_prior_team_reference | 2026-11-27 |
+| 2026-11-29 MIN SAC SAC | Raynaud, Maxime | Maxime Raynaud | 1642875 | unique_exact_name_and_prior_team_reference | 2026-11-27 |
+| 2026-11-29 MIN SAC SAC | Simmons, Ben | Ben Simmons | 1627732 | unique_exact_name_and_prior_team_reference | 2026-11-27 |
 
 Only named source records are matched, not all roster players. Missing source entries do not mean healthy.
 Database matches use the exact policy from 5a and earlier dated team references; not independent identity-registry or historical publication verification.
