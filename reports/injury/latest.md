@@ -1,6 +1,6 @@
 # Automatischer offizieller Personalstand
 
-Pruefzeit UTC: 2026-11-29T22:58:28.664496+00:00
+Pruefzeit UTC: 2026-11-29T23:57:10.177974+00:00
 Erfassung: captured_raw
 Keine Personalkorrektur, Empfehlung oder Wettfreigabe.
 
@@ -8,8 +8,8 @@ Tagesbericht ergaenzt: True
 
 [Letzter gesicherter Stand, nicht als neuer Abruf zu verstehen](last_good.json)
 
-Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_05_45PM.pdf
-Berichtszeit UTC: 2026-11-29T22:45:00+00:00
+Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_06_45PM.pdf
+Berichtszeit UTC: 2026-11-29T23:45:00+00:00
 
 ## 2026-11-29 MIA@CLE MIA
 Quellenstatus: reported_raw
@@ -1049,8 +1049,11 @@ Surgery
 Okpara,
 Felix
 Out
+G
 League
-Suspension
+-
+Two-
+Way
 Vukcevic,
 Tristan
 Out

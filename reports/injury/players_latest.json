@@ -1,12 +1,12 @@
 {
   "schema": "personnel-records-v1",
-  "generated_at_utc": "2026-11-29T22:58:29.863123+00:00",
+  "generated_at_utc": "2026-11-29T23:57:10.981802+00:00",
   "execution_ok": true,
-  "source": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_05_45PM.pdf",
-  "source_checked_at_utc": "2026-11-29T22:58:28.664496+00:00",
-  "source_published_at_utc": "2026-11-29T22:45:00+00:00",
-  "source_retrieved_at_utc": "2026-11-29T22:58:28.664496+00:00",
-  "source_pdf_sha256": "12fc013e91152c35fde41ce7deb2cd7e12df4fee6d88bf845d3bd1cf5d8c858a",
+  "source": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_06_45PM.pdf",
+  "source_checked_at_utc": "2026-11-29T23:57:10.177974+00:00",
+  "source_published_at_utc": "2026-11-29T23:45:00+00:00",
+  "source_retrieved_at_utc": "2026-11-29T23:57:10.177974+00:00",
+  "source_pdf_sha256": "2d58cd9a35644ee9c9cf3214418052e127dfa940d4e96ac93cce9bdb432cc445",
   "sections": [
     {
       "game_date_et": "2026-11-29",
@@ -1852,7 +1852,7 @@
       "home": "CHA",
       "team": "WAS",
       "status": "reported_raw",
-      "raw_text": "Beekman,\nReece\nOut\nG\nLeague\n-\nTwo-\nWay\nChampagnie,\nJustin\nOut\nInjury/Illness\n-\nRight\nFoot\nSurgery\n\n\n\nOkpara,\nFelix\nOut\nLeague\nSuspension\nVukcevic,\nTristan\nOut\nInjury/Illness\n-\nLeft\nHip\nImpingement\nWatkins,\nJamir\nOut\nInjury/Illness\n-\nLeft\nACL\nRepair\n/\nSurgery",
+      "raw_text": "Beekman,\nReece\nOut\nG\nLeague\n-\nTwo-\nWay\nChampagnie,\nJustin\nOut\nInjury/Illness\n-\nRight\nFoot\nSurgery\n\n\n\nOkpara,\nFelix\nOut\nG\nLeague\n-\nTwo-\nWay\nVukcevic,\nTristan\nOut\nInjury/Illness\n-\nLeft\nHip\nImpingement\nWatkins,\nJamir\nOut\nInjury/Illness\n-\nLeft\nACL\nRepair\n/\nSurgery",
       "players": [
         {
           "name_candidate": "Beekman, Reece",
@@ -1886,12 +1886,12 @@
           "name_candidate": "Okpara, Felix",
           "status": "Out",
           "status_raw": "Out",
-          "reason_text": "League Suspension",
+          "reason_text": "G League -Two-Way",
           "source_line_start": 20,
           "source_status_line": 22,
-          "source_line_end": 24,
+          "source_line_end": 27,
           "raw_name_text": "Okpara,\nFelix",
-          "raw_reason_text": "League\nSuspension",
+          "raw_reason_text": "G\nLeague\n-\nTwo-\nWay",
           "player_id": null,
           "identity_verified": false,
           "usable_for_identity_lookup": true
@@ -1901,9 +1901,9 @@
           "status": "Out",
           "status_raw": "Out",
           "reason_text": "Injury/Illness -Left Hip Impingement",
-          "source_line_start": 25,
-          "source_status_line": 27,
-          "source_line_end": 32,
+          "source_line_start": 28,
+          "source_status_line": 30,
+          "source_line_end": 35,
           "raw_name_text": "Vukcevic,\nTristan",
           "raw_reason_text": "Injury/Illness\n-\nLeft\nHip\nImpingement",
           "player_id": null,
@@ -1915,9 +1915,9 @@
           "status": "Out",
           "status_raw": "Out",
           "reason_text": "Injury/Illness -Left ACL Repair / Surgery",
-          "source_line_start": 33,
-          "source_status_line": 35,
-          "source_line_end": 42,
+          "source_line_start": 36,
+          "source_status_line": 38,
+          "source_line_end": 45,
           "raw_name_text": "Watkins,\nJamir",
           "raw_reason_text": "Injury/Illness\n-\nLeft\nACL\nRepair\n/\nSurgery",
           "player_id": null,
@@ -2417,6 +2417,6 @@
     "Parsing completeness is not roster coverage, verified identity, personal impact assessment or recommendation.",
     "Only statuses explicitly present in the official source are represented. An omitted player is not inferred healthy."
   ],
-  "source_snapshot_sha256": "84b7a0b6fe8a23ae185557d8af706b460d1d85b3f68070ab60125e1e1fc27a33",
+  "source_snapshot_sha256": "caa9ea7148009ca06d015e32913bb7cc91416ee5173f587fe3b3c417a9a36f34",
   "raw_report_linked": true
 }

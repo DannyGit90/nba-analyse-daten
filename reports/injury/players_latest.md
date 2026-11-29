@@ -1,10 +1,10 @@
 # Strukturierte Spielerstatus-Daten
 
-Verarbeitungszeit UTC: 2026-11-29T22:58:29.863123+00:00
+Verarbeitungszeit UTC: 2026-11-29T23:57:10.981802+00:00
 Ausfuehrung erfolgreich: True
 Namenskandidaten ohne verifizierte Spieler-ID. Keine Rollenbewertung oder Wettfreigabe.
 
-Quellenzeit UTC: 2026-11-29T22:45:00+00:00
+Quellenzeit UTC: 2026-11-29T23:45:00+00:00
 Datensaetze: 140; ungeklaerte Abschnitte: 0
 [Vollstaendige Datensaetze und Originaltext](players_latest.json) | [Quellbericht](latest.json)
 
@@ -281,7 +281,7 @@ Offene Parserbefunde: keine
 |---|---|---|
 | Beekman, Reece | Out | G League -Two-Way |
 | Champagnie, Justin | Out | Injury/Illness -Right Foot Surgery |
-| Okpara, Felix | Out | League Suspension |
+| Okpara, Felix | Out | G League -Two-Way |
 | Vukcevic, Tristan | Out | Injury/Illness -Left Hip Impingement |
 | Watkins, Jamir | Out | Injury/Illness -Left ACL Repair / Surgery |
 
