@@ -1,11 +1,11 @@
 # Strukturierte Spielerstatus-Daten
 
-Verarbeitungszeit UTC: 2026-11-29T19:06:36.909245+00:00
+Verarbeitungszeit UTC: 2026-11-29T20:05:09.458549+00:00
 Ausfuehrung erfolgreich: True
 Namenskandidaten ohne verifizierte Spieler-ID. Keine Rollenbewertung oder Wettfreigabe.
 
-Quellenzeit UTC: 2026-11-29T19:00:00+00:00
-Datensaetze: 104; ungeklaerte Abschnitte: 0
+Quellenzeit UTC: 2026-11-29T20:00:00+00:00
+Datensaetze: 107; ungeklaerte Abschnitte: 0
 [Vollstaendige Datensaetze und Originaltext](players_latest.json) | [Quellbericht](latest.json)
 
 ## 2026-11-29 MIA CLE MIA
@@ -41,8 +41,8 @@ Offene Parserbefunde: keine
 |---|---|---|
 | Carter, Devin | Out | G League -Two-Way |
 | Mitchell, Dillon | Out | G League -Two-Way |
-| Robinson, Mitchell | Questionable | Injury/Illness -Illness |
-| Williams, Amari | Questionable | G League -Two-Way |
+| Robinson, Mitchell | Out | Injury/Illness -Illness |
+| Williams, Amari | Available | G League -Two-Way |
 
 ## 2026-11-29 BOS SAS SAS
 Quellenstatus: reported_raw; Parser vollstaendig: True
@@ -50,8 +50,11 @@ Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Brown, Maliq | Out | G League -Two-Way |
+| Gillespie, Ja&#x27;Kobi | Out | G League -Two-Way |
 | Harris, Tobias | Out | Injury/Illness -Left Calf Strain |
-| Johnson, Keldon | Questionable | Injury/Illness -Left Knee Soreness |
+| Johnson, Keldon | Available | -Jones |
+| Garcia, David | Out | G League -Two-Way |
 | Quaintance, Jayden | Out | Injury/Illness -Right Knee Surgery |
 
 ## 2026-11-29 LAL MEM LAL
@@ -246,7 +249,7 @@ Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
-| LaVine, Zach | Questionable | Injury/Illness -Right Knee Soreness |
+| LaVine, Zach | Out | Injury/Illness -Right Knee Soreness |
 | Mogbo, Jonathan | Out | G League -Two-Way |
 | Pedulla, Sean | Out | G League -Two-Way |
 | Raynaud, Maxime | Out | Injury/Illness -Right Patella Subluxation |

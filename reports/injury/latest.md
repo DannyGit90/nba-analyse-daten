@@ -1,6 +1,6 @@
 # Automatischer offizieller Personalstand
 
-Pruefzeit UTC: 2026-11-29T19:06:36.197096+00:00
+Pruefzeit UTC: 2026-11-29T20:05:08.738582+00:00
 Erfassung: captured_raw
 Keine Personalkorrektur, Empfehlung oder Wettfreigabe.
 
@@ -8,8 +8,8 @@ Tagesbericht ergaenzt: True
 
 [Letzter gesicherter Stand, nicht als neuer Abruf zu verstehen](last_good.json)
 
-Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_02_00PM.pdf
-Berichtszeit UTC: 2026-11-29T19:00:00+00:00
+Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_03_00PM.pdf
+Berichtszeit UTC: 2026-11-29T20:00:00+00:00
 
 ## 2026-11-29 MIA@CLE MIA
 Quellenstatus: reported_raw
@@ -127,13 +127,13 @@ Two-
 Way
 Robinson,
 Mitchell
-Questionable
+Out
 Injury/Illness
 -
 Illness
 Williams,
 Amari
-Questionable
+Available
 G
 League
 -
@@ -143,7 +143,26 @@ Way</pre>
 ## 2026-11-29 BOS@SAS SAS
 Quellenstatus: reported_raw
 
-<pre>Harris,
+<pre>Brown,
+Maliq
+Out
+G
+League
+-
+Two-
+Way
+
+
+
+Gillespie,
+Ja&#x27;Kobi
+Out
+G
+League
+-
+Two-
+Way
+Harris,
 Tobias
 Out
 Injury/Illness
@@ -151,17 +170,19 @@ Injury/Illness
 Left
 Calf
 Strain
-
-
-
 Johnson,
 Keldon
-Questionable
-Injury/Illness
+Available
 -
-Left
-Knee
-Soreness
+Jones
+Garcia,
+David
+Out
+G
+League
+-
+Two-
+Way
 Quaintance,
 Jayden
 Out
@@ -291,6 +312,9 @@ Questionable
 Injury/Illness
 -
 Illness
+
+
+
 Bufkin,
 Kobe
 Out
@@ -316,9 +340,6 @@ Injury/Illness
 Right
 MCL
 Tear
-
-
-
 Markkanen,
 Lauri
 Out
@@ -463,6 +484,9 @@ League
 -
 Two-
 Way
+
+
+
 Whitmore,
 Cam
 Out
@@ -491,9 +515,6 @@ League
 -
 Two-
 Way
-
-
-
 Leonard,
 Kawhi
 Out
@@ -617,6 +638,9 @@ Injury/Illness
 Left
 Hamstring
 Strain
+
+
+
 Sharpe,
 Shaedon
 Out
@@ -642,9 +666,6 @@ Right
 Heel
 Contusion
 /
-
-
-
 Bone
 Bruise</pre>
 
@@ -753,6 +774,9 @@ Injury/Illness
 -
 Right
 Knee
+
+
+
 Arthroscopy
 Robinson,
 Duncan
@@ -775,9 +799,6 @@ Right
 Knee
 Injury
 Management
-
-
-
 Christie,
 Cam
 Out
@@ -898,6 +919,9 @@ Tendon
 Repair
 /
 Surgery
+
+
+
 Edwards,
 Anthony
 Out
@@ -930,7 +954,7 @@ Quellenstatus: reported_raw
 
 <pre>LaVine,
 Zach
-Questionable
+Out
 Injury/Illness
 -
 Right

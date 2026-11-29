@@ -1,10 +1,10 @@
 # Spieler-ID-Zuordnungen
 
-Verarbeitungszeit UTC: 2026-11-29T19:06:38.941451+00:00
+Verarbeitungszeit UTC: 2026-11-29T20:05:11.099511+00:00
 Ausfuehrung erfolgreich: True
 Datenbankabgleich, keine sportliche Bewertung und keine Wettfreigabe.
 
-Datensaetze: 104; zugeordnet: 100; offen: 4
+Datensaetze: 107; zugeordnet: 102; offen: 5
 Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 14
 [Quellen und Abgleichdetails](identities_latest.json) | [Spielerstatus](players_latest.md)
 
@@ -25,8 +25,11 @@ Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 14
 | 2026-11-29 BOS SAS BOS | Mitchell, Dillon | Dillon Mitchell | 1641759 | unique_exact_name_and_prior_team_reference | 2026-11-28 |
 | 2026-11-29 BOS SAS BOS | Robinson, Mitchell | Mitchell Robinson | 1629011 | unique_exact_name_and_prior_team_reference | 2026-11-28 |
 | 2026-11-29 BOS SAS BOS | Williams, Amari | Amari Williams | 1642873 | unique_exact_name_and_prior_team_reference | 2026-11-28 |
+| 2026-11-29 BOS SAS SAS | Brown, Maliq | Maliq Brown | 1643576 | unique_exact_name_and_prior_team_reference | 2026-11-28 |
+| 2026-11-29 BOS SAS SAS | Gillespie, Ja&#x27;Kobi | Ja&#x27;Kobi Gillespie | 1643551 | unique_exact_name_and_prior_team_reference | 2026-11-28 |
 | 2026-11-29 BOS SAS SAS | Harris, Tobias | Tobias Harris | 202699 | unique_exact_name_and_prior_team_reference | 2026-11-28 |
 | 2026-11-29 BOS SAS SAS | Johnson, Keldon | Keldon Johnson | 1629640 | unique_exact_name_and_prior_team_reference | 2026-11-28 |
+| 2026-11-29 BOS SAS SAS | Garcia, David | - | - | name_not_found | - |
 | 2026-11-29 BOS SAS SAS | Quaintance, Jayden | Jayden Quaintance | 1643519 | unique_exact_name_and_prior_team_reference | 2026-11-28 |
 | 2026-11-29 LAL MEM LAL | Grimes, Quentin | Quentin Grimes | 1629656 | unique_exact_name_and_prior_team_reference | 2026-11-28 |
 | 2026-11-29 LAL MEM LAL | James, Bronny | Bronny James | 1642355 | unique_exact_name_and_prior_team_reference | 2026-11-28 |
