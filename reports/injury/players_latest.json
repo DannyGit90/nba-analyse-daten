@@ -1,12 +1,12 @@
 {
   "schema": "personnel-records-v1",
-  "generated_at_utc": "2026-11-29T18:19:28.832953+00:00",
+  "generated_at_utc": "2026-11-29T19:06:36.909245+00:00",
   "execution_ok": true,
-  "source": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_01_15PM.pdf",
-  "source_checked_at_utc": "2026-11-29T18:19:28.177443+00:00",
-  "source_published_at_utc": "2026-11-29T18:15:00+00:00",
-  "source_retrieved_at_utc": "2026-11-29T18:19:28.177443+00:00",
-  "source_pdf_sha256": "f10fae86d041cde0d8a126fbaeb3446b108e5c9203a2c9e2fe15397e861644ce",
+  "source": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_02_00PM.pdf",
+  "source_checked_at_utc": "2026-11-29T19:06:36.197096+00:00",
+  "source_published_at_utc": "2026-11-29T19:00:00+00:00",
+  "source_retrieved_at_utc": "2026-11-29T19:06:36.197096+00:00",
+  "source_pdf_sha256": "17a47ca0815b9c2ef729b4487d18fbb440ea3975ce6ba72d4efd9122da4f5421",
   "sections": [
     {
       "game_date_et": "2026-11-29",
@@ -97,12 +97,12 @@
       "home": "CLE",
       "team": "CLE",
       "status": "reported_raw",
-      "raw_text": "Austin,\nZack\nQuestionable\nG\nLeague\n-\nTwo-\nWay\nDiop,\nKhalifa\nAvailable\n-\nMobley,\nEvan\nOut\nInjury/Illness\n-\nLeft\nGreat\nToe\nSprain\nOmier,\nNorchad\nQuestionable\nG\nLeague\n-\nTwo-\nWay\nTomlin,\nNae'Qwan\nOut\nInjury/Illness\n-\nLow\nBack\nStress\nReaction\nUdeh\nJr.,\nErnest\nOut\nG\nLeague\n-\nTwo-\nWay",
+      "raw_text": "Austin,\nZack\nAvailable\nG\nLeague\n-\nTwo-\nWay\nDiop,\nKhalifa\nAvailable\n-\nMobley,\nEvan\nOut\nInjury/Illness\n-\nLeft\nGreat\nToe\nSprain\nOmier,\nNorchad\nOut\nG\nLeague\n-\nTwo-\nWay\nTomlin,\nNae'Qwan\nOut\nInjury/Illness\n-\nLow\nBack\nStress\nReaction\nUdeh\nJr.,\nErnest\nOut\nG\nLeague\n-\nTwo-\nWay",
       "players": [
         {
           "name_candidate": "Austin, Zack",
-          "status": "Questionable",
-          "status_raw": "Questionable",
+          "status": "Available",
+          "status_raw": "Available",
           "reason_text": "G League -Two-Way",
           "source_line_start": 1,
           "source_status_line": 3,
@@ -143,8 +143,8 @@
         },
         {
           "name_candidate": "Omier, Norchad",
-          "status": "Questionable",
-          "status_raw": "Questionable",
+          "status": "Out",
+          "status_raw": "Out",
           "reason_text": "G League -Two-Way",
           "source_line_start": 22,
           "source_status_line": 24,
@@ -1906,6 +1906,6 @@
     "Parsing completeness is not roster coverage, verified identity, personal impact assessment or recommendation.",
     "Only statuses explicitly present in the official source are represented. An omitted player is not inferred healthy."
   ],
-  "source_snapshot_sha256": "05ec721aaaa87c5f66aa1bab14205e6c246a3b0f1d7ebc1af71ad2c6681af953",
+  "source_snapshot_sha256": "fd6cbbd6838e81b728ce8da50fd90c098e2583f58ee863f4439b976d9916565d",
   "raw_report_linked": true
 }

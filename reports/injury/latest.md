@@ -1,6 +1,6 @@
 # Automatischer offizieller Personalstand
 
-Pruefzeit UTC: 2026-11-29T18:19:28.177443+00:00
+Pruefzeit UTC: 2026-11-29T19:06:36.197096+00:00
 Erfassung: captured_raw
 Keine Personalkorrektur, Empfehlung oder Wettfreigabe.
 
@@ -8,8 +8,8 @@ Tagesbericht ergaenzt: True
 
 [Letzter gesicherter Stand, nicht als neuer Abruf zu verstehen](last_good.json)
 
-Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_01_15PM.pdf
-Berichtszeit UTC: 2026-11-29T18:15:00+00:00
+Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_02_00PM.pdf
+Berichtszeit UTC: 2026-11-29T19:00:00+00:00
 
 ## 2026-11-29 MIA@CLE MIA
 Quellenstatus: reported_raw
@@ -60,7 +60,7 @@ Quellenstatus: reported_raw
 
 <pre>Austin,
 Zack
-Questionable
+Available
 G
 League
 -
@@ -81,7 +81,7 @@ Toe
 Sprain
 Omier,
 Norchad
-Questionable
+Out
 G
 League
 -

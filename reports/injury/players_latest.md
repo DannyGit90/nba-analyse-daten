@@ -1,10 +1,10 @@
 # Strukturierte Spielerstatus-Daten
 
-Verarbeitungszeit UTC: 2026-11-29T18:19:28.832953+00:00
+Verarbeitungszeit UTC: 2026-11-29T19:06:36.909245+00:00
 Ausfuehrung erfolgreich: True
 Namenskandidaten ohne verifizierte Spieler-ID. Keine Rollenbewertung oder Wettfreigabe.
 
-Quellenzeit UTC: 2026-11-29T18:15:00+00:00
+Quellenzeit UTC: 2026-11-29T19:00:00+00:00
 Datensaetze: 104; ungeklaerte Abschnitte: 0
 [Vollstaendige Datensaetze und Originaltext](players_latest.json) | [Quellbericht](latest.json)
 
@@ -26,10 +26,10 @@ Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
-| Austin, Zack | Questionable | G League -Two-Way |
+| Austin, Zack | Available | G League -Two-Way |
 | Diop, Khalifa | Available | - |
 | Mobley, Evan | Out | Injury/Illness -Left Great Toe Sprain |
-| Omier, Norchad | Questionable | G League -Two-Way |
+| Omier, Norchad | Out | G League -Two-Way |
 | Tomlin, Nae&#x27;Qwan | Out | Injury/Illness -Low Back Stress Reaction |
 | Udeh Jr., Ernest | Out | G League -Two-Way |
 
