@@ -1,11 +1,11 @@
 # Spieler-ID-Zuordnungen
 
-Verarbeitungszeit UTC: 2026-11-29T22:24:48.640434+00:00
+Verarbeitungszeit UTC: 2026-11-29T22:58:31.749669+00:00
 Ausfuehrung erfolgreich: True
 Datenbankabgleich, keine sportliche Bewertung und keine Wettfreigabe.
 
-Datensaetze: 133; zugeordnet: 126; offen: 7
-Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 9
+Datensaetze: 140; zugeordnet: 132; offen: 8
+Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 7
 [Quellen und Abgleichdetails](identities_latest.json) | [Spielerstatus](players_latest.md)
 
 | Spieltag ET / Partie / Team | Namenskandidat | Datenbankname | Spieler-ID (DB) | Abgleichstatus | Kaderdatum |
@@ -143,6 +143,13 @@ Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 9
 | 2026-11-30 OKC BKN OKC | Williams, Jaylin | Jaylin Williams | 1631119 | unique_exact_name_and_prior_team_reference | 2026-11-28 |
 | 2026-11-30 OKC BKN BKN | Traore, Nolan | Nolan Traore | 1642849 | unique_exact_name_and_prior_team_reference | 2026-11-28 |
 | 2026-11-30 OKC BKN BKN | Wagner, Moritz | - | - | ambiguous_name | - |
+| 2026-11-30 BOS DAL DAL | Biberovic, Tarik | - | - | name_not_found | - |
+| 2026-11-30 BOS DAL DAL | de Larrea, Sergio | Sergio de Larrea | 1643547 | unique_exact_name_and_prior_team_reference | 2026-11-28 |
+| 2026-11-30 BOS DAL DAL | Gafford, Daniel | Daniel Gafford | 1629655 | unique_exact_name_and_prior_team_reference | 2026-11-28 |
+| 2026-11-30 BOS DAL DAL | Lawal, Tobi | Tobi Lawal | 1643588 | unique_exact_name_and_prior_team_reference | 2026-11-28 |
+| 2026-11-30 BOS DAL DAL | Lively II, Dereck | Dereck Lively II | 1641726 | unique_exact_name_and_prior_team_reference | 2026-11-28 |
+| 2026-11-30 BOS DAL DAL | Martin, Caleb | Caleb Martin | 1628997 | unique_exact_name_and_prior_team_reference | 2026-11-28 |
+| 2026-11-30 SAS MIL MIL | Turner, Myles | Myles Turner | 1626167 | unique_exact_name_and_prior_team_reference | 2026-11-28 |
 
 Only named source records are matched, not all roster players. Missing source entries do not mean healthy.
 Database matches use the exact policy from 5a and earlier dated team references; not independent identity-registry or historical publication verification.

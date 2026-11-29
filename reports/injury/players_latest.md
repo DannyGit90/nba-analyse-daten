@@ -1,11 +1,11 @@
 # Strukturierte Spielerstatus-Daten
 
-Verarbeitungszeit UTC: 2026-11-29T22:24:46.600775+00:00
+Verarbeitungszeit UTC: 2026-11-29T22:58:29.863123+00:00
 Ausfuehrung erfolgreich: True
 Namenskandidaten ohne verifizierte Spieler-ID. Keine Rollenbewertung oder Wettfreigabe.
 
-Quellenzeit UTC: 2026-11-29T22:15:00+00:00
-Datensaetze: 133; ungeklaerte Abschnitte: 0
+Quellenzeit UTC: 2026-11-29T22:45:00+00:00
+Datensaetze: 140; ungeklaerte Abschnitte: 0
 [Vollstaendige Datensaetze und Originaltext](players_latest.json) | [Quellbericht](latest.json)
 
 ## 2026-11-29 MIA CLE MIA
@@ -345,11 +345,17 @@ Offene Parserbefunde: keine
 |---|---|---|
 
 ## 2026-11-30 BOS DAL DAL
-Quellenstatus: not_submitted; Parser vollstaendig: True
+Quellenstatus: reported_raw; Parser vollstaendig: True
 Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Biberovic, Tarik | Out | Injury/Illness -Right Heel Bursitis |
+| de Larrea, Sergio | Out | Injury/Illness -Right Knee Sprain |
+| Gafford, Daniel | Questionable | Injury/Illness -Right Shoulder Stinger |
+| Lawal, Tobi | Out | Injury/Illness -Right Groin Strain |
+| Lively II, Dereck | Out | Injury/Illness -Right Foot Surgery |
+| Martin, Caleb | Doubtful | Injury/Illness -Left Ankle Sprain |
 
 ## 2026-11-30 SAS MIL SAS
 Quellenstatus: not_submitted; Parser vollstaendig: True
@@ -359,11 +365,12 @@ Offene Parserbefunde: keine
 |---|---|---|
 
 ## 2026-11-30 SAS MIL MIL
-Quellenstatus: not_submitted; Parser vollstaendig: True
+Quellenstatus: reported_raw; Parser vollstaendig: True
 Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Turner, Myles | Out | Injury/Illness -Right Knee Sprain |
 
 ## 2026-11-30 NOP SAC NOP
 Quellenstatus: not_submitted; Parser vollstaendig: True

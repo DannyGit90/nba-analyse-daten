@@ -1,6 +1,6 @@
 # Automatischer offizieller Personalstand
 
-Pruefzeit UTC: 2026-11-29T22:24:45.475225+00:00
+Pruefzeit UTC: 2026-11-29T22:58:28.664496+00:00
 Erfassung: captured_raw
 Keine Personalkorrektur, Empfehlung oder Wettfreigabe.
 
@@ -8,8 +8,8 @@ Tagesbericht ergaenzt: True
 
 [Letzter gesicherter Stand, nicht als neuer Abruf zu verstehen](last_good.json)
 
-Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_05_15PM.pdf
-Berichtszeit UTC: 2026-11-29T22:15:00+00:00
+Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_05_45PM.pdf
+Berichtszeit UTC: 2026-11-29T22:45:00+00:00
 
 ## 2026-11-29 MIA@CLE MIA
 Quellenstatus: reported_raw
@@ -1238,9 +1238,58 @@ Quellenstatus: not_submitted
 <pre>NOT YET SUBMITTED</pre>
 
 ## 2026-11-30 BOS@DAL DAL
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Biberovic,
+Tarik
+Out
+Injury/Illness
+-
+Right
+Heel
+Bursitis
+de
+Larrea,
+Sergio
+Out
+Injury/Illness
+-
+Right
+Knee
+Sprain
+Gafford,
+Daniel
+Questionable
+Injury/Illness
+-
+Right
+Shoulder
+Stinger
+Lawal,
+Tobi
+Out
+Injury/Illness
+-
+Right
+Groin
+Strain
+Lively
+II,
+Dereck
+Out
+Injury/Illness
+-
+Right
+Foot
+Surgery
+Martin,
+Caleb
+Doubtful
+Injury/Illness
+-
+Left
+Ankle
+Sprain</pre>
 
 ## 2026-11-30 SAS@MIL SAS
 Quellenstatus: not_submitted
@@ -1248,9 +1297,16 @@ Quellenstatus: not_submitted
 <pre>NOT YET SUBMITTED</pre>
 
 ## 2026-11-30 SAS@MIL MIL
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Turner,
+Myles
+Out
+Injury/Illness
+-
+Right
+Knee
+Sprain</pre>
 
 ## 2026-11-30 NOP@SAC NOP
 Quellenstatus: not_submitted
