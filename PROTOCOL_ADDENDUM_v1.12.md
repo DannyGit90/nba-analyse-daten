@@ -20,3 +20,9 @@ Zweck: Das Protokoll v1.11 erlaubt ein 'offengelegtes geeignetes Schätzverfahre
 
 ## 5. Hinweis
 Diese Regeln erhöhen die Zahl prüfbarer Wetten, nicht deren Erfolgswahrscheinlichkeit. Die bisherige Auswertung zeigt ein zu optimistisches Modell im Bereich 60 bis 80 Prozent. Keine Gewinn- oder Erfolgsgarantie.
+
+## 6. Begriffe und Zwischenstand
+- AUSLASSEN: Das p der konkreten Wette liegt unter 65 % oder es gibt keine tragfähige Grundlage, unabhängig vom Preis.
+- BEOBACHTEN: Das p liegt bei 65 % oder höher, aber ein Preis oder eine benannte Meldung fehlt noch. Der genaue Preis (Preis für mindestens +3 % EV = 1,03 / p) oder Kipppunkt wird dazugeschrieben.
+- Zwischenstand: Kandidaten mit p ab 65 % werden schon vor der letzten Meldung gelistet, mit ihrem offenen Punkt. Fehlende Vollständigkeit der Daten allein verschiebt keine Nennung.
+- Das ändert nur die Benennung. Es setzt keine Farbe, senkt keine Schwelle und gibt keine Wette frei. Farben und Freigaben richten sich weiter nach v1.11.
