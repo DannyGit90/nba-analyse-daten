@@ -1,26 +1,39 @@
 # Strukturierte Spielerstatus-Daten
 
-Verarbeitungszeit UTC: 2026-11-30T17:16:15.194138+00:00
+Verarbeitungszeit UTC: 2026-11-30T18:17:50.038312+00:00
 Ausfuehrung erfolgreich: True
 Namenskandidaten ohne verifizierte Spieler-ID. Keine Rollenbewertung oder Wettfreigabe.
 
-Quellenzeit UTC: 2026-11-30T17:15:00+00:00
-Datensaetze: 29; ungeklaerte Abschnitte: 0
+Quellenzeit UTC: 2026-11-30T18:15:00+00:00
+Datensaetze: 42; ungeklaerte Abschnitte: 0
 [Vollstaendige Datensaetze und Originaltext](players_latest.json) | [Quellbericht](latest.json)
 
 ## 2026-11-30 DEN DET DEN
-Quellenstatus: not_submitted; Parser vollstaendig: True
+Quellenstatus: reported_raw; Parser vollstaendig: True
 Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Braun, Christian | Questionable | Injury/Illness -Illness |
+| DeRozan, DeMar | Questionable | Injury/Illness -Low Back Spasms |
+| Gordon, Aaron | Questionable | Injury/Illness -Left Knee Injury Management |
+| Jones, Spencer | Out | Injury/Illness -Left Thumb Sprain |
+| Murray, Jamal | Questionable | Injury/Illness -Left Knee Injury Management |
 
 ## 2026-11-30 DEN DET DET
-Quellenstatus: not_submitted; Parser vollstaendig: True
+Quellenstatus: reported_raw; Parser vollstaendig: True
 Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Cunningham, Cade | Out | Injury/Illness -Right Knee Tendinopathy |
+| Duren, Jalen | Out | Injury/Illness -Right Hamstring Strain |
+| Huerter, Kevin | Questionable | Injury/Illness -Left Calf Contusion |
+| Okorie, Ebuka | Out | Injury/Illness -Left Oblique Strain |
+| Onyenso, Ugonna | Out | G League -Two-Way |
+| Prince, Taurean | Out | Injury/Illness -Right Knee Arthroscopy |
+| Reed, Paul | Questionable | Injury/Illness -Right Wrist Sprain |
+| Robinson, Duncan | Questionable | Injury/Illness -Left Quadriceps Strain |
 
 ## 2026-11-30 WAS CHA WAS
 Quellenstatus: reported_raw; Parser vollstaendig: True

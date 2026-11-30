@@ -1,6 +1,6 @@
 # Automatischer offizieller Personalstand
 
-Pruefzeit UTC: 2026-11-30T17:16:14.414980+00:00
+Pruefzeit UTC: 2026-11-30T18:17:48.777966+00:00
 Erfassung: captured_raw
 Keine Personalkorrektur, Empfehlung oder Wettfreigabe.
 
@@ -8,18 +8,120 @@ Tagesbericht ergaenzt: True
 
 [Letzter gesicherter Stand, nicht als neuer Abruf zu verstehen](last_good.json)
 
-Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_12_15PM.pdf
-Berichtszeit UTC: 2026-11-30T17:15:00+00:00
+Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_01_15PM.pdf
+Berichtszeit UTC: 2026-11-30T18:15:00+00:00
 
 ## 2026-11-30 DEN@DET DEN
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Braun,
+Christian
+Questionable
+Injury/Illness
+-
+Illness
+DeRozan,
+DeMar
+Questionable
+Injury/Illness
+-
+Low
+Back
+Spasms
+Gordon,
+Aaron
+Questionable
+Injury/Illness
+-
+Left
+Knee
+Injury
+Management
+Jones,
+Spencer
+Out
+Injury/Illness
+-
+Left
+Thumb
+Sprain
+Murray,
+Jamal
+Questionable
+Injury/Illness
+-
+Left
+Knee
+Injury
+Management</pre>
 
 ## 2026-11-30 DEN@DET DET
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Cunningham,
+Cade
+Out
+Injury/Illness
+-
+Right
+Knee
+Tendinopathy
+Duren,
+Jalen
+Out
+Injury/Illness
+-
+Right
+Hamstring
+Strain
+Huerter,
+Kevin
+Questionable
+Injury/Illness
+-
+Left
+Calf
+Contusion
+Okorie,
+Ebuka
+Out
+Injury/Illness
+-
+Left
+Oblique
+Strain
+Onyenso,
+Ugonna
+Out
+G
+League
+-
+Two-
+Way
+Prince,
+Taurean
+Out
+Injury/Illness
+-
+Right
+Knee
+Arthroscopy
+Reed,
+Paul
+Questionable
+Injury/Illness
+-
+Right
+Wrist
+Sprain
+Robinson,
+Duncan
+Questionable
+Injury/Illness
+-
+Left
+Quadriceps
+Strain</pre>
 
 ## 2026-11-30 WAS@CHA WAS
 Quellenstatus: reported_raw
@@ -40,6 +142,9 @@ Injury/Illness
 Right
 Foot
 Surgery
+
+
+
 Okpara,
 Felix
 Out
@@ -196,6 +301,9 @@ Injury/Illness
 Left
 Ankle
 Surgery
+
+
+
 Williams,
 Jaylin
 Out

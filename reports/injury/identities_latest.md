@@ -1,15 +1,28 @@
 # Spieler-ID-Zuordnungen
 
-Verarbeitungszeit UTC: 2026-11-30T17:16:17.406556+00:00
+Verarbeitungszeit UTC: 2026-11-30T18:17:51.991726+00:00
 Ausfuehrung erfolgreich: True
 Datenbankabgleich, keine sportliche Bewertung und keine Wettfreigabe.
 
-Datensaetze: 29; zugeordnet: 26; offen: 3
-Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 23
+Datensaetze: 42; zugeordnet: 39; offen: 3
+Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 21
 [Quellen und Abgleichdetails](identities_latest.json) | [Spielerstatus](players_latest.md)
 
 | Spieltag ET / Partie / Team | Namenskandidat | Datenbankname | Spieler-ID (DB) | Abgleichstatus | Kaderdatum |
 |---|---|---|---|---|---|
+| 2026-11-30 DEN DET DEN | Braun, Christian | Christian Braun | 1631128 | unique_exact_name_and_prior_team_reference | 2026-11-29 |
+| 2026-11-30 DEN DET DEN | DeRozan, DeMar | DeMar DeRozan | 201942 | unique_exact_name_and_prior_team_reference | 2026-11-29 |
+| 2026-11-30 DEN DET DEN | Gordon, Aaron | Aaron Gordon | 203932 | unique_exact_name_and_prior_team_reference | 2026-11-29 |
+| 2026-11-30 DEN DET DEN | Jones, Spencer | Spencer Jones | 1642461 | unique_exact_name_and_prior_team_reference | 2026-11-29 |
+| 2026-11-30 DEN DET DEN | Murray, Jamal | Jamal Murray | 1627750 | unique_exact_name_and_prior_team_reference | 2026-11-29 |
+| 2026-11-30 DEN DET DET | Cunningham, Cade | Cade Cunningham | 1630595 | unique_exact_name_and_prior_team_reference | 2026-11-29 |
+| 2026-11-30 DEN DET DET | Duren, Jalen | Jalen Duren | 1631105 | unique_exact_name_and_prior_team_reference | 2026-11-29 |
+| 2026-11-30 DEN DET DET | Huerter, Kevin | Kevin Huerter | 1628989 | unique_exact_name_and_prior_team_reference | 2026-11-29 |
+| 2026-11-30 DEN DET DET | Okorie, Ebuka | Ebuka Okorie | 1643536 | unique_exact_name_and_prior_team_reference | 2026-11-29 |
+| 2026-11-30 DEN DET DET | Onyenso, Ugonna | Ugonna Onyenso | 1642391 | unique_exact_name_and_prior_team_reference | 2026-11-29 |
+| 2026-11-30 DEN DET DET | Prince, Taurean | Taurean Prince | 1627752 | unique_exact_name_and_prior_team_reference | 2026-11-29 |
+| 2026-11-30 DEN DET DET | Reed, Paul | Paul Reed | 1630194 | unique_exact_name_and_prior_team_reference | 2026-11-29 |
+| 2026-11-30 DEN DET DET | Robinson, Duncan | Duncan Robinson | 1629130 | unique_exact_name_and_prior_team_reference | 2026-11-29 |
 | 2026-11-30 WAS CHA WAS | Beekman, Reece | Reece Beekman | 1641736 | unique_exact_name_and_prior_team_reference | 2026-11-29 |
 | 2026-11-30 WAS CHA WAS | Champagnie, Justin | Justin Champagnie | 1630551 | unique_exact_name_and_prior_team_reference | 2026-11-29 |
 | 2026-11-30 WAS CHA WAS | Okpara, Felix | Felix Okpara | 1643590 | unique_exact_name_and_prior_team_reference | 2026-11-29 |

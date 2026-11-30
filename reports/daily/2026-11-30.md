@@ -44,8 +44,8 @@ Ein fehlerhafter Lauf bleibt fehlerhaft; die Veroeffentlichung setzt seinen Stat
 
 ## Automatischer Personalstand
 
-Separater Abruf UTC: 2026-11-30T17:16:14.414980+00:00; Quellenstatus: captured_raw.
-Berichtszeit UTC: 2026-11-30T17:15:00+00:00.
+Separater Abruf UTC: 2026-11-30T18:17:48.777966+00:00; Quellenstatus: captured_raw.
+Berichtszeit UTC: 2026-11-30T18:15:00+00:00.
 Ergaenzt den bestehenden Berichtsstand; keine neue Prognose- oder Preispruefung.
 Berichtsabschnitte eingelesen; Teamzuordnung siehe Tabelle. Spielerbezogene Bewertung offen.
 [Personalbelege und Quellzeit](../injury/latest.md) | [Maschinenlesbare Belege](../injury/latest.json)
@@ -53,7 +53,7 @@ Berichtsabschnitte eingelesen; Teamzuordnung siehe Tabelle. Spielerbezogene Bewe
 | Begegnung | Auswaertsteam | Heimteam |
 |---|---|---|
 | WAS bei CHA | reported_raw | reported_raw |
-| DEN bei DET | not_submitted | not_submitted |
+| DEN bei DET | reported_raw | reported_raw |
 | OKC bei BKN | reported_raw | reported_raw |
 | LAL bei HOU | not_submitted | reported_raw |
 | BOS bei DAL | not_submitted | reported_raw |
