@@ -1,10 +1,10 @@
 # Strukturierte Spielerstatus-Daten
 
-Verarbeitungszeit UTC: 2026-11-29T23:57:10.981802+00:00
+Verarbeitungszeit UTC: 2026-11-30T01:32:13.536658+00:00
 Ausfuehrung erfolgreich: True
 Namenskandidaten ohne verifizierte Spieler-ID. Keine Rollenbewertung oder Wettfreigabe.
 
-Quellenzeit UTC: 2026-11-29T23:45:00+00:00
+Quellenzeit UTC: 2026-11-30T01:30:00+00:00
 Datensaetze: 140; ungeklaerte Abschnitte: 0
 [Vollstaendige Datensaetze und Originaltext](players_latest.json) | [Quellbericht](latest.json)
 
@@ -231,7 +231,7 @@ Offene Parserbefunde: keine
 | Curry, Stephen | Out | Injury/Illness -Right Oblique Tear |
 | Moody, Moses | Out | Injury/Illness -Left Patellar Tendon Repair / Surgery |
 | Porzingis, Kristaps | Out | Not With Team |
-| Santos, Gui | Questionable | Injury/Illness -Left Knee Soreness |
+| Santos, Gui | Available | Injury/Illness -Left Knee Soreness |
 
 ## 2026-11-29 MIN SAC MIN
 Quellenstatus: reported_raw; Parser vollstaendig: True
@@ -244,7 +244,7 @@ Offene Parserbefunde: keine
 | Clark, Jaylen | Out | Injury/Illness -Right Hamstring Strain |
 | DiVincenzo, Donte | Out | Injury/Illness -Right Achilles Tendon Repair / Surgery |
 | Edwards, Anthony | Out | Injury/Illness -Right Knee Arthroscopy |
-| Gobert, Rudy | Questionable | Injury/Illness -Right Foot Inflammation / Soreness |
+| Gobert, Rudy | Available | Injury/Illness -Right Foot Inflammation / Soreness |
 | Zikarsky, Rocco | Out | G League -Two-Way |
 
 ## 2026-11-29 MIN SAC SAC

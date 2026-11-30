@@ -1,12 +1,12 @@
 {
   "schema": "personnel-records-v1",
-  "generated_at_utc": "2026-11-29T23:57:10.981802+00:00",
+  "generated_at_utc": "2026-11-30T01:32:13.536658+00:00",
   "execution_ok": true,
-  "source": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_06_45PM.pdf",
-  "source_checked_at_utc": "2026-11-29T23:57:10.177974+00:00",
-  "source_published_at_utc": "2026-11-29T23:45:00+00:00",
-  "source_retrieved_at_utc": "2026-11-29T23:57:10.177974+00:00",
-  "source_pdf_sha256": "2d58cd9a35644ee9c9cf3214418052e127dfa940d4e96ac93cce9bdb432cc445",
+  "source": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_08_30PM.pdf",
+  "source_checked_at_utc": "2026-11-30T01:32:12.911132+00:00",
+  "source_published_at_utc": "2026-11-30T01:30:00+00:00",
+  "source_retrieved_at_utc": "2026-11-30T01:32:12.911132+00:00",
+  "source_pdf_sha256": "a1bce1666d895ea588e687abafb87dc675b59d774bed9222470791dde36bbbfc",
   "sections": [
     {
       "game_date_et": "2026-11-29",
@@ -1551,7 +1551,7 @@
       "home": "GSW",
       "team": "GSW",
       "status": "reported_raw",
-      "raw_text": "Butler\nIII,\nJimmy\nOut\nInjury/Illness\n-\nRight\nACL\nRepair\n/\nSurgery\nCurry,\nStephen\nOut\nInjury/Illness\n-\nRight\nOblique\nTear\nMoody,\nMoses\nOut\nInjury/Illness\n-\nLeft\nPatellar\nTendon\nRepair\n/\nSurgery\nPorzingis,\nKristaps\nOut\nNot\nWith\nTeam\nSantos,\nGui\nQuestionable\nInjury/Illness\n-\nLeft\nKnee\nSoreness",
+      "raw_text": "Butler\nIII,\nJimmy\nOut\nInjury/Illness\n-\nRight\nACL\nRepair\n/\nSurgery\nCurry,\nStephen\nOut\nInjury/Illness\n-\nRight\nOblique\nTear\nMoody,\nMoses\nOut\nInjury/Illness\n-\nLeft\nPatellar\nTendon\nRepair\n/\nSurgery\nPorzingis,\nKristaps\nOut\nNot\nWith\nTeam\nSantos,\nGui\nAvailable\nInjury/Illness\n-\nLeft\nKnee\nSoreness",
       "players": [
         {
           "name_candidate": "Butler III, Jimmy",
@@ -1611,8 +1611,8 @@
         },
         {
           "name_candidate": "Santos, Gui",
-          "status": "Questionable",
-          "status_raw": "Questionable",
+          "status": "Available",
+          "status_raw": "Available",
           "reason_text": "Injury/Illness -Left Knee Soreness",
           "source_line_start": 37,
           "source_status_line": 39,
@@ -1634,7 +1634,7 @@
       "home": "SAC",
       "team": "MIN",
       "status": "reported_raw",
-      "raw_text": "Ball,\nLaMelo\nOut\nInjury/Illness\n-\nLeft\nAnkle\nSprain\nBeringer,\nJoan\nAvailable\nInjury/Illness\n-\nFace\nMask\nClark,\nJaylen\nOut\nInjury/Illness\n-\nRight\nHamstring\nStrain\nDiVincenzo,\nDonte\nOut\nInjury/Illness\n-\nRight\nAchilles\nTendon\nRepair\n/\nSurgery\nEdwards,\nAnthony\nOut\nInjury/Illness\n-\nRight\nKnee\nArthroscopy\nGobert,\nRudy\nQuestionable\nInjury/Illness\n-\nRight\nFoot\nInflammation\n/\nSoreness\nZikarsky,\nRocco\nOut\nG\nLeague\n-\nTwo-\nWay",
+      "raw_text": "Ball,\nLaMelo\nOut\nInjury/Illness\n-\nLeft\nAnkle\nSprain\nBeringer,\nJoan\nAvailable\nInjury/Illness\n-\nFace\nMask\nClark,\nJaylen\nOut\nInjury/Illness\n-\nRight\nHamstring\nStrain\nDiVincenzo,\nDonte\nOut\nInjury/Illness\n-\nRight\nAchilles\nTendon\nRepair\n/\nSurgery\nEdwards,\nAnthony\nOut\nInjury/Illness\n-\nRight\nKnee\nArthroscopy\nGobert,\nRudy\nAvailable\nInjury/Illness\n-\nRight\nFoot\nInflammation\n/\nSoreness\nZikarsky,\nRocco\nOut\nG\nLeague\n-\nTwo-\nWay",
       "players": [
         {
           "name_candidate": "Ball, LaMelo",
@@ -1708,8 +1708,8 @@
         },
         {
           "name_candidate": "Gobert, Rudy",
-          "status": "Questionable",
-          "status_raw": "Questionable",
+          "status": "Available",
+          "status_raw": "Available",
           "reason_text": "Injury/Illness -Right Foot Inflammation / Soreness",
           "source_line_start": 43,
           "source_status_line": 45,
@@ -2417,6 +2417,6 @@
     "Parsing completeness is not roster coverage, verified identity, personal impact assessment or recommendation.",
     "Only statuses explicitly present in the official source are represented. An omitted player is not inferred healthy."
   ],
-  "source_snapshot_sha256": "caa9ea7148009ca06d015e32913bb7cc91416ee5173f587fe3b3c417a9a36f34",
+  "source_snapshot_sha256": "b4ebd741fb55a8ea833dc40f6a45f3b658bec3c462fd98ce81604e21d105d06f",
   "raw_report_linked": true
 }

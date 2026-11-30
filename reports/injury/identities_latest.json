@@ -1,6 +1,6 @@
 {
   "schema": "personnel-identities-v1",
-  "generated_at_utc": "2026-11-29T23:57:13.315258+00:00",
+  "generated_at_utc": "2026-11-30T01:32:15.904053+00:00",
   "execution_ok": true,
   "database_source": "https://basketball-data.billmill.org/nba/nba.duckdb",
   "database_read_only": true,
@@ -3154,7 +3154,7 @@
       "section_index": 17,
       "source_record_index": 4,
       "name_candidate": "Santos, Gui",
-      "status": "Questionable",
+      "status": "Available",
       "match": {
         "player_id": "1630611",
         "match_verified": true,
@@ -3346,7 +3346,7 @@
       "section_index": 18,
       "source_record_index": 5,
       "name_candidate": "Gobert, Rudy",
-      "status": "Questionable",
+      "status": "Available",
       "match": {
         "player_id": "203497",
         "match_verified": true,
@@ -4505,8 +4505,8 @@
   },
   "unresolved_source_sections": 0,
   "not_submitted_source_sections": 7,
-  "source_published_at_utc": "2026-11-29T23:45:00+00:00",
-  "parser_generated_at_utc": "2026-11-29T23:57:10.981802+00:00",
+  "source_published_at_utc": "2026-11-30T01:30:00+00:00",
+  "parser_generated_at_utc": "2026-11-30T01:32:13.536658+00:00",
   "historical_publication_verified": false,
   "player_level_assessment_complete": false,
   "model_input_approved": false,
@@ -4516,10 +4516,10 @@
     "Database matches use the exact policy from 5a and earlier dated team references; not independent identity-registry or historical publication verification.",
     "Resource limits reject the lookup instead of silently omitting records. No probabilities, injury weights or recommendations."
   ],
-  "source": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_06_45PM.pdf",
-  "source_pdf_sha256": "2d58cd9a35644ee9c9cf3214418052e127dfa940d4e96ac93cce9bdb432cc445",
-  "source_checked_at_utc": "2026-11-29T23:57:10.177974+00:00",
-  "raw_snapshot_sha256": "caa9ea7148009ca06d015e32913bb7cc91416ee5173f587fe3b3c417a9a36f34",
-  "player_snapshot_sha256": "c5624cce91630f130489506c9bb162270d1b6048eb3bf82e7c23b3497ae698c8",
+  "source": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_08_30PM.pdf",
+  "source_pdf_sha256": "a1bce1666d895ea588e687abafb87dc675b59d774bed9222470791dde36bbbfc",
+  "source_checked_at_utc": "2026-11-30T01:32:12.911132+00:00",
+  "raw_snapshot_sha256": "b4ebd741fb55a8ea833dc40f6a45f3b658bec3c462fd98ce81604e21d105d06f",
+  "player_snapshot_sha256": "673236a7aba681291d0ea1454c9c50d35cac75c735f799e075d3c00ab1d06e76",
   "player_report_linked": true
 }

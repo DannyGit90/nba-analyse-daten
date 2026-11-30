@@ -1,6 +1,6 @@
 # Automatischer offizieller Personalstand
 
-Pruefzeit UTC: 2026-11-29T23:57:10.177974+00:00
+Pruefzeit UTC: 2026-11-30T01:32:12.911132+00:00
 Erfassung: captured_raw
 Keine Personalkorrektur, Empfehlung oder Wettfreigabe.
 
@@ -8,8 +8,8 @@ Tagesbericht ergaenzt: True
 
 [Letzter gesicherter Stand, nicht als neuer Abruf zu verstehen](last_good.json)
 
-Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_06_45PM.pdf
-Berichtszeit UTC: 2026-11-29T23:45:00+00:00
+Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_08_30PM.pdf
+Berichtszeit UTC: 2026-11-30T01:30:00+00:00
 
 ## 2026-11-29 MIA@CLE MIA
 Quellenstatus: reported_raw
@@ -896,7 +896,7 @@ With
 Team
 Santos,
 Gui
-Questionable
+Available
 Injury/Illness
 -
 Left
@@ -950,7 +950,7 @@ Knee
 Arthroscopy
 Gobert,
 Rudy
-Questionable
+Available
 Injury/Illness
 -
 Right
