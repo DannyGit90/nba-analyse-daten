@@ -1,6 +1,6 @@
 # Automatischer offizieller Personalstand
 
-Pruefzeit UTC: 2026-11-30T19:25:01.400160+00:00
+Pruefzeit UTC: 2026-11-30T20:27:21.637521+00:00
 Erfassung: captured_raw
 Keine Personalkorrektur, Empfehlung oder Wettfreigabe.
 
@@ -8,8 +8,8 @@ Tagesbericht ergaenzt: True
 
 [Letzter gesicherter Stand, nicht als neuer Abruf zu verstehen](last_good.json)
 
-Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_02_15PM.pdf
-Berichtszeit UTC: 2026-11-30T19:15:00+00:00
+Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_03_15PM.pdf
+Berichtszeit UTC: 2026-11-30T20:15:00+00:00
 
 ## 2026-11-30 DEN@DET DEN
 Quellenstatus: reported_raw
@@ -358,9 +358,34 @@ Injury
 Management</pre>
 
 ## 2026-11-30 BOS@DAL BOS
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Carter,
+Devin
+Out
+G
+League
+-
+Two-
+Way
+George,
+Paul
+Out
+Rest
+Mitchell,
+Dillon
+Out
+G
+League
+-
+Two-
+Way
+Robinson,
+Mitchell
+Questionable
+Injury/Illness
+-
+Illness</pre>
 
 ## 2026-11-30 BOS@DAL DAL
 Quellenstatus: reported_raw
@@ -428,6 +453,7 @@ Left
 Hip
 External
 Rotator
+Injury
 Management
 Harris,
 Tobias
@@ -437,6 +463,9 @@ Injury/Illness
 Left
 Calf
 Strain
+
+
+
 Johnson,
 Keldon
 Questionable
@@ -460,6 +489,7 @@ Injury/Illness
 -
 Low
 Back
+Injury
 Management</pre>
 
 ## 2026-11-30 SAS@MIL MIL
@@ -516,9 +546,74 @@ MCL
 Sprain</pre>
 
 ## 2026-11-30 NOP@SAC NOP
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Dia,
+Malik
+Out
+G
+League
+-
+Two-
+Way
+Jones,
+Herbert
+Out
+Injury/Illness
+-
+Right
+Knee
+Tendinitis
+Mathurin,
+Bennedict
+Probable
+Injury/Illness
+-
+Left
+Plantar
+Fasciitis
+Missi,
+Yves
+Out
+Injury/Illness
+-
+Left
+Knee
+Soreness
+Murphy
+III,
+Trey
+Out
+Injury/Illness
+-
+Bilateral
+Patellar
+Tendinopathy
+Murray,
+Dejounte
+Out
+Injury/Illness
+-
+Left
+Ankle
+Sprain
+Pierre
+Jr.,
+Jaron
+Probable
+G
+League
+-
+Two-
+Way
+Reese,
+Julian
+Out
+G
+League
+-
+Two-
+Way</pre>
 
 ## 2026-11-30 NOP@SAC SAC
 Quellenstatus: not_submitted

@@ -1,11 +1,11 @@
 # Strukturierte Spielerstatus-Daten
 
-Verarbeitungszeit UTC: 2026-11-30T19:25:02.274202+00:00
+Verarbeitungszeit UTC: 2026-11-30T20:27:22.625911+00:00
 Ausfuehrung erfolgreich: True
 Namenskandidaten ohne verifizierte Spieler-ID. Keine Rollenbewertung oder Wettfreigabe.
 
-Quellenzeit UTC: 2026-11-30T19:15:00+00:00
-Datensaetze: 55; ungeklaerte Abschnitte: 0
+Quellenzeit UTC: 2026-11-30T20:15:00+00:00
+Datensaetze: 67; ungeklaerte Abschnitte: 0
 [Vollstaendige Datensaetze und Originaltext](players_latest.json) | [Quellbericht](latest.json)
 
 ## 2026-11-30 DEN DET DEN
@@ -103,11 +103,15 @@ Offene Parserbefunde: keine
 | Wagner, Moritz | Out | Injury/Illness -Left Knee Injury Management |
 
 ## 2026-11-30 BOS DAL BOS
-Quellenstatus: not_submitted; Parser vollstaendig: True
+Quellenstatus: reported_raw; Parser vollstaendig: True
 Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Carter, Devin | Out | G League -Two-Way |
+| George, Paul | Out | Rest |
+| Mitchell, Dillon | Out | G League -Two-Way |
+| Robinson, Mitchell | Questionable | Injury/Illness -Illness |
 
 ## 2026-11-30 BOS DAL DAL
 Quellenstatus: reported_raw; Parser vollstaendig: True
@@ -128,11 +132,11 @@ Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
-| Harper, Dylan | Out | Injury/Illness -Left Hip External Rotator Management |
+| Harper, Dylan | Out | Injury/Illness -Left Hip External Rotator Injury Management |
 | Harris, Tobias | Out | Injury/Illness -Left Calf Strain |
 | Johnson, Keldon | Questionable | Injury/Illness -Left Knee Soreness |
 | Quaintance, Jayden | Out | Injury/Illness -Right Knee Surgery |
-| Wembanyama, Victor | Out | Injury/Illness -Low Back Management |
+| Wembanyama, Victor | Out | Injury/Illness -Low Back Injury Management |
 
 ## 2026-11-30 SAS MIL MIL
 Quellenstatus: reported_raw; Parser vollstaendig: True
@@ -148,11 +152,19 @@ Offene Parserbefunde: keine
 | Turner, Myles | Out | Injury/Illness -Right MCL Sprain |
 
 ## 2026-11-30 NOP SAC NOP
-Quellenstatus: not_submitted; Parser vollstaendig: True
+Quellenstatus: reported_raw; Parser vollstaendig: True
 Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Dia, Malik | Out | G League -Two-Way |
+| Jones, Herbert | Out | Injury/Illness -Right Knee Tendinitis |
+| Mathurin, Bennedict | Probable | Injury/Illness -Left Plantar Fasciitis |
+| Missi, Yves | Out | Injury/Illness -Left Knee Soreness |
+| Murphy III, Trey | Out | Injury/Illness -Bilateral Patellar Tendinopathy |
+| Murray, Dejounte | Out | Injury/Illness -Left Ankle Sprain |
+| Pierre Jr., Jaron | Probable | G League -Two-Way |
+| Reese, Julian | Out | G League -Two-Way |
 
 ## 2026-11-30 NOP SAC SAC
 Quellenstatus: not_submitted; Parser vollstaendig: True

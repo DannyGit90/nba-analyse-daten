@@ -1,11 +1,11 @@
 # Spieler-ID-Zuordnungen
 
-Verarbeitungszeit UTC: 2026-11-30T19:25:03.855447+00:00
+Verarbeitungszeit UTC: 2026-11-30T20:27:25.150139+00:00
 Ausfuehrung erfolgreich: True
 Datenbankabgleich, keine sportliche Bewertung und keine Wettfreigabe.
 
-Datensaetze: 55; zugeordnet: 51; offen: 4
-Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 19
+Datensaetze: 67; zugeordnet: 63; offen: 4
+Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 17
 [Quellen und Abgleichdetails](identities_latest.json) | [Spielerstatus](players_latest.md)
 
 | Spieltag ET / Partie / Team | Namenskandidat | Datenbankname | Spieler-ID (DB) | Abgleichstatus | Kaderdatum |
@@ -48,6 +48,10 @@ Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 19
 | 2026-11-30 OKC BKN OKC | Williams, Jaylin | Jaylin Williams | 1631119 | unique_exact_name_and_prior_team_reference | 2026-11-29 |
 | 2026-11-30 OKC BKN BKN | Traore, Nolan | Nolan Traore | 1642849 | unique_exact_name_and_prior_team_reference | 2026-11-29 |
 | 2026-11-30 OKC BKN BKN | Wagner, Moritz | - | - | ambiguous_name | - |
+| 2026-11-30 BOS DAL BOS | Carter, Devin | Devin Carter | 1642269 | unique_exact_name_and_prior_team_reference | 2026-11-29 |
+| 2026-11-30 BOS DAL BOS | George, Paul | Paul George | 202331 | unique_exact_name_and_prior_team_reference | 2026-11-29 |
+| 2026-11-30 BOS DAL BOS | Mitchell, Dillon | Dillon Mitchell | 1641759 | unique_exact_name_and_prior_team_reference | 2026-11-29 |
+| 2026-11-30 BOS DAL BOS | Robinson, Mitchell | Mitchell Robinson | 1629011 | unique_exact_name_and_prior_team_reference | 2026-11-29 |
 | 2026-11-30 BOS DAL DAL | Biberovic, Tarik | - | - | name_not_found | - |
 | 2026-11-30 BOS DAL DAL | de Larrea, Sergio | Sergio de Larrea | 1643547 | unique_exact_name_and_prior_team_reference | 2026-11-29 |
 | 2026-11-30 BOS DAL DAL | Gafford, Daniel | Daniel Gafford | 1629655 | unique_exact_name_and_prior_team_reference | 2026-11-29 |
@@ -65,6 +69,14 @@ Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 19
 | 2026-11-30 SAS MIL MIL | Markovic, Bogoljub | Bogoljub Marković | 1642881 | unique_explicit_alias_and_prior_team_reference | 2026-11-29 |
 | 2026-11-30 SAS MIL MIL | Ryan, Cormac | Cormac Ryan | 1642504 | unique_exact_name_and_prior_team_reference | 2026-11-29 |
 | 2026-11-30 SAS MIL MIL | Turner, Myles | Myles Turner | 1626167 | unique_exact_name_and_prior_team_reference | 2026-11-29 |
+| 2026-11-30 NOP SAC NOP | Dia, Malik | Malik Dia | 1643738 | unique_exact_name_and_prior_team_reference | 2026-11-29 |
+| 2026-11-30 NOP SAC NOP | Jones, Herbert | Herbert Jones | 1630529 | unique_exact_name_and_prior_team_reference | 2026-11-29 |
+| 2026-11-30 NOP SAC NOP | Mathurin, Bennedict | Bennedict Mathurin | 1631097 | unique_exact_name_and_prior_team_reference | 2026-11-29 |
+| 2026-11-30 NOP SAC NOP | Missi, Yves | Yves Missi | 1642274 | unique_exact_name_and_prior_team_reference | 2026-11-29 |
+| 2026-11-30 NOP SAC NOP | Murphy III, Trey | Trey Murphy III | 1630530 | unique_exact_name_and_prior_team_reference | 2026-11-29 |
+| 2026-11-30 NOP SAC NOP | Murray, Dejounte | Dejounte Murray | 1627749 | unique_exact_name_and_prior_team_reference | 2026-11-29 |
+| 2026-11-30 NOP SAC NOP | Pierre Jr., Jaron | Jaron Pierre Jr. | 1643555 | unique_exact_name_and_prior_team_reference | 2026-11-29 |
+| 2026-11-30 NOP SAC NOP | Reese, Julian | Julian Reese | 1642882 | unique_exact_name_and_prior_team_reference | 2026-11-29 |
 
 Only named source records are matched, not all roster players. Missing source entries do not mean healthy.
 Database matches use the exact policy from 5a and earlier dated team references; not independent identity-registry or historical publication verification.
