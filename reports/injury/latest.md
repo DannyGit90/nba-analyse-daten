@@ -1,6 +1,6 @@
 # Automatischer offizieller Personalstand
 
-Pruefzeit UTC: 2026-11-30T18:30:42.001625+00:00
+Pruefzeit UTC: 2026-11-30T19:25:01.400160+00:00
 Erfassung: captured_raw
 Keine Personalkorrektur, Empfehlung oder Wettfreigabe.
 
@@ -8,8 +8,8 @@ Tagesbericht ergaenzt: True
 
 [Letzter gesicherter Stand, nicht als neuer Abruf zu verstehen](last_good.json)
 
-Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_01_30PM.pdf
-Berichtszeit UTC: 2026-11-30T18:30:00+00:00
+Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_02_15PM.pdf
+Berichtszeit UTC: 2026-11-30T19:15:00+00:00
 
 ## 2026-11-30 DEN@DET DEN
 Quellenstatus: reported_raw
@@ -217,16 +217,31 @@ Hamstring
 Strain</pre>
 
 ## 2026-11-30 LAL@HOU LAL
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Grimes,
+Quentin
+Available
+Injury/Illness
+-
+Right
+Finger
+Splint
+James,
+Bronny
+Out
+G
+League
+-
+On
+Assignment</pre>
 
 ## 2026-11-30 LAL@HOU HOU
 Quellenstatus: reported_raw
 
 <pre>Adams,
 Steven
-Out
+Available
 Injury/Illness
 -
 Right
@@ -240,6 +255,14 @@ League
 -
 Two-
 Way
+Crawford,
+Isaiah
+Out
+Injury/Illness
+-
+Left
+Knee
+Hyperextension
 Phillips,
 Julian
 Out
@@ -277,6 +300,9 @@ Injury/Illness
 Right
 Knee
 Surgery
+
+
+
 Topic,
 Nikola
 Out
@@ -301,9 +327,6 @@ Injury/Illness
 Left
 Ankle
 Surgery
-
-
-
 Williams,
 Jaylin
 Out
@@ -361,7 +384,7 @@ Knee
 Sprain
 Gafford,
 Daniel
-Questionable
+Probable
 Injury/Illness
 -
 Right
@@ -394,20 +417,102 @@ Ankle
 Sprain</pre>
 
 ## 2026-11-30 SAS@MIL SAS
-Quellenstatus: not_submitted
-
-<pre>NOT YET SUBMITTED</pre>
-
-## 2026-11-30 SAS@MIL MIL
 Quellenstatus: reported_raw
 
-<pre>Turner,
-Myles
+<pre>Harper,
+Dylan
+Out
+Injury/Illness
+-
+Left
+Hip
+External
+Rotator
+Management
+Harris,
+Tobias
+Out
+Injury/Illness
+-
+Left
+Calf
+Strain
+Johnson,
+Keldon
+Questionable
+Injury/Illness
+-
+Left
+Knee
+Soreness
+Quaintance,
+Jayden
 Out
 Injury/Illness
 -
 Right
 Knee
+Surgery
+Wembanyama,
+Victor
+Out
+Injury/Illness
+-
+Low
+Back
+Management</pre>
+
+## 2026-11-30 SAS@MIL MIL
+Quellenstatus: reported_raw
+
+<pre>Jakucionis,
+Kasparas
+Out
+Injury/Illness
+-
+Left
+Ankle
+Tenosynovitis
+Jaquez
+Jr.,
+Jaime
+Questionable
+Injury/Illness
+-
+Right
+Ankle
+Impingement
+Jones,
+Kam
+Out
+G
+League
+-
+Two-
+Way
+Markovic,
+Bogoljub
+Out
+G
+League
+-
+On
+Assignment
+Ryan,
+Cormac
+Out
+G
+League
+-
+Two-
+Way
+Turner,
+Myles
+Out
+Injury/Illness
+-
+Right
+MCL
 Sprain</pre>
 
 ## 2026-11-30 NOP@SAC NOP

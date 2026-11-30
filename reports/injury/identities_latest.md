@@ -1,11 +1,11 @@
 # Spieler-ID-Zuordnungen
 
-Verarbeitungszeit UTC: 2026-11-30T18:30:45.105805+00:00
+Verarbeitungszeit UTC: 2026-11-30T19:25:03.855447+00:00
 Ausfuehrung erfolgreich: True
 Datenbankabgleich, keine sportliche Bewertung und keine Wettfreigabe.
 
-Datensaetze: 42; zugeordnet: 39; offen: 3
-Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 21
+Datensaetze: 55; zugeordnet: 51; offen: 4
+Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 19
 [Quellen und Abgleichdetails](identities_latest.json) | [Spielerstatus](players_latest.md)
 
 | Spieltag ET / Partie / Team | Namenskandidat | Datenbankname | Spieler-ID (DB) | Abgleichstatus | Kaderdatum |
@@ -33,8 +33,11 @@ Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 21
 | 2026-11-30 WAS CHA CHA | Hall, PJ | PJ Hall | 1641790 | unique_exact_name_and_prior_team_reference | 2026-11-29 |
 | 2026-11-30 WAS CHA CHA | Knueppel, Kon | Kon Knueppel | 1642851 | unique_exact_name_and_prior_team_reference | 2026-11-29 |
 | 2026-11-30 WAS CHA CHA | Schroder, Dennis | Dennis Schröder | 203471 | unique_explicit_alias_and_prior_team_reference | 2026-11-29 |
+| 2026-11-30 LAL HOU LAL | Grimes, Quentin | Quentin Grimes | 1629656 | unique_exact_name_and_prior_team_reference | 2026-11-29 |
+| 2026-11-30 LAL HOU LAL | James, Bronny | Bronny James | 1642355 | unique_exact_name_and_prior_team_reference | 2026-11-29 |
 | 2026-11-30 LAL HOU HOU | Adams, Steven | Steven Adams | 203500 | unique_exact_name_and_prior_team_reference | 2026-11-29 |
 | 2026-11-30 LAL HOU HOU | Copeland, Quadir | Quadir Copeland | 1643595 | unique_exact_name_and_prior_team_reference | 2026-11-29 |
+| 2026-11-30 LAL HOU HOU | Crawford, Isaiah | Isaiah Crawford | 1642384 | unique_exact_name_and_prior_team_reference | 2026-11-29 |
 | 2026-11-30 LAL HOU HOU | Phillips, Julian | Julian Phillips | 1641763 | unique_exact_name_and_prior_team_reference | 2026-11-29 |
 | 2026-11-30 OKC BKN OKC | Holmgren, Chet | Chet Holmgren | 1631096 | unique_exact_name_and_prior_team_reference | 2026-11-29 |
 | 2026-11-30 OKC BKN OKC | Mara, Aday | Aday Mara | 1643530 | unique_exact_name_and_prior_team_reference | 2026-11-29 |
@@ -51,6 +54,16 @@ Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 21
 | 2026-11-30 BOS DAL DAL | Lawal, Tobi | Tobi Lawal | 1643588 | unique_exact_name_and_prior_team_reference | 2026-11-29 |
 | 2026-11-30 BOS DAL DAL | Lively II, Dereck | Dereck Lively II | 1641726 | unique_exact_name_and_prior_team_reference | 2026-11-29 |
 | 2026-11-30 BOS DAL DAL | Martin, Caleb | Caleb Martin | 1628997 | unique_exact_name_and_prior_team_reference | 2026-11-29 |
+| 2026-11-30 SAS MIL SAS | Harper, Dylan | Dylan Harper | 1642844 | unique_exact_name_and_prior_team_reference | 2026-11-29 |
+| 2026-11-30 SAS MIL SAS | Harris, Tobias | Tobias Harris | 202699 | unique_exact_name_and_prior_team_reference | 2026-11-29 |
+| 2026-11-30 SAS MIL SAS | Johnson, Keldon | Keldon Johnson | 1629640 | unique_exact_name_and_prior_team_reference | 2026-11-29 |
+| 2026-11-30 SAS MIL SAS | Quaintance, Jayden | Jayden Quaintance | 1643519 | unique_exact_name_and_prior_team_reference | 2026-11-29 |
+| 2026-11-30 SAS MIL SAS | Wembanyama, Victor | Victor Wembanyama | 1641705 | unique_exact_name_and_prior_team_reference | 2026-11-29 |
+| 2026-11-30 SAS MIL MIL | Jakucionis, Kasparas | - | - | name_not_found | - |
+| 2026-11-30 SAS MIL MIL | Jaquez Jr., Jaime | Jaime Jaquez Jr. | 1631170 | unique_exact_name_and_prior_team_reference | 2026-11-29 |
+| 2026-11-30 SAS MIL MIL | Jones, Kam | Kam Jones | 1642880 | unique_exact_name_and_prior_team_reference | 2026-11-29 |
+| 2026-11-30 SAS MIL MIL | Markovic, Bogoljub | Bogoljub Marković | 1642881 | unique_explicit_alias_and_prior_team_reference | 2026-11-29 |
+| 2026-11-30 SAS MIL MIL | Ryan, Cormac | Cormac Ryan | 1642504 | unique_exact_name_and_prior_team_reference | 2026-11-29 |
 | 2026-11-30 SAS MIL MIL | Turner, Myles | Myles Turner | 1626167 | unique_exact_name_and_prior_team_reference | 2026-11-29 |
 
 Only named source records are matched, not all roster players. Missing source entries do not mean healthy.

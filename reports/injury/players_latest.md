@@ -1,11 +1,11 @@
 # Strukturierte Spielerstatus-Daten
 
-Verarbeitungszeit UTC: 2026-11-30T18:30:43.030796+00:00
+Verarbeitungszeit UTC: 2026-11-30T19:25:02.274202+00:00
 Ausfuehrung erfolgreich: True
 Namenskandidaten ohne verifizierte Spieler-ID. Keine Rollenbewertung oder Wettfreigabe.
 
-Quellenzeit UTC: 2026-11-30T18:30:00+00:00
-Datensaetze: 42; ungeklaerte Abschnitte: 0
+Quellenzeit UTC: 2026-11-30T19:15:00+00:00
+Datensaetze: 55; ungeklaerte Abschnitte: 0
 [Vollstaendige Datensaetze und Originaltext](players_latest.json) | [Quellbericht](latest.json)
 
 ## 2026-11-30 DEN DET DEN
@@ -60,11 +60,13 @@ Offene Parserbefunde: keine
 | Schroder, Dennis | Out | Injury/Illness -Left Hamstring Strain |
 
 ## 2026-11-30 LAL HOU LAL
-Quellenstatus: not_submitted; Parser vollstaendig: True
+Quellenstatus: reported_raw; Parser vollstaendig: True
 Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Grimes, Quentin | Available | Injury/Illness -Right Finger Splint |
+| James, Bronny | Out | G League -On Assignment |
 
 ## 2026-11-30 LAL HOU HOU
 Quellenstatus: reported_raw; Parser vollstaendig: True
@@ -72,8 +74,9 @@ Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
-| Adams, Steven | Out | Injury/Illness -Right Patellofemoral Pain |
+| Adams, Steven | Available | Injury/Illness -Right Patellofemoral Pain |
 | Copeland, Quadir | Out | G League -Two-Way |
+| Crawford, Isaiah | Out | Injury/Illness -Left Knee Hyperextension |
 | Phillips, Julian | Out | G League -Two-Way |
 
 ## 2026-11-30 OKC BKN OKC
@@ -114,17 +117,22 @@ Offene Parserbefunde: keine
 |---|---|---|
 | Biberovic, Tarik | Out | Injury/Illness -Right Heel Bursitis |
 | de Larrea, Sergio | Out | Injury/Illness -Right Knee Sprain |
-| Gafford, Daniel | Questionable | Injury/Illness -Right Shoulder Stinger |
+| Gafford, Daniel | Probable | Injury/Illness -Right Shoulder Stinger |
 | Lawal, Tobi | Out | Injury/Illness -Right Groin Strain |
 | Lively II, Dereck | Out | Injury/Illness -Right Foot Surgery |
 | Martin, Caleb | Doubtful | Injury/Illness -Left Ankle Sprain |
 
 ## 2026-11-30 SAS MIL SAS
-Quellenstatus: not_submitted; Parser vollstaendig: True
+Quellenstatus: reported_raw; Parser vollstaendig: True
 Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Harper, Dylan | Out | Injury/Illness -Left Hip External Rotator Management |
+| Harris, Tobias | Out | Injury/Illness -Left Calf Strain |
+| Johnson, Keldon | Questionable | Injury/Illness -Left Knee Soreness |
+| Quaintance, Jayden | Out | Injury/Illness -Right Knee Surgery |
+| Wembanyama, Victor | Out | Injury/Illness -Low Back Management |
 
 ## 2026-11-30 SAS MIL MIL
 Quellenstatus: reported_raw; Parser vollstaendig: True
@@ -132,7 +140,12 @@ Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
-| Turner, Myles | Out | Injury/Illness -Right Knee Sprain |
+| Jakucionis, Kasparas | Out | Injury/Illness -Left Ankle Tenosynovitis |
+| Jaquez Jr., Jaime | Questionable | Injury/Illness -Right Ankle Impingement |
+| Jones, Kam | Out | G League -Two-Way |
+| Markovic, Bogoljub | Out | G League -On Assignment |
+| Ryan, Cormac | Out | G League -Two-Way |
+| Turner, Myles | Out | Injury/Illness -Right MCL Sprain |
 
 ## 2026-11-30 NOP SAC NOP
 Quellenstatus: not_submitted; Parser vollstaendig: True
