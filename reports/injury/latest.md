@@ -1,6 +1,6 @@
 # Automatischer offizieller Personalstand
 
-Pruefzeit UTC: 2026-11-30T20:27:21.637521+00:00
+Pruefzeit UTC: 2026-11-30T21:38:33.098936+00:00
 Erfassung: captured_raw
 Keine Personalkorrektur, Empfehlung oder Wettfreigabe.
 
@@ -8,8 +8,8 @@ Tagesbericht ergaenzt: True
 
 [Letzter gesicherter Stand, nicht als neuer Abruf zu verstehen](last_good.json)
 
-Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_03_15PM.pdf
-Berichtszeit UTC: 2026-11-30T20:15:00+00:00
+Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_04_30PM.pdf
+Berichtszeit UTC: 2026-11-30T21:30:00+00:00
 
 ## 2026-11-30 DEN@DET DEN
 Quellenstatus: reported_raw
@@ -616,9 +616,51 @@ Two-
 Way</pre>
 
 ## 2026-11-30 NOP@SAC SAC
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>LaVine,
+Zach
+Out
+Injury/Illness
+-
+Right
+Patellofemoral
+Pain
+Mogbo,
+Jonathan
+Out
+G
+League
+-
+Two-
+Way
+Pedulla,
+Sean
+Out
+G
+League
+-
+Two-
+Way
+Raynaud,
+Maxime
+Out
+Injury/Illness
+-
+Right
+Patellar
+Subluxation
+Simmons,
+Ben
+Out
+Injury/Illness
+-
+Right
+Achilles
+Tendon
+Repair
+/
+Surgery</pre>
 
 ## 2026-12-01 IND@CLE IND
 Quellenstatus: not_submitted
@@ -656,14 +698,90 @@ Quellenstatus: not_submitted
 <pre>NOT YET SUBMITTED</pre>
 
 ## 2026-12-01 NYK@CHI CHI
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Awaka,
+Tobe
+Out
+G
+League
+-
+Two-
+Way
+Giddey,
+Josh
+Probable
+Injury/Illness
+-
+Right
+Ankle
+Soreness
+Miller,
+Leonard
+Questionable
+Injury/Illness
+-
+Right
+Hamstring
+Tightness
+/
+Soreness
+Powell,
+Norman
+Out
+Injury/Illness
+-
+Right
+Hamstring
+Strain
+Sellers,
+Jaylin
+Out
+G
+League
+-
+Two-
+Way
+
+
+
+Wilson,
+Caleb
+Out
+Injury/Illness
+-
+Right
+Metacarpal
+Fracture</pre>
 
 ## 2026-12-01 TOR@HOU TOR
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Barrett,
+RJ
+Out
+Injury/Illness
+-
+Right
+Hamstring
+Strain
+Graves,
+Allen
+Questionable
+Injury/Illness
+-
+Left
+Hip
+Pointer
+Leonard,
+Kawhi
+Out
+Injury/Illness
+-
+Left
+Knee
+Injury
+Management</pre>
 
 ## 2026-12-01 TOR@HOU HOU
 Quellenstatus: not_submitted

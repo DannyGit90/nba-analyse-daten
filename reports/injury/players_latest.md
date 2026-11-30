@@ -1,11 +1,11 @@
 # Strukturierte Spielerstatus-Daten
 
-Verarbeitungszeit UTC: 2026-11-30T20:27:22.625911+00:00
+Verarbeitungszeit UTC: 2026-11-30T21:38:34.328826+00:00
 Ausfuehrung erfolgreich: True
 Namenskandidaten ohne verifizierte Spieler-ID. Keine Rollenbewertung oder Wettfreigabe.
 
-Quellenzeit UTC: 2026-11-30T20:15:00+00:00
-Datensaetze: 67; ungeklaerte Abschnitte: 0
+Quellenzeit UTC: 2026-11-30T21:30:00+00:00
+Datensaetze: 81; ungeklaerte Abschnitte: 0
 [Vollstaendige Datensaetze und Originaltext](players_latest.json) | [Quellbericht](latest.json)
 
 ## 2026-11-30 DEN DET DEN
@@ -167,11 +167,16 @@ Offene Parserbefunde: keine
 | Reese, Julian | Out | G League -Two-Way |
 
 ## 2026-11-30 NOP SAC SAC
-Quellenstatus: not_submitted; Parser vollstaendig: True
+Quellenstatus: reported_raw; Parser vollstaendig: True
 Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| LaVine, Zach | Out | Injury/Illness -Right Patellofemoral Pain |
+| Mogbo, Jonathan | Out | G League -Two-Way |
+| Pedulla, Sean | Out | G League -Two-Way |
+| Raynaud, Maxime | Out | Injury/Illness -Right Patellar Subluxation |
+| Simmons, Ben | Out | Injury/Illness -Right Achilles Tendon Repair / Surgery |
 
 ## 2026-12-01 IND CLE IND
 Quellenstatus: not_submitted; Parser vollstaendig: True
@@ -223,18 +228,27 @@ Offene Parserbefunde: keine
 |---|---|---|
 
 ## 2026-12-01 NYK CHI CHI
-Quellenstatus: not_submitted; Parser vollstaendig: True
+Quellenstatus: reported_raw; Parser vollstaendig: True
 Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Awaka, Tobe | Out | G League -Two-Way |
+| Giddey, Josh | Probable | Injury/Illness -Right Ankle Soreness |
+| Miller, Leonard | Questionable | Injury/Illness -Right Hamstring Tightness / Soreness |
+| Powell, Norman | Out | Injury/Illness -Right Hamstring Strain |
+| Sellers, Jaylin | Out | G League -Two-Way |
+| Wilson, Caleb | Out | Injury/Illness -Right Metacarpal Fracture |
 
 ## 2026-12-01 TOR HOU TOR
-Quellenstatus: not_submitted; Parser vollstaendig: True
+Quellenstatus: reported_raw; Parser vollstaendig: True
 Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Barrett, RJ | Out | Injury/Illness -Right Hamstring Strain |
+| Graves, Allen | Questionable | Injury/Illness -Left Hip Pointer |
+| Leonard, Kawhi | Out | Injury/Illness -Left Knee Injury Management |
 
 ## 2026-12-01 TOR HOU HOU
 Quellenstatus: not_submitted; Parser vollstaendig: True

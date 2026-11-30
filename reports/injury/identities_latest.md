@@ -1,11 +1,11 @@
 # Spieler-ID-Zuordnungen
 
-Verarbeitungszeit UTC: 2026-11-30T20:27:25.150139+00:00
+Verarbeitungszeit UTC: 2026-11-30T21:38:36.406504+00:00
 Ausfuehrung erfolgreich: True
 Datenbankabgleich, keine sportliche Bewertung und keine Wettfreigabe.
 
-Datensaetze: 67; zugeordnet: 63; offen: 4
-Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 17
+Datensaetze: 81; zugeordnet: 77; offen: 4
+Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 14
 [Quellen und Abgleichdetails](identities_latest.json) | [Spielerstatus](players_latest.md)
 
 | Spieltag ET / Partie / Team | Namenskandidat | Datenbankname | Spieler-ID (DB) | Abgleichstatus | Kaderdatum |
@@ -77,6 +77,20 @@ Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 17
 | 2026-11-30 NOP SAC NOP | Murray, Dejounte | Dejounte Murray | 1627749 | unique_exact_name_and_prior_team_reference | 2026-11-29 |
 | 2026-11-30 NOP SAC NOP | Pierre Jr., Jaron | Jaron Pierre Jr. | 1643555 | unique_exact_name_and_prior_team_reference | 2026-11-29 |
 | 2026-11-30 NOP SAC NOP | Reese, Julian | Julian Reese | 1642882 | unique_exact_name_and_prior_team_reference | 2026-11-29 |
+| 2026-11-30 NOP SAC SAC | LaVine, Zach | Zach LaVine | 203897 | unique_exact_name_and_prior_team_reference | 2026-11-29 |
+| 2026-11-30 NOP SAC SAC | Mogbo, Jonathan | Jonathan Mogbo | 1642367 | unique_exact_name_and_prior_team_reference | 2026-11-29 |
+| 2026-11-30 NOP SAC SAC | Pedulla, Sean | Sean Pedulla | 1642951 | unique_exact_name_and_prior_team_reference | 2026-11-29 |
+| 2026-11-30 NOP SAC SAC | Raynaud, Maxime | Maxime Raynaud | 1642875 | unique_exact_name_and_prior_team_reference | 2026-11-29 |
+| 2026-11-30 NOP SAC SAC | Simmons, Ben | Ben Simmons | 1627732 | unique_exact_name_and_prior_team_reference | 2026-11-29 |
+| 2026-12-01 NYK CHI CHI | Awaka, Tobe | Tobe Awaka | 1643591 | unique_exact_name_and_prior_team_reference | 2026-11-29 |
+| 2026-12-01 NYK CHI CHI | Giddey, Josh | Josh Giddey | 1630581 | unique_exact_name_and_prior_team_reference | 2026-11-29 |
+| 2026-12-01 NYK CHI CHI | Miller, Leonard | Leonard Miller | 1631159 | unique_exact_name_and_prior_team_reference | 2026-11-29 |
+| 2026-12-01 NYK CHI CHI | Powell, Norman | Norman Powell | 1626181 | unique_exact_name_and_prior_team_reference | 2026-11-29 |
+| 2026-12-01 NYK CHI CHI | Sellers, Jaylin | Jaylin Sellers | 1643637 | unique_exact_name_and_prior_team_reference | 2026-11-29 |
+| 2026-12-01 NYK CHI CHI | Wilson, Caleb | Caleb Wilson | 1643410 | unique_exact_name_and_prior_team_reference | 2026-11-29 |
+| 2026-12-01 TOR HOU TOR | Barrett, RJ | RJ Barrett | 1629628 | unique_exact_name_and_prior_team_reference | 2026-11-29 |
+| 2026-12-01 TOR HOU TOR | Graves, Allen | Allen Graves | 1643512 | unique_exact_name_and_prior_team_reference | 2026-11-29 |
+| 2026-12-01 TOR HOU TOR | Leonard, Kawhi | Kawhi Leonard | 202695 | unique_exact_name_and_prior_team_reference | 2026-11-29 |
 
 Only named source records are matched, not all roster players. Missing source entries do not mean healthy.
 Database matches use the exact policy from 5a and earlier dated team references; not independent identity-registry or historical publication verification.
