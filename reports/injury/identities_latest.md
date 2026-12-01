@@ -1,11 +1,11 @@
 # Spieler-ID-Zuordnungen
 
-Verarbeitungszeit UTC: 2026-12-01T23:15:03.234336+00:00
+Verarbeitungszeit UTC: 2026-12-01T23:55:27.749451+00:00
 Ausfuehrung erfolgreich: True
 Datenbankabgleich, keine sportliche Bewertung und keine Wettfreigabe.
 
-Datensaetze: 138; zugeordnet: 130; offen: 8
-Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 11
+Datensaetze: 143; zugeordnet: 135; offen: 8
+Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 10
 [Quellen und Abgleichdetails](identities_latest.json) | [Spielerstatus](players_latest.md)
 
 | Spieltag ET / Partie / Team | Namenskandidat | Datenbankname | Spieler-ID (DB) | Abgleichstatus | Kaderdatum |
@@ -119,6 +119,11 @@ Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 11
 | 2026-12-02 BKN OKC BKN | Saraf, Ben | - | - | ambiguous_name | - |
 | 2026-12-02 BKN OKC BKN | Traore, Nolan | Nolan Traore | 1642849 | unique_exact_name_and_prior_team_reference | 2026-11-30 |
 | 2026-12-02 BKN OKC BKN | Wagner, Moritz | - | - | ambiguous_name | - |
+| 2026-12-02 BKN OKC OKC | Holmgren, Chet | Chet Holmgren | 1631096 | unique_exact_name_and_prior_team_reference | 2026-11-30 |
+| 2026-12-02 BKN OKC OKC | Sorber, Thomas | Thomas Sorber | 1642850 | unique_exact_name_and_prior_team_reference | 2026-11-30 |
+| 2026-12-02 BKN OKC OKC | Wallace, Cason | Cason Wallace | 1641717 | unique_exact_name_and_prior_team_reference | 2026-11-30 |
+| 2026-12-02 BKN OKC OKC | Williams, Jalen | Jalen Williams | 1631114 | unique_exact_name_and_prior_team_reference | 2026-11-30 |
+| 2026-12-02 BKN OKC OKC | Williams, Jaylin | Jaylin Williams | 1631119 | unique_exact_name_and_prior_team_reference | 2026-11-30 |
 | 2026-12-02 LAL NOP LAL | Grimes, Quentin | Quentin Grimes | 1629656 | unique_exact_name_and_prior_team_reference | 2026-11-30 |
 | 2026-12-02 LAL NOP LAL | James, Bronny | Bronny James | 1642355 | unique_exact_name_and_prior_team_reference | 2026-11-30 |
 | 2026-12-02 LAL NOP LAL | Thybulle, Matisse | Matisse Thybulle | 1629680 | unique_exact_name_and_prior_team_reference | 2026-11-30 |

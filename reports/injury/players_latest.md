@@ -1,11 +1,11 @@
 # Strukturierte Spielerstatus-Daten
 
-Verarbeitungszeit UTC: 2026-12-01T23:15:01.146413+00:00
+Verarbeitungszeit UTC: 2026-12-01T23:55:25.935550+00:00
 Ausfuehrung erfolgreich: True
 Namenskandidaten ohne verifizierte Spieler-ID. Keine Rollenbewertung oder Wettfreigabe.
 
-Quellenzeit UTC: 2026-12-01T23:00:00+00:00
-Datensaetze: 138; ungeklaerte Abschnitte: 0
+Quellenzeit UTC: 2026-12-01T23:45:00+00:00
+Datensaetze: 143; ungeklaerte Abschnitte: 0
 [Vollstaendige Datensaetze und Originaltext](players_latest.json) | [Quellbericht](latest.json)
 
 ## 2026-12-01 IND CLE IND
@@ -45,7 +45,7 @@ Offene Parserbefunde: keine
 | Lopez, Karim | Out | G League -On Assignment |
 | Pippen Jr., Scotty | Out | Injury/Illness -Lumbar Disc Herniation |
 | Saunders, Richie | Out | Injury/Illness -Right Knee Surgery |
-| Stewart, Isaiah | Questionable | Injury/Illness -Right Hip Impingement |
+| Stewart, Isaiah | Available | Injury/Illness -Right Hip Impingement |
 
 ## 2026-12-01 MEM PHI PHI
 Quellenstatus: reported_raw; Parser vollstaendig: True
@@ -105,7 +105,7 @@ Offene Parserbefunde: keine
 |---|---|---|
 | Awaka, Tobe | Out | G League -Two-Way |
 | Giddey, Josh | Available | - |
-| Miller, Leonard | Questionable | Injury/Illness -Right Hamstring Tightness / Soreness |
+| Miller, Leonard | Out | Injury/Illness -Right Hamstring Tightness / Soreness |
 | Powell, Norman | Out | Injury/Illness -Right Hamstring Strain |
 | Sellers, Jaylin | Out | G League -Two-Way |
 | Wilson, Caleb | Out | Injury/Illness -Right Metacarpal Fracture |
@@ -279,11 +279,16 @@ Offene Parserbefunde: keine
 | Wagner, Moritz | Out | Injury/Illness -Left Knee Injury Management |
 
 ## 2026-12-02 BKN OKC OKC
-Quellenstatus: not_submitted; Parser vollstaendig: True
+Quellenstatus: reported_raw; Parser vollstaendig: True
 Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Holmgren, Chet | Out | Injury/Illness -Right Knee/ Injury Recovery |
+| Sorber, Thomas | Out | Injury/Illness -Right Knee Surgery |
+| Wallace, Cason | Out | Injury/Illness -Left Shoulder Surgery |
+| Williams, Jalen | Out | Injury/Illness -Left Ankle Surgery |
+| Williams, Jaylin | Out | Injury/Illness -Low Back Spasms |
 
 ## 2026-12-02 IND ATL IND
 Quellenstatus: not_submitted; Parser vollstaendig: True

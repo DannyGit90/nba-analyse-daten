@@ -1,6 +1,6 @@
 # Automatischer offizieller Personalstand
 
-Pruefzeit UTC: 2026-12-01T23:15:00.297407+00:00
+Pruefzeit UTC: 2026-12-01T23:55:24.764751+00:00
 Erfassung: captured_raw
 Keine Personalkorrektur, Empfehlung oder Wettfreigabe.
 
@@ -8,18 +8,8 @@ Tagesbericht ergaenzt: True
 
 [Letzter gesicherter Stand, nicht als neuer Abruf zu verstehen](last_good.json)
 
-Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-01_06_00PM.pdf
-Berichtszeit UTC: 2026-12-01T23:00:00+00:00
-
-## Abrufdiagnostik
-
-<pre>[
-  {
-    &quot;source&quot;: &quot;https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-01_06_15PM.pdf&quot;,
-    &quot;error&quot;: &quot;HTTPError&quot;,
-    &quot;detail&quot;: &quot;HTTP Error 403: Forbidden&quot;
-  }
-]</pre>
+Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-01_06_45PM.pdf
+Berichtszeit UTC: 2026-12-01T23:45:00+00:00
 
 ## 2026-12-01 IND@CLE IND
 Quellenstatus: reported_raw
@@ -181,7 +171,7 @@ Knee
 Surgery
 Stewart,
 Isaiah
-Questionable
+Available
 Injury/Illness
 -
 Right
@@ -410,7 +400,7 @@ Available
 -
 Miller,
 Leonard
-Questionable
+Out
 Injury/Illness
 -
 Right
@@ -1039,9 +1029,49 @@ Injury
 Management</pre>
 
 ## 2026-12-02 BKN@OKC OKC
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Holmgren,
+Chet
+Out
+Injury/Illness
+-
+Right
+Knee/
+Injury
+Recovery
+Sorber,
+Thomas
+Out
+Injury/Illness
+-
+Right
+Knee
+Surgery
+Wallace,
+Cason
+Out
+Injury/Illness
+-
+Left
+Shoulder
+Surgery
+Williams,
+Jalen
+Out
+Injury/Illness
+-
+Left
+Ankle
+Surgery
+Williams,
+Jaylin
+Out
+Injury/Illness
+-
+Low
+Back
+Spasms</pre>
 
 ## 2026-12-02 IND@ATL IND
 Quellenstatus: not_submitted
@@ -1320,9 +1350,6 @@ Injury/Illness
 Left
 Calf
 Strain
-
-
-
 Quaintance,
 Jayden
 Out
