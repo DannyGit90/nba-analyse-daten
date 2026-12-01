@@ -81,7 +81,8 @@ def parse(html, fixture, url, now, diagnostics=None):
     doc.feed(html)
     date = stamp(fixture['start_time_utc']).astimezone(ZoneInfo('America/New_York'))
     title = re.sub(r'\s+', ' ', doc.title)
-    patterns = [f"{date.strftime('%B')} {date.day}, {date.year}", f"{date.strftime('%b')} {date.day}, {date.year}"]
+    days = (str(date.day), f'{date.day:02d}')
+    patterns = [f"{date.strftime(fmt)} {d}, {date.year}" for fmt in ('%B', '%b') for d in days]
     if not any(x.lower() in title.lower() for x in patterns):
         raise ValueError('Page title does not confirm the expected game date')
     market, columns, teams_seen = None, None, False
