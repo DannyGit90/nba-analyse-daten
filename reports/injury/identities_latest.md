@@ -1,11 +1,11 @@
 # Spieler-ID-Zuordnungen
 
-Verarbeitungszeit UTC: 2026-12-01T20:16:21.988856+00:00
+Verarbeitungszeit UTC: 2026-12-01T22:06:18.940521+00:00
 Ausfuehrung erfolgreich: True
 Datenbankabgleich, keine sportliche Bewertung und keine Wettfreigabe.
 
-Datensaetze: 83; zugeordnet: 79; offen: 4
-Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 22
+Datensaetze: 106; zugeordnet: 100; offen: 6
+Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 17
 [Quellen und Abgleichdetails](identities_latest.json) | [Spielerstatus](players_latest.md)
 
 | Spieltag ET / Partie / Team | Namenskandidat | Datenbankname | Spieler-ID (DB) | Abgleichstatus | Kaderdatum |
@@ -15,6 +15,7 @@ Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 22
 | 2026-12-01 IND CLE IND | McConnell, T.J. | T.J. McConnell | 204456 | unique_exact_name_and_prior_team_reference | 2026-11-30 |
 | 2026-12-01 IND CLE IND | Sheppard, Ben | Ben Sheppard | 1641767 | unique_exact_name_and_prior_team_reference | 2026-11-30 |
 | 2026-12-01 IND CLE CLE | Austin, Zack | Zack Austin | 1643113 | unique_exact_name_and_prior_team_reference | 2026-11-30 |
+| 2026-12-01 IND CLE CLE | Harden, James | James Harden | 201935 | unique_exact_name_and_prior_team_reference | 2026-11-30 |
 | 2026-12-01 IND CLE CLE | Mobley, Evan | Evan Mobley | 1630596 | unique_exact_name_and_prior_team_reference | 2026-11-30 |
 | 2026-12-01 IND CLE CLE | Omier, Norchad | Norchad Omier | 1641807 | unique_exact_name_and_prior_team_reference | 2026-11-30 |
 | 2026-12-01 IND CLE CLE | Tomlin, Nae&#x27;Qwan | Nae&#x27;Qwan Tomlin | 1641772 | unique_exact_name_and_prior_team_reference | 2026-11-30 |
@@ -93,6 +94,28 @@ Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 22
 | 2026-12-01 MIN POR POR | Williams III, Robert | Robert Williams III | 1629057 | unique_exact_name_and_prior_team_reference | 2026-11-30 |
 | 2026-12-01 MIN POR POR | Yang, Hansen | - | - | name_not_found | - |
 | 2026-12-01 MIN POR POR | Youngblood, Chris | Chris Youngblood | 1642959 | unique_exact_name_and_prior_team_reference | 2026-11-30 |
+| 2026-12-02 DEN PHI DEN | Braun, Christian | Christian Braun | 1631128 | unique_exact_name_and_prior_team_reference | 2026-11-30 |
+| 2026-12-02 DEN PHI DEN | Holmes II, DaRon | DaRon Holmes II | 1641747 | unique_exact_name_and_prior_team_reference | 2026-11-30 |
+| 2026-12-02 DEN PHI DEN | Hopkins, Bryce | Bryce Hopkins | 1643624 | unique_exact_name_and_prior_team_reference | 2026-11-30 |
+| 2026-12-02 DEN PHI DEN | Jones, Spencer | Spencer Jones | 1642461 | unique_exact_name_and_prior_team_reference | 2026-11-30 |
+| 2026-12-02 DEN PHI DEN | Whitmore, Cam | Cam Whitmore | 1641715 | unique_exact_name_and_prior_team_reference | 2026-11-30 |
+| 2026-12-02 CHA BOS CHA | Ajayi, Michael | Michael Ajayi | 1642369 | unique_exact_name_and_prior_team_reference | 2026-11-30 |
+| 2026-12-02 CHA BOS CHA | Boswell, Kylan | Kylan Boswell | 1643573 | unique_exact_name_and_prior_team_reference | 2026-11-30 |
+| 2026-12-02 CHA BOS CHA | Hall, PJ | PJ Hall | 1641790 | unique_exact_name_and_prior_team_reference | 2026-11-30 |
+| 2026-12-02 CHA BOS CHA | Knueppel, Kon | Kon Knueppel | 1642851 | unique_exact_name_and_prior_team_reference | 2026-11-30 |
+| 2026-12-02 CHA BOS CHA | Schroder, Dennis | Dennis Schröder | 203471 | unique_explicit_alias_and_prior_team_reference | 2026-11-30 |
+| 2026-12-02 CHA BOS BOS | Carter, Devin | Devin Carter | 1642269 | unique_exact_name_and_prior_team_reference | 2026-11-30 |
+| 2026-12-02 CHA BOS BOS | Mitchell, Dillon | Dillon Mitchell | 1641759 | unique_exact_name_and_prior_team_reference | 2026-11-30 |
+| 2026-12-02 BKN OKC BKN | Jefferson, Joshua | Joshua Jefferson | 1643538 | unique_exact_name_and_prior_team_reference | 2026-11-30 |
+| 2026-12-02 BKN OKC BKN | Powell, Drake | Drake Powell | 1642962 | unique_exact_name_and_prior_team_reference | 2026-11-30 |
+| 2026-12-02 BKN OKC BKN | Saraf, Ben | - | - | ambiguous_name | - |
+| 2026-12-02 BKN OKC BKN | Traore, Nolan | Nolan Traore | 1642849 | unique_exact_name_and_prior_team_reference | 2026-11-30 |
+| 2026-12-02 BKN OKC BKN | Wagner, Moritz | - | - | ambiguous_name | - |
+| 2026-12-02 ORL DAL ORL | Banchero, Paolo | Paolo Banchero | 1631094 | unique_exact_name_and_prior_team_reference | 2026-11-30 |
+| 2026-12-02 ORL DAL ORL | Castleton, Colin | Colin Castleton | 1630658 | unique_exact_name_and_prior_team_reference | 2026-11-30 |
+| 2026-12-02 ORL DAL ORL | Isaac, Jonathan | Jonathan Isaac | 1628371 | unique_exact_name_and_prior_team_reference | 2026-11-30 |
+| 2026-12-02 ORL DAL ORL | Nelson, Izaiyah | Izaiyah Nelson | 1643593 | unique_exact_name_and_prior_team_reference | 2026-11-30 |
+| 2026-12-02 ORL DAL ORL | Penda, Noah | Noah Penda | 1642869 | unique_exact_name_and_prior_team_reference | 2026-11-30 |
 
 Only named source records are matched, not all roster players. Missing source entries do not mean healthy.
 Database matches use the exact policy from 5a and earlier dated team references; not independent identity-registry or historical publication verification.

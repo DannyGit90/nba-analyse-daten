@@ -1,11 +1,11 @@
 # Strukturierte Spielerstatus-Daten
 
-Verarbeitungszeit UTC: 2026-12-01T20:16:20.224280+00:00
+Verarbeitungszeit UTC: 2026-12-01T22:06:16.737842+00:00
 Ausfuehrung erfolgreich: True
 Namenskandidaten ohne verifizierte Spieler-ID. Keine Rollenbewertung oder Wettfreigabe.
 
-Quellenzeit UTC: 2026-12-01T20:15:00+00:00
-Datensaetze: 83; ungeklaerte Abschnitte: 0
+Quellenzeit UTC: 2026-12-01T22:00:00+00:00
+Datensaetze: 106; ungeklaerte Abschnitte: 0
 [Vollstaendige Datensaetze und Originaltext](players_latest.json) | [Quellbericht](latest.json)
 
 ## 2026-12-01 IND CLE IND
@@ -26,6 +26,7 @@ Offene Parserbefunde: keine
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
 | Austin, Zack | Out | G League -Two-Way |
+| Harden, James | Questionable | Injury/Illness -Illness |
 | Mobley, Evan | Out | Injury/Illness -Left Great Toe Sprain |
 | Omier, Norchad | Out | G League -Two-Way |
 | Tomlin, Nae&#x27;Qwan | Out | Injury/Illness -Low Back Stress Reaction |
@@ -199,16 +200,21 @@ Offene Parserbefunde: keine
 | Krejci, Vit | Out | Injury/Illness -Left Ankle Fracture |
 | Lillard, Damian | Out | Injury/Illness -Right Calf Tightness / Soreness |
 | Sharpe, Shaedon | Out | Injury/Illness -Right Meniscus Surgery |
-| Williams III, Robert | Questionable | Injury/Illness -Gastrointestinal Illness |
+| Williams III, Robert | Out | Injury/Illness -Gastrointestinal Illness |
 | Yang, Hansen | Out | Injury/Illness -Left Ankle Sprain |
 | Youngblood, Chris | Questionable | Injury/Illness -Right Heel Contusion / Bone Bruise |
 
 ## 2026-12-02 DEN PHI DEN
-Quellenstatus: not_submitted; Parser vollstaendig: True
+Quellenstatus: reported_raw; Parser vollstaendig: True
 Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Braun, Christian | Questionable | Injury/Illness -Illness |
+| Holmes II, DaRon | Out | G League -On Assignment |
+| Hopkins, Bryce | Out | G League -Two-Way |
+| Jones, Spencer | Out | Injury/Illness -Left Thumb Sprain |
+| Whitmore, Cam | Out | G League -Two-Way |
 
 ## 2026-12-02 DEN PHI PHI
 Quellenstatus: not_submitted; Parser vollstaendig: True
@@ -232,25 +238,37 @@ Offene Parserbefunde: keine
 |---|---|---|
 
 ## 2026-12-02 CHA BOS CHA
-Quellenstatus: not_submitted; Parser vollstaendig: True
+Quellenstatus: reported_raw; Parser vollstaendig: True
 Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Ajayi, Michael | Out | G League -Two-Way |
+| Boswell, Kylan | Out | G League -Two-Way |
+| Hall, PJ | Out | G League -Two-Way |
+| Knueppel, Kon | Out | Injury/Illness -Left Hamstring Strain |
+| Schroder, Dennis | Out | Injury/Illness -Left Hamstring Strain |
 
 ## 2026-12-02 CHA BOS BOS
-Quellenstatus: not_submitted; Parser vollstaendig: True
+Quellenstatus: reported_raw; Parser vollstaendig: True
 Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Carter, Devin | Out | G League -Two-Way |
+| Mitchell, Dillon | Out | G League -Two-Way |
 
 ## 2026-12-02 BKN OKC BKN
-Quellenstatus: not_submitted; Parser vollstaendig: True
+Quellenstatus: reported_raw; Parser vollstaendig: True
 Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Jefferson, Joshua | Out | G League -On Assignment |
+| Powell, Drake | Out | G League -On Assignment |
+| Saraf, Ben | Out | G League -On Assignment |
+| Traore, Nolan | Out | Injury/Illness -Right Hamstring Strain |
+| Wagner, Moritz | Out | Injury/Illness -Left Knee Injury Management |
 
 ## 2026-12-02 BKN OKC OKC
 Quellenstatus: not_submitted; Parser vollstaendig: True
@@ -302,11 +320,16 @@ Offene Parserbefunde: keine
 |---|---|---|
 
 ## 2026-12-02 ORL DAL ORL
-Quellenstatus: not_submitted; Parser vollstaendig: True
+Quellenstatus: reported_raw; Parser vollstaendig: True
 Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Banchero, Paolo | Out | Injury/Illness -Right High Ankle Sprain |
+| Castleton, Colin | Out | G League -Two-Way |
+| Isaac, Jonathan | Out | Injury/Illness -Left Knee Injury Management |
+| Nelson, Izaiyah | Out | Injury/Illness -Left Ankle injury recovery |
+| Penda, Noah | Out | Injury/Illness -Right Partially torn hamstring |
 
 ## 2026-12-02 ORL DAL DAL
 Quellenstatus: not_submitted; Parser vollstaendig: True

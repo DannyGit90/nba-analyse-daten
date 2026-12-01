@@ -1,6 +1,6 @@
 # Automatischer offizieller Personalstand
 
-Pruefzeit UTC: 2026-12-01T20:16:19.355269+00:00
+Pruefzeit UTC: 2026-12-01T22:06:15.431744+00:00
 Erfassung: captured_raw
 Keine Personalkorrektur, Empfehlung oder Wettfreigabe.
 
@@ -8,8 +8,8 @@ Tagesbericht ergaenzt: True
 
 [Letzter gesicherter Stand, nicht als neuer Abruf zu verstehen](last_good.json)
 
-Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-01_03_15PM.pdf
-Berichtszeit UTC: 2026-12-01T20:15:00+00:00
+Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-01_05_00PM.pdf
+Berichtszeit UTC: 2026-12-01T22:00:00+00:00
 
 ## 2026-12-01 IND@CLE IND
 Quellenstatus: reported_raw
@@ -61,6 +61,12 @@ League
 -
 Two-
 Way
+Harden,
+James
+Questionable
+Injury/Illness
+-
+Illness
 Mobley,
 Evan
 Out
@@ -135,6 +141,9 @@ Left
 5th
 Metatarsal
 Fracture
+
+
+
 Lopez,
 Karim
 Out
@@ -143,9 +152,6 @@ League
 -
 On
 Assignment
-
-
-
 Pippen
 Jr.,
 Scotty
@@ -283,10 +289,10 @@ Right
 ACL
 Repair
 /
+
+
+
 Surgery
-
-
-
 Wilson,
 Jalen
 Doubtful
@@ -425,6 +431,9 @@ Injury/Illness
 -
 Right
 Metacarpal
+
+
+
 Fracture</pre>
 
 ## 2026-12-01 TOR@HOU TOR
@@ -571,6 +580,9 @@ League
 -
 Two-
 Way
+
+
+
 Ingram,
 Harrison
 Out
@@ -579,9 +591,6 @@ League
 -
 Two-
 Way
-
-
-
 Jackson
 Jr.,
 Jaren
@@ -732,9 +741,6 @@ Injury/Illness
 Right
 Quadriceps
 Contusion
-
-
-
 Krejci,
 Vit
 Out
@@ -764,7 +770,7 @@ Surgery
 Williams
 III,
 Robert
-Questionable
+Out
 Injury/Illness
 -
 Gastrointestinal
@@ -790,9 +796,47 @@ Bone
 Bruise</pre>
 
 ## 2026-12-02 DEN@PHI DEN
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Braun,
+Christian
+Questionable
+Injury/Illness
+-
+Illness
+Holmes
+II,
+DaRon
+Out
+G
+League
+-
+On
+Assignment
+Hopkins,
+Bryce
+Out
+G
+League
+-
+Two-
+Way
+Jones,
+Spencer
+Out
+Injury/Illness
+-
+Left
+Thumb
+Sprain
+Whitmore,
+Cam
+Out
+G
+League
+-
+Two-
+Way</pre>
 
 ## 2026-12-02 DEN@PHI PHI
 Quellenstatus: not_submitted
@@ -810,19 +854,116 @@ Quellenstatus: not_submitted
 <pre>NOT YET SUBMITTED</pre>
 
 ## 2026-12-02 CHA@BOS CHA
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Ajayi,
+Michael
+Out
+G
+League
+-
+Two-
+Way
+Boswell,
+Kylan
+Out
+G
+League
+-
+Two-
+Way
+
+
+
+Hall,
+PJ
+Out
+G
+League
+-
+Two-
+Way
+Knueppel,
+Kon
+Out
+Injury/Illness
+-
+Left
+Hamstring
+Strain
+Schroder,
+Dennis
+Out
+Injury/Illness
+-
+Left
+Hamstring
+Strain</pre>
 
 ## 2026-12-02 CHA@BOS BOS
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Carter,
+Devin
+Out
+G
+League
+-
+Two-
+Way
+Mitchell,
+Dillon
+Out
+G
+League
+-
+Two-
+Way</pre>
 
 ## 2026-12-02 BKN@OKC BKN
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Jefferson,
+Joshua
+Out
+G
+League
+-
+On
+Assignment
+Powell,
+Drake
+Out
+G
+League
+-
+On
+Assignment
+Saraf,
+Ben
+Out
+G
+League
+-
+On
+Assignment
+Traore,
+Nolan
+Out
+Injury/Illness
+-
+Right
+Hamstring
+Strain
+Wagner,
+Moritz
+Out
+Injury/Illness
+-
+Left
+Knee
+Injury
+Management</pre>
 
 ## 2026-12-02 BKN@OKC OKC
 Quellenstatus: not_submitted
@@ -860,9 +1001,55 @@ Quellenstatus: not_submitted
 <pre>NOT YET SUBMITTED</pre>
 
 ## 2026-12-02 ORL@DAL ORL
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Banchero,
+Paolo
+Out
+Injury/Illness
+-
+Right
+High
+Ankle
+Sprain
+
+
+
+Castleton,
+Colin
+Out
+G
+League
+-
+Two-
+Way
+Isaac,
+Jonathan
+Out
+Injury/Illness
+-
+Left
+Knee
+Injury
+Management
+Nelson,
+Izaiyah
+Out
+Injury/Illness
+-
+Left
+Ankle
+injury
+recovery
+Penda,
+Noah
+Out
+Injury/Illness
+-
+Right
+Partially
+torn
+hamstring</pre>
 
 ## 2026-12-02 ORL@DAL DAL
 Quellenstatus: not_submitted
