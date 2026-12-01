@@ -1,6 +1,6 @@
 {
   "schema": "personnel-identities-v1",
-  "generated_at_utc": "2026-12-01T15:44:56.475216+00:00",
+  "generated_at_utc": "2026-12-01T18:11:11.403665+00:00",
   "execution_ok": true,
   "database_source": "https://basketball-data.billmill.org/nba/nba.duckdb",
   "database_read_only": true,
@@ -10,9 +10,9 @@
     {
       "season": 2027,
       "cutoff_exclusive": "2026-12-01",
-      "player_ids_requested": 75,
-      "rows_read": 74,
-      "rows_sha256": "feaad6c149bc19cc9a2e9fc59eefd6e1deda0b885c2e91a8d190bd6596d07368"
+      "player_ids_requested": 76,
+      "rows_read": 75,
+      "rows_sha256": "c37c8623ef744a8260be2cc640555fe706cba32f9f0d1cd4626f6f4269b9df0f"
     }
   ],
   "records": [
@@ -727,6 +727,38 @@
       "team": "ATL",
       "section_index": 4,
       "source_record_index": 0,
+      "name_candidate": "Alexander-Walker, Nickeil",
+      "status": "Questionable",
+      "match": {
+        "player_id": "1629638",
+        "match_verified": true,
+        "match_status": "unique_exact_name_and_prior_team_reference",
+        "lookup_name": "nickeil alexander-walker",
+        "database_name": "Nickeil Alexander-Walker",
+        "name_match_count": 1,
+        "candidate_player_ids": [
+          "1629638"
+        ],
+        "roster_as_of_date": "2026-11-30",
+        "roster_team_id": "1610612737",
+        "roster_cutoff_date_exclusive": "2026-12-01",
+        "normalization_policy": "NFKC; casefold; whitespace; typographic apostrophe/hyphen equivalents; periods removed. No accents, suffixes or name components removed; no fuzzy or nickname matching.",
+        "match_scope": "Supplied complete database catalog and supplied dated team references only.",
+        "reference_provenance_verified": false,
+        "historical_publication_verified": false,
+        "model_input_approved": false,
+        "betting_release": false
+      },
+      "team_mapping_status": "unique",
+      "expected_team_id": "1610612737"
+    },
+    {
+      "game_date_et": "2026-12-01",
+      "away": "ATL",
+      "home": "MIA",
+      "team": "ATL",
+      "section_index": 4,
+      "source_record_index": 1,
       "name_candidate": "Castro, Rafael",
       "status": "Doubtful",
       "match": {
@@ -758,7 +790,7 @@
       "home": "MIA",
       "team": "ATL",
       "section_index": 4,
-      "source_record_index": 1,
+      "source_record_index": 2,
       "name_candidate": "Gueye, Mouhamed",
       "status": "Out",
       "match": {
@@ -790,7 +822,7 @@
       "home": "MIA",
       "team": "ATL",
       "section_index": 4,
-      "source_record_index": 2,
+      "source_record_index": 3,
       "name_candidate": "Landale, Jock",
       "status": "Out",
       "match": {
@@ -822,7 +854,7 @@
       "home": "MIA",
       "team": "ATL",
       "section_index": 4,
-      "source_record_index": 3,
+      "source_record_index": 4,
       "name_candidate": "McCollum, CJ",
       "status": "Out",
       "match": {
@@ -854,7 +886,7 @@
       "home": "MIA",
       "team": "ATL",
       "section_index": 4,
-      "source_record_index": 4,
+      "source_record_index": 5,
       "name_candidate": "Newell, Asa",
       "status": "Out",
       "match": {
@@ -886,7 +918,7 @@
       "home": "MIA",
       "team": "ATL",
       "section_index": 4,
-      "source_record_index": 5,
+      "source_record_index": 6,
       "name_candidate": "Veesaar, Henri",
       "status": "Out",
       "match": {
@@ -918,7 +950,7 @@
       "home": "MIA",
       "team": "ATL",
       "section_index": 4,
-      "source_record_index": 6,
+      "source_record_index": 7,
       "name_candidate": "Wilson, Jalen",
       "status": "Doubtful",
       "match": {
@@ -952,7 +984,7 @@
       "section_index": 5,
       "source_record_index": 0,
       "name_candidate": "Antetokounmpo, Giannis",
-      "status": "Questionable",
+      "status": "Probable",
       "match": {
         "player_id": "203507",
         "match_verified": true,
@@ -984,7 +1016,7 @@
       "section_index": 5,
       "source_record_index": 1,
       "name_candidate": "Donaldson, Tre",
-      "status": "Out",
+      "status": "Available",
       "match": {
         "player_id": "1643621",
         "match_verified": true,
@@ -1048,7 +1080,7 @@
       "section_index": 5,
       "source_record_index": 3,
       "name_candidate": "Goldin, Vladislav",
-      "status": "Out",
+      "status": "Available",
       "match": {
         "player_id": "1642884",
         "match_verified": true,
@@ -1272,7 +1304,7 @@
       "section_index": 7,
       "source_record_index": 1,
       "name_candidate": "Giddey, Josh",
-      "status": "Probable",
+      "status": "Available",
       "match": {
         "player_id": "1630581",
         "match_verified": true,
@@ -2509,20 +2541,20 @@
       "expected_team_id": "1610612757"
     }
   ],
-  "record_count": 78,
-  "matched_records": 74,
+  "record_count": 79,
+  "matched_records": 75,
   "unmatched_records": 4,
   "all_reported_records_matched": false,
   "match_status_counts": {
-    "unique_exact_name_and_prior_team_reference": 73,
+    "unique_exact_name_and_prior_team_reference": 74,
     "prior_roster_missing": 1,
     "name_not_found": 3,
     "unique_explicit_alias_and_prior_team_reference": 1
   },
   "unresolved_source_sections": 0,
   "not_submitted_source_sections": 23,
-  "source_published_at_utc": "2026-12-01T15:30:00+00:00",
-  "parser_generated_at_utc": "2026-12-01T15:44:54.292166+00:00",
+  "source_published_at_utc": "2026-12-01T18:00:00+00:00",
+  "parser_generated_at_utc": "2026-12-01T18:11:08.784573+00:00",
   "historical_publication_verified": false,
   "player_level_assessment_complete": false,
   "model_input_approved": false,
@@ -2532,10 +2564,10 @@
     "Database matches use the exact policy from 5a and earlier dated team references; not independent identity-registry or historical publication verification.",
     "Resource limits reject the lookup instead of silently omitting records. No probabilities, injury weights or recommendations."
   ],
-  "source": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-01_10_30AM.pdf",
-  "source_pdf_sha256": "80e00ad62990e8df9618cbc9ddb1c714970c03637e98f4db9727ec727ffe2682",
-  "source_checked_at_utc": "2026-12-01T15:44:53.393762+00:00",
-  "raw_snapshot_sha256": "0934bbf36a37cb8ae0c7c7035dce87c8eb0dfeeea8a5fb860dbb519f5b7dbb98",
-  "player_snapshot_sha256": "f246b626b2fb6e7bf5a9f59aafc1dd9343331d19c3fb259d91145ad0ebbc075a",
+  "source": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-01_01_00PM.pdf",
+  "source_pdf_sha256": "ee10e22829e40b40939c1e1004bbe0ef2dc167e1e9eb89031c523af4031f6a6f",
+  "source_checked_at_utc": "2026-12-01T18:11:07.754984+00:00",
+  "raw_snapshot_sha256": "8962b88d73f678fdde29e9a120cf077019a41a73fbddd21d29bbb591bfc790bd",
+  "player_snapshot_sha256": "25850c00d2d5f339ff75409719ab8d5713e0135e088d0ea8403781543b189b13",
   "player_report_linked": true
 }

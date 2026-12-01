@@ -1,6 +1,6 @@
 # Automatischer offizieller Personalstand
 
-Pruefzeit UTC: 2026-12-01T15:44:53.393762+00:00
+Pruefzeit UTC: 2026-12-01T18:11:07.754984+00:00
 Erfassung: captured_raw
 Keine Personalkorrektur, Empfehlung oder Wettfreigabe.
 
@@ -8,8 +8,8 @@ Tagesbericht ergaenzt: True
 
 [Letzter gesicherter Stand, nicht als neuer Abruf zu verstehen](last_good.json)
 
-Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-01_10_30AM.pdf
-Berichtszeit UTC: 2026-12-01T15:30:00+00:00
+Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-01_01_00PM.pdf
+Berichtszeit UTC: 2026-12-01T18:00:00+00:00
 
 ## 2026-12-01 IND@CLE IND
 Quellenstatus: reported_raw
@@ -225,7 +225,14 @@ Management</pre>
 ## 2026-12-01 ATL@MIA ATL
 Quellenstatus: reported_raw
 
-<pre>Castro,
+<pre>Alexander-
+Walker,
+Nickeil
+Questionable
+Injury/Illness
+-
+Illness
+Castro,
 Rafael
 Doubtful
 G
@@ -277,6 +284,9 @@ ACL
 Repair
 /
 Surgery
+
+
+
 Wilson,
 Jalen
 Doubtful
@@ -291,7 +301,7 @@ Quellenstatus: reported_raw
 
 <pre>Antetokounmpo,
 Giannis
-Questionable
+Probable
 Injury/Illness
 -
 Left
@@ -300,7 +310,7 @@ Tibialis
 Tightness
 Donaldson,
 Tre
-Out
+Available
 G
 League
 -
@@ -318,7 +328,7 @@ Inflammation
 Soreness
 Goldin,
 Vladislav
-Out
+Available
 G
 League
 -
@@ -380,12 +390,8 @@ Two-
 Way
 Giddey,
 Josh
-Probable
-Injury/Illness
+Available
 -
-Right
-Ankle
-Soreness
 Miller,
 Leonard
 Questionable
@@ -432,9 +438,6 @@ Injury/Illness
 Right
 Hamstring
 Strain
-
-
-
 Graves,
 Allen
 Questionable
@@ -584,6 +587,9 @@ ACL
 Repair
 /
 Surgery
+
+
+
 Curry,
 Stephen
 Out
@@ -592,9 +598,6 @@ Injury/Illness
 Right
 Oblique
 Tear
-
-
-
 Melton,
 De&#x27;Anthony
 Questionable
@@ -723,6 +726,9 @@ Injury/Illness
 Right
 Meniscus
 Surgery
+
+
+
 Williams
 III,
 Robert
@@ -731,9 +737,6 @@ Injury/Illness
 -
 Gastrointestinal
 Illness
-
-
-
 Yang,
 Hansen
 Out

@@ -1,10 +1,10 @@
 # Spieler-ID-Zuordnungen
 
-Verarbeitungszeit UTC: 2026-12-01T15:44:56.475216+00:00
+Verarbeitungszeit UTC: 2026-12-01T18:11:11.403665+00:00
 Ausfuehrung erfolgreich: True
 Datenbankabgleich, keine sportliche Bewertung und keine Wettfreigabe.
 
-Datensaetze: 78; zugeordnet: 74; offen: 4
+Datensaetze: 79; zugeordnet: 75; offen: 4
 Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 23
 [Quellen und Abgleichdetails](identities_latest.json) | [Spielerstatus](players_latest.md)
 
@@ -32,6 +32,7 @@ Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 23
 | 2026-12-01 MEM PHI PHI | Edwards, Justin | Justin Edwards | 1642348 | unique_exact_name_and_prior_team_reference | 2026-11-30 |
 | 2026-12-01 MEM PHI PHI | Hukporti, Ariel | Ariel Hukporti | 1630574 | unique_exact_name_and_prior_team_reference | 2026-11-30 |
 | 2026-12-01 MEM PHI PHI | Wade, Dean | Dean Wade | 1629731 | unique_exact_name_and_prior_team_reference | 2026-11-30 |
+| 2026-12-01 ATL MIA ATL | Alexander-Walker, Nickeil | Nickeil Alexander-Walker | 1629638 | unique_exact_name_and_prior_team_reference | 2026-11-30 |
 | 2026-12-01 ATL MIA ATL | Castro, Rafael | Rafael Castro | 1643572 | unique_exact_name_and_prior_team_reference | 2026-11-30 |
 | 2026-12-01 ATL MIA ATL | Gueye, Mouhamed | Mouhamed Gueye | 1631243 | unique_exact_name_and_prior_team_reference | 2026-11-30 |
 | 2026-12-01 ATL MIA ATL | Landale, Jock | Jock Landale | 1629111 | unique_exact_name_and_prior_team_reference | 2026-11-30 |

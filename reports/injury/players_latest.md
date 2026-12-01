@@ -1,11 +1,11 @@
 # Strukturierte Spielerstatus-Daten
 
-Verarbeitungszeit UTC: 2026-12-01T15:44:54.292166+00:00
+Verarbeitungszeit UTC: 2026-12-01T18:11:08.784573+00:00
 Ausfuehrung erfolgreich: True
 Namenskandidaten ohne verifizierte Spieler-ID. Keine Rollenbewertung oder Wettfreigabe.
 
-Quellenzeit UTC: 2026-12-01T15:30:00+00:00
-Datensaetze: 78; ungeklaerte Abschnitte: 0
+Quellenzeit UTC: 2026-12-01T18:00:00+00:00
+Datensaetze: 79; ungeklaerte Abschnitte: 0
 [Vollstaendige Datensaetze und Originaltext](players_latest.json) | [Quellbericht](latest.json)
 
 ## 2026-12-01 IND CLE IND
@@ -64,6 +64,7 @@ Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Alexander-Walker, Nickeil | Questionable | Injury/Illness -Illness |
 | Castro, Rafael | Doubtful | G League -Two-Way |
 | Gueye, Mouhamed | Out | Injury/Illness -Left Foot Fracture |
 | Landale, Jock | Out | Injury/Illness -Right Great Toe Sprain |
@@ -78,10 +79,10 @@ Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
-| Antetokounmpo, Giannis | Questionable | Injury/Illness -Left Posterior Tibialis Tightness |
-| Donaldson, Tre | Out | G League -Two-Way |
+| Antetokounmpo, Giannis | Probable | Injury/Illness -Left Posterior Tibialis Tightness |
+| Donaldson, Tre | Available | G League -Two-Way |
 | Fontecchio, Simone | Available | Injury/Illness -Bilateral Foot Inflammation / Soreness |
-| Goldin, Vladislav | Out | G League -Two-Way |
+| Goldin, Vladislav | Available | G League -Two-Way |
 | Larsson, Pelle | Questionable | Injury/Illness -Left Hip Inflammation |
 | Wiggins, Andrew | Available | Injury/Illness -Right Ankle Impingement |
 
@@ -102,7 +103,7 @@ Offene Parserbefunde: keine
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
 | Awaka, Tobe | Out | G League -Two-Way |
-| Giddey, Josh | Probable | Injury/Illness -Right Ankle Soreness |
+| Giddey, Josh | Available | - |
 | Miller, Leonard | Questionable | Injury/Illness -Right Hamstring Tightness / Soreness |
 | Powell, Norman | Out | Injury/Illness -Right Hamstring Strain |
 | Sellers, Jaylin | Out | G League -Two-Way |
