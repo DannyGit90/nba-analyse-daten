@@ -1,6 +1,6 @@
 {
   "protocol": "season-prior10-paper-v1",
-  "checked_at_utc": "2026-11-30T22:40:40.353655+00:00",
+  "checked_at_utc": "2026-12-01T03:37:48.749895+00:00",
   "execution_ok": true,
   "status": "prospective_paper_only",
   "betting_release": false,
@@ -16,17 +16,17 @@
   "results_source_files": [
     "data/nba/team_game_logs/season=2027.jsonl"
   ],
-  "results_rows_read": 592,
-  "games_scored": 91,
-  "games_waiting_for_results": 7,
+  "results_rows_read": 594,
+  "games_scored": 92,
+  "games_waiting_for_results": 6,
   "invalid_result_pairs": [],
   "metrics": {
-    "model_brier": 0.23809691005441327,
-    "baseline_brier": 0.2517849051338533,
-    "margin_abs_error": 10.442945646393959,
-    "total_abs_error": 15.805837537742105,
-    "margin_coverage80": 0.8461538461538461,
-    "total_coverage80": 0.8131868131868132
+    "model_brier": 0.23705645817081353,
+    "baseline_brier": 0.2512678412231507,
+    "margin_abs_error": 10.411858023747389,
+    "total_abs_error": 15.660943533254102,
+    "margin_coverage80": 0.8478260869565217,
+    "total_coverage80": 0.8152173913043478
   },
   "calibration_home": [
     {
@@ -69,15 +69,15 @@
       "hi": 0.6
     },
     {
-      "n": 34,
-      "mean_probability": 0.6899888395397608,
-      "observed_win_rate": 0.5588235294117647,
-      "mean_probability_minus_observed": 0.13116531012799604,
+      "n": 35,
+      "mean_probability": 0.6880655422630868,
+      "observed_win_rate": 0.5714285714285714,
+      "mean_probability_minus_observed": 0.11663697083451541,
       "observed_rate_wilson95": [
-        0.3945389925620307,
-        0.7111651775375785
+        0.4085741114397492,
+        0.7201543182281931
       ],
-      "brier": 0.25786386775226183,
+      "brier": 0.2545641954382897,
       "lo": 0.6,
       "hi": 0.8
     },
@@ -126,8 +126,8 @@
       0.7,
       0.75
     ],
-    "games_scored": 91,
-    "games_below_profile": 37,
+    "games_scored": 92,
+    "games_below_profile": 38,
     "selected": {
       "n": 54,
       "mean_probability": 0.7553549761939465,

@@ -1,0 +1,125 @@
+{
+  "protocol": "season-prior10-paper-v1",
+  "generated_at_utc": "2026-12-01T03:37:30.109147+00:00",
+  "execution_ok": true,
+  "status": "paper_only_no_betting_release",
+  "money_betting_released": false,
+  "production_model_changed": false,
+  "forecasts": [],
+  "limitations": [
+    "No quantified injury adjustment, no bookmaker-price or profitability validation.",
+    "Forecasts and aggregate evaluation are public; no private user or betting data.",
+    "Same UTC-day results are conservatively excluded; data may lag completed games.",
+    "Unknown game status or neutral venue blocks that game.",
+    "Monthly training matches tested protocol; features update from earlier completed dates.",
+    "First archived forecast per game is the predeclared evaluation choice. No outcome-based selection.",
+    "No minimum sample or result here automatically releases betting.",
+    "Residual empirical probabilities are experimental and not guaranteed calibrated."
+  ],
+  "data_refresh": {
+    "schema": "paper-source-refresh-v1",
+    "source": "local:nba-source-store",
+    "read_attempts": 1,
+    "status": "local_snapshot_incomplete",
+    "initial_incomplete_game_ids": [
+      "0022600313",
+      "0022600314"
+    ],
+    "unresolved_game_ids": [
+      "0022600313",
+      "0022600314"
+    ],
+    "betting_release": false,
+    "scope": "Frozen local model inputs; no network retry; shared-model freshness gate unchanged.",
+    "excluded_home_away_result_game_ids": [
+      "0022600189"
+    ],
+    "home_flag_policy": "Two missing home flags remain null: team measurements retained, unchanged model pairing excludes result. One missing or contradictory flag remains blocked.",
+    "upstream_source": "https://basketball-data.billmill.org/nba/nba.duckdb",
+    "source_mode": "local_frozen_snapshot",
+    "source_evidence": {
+      "schema": "local-model-source-v1",
+      "manifest_sha256": "ff831506072e0747b8d8923e852ce87cff4b9cd1c36f3f23ad053ae711736f96",
+      "store_run_id": "46569760856-1",
+      "store_observed_at_utc": "2026-12-01T03:36:43.576641+00:00",
+      "source_metadata": [
+        {
+          "dataset": "player_game_logs",
+          "source": "stats",
+          "updated": "2026-12-01T03:06:54.548000+00:00"
+        },
+        {
+          "dataset": "rosters_daily",
+          "source": "stats",
+          "updated": "2026-12-01T03:06:54.480000+00:00"
+        },
+        {
+          "dataset": "schedule",
+          "source": "stats",
+          "updated": "2026-12-01T03:06:54.493000+00:00"
+        },
+        {
+          "dataset": "team_game_logs",
+          "source": "stats",
+          "updated": "2026-12-01T03:06:54.501000+00:00"
+        },
+        {
+          "dataset": "team_seasons",
+          "source": "stats",
+          "updated": "2026-12-01T03:06:54.517000+00:00"
+        }
+      ],
+      "history_first_season": 2010,
+      "history_last_season": 2027,
+      "model_log_rows": 41290,
+      "model_schedule_rows": 1228,
+      "team_mapping_rows": 30,
+      "external_access_enabled": false,
+      "saved_store_modified": false,
+      "historical_publication_verified": false,
+      "model_input_approved": false,
+      "betting_release": false
+    }
+  },
+  "training_games": 3784,
+  "training_latest_game": "2026-11-30",
+  "feature_data_latest_game": "2026-11-30",
+  "residual_n": 1175,
+  "prior_strength": 10,
+  "ridge_alpha": 100.0,
+  "completed_schedule_games_missing_from_logs": [
+    "0022600313",
+    "0022600314"
+  ],
+  "skipped_games": [
+    {
+      "game_id": "0022600319",
+      "reason": "Completed schedule games missing from loaded logs; freshness check failed"
+    },
+    {
+      "game_id": "0022600320",
+      "reason": "Completed schedule games missing from loaded logs; freshness check failed"
+    },
+    {
+      "game_id": "0022600321",
+      "reason": "Completed schedule games missing from loaded logs; freshness check failed"
+    },
+    {
+      "game_id": "0022600322",
+      "reason": "Completed schedule games missing from loaded logs; freshness check failed"
+    },
+    {
+      "game_id": "0022600323",
+      "reason": "Completed schedule games missing from loaded logs; freshness check failed"
+    },
+    {
+      "game_id": "0022600324",
+      "reason": "Completed schedule games missing from loaded logs; freshness check failed"
+    },
+    {
+      "game_id": "0022600326",
+      "reason": "Completed schedule games missing from loaded logs; freshness check failed"
+    }
+  ],
+  "upcoming_schedule_games": 7
+}
