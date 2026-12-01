@@ -1,11 +1,11 @@
 # Spieler-ID-Zuordnungen
 
-Verarbeitungszeit UTC: 2026-12-01T00:02:55.751739+00:00
+Verarbeitungszeit UTC: 2026-12-01T02:00:57.908724+00:00
 Ausfuehrung erfolgreich: True
 Datenbankabgleich, keine sportliche Bewertung und keine Wettfreigabe.
 
-Datensaetze: 135; zugeordnet: 128; offen: 7
-Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 4
+Datensaetze: 150; zugeordnet: 142; offen: 8
+Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 1
 [Quellen und Abgleichdetails](identities_latest.json) | [Spielerstatus](players_latest.md)
 
 | Spieltag ET / Partie / Team | Namenskandidat | Datenbankname | Spieler-ID (DB) | Abgleichstatus | Kaderdatum |
@@ -117,6 +117,7 @@ Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 4
 | 2026-12-01 ATL MIA MIA | Goldin, Vladislav | Vladislav Goldin | 1642884 | unique_exact_name_and_prior_team_reference | 2026-11-29 |
 | 2026-12-01 ATL MIA MIA | Larsson, Pelle | Pelle Larsson | 1641796 | unique_exact_name_and_prior_team_reference | 2026-11-29 |
 | 2026-12-01 ATL MIA MIA | Wiggins, Andrew | Andrew Wiggins | 203952 | unique_exact_name_and_prior_team_reference | 2026-11-29 |
+| 2026-12-01 NYK CHI NYK | Clarkson, Jordan | Jordan Clarkson | 203903 | unique_exact_name_and_prior_team_reference | 2026-11-29 |
 | 2026-12-01 NYK CHI NYK | Drummond, Andre | Andre Drummond | 203083 | unique_exact_name_and_prior_team_reference | 2026-11-29 |
 | 2026-12-01 NYK CHI NYK | Hart, Josh | Josh Hart | 1628404 | unique_exact_name_and_prior_team_reference | 2026-11-29 |
 | 2026-12-01 NYK CHI CHI | Awaka, Tobe | Tobe Awaka | 1643591 | unique_exact_name_and_prior_team_reference | 2026-11-29 |
@@ -133,6 +134,13 @@ Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 4
 | 2026-12-01 LAC PHX LAC | Martinelli, Nick | Nick Martinelli | 1643568 | unique_exact_name_and_prior_team_reference | 2026-11-29 |
 | 2026-12-01 LAC PHX LAC | Miller, Jordan | Jordan Miller | 1641757 | unique_exact_name_and_prior_team_reference | 2026-11-29 |
 | 2026-12-01 LAC PHX LAC | Niederhauser, Yanic Konan | - | - | name_not_found | - |
+| 2026-12-01 LAC PHX PHX | Williams, Mark | Mark Williams | 1631109 | unique_exact_name_and_prior_team_reference | 2026-11-29 |
+| 2026-12-01 UTA GSW UTA | Aidoo, Jonas | Jonas Aidoo | 1643265 | unique_exact_name_and_prior_team_reference | 2026-11-29 |
+| 2026-12-01 UTA GSW UTA | Bufkin, Kobe | Kobe Bufkin | 1641723 | unique_exact_name_and_prior_team_reference | 2026-11-29 |
+| 2026-12-01 UTA GSW UTA | Ingram, Harrison | Harrison Ingram | 1631127 | unique_exact_name_and_prior_team_reference | 2026-11-29 |
+| 2026-12-01 UTA GSW UTA | Jackson Jr., Jaren | Jaren Jackson Jr. | 1628991 | unique_exact_name_and_prior_team_reference | 2026-11-29 |
+| 2026-12-01 UTA GSW UTA | Markkanen, Lauri | Lauri Markkanen | 1628374 | unique_exact_name_and_prior_team_reference | 2026-11-29 |
+| 2026-12-01 UTA GSW UTA | Mykhailiuk, Svi | Svi Mykhailiuk | 1629004 | unique_exact_name_and_prior_team_reference | 2026-11-29 |
 | 2026-12-01 UTA GSW GSW | Butler III, Jimmy | Jimmy Butler III | 202710 | unique_exact_name_and_prior_team_reference | 2026-11-29 |
 | 2026-12-01 UTA GSW GSW | Curry, Stephen | Stephen Curry | 201939 | unique_exact_name_and_prior_team_reference | 2026-11-29 |
 | 2026-12-01 UTA GSW GSW | Melton, De&#x27;Anthony | De&#x27;Anthony Melton | 1629001 | unique_exact_name_and_prior_team_reference | 2026-11-29 |
@@ -145,6 +153,13 @@ Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 4
 | 2026-12-01 MIN POR MIN | Clark, Jaylen | Jaylen Clark | 1641740 | unique_exact_name_and_prior_team_reference | 2026-11-29 |
 | 2026-12-01 MIN POR MIN | DiVincenzo, Donte | Donte DiVincenzo | 1628978 | unique_exact_name_and_prior_team_reference | 2026-11-29 |
 | 2026-12-01 MIN POR MIN | Edwards, Anthony | Anthony Edwards | 1630162 | unique_exact_name_and_prior_team_reference | 2026-11-29 |
+| 2026-12-01 MIN POR POR | Avdija, Deni | Deni Avdija | 1630166 | unique_exact_name_and_prior_team_reference | 2026-11-29 |
+| 2026-12-01 MIN POR POR | Krejci, Vit | Vít Krejčí | 1630249 | unique_explicit_alias_and_prior_team_reference | 2026-11-29 |
+| 2026-12-01 MIN POR POR | Lillard, Damian | Damian Lillard | 203081 | unique_exact_name_and_prior_team_reference | 2026-11-29 |
+| 2026-12-01 MIN POR POR | Sharpe, Shaedon | Shaedon Sharpe | 1631101 | unique_exact_name_and_prior_team_reference | 2026-11-29 |
+| 2026-12-01 MIN POR POR | Williams III, Robert | Robert Williams III | 1629057 | unique_exact_name_and_prior_team_reference | 2026-11-29 |
+| 2026-12-01 MIN POR POR | Yang, Hansen | - | - | name_not_found | - |
+| 2026-12-01 MIN POR POR | Youngblood, Chris | Chris Youngblood | 1642959 | unique_exact_name_and_prior_team_reference | 2026-11-29 |
 
 Only named source records are matched, not all roster players. Missing source entries do not mean healthy.
 Database matches use the exact policy from 5a and earlier dated team references; not independent identity-registry or historical publication verification.

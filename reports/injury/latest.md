@@ -1,6 +1,6 @@
 # Automatischer offizieller Personalstand
 
-Pruefzeit UTC: 2026-12-01T00:02:52.346325+00:00
+Pruefzeit UTC: 2026-12-01T02:00:54.494466+00:00
 Erfassung: captured_raw
 Keine Personalkorrektur, Empfehlung oder Wettfreigabe.
 
@@ -8,8 +8,8 @@ Tagesbericht ergaenzt: True
 
 [Letzter gesicherter Stand, nicht als neuer Abruf zu verstehen](last_good.json)
 
-Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_07_00PM.pdf
-Berichtszeit UTC: 2026-12-01T00:00:00+00:00
+Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_09_00PM.pdf
+Berichtszeit UTC: 2026-12-01T02:00:00+00:00
 
 ## 2026-11-30 DEN@DET DEN
 Quellenstatus: reported_raw
@@ -382,7 +382,7 @@ Two-
 Way
 Robinson,
 Mitchell
-Questionable
+Available
 Injury/Illness
 -
 Illness</pre>
@@ -409,7 +409,7 @@ Knee
 Sprain
 Gafford,
 Daniel
-Probable
+Available
 Injury/Illness
 -
 Right
@@ -434,7 +434,7 @@ Foot
 Surgery
 Martin,
 Caleb
-Doubtful
+Out
 Injury/Illness
 -
 Left
@@ -502,7 +502,7 @@ Tenosynovitis
 Jaquez
 Jr.,
 Jaime
-Questionable
+Out
 Injury/Illness
 -
 Right
@@ -562,7 +562,7 @@ Knee
 Tendinitis
 Mathurin,
 Bennedict
-Probable
+Available
 Injury/Illness
 -
 Left
@@ -596,7 +596,7 @@ Sprain
 Pierre
 Jr.,
 Jaron
-Probable
+Available
 G
 League
 -
@@ -994,7 +994,15 @@ Impingement</pre>
 ## 2026-12-01 NYK@CHI NYK
 Quellenstatus: reported_raw
 
-<pre>Drummond,
+<pre>Clarkson,
+Jordan
+Questionable
+Injury/Illness
+-
+Right
+Plantar
+Fasciitis
+Drummond,
 Andre
 Out
 Injury/Illness
@@ -1038,6 +1046,9 @@ Hamstring
 Tightness
 /
 Soreness
+
+
+
 Powell,
 Norman
 Out
@@ -1046,9 +1057,6 @@ Injury/Illness
 Right
 Hamstring
 Strain
-
-
-
 Sellers,
 Jaylin
 Out
@@ -1148,14 +1156,72 @@ Toe
 Soreness</pre>
 
 ## 2026-12-01 LAC@PHX PHX
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Williams,
+Mark
+Out
+Injury/Illness
+-
+Left
+Shoulder
+Surgery</pre>
 
 ## 2026-12-01 UTA@GSW UTA
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Aidoo,
+Jonas
+Out
+G
+League
+-
+Two-
+Way
+Bufkin,
+Kobe
+Out
+G
+League
+-
+Two-
+Way
+Ingram,
+Harrison
+Out
+G
+League
+-
+Two-
+Way
+Jackson
+Jr.,
+Jaren
+Out
+Injury/Illness
+-
+Right
+MCL
+Tear
+
+
+
+Markkanen,
+Lauri
+Out
+Injury/Illness
+-
+Right
+Hand
+Fracture
+Mykhailiuk,
+Svi
+Out
+Injury/Illness
+-
+Left
+Calf
+Strain</pre>
 
 ## 2026-12-01 UTA@GSW GSW
 Quellenstatus: reported_raw
@@ -1187,9 +1253,6 @@ Injury/Illness
 Right
 Ankle
 Soreness
-
-
-
 Moody,
 Moses
 Out
@@ -1274,9 +1337,72 @@ Knee
 Arthroscopy</pre>
 
 ## 2026-12-01 MIN@POR POR
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Avdija,
+Deni
+Questionable
+Injury/Illness
+-
+Right
+Quadriceps
+Contusion
+Krejci,
+Vit
+Out
+Injury/Illness
+-
+Left
+Ankle
+Fracture
+
+
+
+Lillard,
+Damian
+Out
+Injury/Illness
+-
+Right
+Calf
+Tightness
+/
+Soreness
+Sharpe,
+Shaedon
+Out
+Injury/Illness
+-
+Right
+Meniscus
+Surgery
+Williams
+III,
+Robert
+Questionable
+Injury/Illness
+-
+Gastrointestinal
+Illness
+Yang,
+Hansen
+Out
+Injury/Illness
+-
+Left
+Ankle
+Sprain
+Youngblood,
+Chris
+Questionable
+Injury/Illness
+-
+Right
+Heel
+Contusion
+/
+Bone
+Bruise</pre>
 ## Strukturierte Spielerstatus-Daten
 
 [Spielerstatus-Bericht](players_latest.md) | [Datensaetze](players_latest.json)
