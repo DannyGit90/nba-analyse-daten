@@ -1,11 +1,11 @@
 # Strukturierte Spielerstatus-Daten
 
-Verarbeitungszeit UTC: 2026-11-30T22:51:54.754366+00:00
+Verarbeitungszeit UTC: 2026-12-01T00:02:53.551621+00:00
 Ausfuehrung erfolgreich: True
 Namenskandidaten ohne verifizierte Spieler-ID. Keine Rollenbewertung oder Wettfreigabe.
 
-Quellenzeit UTC: 2026-11-30T22:45:00+00:00
-Datensaetze: 125; ungeklaerte Abschnitte: 0
+Quellenzeit UTC: 2026-12-01T00:00:00+00:00
+Datensaetze: 135; ungeklaerte Abschnitte: 0
 [Vollstaendige Datensaetze und Originaltext](players_latest.json) | [Quellbericht](latest.json)
 
 ## 2026-11-30 DEN DET DEN
@@ -14,11 +14,11 @@ Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
-| Braun, Christian | Questionable | Injury/Illness -Illness |
-| DeRozan, DeMar | Questionable | Injury/Illness -Low Back Spasms |
-| Gordon, Aaron | Questionable | Injury/Illness -Left Knee Injury Management |
+| Braun, Christian | Out | Injury/Illness -Illness |
+| DeRozan, DeMar | Out | Injury/Illness -Low Back Spasms |
+| Gordon, Aaron | Out | Injury/Illness -Left Knee Injury Management |
 | Jones, Spencer | Out | Injury/Illness -Left Thumb Sprain |
-| Murray, Jamal | Questionable | Injury/Illness -Left Knee Injury Management |
+| Murray, Jamal | Out | Injury/Illness -Left Knee Injury Management |
 
 ## 2026-11-30 DEN DET DET
 Quellenstatus: reported_raw; Parser vollstaendig: True
@@ -28,12 +28,12 @@ Offene Parserbefunde: keine
 |---|---|---|
 | Cunningham, Cade | Out | Injury/Illness -Right Knee Tendinopathy |
 | Duren, Jalen | Out | Injury/Illness -Right Hamstring Strain |
-| Huerter, Kevin | Questionable | Injury/Illness -Left Calf Contusion |
+| Huerter, Kevin | Out | Injury/Illness -Left Calf Contusion |
 | Okorie, Ebuka | Out | Injury/Illness -Left Oblique Strain |
 | Onyenso, Ugonna | Out | G League -Two-Way |
 | Prince, Taurean | Out | Injury/Illness -Right Knee Arthroscopy |
-| Reed, Paul | Questionable | Injury/Illness -Right Wrist Sprain |
-| Robinson, Duncan | Questionable | Injury/Illness -Left Quadriceps Strain |
+| Reed, Paul | Out | Injury/Illness -Right Wrist Sprain |
+| Robinson, Duncan | Available | Injury/Illness -Left Quadriceps Strain |
 
 ## 2026-11-30 WAS CHA WAS
 Quellenstatus: reported_raw; Parser vollstaendig: True
@@ -134,7 +134,7 @@ Offene Parserbefunde: keine
 |---|---|---|
 | Harper, Dylan | Out | Injury/Illness -Left Hip External Rotator Injury Management |
 | Harris, Tobias | Out | Injury/Illness -Left Calf Strain |
-| Johnson, Keldon | Questionable | Injury/Illness -Left Knee Soreness |
+| Johnson, Keldon | Available | - |
 | Quaintance, Jayden | Out | Injury/Illness -Right Knee Surgery |
 | Wembanyama, Victor | Out | Injury/Illness -Low Back Injury Management |
 
@@ -295,11 +295,16 @@ Offene Parserbefunde: keine
 |---|---|---|
 
 ## 2026-12-01 LAC PHX LAC
-Quellenstatus: not_submitted; Parser vollstaendig: True
+Quellenstatus: reported_raw; Parser vollstaendig: True
 Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Beal, Bradley | Out | Injury/Illness -Right Knee Injury Management |
+| Christie, Cam | Out | G League -Two-Way |
+| Martinelli, Nick | Out | G League -Two-Way |
+| Miller, Jordan | Out | Injury/Illness -Left Rotator Cuff Surgery |
+| Niederhauser, Yanic Konan | Questionable | Injury/Illness -Right Toe Soreness |
 
 ## 2026-12-01 LAC PHX PHX
 Quellenstatus: not_submitted; Parser vollstaendig: True
@@ -330,11 +335,16 @@ Offene Parserbefunde: keine
 | Santos, Gui | Questionable | Injury/Illness -Left Knee Soreness |
 
 ## 2026-12-01 MIN POR MIN
-Quellenstatus: not_submitted; Parser vollstaendig: True
+Quellenstatus: reported_raw; Parser vollstaendig: True
 Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Ball, LaMelo | Out | Injury/Illness -Left Ankle Sprain |
+| Beringer, Joan | Available | Injury/Illness -Face Mask |
+| Clark, Jaylen | Out | Injury/Illness -Right Hamstring Strain |
+| DiVincenzo, Donte | Out | Injury/Illness -Right Achilles Tendon Repair / Surgery |
+| Edwards, Anthony | Out | Injury/Illness -Right Knee Arthroscopy |
 
 ## 2026-12-01 MIN POR POR
 Quellenstatus: not_submitted; Parser vollstaendig: True

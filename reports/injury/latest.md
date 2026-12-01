@@ -1,6 +1,6 @@
 # Automatischer offizieller Personalstand
 
-Pruefzeit UTC: 2026-11-30T22:51:53.902511+00:00
+Pruefzeit UTC: 2026-12-01T00:02:52.346325+00:00
 Erfassung: captured_raw
 Keine Personalkorrektur, Empfehlung oder Wettfreigabe.
 
@@ -8,21 +8,21 @@ Tagesbericht ergaenzt: True
 
 [Letzter gesicherter Stand, nicht als neuer Abruf zu verstehen](last_good.json)
 
-Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_05_45PM.pdf
-Berichtszeit UTC: 2026-11-30T22:45:00+00:00
+Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_07_00PM.pdf
+Berichtszeit UTC: 2026-12-01T00:00:00+00:00
 
 ## 2026-11-30 DEN@DET DEN
 Quellenstatus: reported_raw
 
 <pre>Braun,
 Christian
-Questionable
+Out
 Injury/Illness
 -
 Illness
 DeRozan,
 DeMar
-Questionable
+Out
 Injury/Illness
 -
 Low
@@ -30,7 +30,7 @@ Back
 Spasms
 Gordon,
 Aaron
-Questionable
+Out
 Injury/Illness
 -
 Left
@@ -47,7 +47,7 @@ Thumb
 Sprain
 Murray,
 Jamal
-Questionable
+Out
 Injury/Illness
 -
 Left
@@ -76,7 +76,7 @@ Hamstring
 Strain
 Huerter,
 Kevin
-Questionable
+Out
 Injury/Illness
 -
 Left
@@ -108,7 +108,7 @@ Knee
 Arthroscopy
 Reed,
 Paul
-Questionable
+Out
 Injury/Illness
 -
 Right
@@ -116,7 +116,7 @@ Wrist
 Sprain
 Robinson,
 Duncan
-Questionable
+Available
 Injury/Illness
 -
 Left
@@ -468,12 +468,8 @@ Strain
 
 Johnson,
 Keldon
-Questionable
-Injury/Illness
+Available
 -
-Left
-Knee
-Soreness
 Quaintance,
 Jayden
 Out
@@ -1105,9 +1101,51 @@ Quellenstatus: not_submitted
 <pre>NOT YET SUBMITTED</pre>
 
 ## 2026-12-01 LAC@PHX LAC
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Beal,
+Bradley
+Out
+Injury/Illness
+-
+Right
+Knee
+Injury
+Management
+Christie,
+Cam
+Out
+G
+League
+-
+Two-
+Way
+Martinelli,
+Nick
+Out
+G
+League
+-
+Two-
+Way
+Miller,
+Jordan
+Out
+Injury/Illness
+-
+Left
+Rotator
+Cuff
+Surgery
+Niederhauser,
+Yanic
+Konan
+Questionable
+Injury/Illness
+-
+Right
+Toe
+Soreness</pre>
 
 ## 2026-12-01 LAC@PHX PHX
 Quellenstatus: not_submitted
@@ -1149,6 +1187,9 @@ Injury/Illness
 Right
 Ankle
 Soreness
+
+
+
 Moody,
 Moses
 Out
@@ -1187,9 +1228,50 @@ Knee
 Soreness</pre>
 
 ## 2026-12-01 MIN@POR MIN
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Ball,
+LaMelo
+Out
+Injury/Illness
+-
+Left
+Ankle
+Sprain
+Beringer,
+Joan
+Available
+Injury/Illness
+-
+Face
+Mask
+Clark,
+Jaylen
+Out
+Injury/Illness
+-
+Right
+Hamstring
+Strain
+DiVincenzo,
+Donte
+Out
+Injury/Illness
+-
+Right
+Achilles
+Tendon
+Repair
+/
+Surgery
+Edwards,
+Anthony
+Out
+Injury/Illness
+-
+Right
+Knee
+Arthroscopy</pre>
 
 ## 2026-12-01 MIN@POR POR
 Quellenstatus: not_submitted

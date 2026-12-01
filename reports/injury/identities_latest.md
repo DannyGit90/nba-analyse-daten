@@ -1,11 +1,11 @@
 # Spieler-ID-Zuordnungen
 
-Verarbeitungszeit UTC: 2026-11-30T22:51:56.267746+00:00
+Verarbeitungszeit UTC: 2026-12-01T00:02:55.751739+00:00
 Ausfuehrung erfolgreich: True
 Datenbankabgleich, keine sportliche Bewertung und keine Wettfreigabe.
 
-Datensaetze: 125; zugeordnet: 119; offen: 6
-Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 6
+Datensaetze: 135; zugeordnet: 128; offen: 7
+Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 4
 [Quellen und Abgleichdetails](identities_latest.json) | [Spielerstatus](players_latest.md)
 
 | Spieltag ET / Partie / Team | Namenskandidat | Datenbankname | Spieler-ID (DB) | Abgleichstatus | Kaderdatum |
@@ -128,6 +128,11 @@ Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 6
 | 2026-12-01 TOR HOU TOR | Barrett, RJ | RJ Barrett | 1629628 | unique_exact_name_and_prior_team_reference | 2026-11-29 |
 | 2026-12-01 TOR HOU TOR | Graves, Allen | Allen Graves | 1643512 | unique_exact_name_and_prior_team_reference | 2026-11-29 |
 | 2026-12-01 TOR HOU TOR | Leonard, Kawhi | Kawhi Leonard | 202695 | unique_exact_name_and_prior_team_reference | 2026-11-29 |
+| 2026-12-01 LAC PHX LAC | Beal, Bradley | Bradley Beal | 203078 | unique_exact_name_and_prior_team_reference | 2026-11-29 |
+| 2026-12-01 LAC PHX LAC | Christie, Cam | Cam Christie | 1642353 | unique_exact_name_and_prior_team_reference | 2026-11-29 |
+| 2026-12-01 LAC PHX LAC | Martinelli, Nick | Nick Martinelli | 1643568 | unique_exact_name_and_prior_team_reference | 2026-11-29 |
+| 2026-12-01 LAC PHX LAC | Miller, Jordan | Jordan Miller | 1641757 | unique_exact_name_and_prior_team_reference | 2026-11-29 |
+| 2026-12-01 LAC PHX LAC | Niederhauser, Yanic Konan | - | - | name_not_found | - |
 | 2026-12-01 UTA GSW GSW | Butler III, Jimmy | Jimmy Butler III | 202710 | unique_exact_name_and_prior_team_reference | 2026-11-29 |
 | 2026-12-01 UTA GSW GSW | Curry, Stephen | Stephen Curry | 201939 | unique_exact_name_and_prior_team_reference | 2026-11-29 |
 | 2026-12-01 UTA GSW GSW | Melton, De&#x27;Anthony | De&#x27;Anthony Melton | 1629001 | unique_exact_name_and_prior_team_reference | 2026-11-29 |
@@ -135,6 +140,11 @@ Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 6
 | 2026-12-01 UTA GSW GSW | Podziemski, Brandin | Brandin Podziemski | 1641764 | unique_exact_name_and_prior_team_reference | 2026-11-29 |
 | 2026-12-01 UTA GSW GSW | Porzingis, Kristaps | - | - | name_not_found | - |
 | 2026-12-01 UTA GSW GSW | Santos, Gui | Gui Santos | 1630611 | unique_exact_name_and_prior_team_reference | 2026-11-29 |
+| 2026-12-01 MIN POR MIN | Ball, LaMelo | LaMelo Ball | 1630163 | unique_exact_name_and_prior_team_reference | 2026-11-29 |
+| 2026-12-01 MIN POR MIN | Beringer, Joan | Joan Beringer | 1642866 | unique_exact_name_and_prior_team_reference | 2026-11-29 |
+| 2026-12-01 MIN POR MIN | Clark, Jaylen | Jaylen Clark | 1641740 | unique_exact_name_and_prior_team_reference | 2026-11-29 |
+| 2026-12-01 MIN POR MIN | DiVincenzo, Donte | Donte DiVincenzo | 1628978 | unique_exact_name_and_prior_team_reference | 2026-11-29 |
+| 2026-12-01 MIN POR MIN | Edwards, Anthony | Anthony Edwards | 1630162 | unique_exact_name_and_prior_team_reference | 2026-11-29 |
 
 Only named source records are matched, not all roster players. Missing source entries do not mean healthy.
 Database matches use the exact policy from 5a and earlier dated team references; not independent identity-registry or historical publication verification.
