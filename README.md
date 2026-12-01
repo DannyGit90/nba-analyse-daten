@@ -4,6 +4,8 @@ Experimentelles öffentliches Projekt. Keine privaten Nutzer-/Wettdaten, keine E
 
 `PROJECT_INSTRUCTION.txt` verweist auf `CHAT_PROTOCOL.md`; bei START/CHECK neu lesen. BEOBACHTEN, UNGEPRÜFT, AUSLASSEN und Empfehlungen unterscheiden; Sieger, Handicap und Gesamtpunkte nachvollziehbar prüfen.
 
+Arbeitsweise und Projektlandkarte für den Chat-Assistenten: `docs/ASSISTANT_RUNBOOK.md` (nach `CHAT_PROTOCOL.md` lesen).
+
 ## Artefakte
 - `reports/paper_latest.json` und `paper_evaluation.json`: letzter gespeicherter Paper-Lauf und prospektive Auswertung; Zeitstempel prüfen.
 - `reports/paper_health.json`: ergänzende Betriebsdiagnose, erst nach angepasstem Workflow vorhanden. `ready_paper_only` ist keine Wettfreigabe, `partial` nur Teilabdeckung. Blockierte/veraltete/fehlerhafte Ausgabe lässt den Schlusscheck scheitern.
