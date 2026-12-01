@@ -1,12 +1,12 @@
 # NBA-Tagesbericht 2026-12-01
 
-Bericht erstellt: 2026-12-01T08:47:30+01:00 (Europe/Berlin).
-Laufbeginn UTC: 2026-12-01T07:46:52+00:00.
+Bericht erstellt: 2026-12-01T12:47:08+01:00 (Europe/Berlin).
+Laufbeginn UTC: 2026-12-01T11:46:19+00:00.
 
 ## Betriebsstand
 
 Workflow vor Veroeffentlichung: success.
-Quellstand UTC: 2026-12-01T07:47:10.712153+00:00.
+Quellstand UTC: 2026-12-01T11:46:41.024423+00:00.
 Health-Status: ready_paper_only.
 
 Keine Echtgeldfreigabe. Papierberechnung ist keine abgeschlossene fachliche Bewertung.
@@ -42,25 +42,3 @@ Detaildaten: [Marktindex](../chat_index.json), [Pruefstand](../pipeline_readines
 
 Der Tagesbericht dokumentiert den gespeicherten Lauf, nicht die erfolgreiche Ausfuehrung noch fehlender Analyseschritte.
 Ein fehlerhafter Lauf bleibt fehlerhaft; die Veroeffentlichung setzt seinen Status nicht auf erfolgreich.
-
-## Automatischer Personalstand
-
-Separater Abruf UTC: 2026-12-01T07:47:47.961675+00:00; Quellenstatus: captured_raw.
-Berichtszeit UTC: 2026-12-01T07:45:00+00:00.
-Ergaenzt den bestehenden Berichtsstand; keine neue Prognose- oder Preispruefung.
-Berichtsabschnitte eingelesen; Teamzuordnung siehe Tabelle. Spielerbezogene Bewertung offen.
-[Personalbelege und Quellzeit](../injury/latest.md) | [Maschinenlesbare Belege](../injury/latest.json)
-
-| Begegnung | Auswaertsteam | Heimteam |
-|---|---|---|
-| IND bei CLE | reported_raw | reported_raw |
-| MEM bei PHI | reported_raw | reported_raw |
-| ATL bei MIA | reported_raw | reported_raw |
-| NYK bei CHI | reported_raw | reported_raw |
-| TOR bei HOU | reported_raw | not_submitted |
-| LAC bei PHX | reported_raw | reported_raw |
-| UTA bei GSW | reported_raw | reported_raw |
-| MIN bei POR | reported_raw | reported_raw |
-
-not_submitted bedeutet nicht eingereicht, nicht gesund. reported_raw bedeutet nur Quelltext zugeordnet.
-Fehlende, alte oder nicht eindeutig zuordenbare Personalbelege sperren keine unabhaengige Quotenfassung.
