@@ -1,27 +1,21 @@
 # NBA-Tagesbericht 2026-12-01
 
-Bericht erstellt: 2026-12-01T04:37:48+01:00 (Europe/Berlin).
-Laufbeginn UTC: 2026-12-01T03:37:04+00:00.
+Bericht erstellt: 2026-12-01T08:47:30+01:00 (Europe/Berlin).
+Laufbeginn UTC: 2026-12-01T07:46:52+00:00.
 
 ## Betriebsstand
 
-Workflow vor Veroeffentlichung: failure.
-Quellstand UTC: 2026-12-01T03:37:30.109147+00:00.
-Health-Status: blocked_freshness.
+Workflow vor Veroeffentlichung: success.
+Quellstand UTC: 2026-12-01T07:47:10.712153+00:00.
+Health-Status: ready_paper_only.
 
 Keine Echtgeldfreigabe. Papierberechnung ist keine abgeschlossene fachliche Bewertung.
 
-## Fehler / eingeschraenkter Lauf
-
-- Workflow vor Veroeffentlichung nicht erfolgreich: failure
-
-Fehlerstatus bleibt sichtbar; nur zeitlich und strukturell passende Teilberichte erscheinen unten.
-
 ## Erfassung und Berechnung
 
-Anstehende Spiele laut Quelle: 7.
-Prognosen: 0; uebersprungen: 7.
-Referenzangebote: 0; experimentell berechnet: 0.
+Anstehende Spiele laut Quelle: 8.
+Prognosen: 8; uebersprungen: 0.
+Referenzangebote: 48; experimentell berechnet: 48.
 
 Der Umfang folgt dem gespeicherten Lauf; der Bericht erfindet keine vollstaendige Alternativmarktabdeckung.
 
@@ -29,6 +23,14 @@ Der Umfang folgt dem gespeicherten Lauf; der Bericht erfindet keine vollstaendig
 
 | Beginn Berlin | Begegnung | Angebote | Sieger | Handicap | Gesamtpunkte |
 |---|---|---:|---|---|---|
+| 02.12. 01:00 | IND bei CLE | 6 | 2/2 Papierberechnungen; Bewertung: nicht dokumentiert | 2/2 Papierberechnungen; Bewertung: nicht dokumentiert | 2/2 Papierberechnungen; Bewertung: nicht dokumentiert |
+| 02.12. 01:00 | MEM bei PHI | 6 | 2/2 Papierberechnungen; Bewertung: nicht dokumentiert | 2/2 Papierberechnungen; Bewertung: nicht dokumentiert | 2/2 Papierberechnungen; Bewertung: nicht dokumentiert |
+| 02.12. 01:30 | ATL bei MIA | 6 | 2/2 Papierberechnungen; Bewertung: nicht dokumentiert | 2/2 Papierberechnungen; Bewertung: nicht dokumentiert | 2/2 Papierberechnungen; Bewertung: nicht dokumentiert |
+| 02.12. 02:00 | NYK bei CHI | 6 | 2/2 Papierberechnungen; Bewertung: nicht dokumentiert | 2/2 Papierberechnungen; Bewertung: nicht dokumentiert | 2/2 Papierberechnungen; Bewertung: nicht dokumentiert |
+| 02.12. 02:30 | TOR bei HOU | 6 | 2/2 Papierberechnungen; Bewertung: nicht dokumentiert | 2/2 Papierberechnungen; Bewertung: nicht dokumentiert | 2/2 Papierberechnungen; Bewertung: nicht dokumentiert |
+| 02.12. 03:00 | LAC bei PHX | 6 | 2/2 Papierberechnungen; Bewertung: nicht dokumentiert | 2/2 Papierberechnungen; Bewertung: nicht dokumentiert | 2/2 Papierberechnungen; Bewertung: nicht dokumentiert |
+| 02.12. 04:00 | UTA bei GSW | 6 | 2/2 Papierberechnungen; Bewertung: nicht dokumentiert | 2/2 Papierberechnungen; Bewertung: nicht dokumentiert | 2/2 Papierberechnungen; Bewertung: nicht dokumentiert |
+| 02.12. 05:00 | MIN bei POR | 6 | 2/2 Papierberechnungen; Bewertung: nicht dokumentiert | 2/2 Papierberechnungen; Bewertung: nicht dokumentiert | 2/2 Papierberechnungen; Bewertung: nicht dokumentiert |
 
 ## Fachlicher Abschluss
 
@@ -40,17 +42,3 @@ Detaildaten: [Marktindex](../chat_index.json), [Pruefstand](../pipeline_readines
 
 Der Tagesbericht dokumentiert den gespeicherten Lauf, nicht die erfolgreiche Ausfuehrung noch fehlender Analyseschritte.
 Ein fehlerhafter Lauf bleibt fehlerhaft; die Veroeffentlichung setzt seinen Status nicht auf erfolgreich.
-
-## Automatischer Personalstand
-
-Separater Abruf UTC: 2026-12-01T04:15:22.754626+00:00; Quellenstatus: captured_raw.
-Berichtszeit UTC: 2026-12-01T04:15:00+00:00.
-Ergaenzt den bestehenden Berichtsstand; keine neue Prognose- oder Preispruefung.
-Berichtsabschnitte eingelesen; Teamzuordnung siehe Tabelle. Spielerbezogene Bewertung offen.
-[Personalbelege und Quellzeit](../injury/latest.md) | [Maschinenlesbare Belege](../injury/latest.json)
-
-| Begegnung | Auswaertsteam | Heimteam |
-|---|---|---|
-
-not_submitted bedeutet nicht eingereicht, nicht gesund. reported_raw bedeutet nur Quelltext zugeordnet.
-Fehlende, alte oder nicht eindeutig zuordenbare Personalbelege sperren keine unabhaengige Quotenfassung.
