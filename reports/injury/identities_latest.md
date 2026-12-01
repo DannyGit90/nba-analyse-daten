@@ -1,11 +1,11 @@
 # Spieler-ID-Zuordnungen
 
-Verarbeitungszeit UTC: 2026-12-01T22:06:18.940521+00:00
+Verarbeitungszeit UTC: 2026-12-01T23:15:03.234336+00:00
 Ausfuehrung erfolgreich: True
 Datenbankabgleich, keine sportliche Bewertung und keine Wettfreigabe.
 
-Datensaetze: 106; zugeordnet: 100; offen: 6
-Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 17
+Datensaetze: 138; zugeordnet: 130; offen: 8
+Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 11
 [Quellen und Abgleichdetails](identities_latest.json) | [Spielerstatus](players_latest.md)
 
 | Spieltag ET / Partie / Team | Namenskandidat | Datenbankname | Spieler-ID (DB) | Abgleichstatus | Kaderdatum |
@@ -99,6 +99,14 @@ Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 17
 | 2026-12-02 DEN PHI DEN | Hopkins, Bryce | Bryce Hopkins | 1643624 | unique_exact_name_and_prior_team_reference | 2026-11-30 |
 | 2026-12-02 DEN PHI DEN | Jones, Spencer | Spencer Jones | 1642461 | unique_exact_name_and_prior_team_reference | 2026-11-30 |
 | 2026-12-02 DEN PHI DEN | Whitmore, Cam | Cam Whitmore | 1641715 | unique_exact_name_and_prior_team_reference | 2026-11-30 |
+| 2026-12-02 MEM DET DET | Cunningham, Cade | Cade Cunningham | 1630595 | unique_exact_name_and_prior_team_reference | 2026-11-30 |
+| 2026-12-02 MEM DET DET | Duren, Jalen | Jalen Duren | 1631105 | unique_exact_name_and_prior_team_reference | 2026-11-30 |
+| 2026-12-02 MEM DET DET | Huerter, Kevin | Kevin Huerter | 1628989 | unique_exact_name_and_prior_team_reference | 2026-11-30 |
+| 2026-12-02 MEM DET DET | Jones, Isaac | Isaac Jones | 1642403 | unique_exact_name_and_prior_team_reference | 2026-11-30 |
+| 2026-12-02 MEM DET DET | Okorie, Ebuka | Ebuka Okorie | 1643536 | unique_exact_name_and_prior_team_reference | 2026-11-30 |
+| 2026-12-02 MEM DET DET | Onyenso, Ugonna | Ugonna Onyenso | 1642391 | unique_exact_name_and_prior_team_reference | 2026-11-30 |
+| 2026-12-02 MEM DET DET | Prince, Taurean | Taurean Prince | 1627752 | unique_exact_name_and_prior_team_reference | 2026-11-30 |
+| 2026-12-02 MEM DET DET | Reed, Paul | Paul Reed | 1630194 | unique_exact_name_and_prior_team_reference | 2026-11-30 |
 | 2026-12-02 CHA BOS CHA | Ajayi, Michael | Michael Ajayi | 1642369 | unique_exact_name_and_prior_team_reference | 2026-11-30 |
 | 2026-12-02 CHA BOS CHA | Boswell, Kylan | Kylan Boswell | 1643573 | unique_exact_name_and_prior_team_reference | 2026-11-30 |
 | 2026-12-02 CHA BOS CHA | Hall, PJ | PJ Hall | 1641790 | unique_exact_name_and_prior_team_reference | 2026-11-30 |
@@ -111,11 +119,35 @@ Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 17
 | 2026-12-02 BKN OKC BKN | Saraf, Ben | - | - | ambiguous_name | - |
 | 2026-12-02 BKN OKC BKN | Traore, Nolan | Nolan Traore | 1642849 | unique_exact_name_and_prior_team_reference | 2026-11-30 |
 | 2026-12-02 BKN OKC BKN | Wagner, Moritz | - | - | ambiguous_name | - |
+| 2026-12-02 LAL NOP LAL | Grimes, Quentin | Quentin Grimes | 1629656 | unique_exact_name_and_prior_team_reference | 2026-11-30 |
+| 2026-12-02 LAL NOP LAL | James, Bronny | Bronny James | 1642355 | unique_exact_name_and_prior_team_reference | 2026-11-30 |
+| 2026-12-02 LAL NOP LAL | Thybulle, Matisse | Matisse Thybulle | 1629680 | unique_exact_name_and_prior_team_reference | 2026-11-30 |
+| 2026-12-02 LAL NOP NOP | Dia, Malik | Malik Dia | 1643738 | unique_exact_name_and_prior_team_reference | 2026-11-30 |
+| 2026-12-02 LAL NOP NOP | Jones, Herbert | Herbert Jones | 1630529 | unique_exact_name_and_prior_team_reference | 2026-11-30 |
+| 2026-12-02 LAL NOP NOP | Mathurin, Bennedict | Bennedict Mathurin | 1631097 | unique_exact_name_and_prior_team_reference | 2026-11-30 |
+| 2026-12-02 LAL NOP NOP | Missi, Yves | Yves Missi | 1642274 | unique_exact_name_and_prior_team_reference | 2026-11-30 |
+| 2026-12-02 LAL NOP NOP | Murphy III, Trey | Trey Murphy III | 1630530 | unique_exact_name_and_prior_team_reference | 2026-11-30 |
+| 2026-12-02 LAL NOP NOP | Murray, Dejounte | Dejounte Murray | 1627749 | unique_exact_name_and_prior_team_reference | 2026-11-30 |
+| 2026-12-02 LAL NOP NOP | Pierre Jr., Jaron | Jaron Pierre Jr. | 1643555 | unique_exact_name_and_prior_team_reference | 2026-11-30 |
+| 2026-12-02 LAL NOP NOP | Reese, Julian | Julian Reese | 1642882 | unique_exact_name_and_prior_team_reference | 2026-11-30 |
+| 2026-12-02 NYK MIL MIL | Jakucionis, Kasparas | - | - | name_not_found | - |
+| 2026-12-02 NYK MIL MIL | Jaquez Jr., Jaime | Jaime Jaquez Jr. | 1631170 | unique_exact_name_and_prior_team_reference | 2026-11-30 |
+| 2026-12-02 NYK MIL MIL | Turner, Myles | Myles Turner | 1626167 | unique_exact_name_and_prior_team_reference | 2026-11-30 |
 | 2026-12-02 ORL DAL ORL | Banchero, Paolo | Paolo Banchero | 1631094 | unique_exact_name_and_prior_team_reference | 2026-11-30 |
 | 2026-12-02 ORL DAL ORL | Castleton, Colin | Colin Castleton | 1630658 | unique_exact_name_and_prior_team_reference | 2026-11-30 |
 | 2026-12-02 ORL DAL ORL | Isaac, Jonathan | Jonathan Isaac | 1628371 | unique_exact_name_and_prior_team_reference | 2026-11-30 |
 | 2026-12-02 ORL DAL ORL | Nelson, Izaiyah | Izaiyah Nelson | 1643593 | unique_exact_name_and_prior_team_reference | 2026-11-30 |
 | 2026-12-02 ORL DAL ORL | Penda, Noah | Noah Penda | 1642869 | unique_exact_name_and_prior_team_reference | 2026-11-30 |
+| 2026-12-02 ORL DAL DAL | Biberovic, Tarik | - | - | name_not_found | - |
+| 2026-12-02 ORL DAL DAL | de Larrea, Sergio | Sergio de Larrea | 1643547 | unique_exact_name_and_prior_team_reference | 2026-11-30 |
+| 2026-12-02 ORL DAL DAL | Lawal, Tobi | Tobi Lawal | 1643588 | unique_exact_name_and_prior_team_reference | 2026-11-30 |
+| 2026-12-02 ORL DAL DAL | Lively II, Dereck | Dereck Lively II | 1641726 | unique_exact_name_and_prior_team_reference | 2026-11-30 |
+| 2026-12-02 ORL DAL DAL | Martin, Caleb | Caleb Martin | 1628997 | unique_exact_name_and_prior_team_reference | 2026-11-30 |
+| 2026-12-02 ORL DAL DAL | Sasser, Marcus | Marcus Sasser | 1631204 | unique_exact_name_and_prior_team_reference | 2026-11-30 |
+| 2026-12-02 TOR SAS SAS | Castle, Stephon | Stephon Castle | 1642264 | unique_exact_name_and_prior_team_reference | 2026-11-30 |
+| 2026-12-02 TOR SAS SAS | Champagnie, Julian | Julian Champagnie | 1630577 | unique_exact_name_and_prior_team_reference | 2026-11-30 |
+| 2026-12-02 TOR SAS SAS | Harris, Tobias | Tobias Harris | 202699 | unique_exact_name_and_prior_team_reference | 2026-11-30 |
+| 2026-12-02 TOR SAS SAS | Quaintance, Jayden | Jayden Quaintance | 1643519 | unique_exact_name_and_prior_team_reference | 2026-11-30 |
 
 Only named source records are matched, not all roster players. Missing source entries do not mean healthy.
 Database matches use the exact policy from 5a and earlier dated team references; not independent identity-registry or historical publication verification.

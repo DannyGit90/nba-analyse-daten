@@ -1,14 +1,20 @@
 {
   "schema": "official-personnel-v1",
-  "checked_at_utc": "2026-12-01T22:06:15.431744+00:00",
-  "source": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-01_05_00PM.pdf",
-  "source_published_at_utc": "2026-12-01T22:00:00+00:00",
-  "retrieved_at_utc": "2026-12-01T22:06:15.431744+00:00",
-  "pdf_sha256": "fa183049ec43d6344ddd4317324c5886f063e10bbf4d079b8b5de4e5ecc74c6c",
+  "checked_at_utc": "2026-12-01T23:15:00.297407+00:00",
+  "source": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-01_06_00PM.pdf",
+  "source_published_at_utc": "2026-12-01T23:00:00+00:00",
+  "retrieved_at_utc": "2026-12-01T23:15:00.297407+00:00",
+  "pdf_sha256": "4123705bc2871a3ddf3371c06f20354531ffce344bdeaf20bc1b1f7bb20c552f",
   "index_source": "https://official.nba.com/nba-injury-report-2026-27-season/",
   "status": "captured_raw",
   "freshness_note": "Eight hours is an operational ceiling, not a medical or statistical guarantee.",
-  "attempts": [],
+  "attempts": [
+    {
+      "source": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-01_06_15PM.pdf",
+      "error": "HTTPError",
+      "detail": "HTTP Error 403: Forbidden"
+    }
+  ],
   "sections": [
     {
       "game_date_et": "2026-12-01",
@@ -16,7 +22,7 @@
       "home": "CLE",
       "team": "IND",
       "status": "reported_raw",
-      "raw_text": "Furphy,\nJohnny\nOut\nInjury/Illness\n-\nRight\nACL\nRepair\n/\nSurgery\nHaliburton,\nTyrese\nProbable\nInjury/Illness\n-\nLeft\nHamstring\nStrain\nMcConnell,\nT.J.\nQuestionable\nInjury/Illness\n-\nLeft\nHamstring\nInjury\nManagement\nSheppard,\nBen\nOut\nInjury/Illness\n-\nRight\nMeniscus\nTear",
+      "raw_text": "Furphy,\nJohnny\nOut\nInjury/Illness\n-\nRight\nACL\nRepair\n/\nSurgery\nHaliburton,\nTyrese\nAvailable\nInjury/Illness\n-\nLeft\nHamstring\nStrain\nMcConnell,\nT.J.\nAvailable\nInjury/Illness\n-\nLeft\nHamstring\nInjury\nManagement\nSheppard,\nBen\nOut\nInjury/Illness\n-\nRight\nMeniscus\nTear",
       "player_level_assessment_complete": false
     },
     {
@@ -25,7 +31,7 @@
       "home": "CLE",
       "team": "CLE",
       "status": "reported_raw",
-      "raw_text": "Austin,\nZack\nOut\nG\nLeague\n-\nTwo-\nWay\nHarden,\nJames\nQuestionable\nInjury/Illness\n-\nIllness\nMobley,\nEvan\nOut\nInjury/Illness\n-\nLeft\nGreat\nToe\nSprain\nOmier,\nNorchad\nOut\nG\nLeague\n-\nTwo-\nWay\nTomlin,\nNae'Qwan\nOut\nInjury/Illness\n-\nLow\nBack\nStress\nReaction\nUdeh\nJr.,\nErnest\nOut\nG\nLeague\n-\nTwo-\nWay",
+      "raw_text": "Austin,\nZack\nOut\nG\nLeague\n-\nTwo-\nWay\nHarden,\nJames\nOut\nInjury/Illness\n-\nIllness\nMobley,\nEvan\nOut\nInjury/Illness\n-\nLeft\nGreat\nToe\nSprain\nOmier,\nNorchad\nOut\nG\nLeague\n-\nTwo-\nWay\nTomlin,\nNae'Qwan\nOut\nInjury/Illness\n-\nLow\nBack\nStress\nReaction\nUdeh\nJr.,\nErnest\nOut\nG\nLeague\n-\nTwo-\nWay",
       "player_level_assessment_complete": false
     },
     {
@@ -43,7 +49,7 @@
       "home": "PHI",
       "team": "PHI",
       "status": "reported_raw",
-      "raw_text": "Barlow,\nDominick\nProbable\nInjury/Illness\n-\nLow\nBack\nInjury\nManagement\nBrown,\nJaylen\nOut\nInjury/Illness\n-\nLeft\nHamstring\nInjury\nManagement\nEdwards,\nJustin\nOut\nG\nLeague\n-\nOn\nAssignment\nHukporti,\nAriel\nOut\nInjury/Illness\n-\nRight\nAchilles\nTendon\nRupture\n/\nTear\nWade,\nDean\nOut\nInjury/Illness\n-\nLeft\nHamstring\nInjury\nManagement",
+      "raw_text": "Barlow,\nDominick\nAvailable\nInjury/Illness\n-\nLow\nBack\nInjury\nManagement\nBrown,\nJaylen\nOut\nInjury/Illness\n-\nLeft\nHamstring\nInjury\nManagement\nEdwards,\nJustin\nOut\nG\nLeague\n-\nOn\nAssignment\nHukporti,\nAriel\nOut\nInjury/Illness\n-\nRight\nAchilles\nTendon\nRupture\n/\nTear\nWade,\nDean\nOut\nInjury/Illness\n-\nLeft\nHamstring\nInjury\nManagement",
       "player_level_assessment_complete": false
     },
     {
@@ -52,7 +58,7 @@
       "home": "MIA",
       "team": "ATL",
       "status": "reported_raw",
-      "raw_text": "Alexander-\nWalker,\nNickeil\nQuestionable\nInjury/Illness\n-\nIllness\nCastro,\nRafael\nDoubtful\nG\nLeague\n-\nTwo-\nWay\nGueye,\nMouhamed\nOut\nInjury/Illness\n-\nLeft\nFoot\nFracture\nLandale,\nJock\nOut\nInjury/Illness\n-\nRight\nGreat\nToe\nSprain\nMcCollum,\nCJ\nOut\nInjury/Illness\n-\nLeft\nCalf\nStrain\nNewell,\nAsa\nOut\nInjury/Illness\n-\nLeft\nGreat\nToe\nSurgery\nVeesaar,\nHenri\nOut\nInjury/Illness\n-\nRight\nACL\nRepair\n/\n\n\n\nSurgery\nWilson,\nJalen\nDoubtful\nG\nLeague\n-\nTwo-\nWay",
+      "raw_text": "Alexander-\nWalker,\nNickeil\nAvailable\nInjury/Illness\n-\nIllness\nCastro,\nRafael\nOut\nG\nLeague\n-\nTwo-\nWay\nGueye,\nMouhamed\nOut\nInjury/Illness\n-\nLeft\nFoot\nFracture\nLandale,\nJock\nOut\nInjury/Illness\n-\nRight\nGreat\nToe\nSprain\nMcCollum,\nCJ\nOut\nInjury/Illness\n-\nLeft\nCalf\nStrain\nNewell,\nAsa\nOut\nInjury/Illness\n-\nLeft\nGreat\nToe\nSurgery\nVeesaar,\nHenri\nOut\nInjury/Illness\n-\nRight\nACL\nRepair\n/\n\n\n\nSurgery\nWilson,\nJalen\nOut\nG\nLeague\n-\nTwo-\nWay",
       "player_level_assessment_complete": false
     },
     {
@@ -61,7 +67,7 @@
       "home": "MIA",
       "team": "MIA",
       "status": "reported_raw",
-      "raw_text": "Antetokounmpo,\nGiannis\nProbable\nInjury/Illness\n-\nLeft\nPosterior\nTibialis\nTightness\nDonaldson,\nTre\nAvailable\nG\nLeague\n-\nTwo-\nWay\nFontecchio,\nSimone\nAvailable\nInjury/Illness\n-\nBilateral\nFoot\nInflammation\n/\nSoreness\nGoldin,\nVladislav\nAvailable\nG\nLeague\n-\nTwo-\nWay\nLarsson,\nPelle\nQuestionable\nInjury/Illness\n-\nLeft\nHip\nInflammation\nWiggins,\nAndrew\nAvailable\nInjury/Illness\n-\nRight\nAnkle\nImpingement",
+      "raw_text": "Antetokounmpo,\nGiannis\nAvailable\nInjury/Illness\n-\nLeft\nPosterior\nTibialis\nTightness\nDonaldson,\nTre\nAvailable\nG\nLeague\n-\nTwo-\nWay\nFontecchio,\nSimone\nAvailable\nInjury/Illness\n-\nBilateral\nFoot\nInflammation\n/\nSoreness\nGoldin,\nVladislav\nAvailable\nG\nLeague\n-\nTwo-\nWay\nLarsson,\nPelle\nAvailable\nInjury/Illness\n-\nLeft\nHip\nInflammation\nWiggins,\nAndrew\nAvailable\nInjury/Illness\n-\nRight\nAnkle\nImpingement",
       "player_level_assessment_complete": false
     },
     {
@@ -186,8 +192,8 @@
       "away": "MEM",
       "home": "DET",
       "team": "DET",
-      "status": "not_submitted",
-      "raw_text": "NOT YET SUBMITTED",
+      "status": "reported_raw",
+      "raw_text": "Cunningham,\nCade\nQuestionable\nInjury/Illness\n-\nRight\nKnee\nTendinopathy\nDuren,\nJalen\nOut\nInjury/Illness\n-\nRight\nHamstring\nStrain\n\n\n\nHuerter,\nKevin\nQuestionable\nInjury/Illness\n-\nLeft\nCalf\nContusion\nJones,\nIsaac\nQuestionable\nG\nLeague\n-\nTwo-\nWay\nOkorie,\nEbuka\nOut\nInjury/Illness\n-\nLeft\nOblique\nStrain\nOnyenso,\nUgonna\nOut\nG\nLeague\n-\nTwo-\nWay\nPrince,\nTaurean\nOut\nInjury/Illness\n-\nRight\nKnee\nArthroscopy\nReed,\nPaul\nQuestionable\nInjury/Illness\n-\nRight\nWrist\nSprain",
       "player_level_assessment_complete": false
     },
     {
@@ -196,7 +202,7 @@
       "home": "BOS",
       "team": "CHA",
       "status": "reported_raw",
-      "raw_text": "Ajayi,\nMichael\nOut\nG\nLeague\n-\nTwo-\nWay\nBoswell,\nKylan\nOut\nG\nLeague\n-\nTwo-\nWay\n\n\n\nHall,\nPJ\nOut\nG\nLeague\n-\nTwo-\nWay\nKnueppel,\nKon\nOut\nInjury/Illness\n-\nLeft\nHamstring\nStrain\nSchroder,\nDennis\nOut\nInjury/Illness\n-\nLeft\nHamstring\nStrain",
+      "raw_text": "Ajayi,\nMichael\nOut\nG\nLeague\n-\nTwo-\nWay\nBoswell,\nKylan\nOut\nG\nLeague\n-\nTwo-\nWay\nHall,\nPJ\nOut\nG\nLeague\n-\nTwo-\nWay\nKnueppel,\nKon\nOut\nInjury/Illness\n-\nLeft\nHamstring\nStrain\nSchroder,\nDennis\nOut\nInjury/Illness\n-\nLeft\nHamstring\nStrain",
       "player_level_assessment_complete": false
     },
     {
@@ -249,8 +255,8 @@
       "away": "LAL",
       "home": "NOP",
       "team": "LAL",
-      "status": "not_submitted",
-      "raw_text": "NOT YET SUBMITTED",
+      "status": "reported_raw",
+      "raw_text": "Grimes,\nQuentin\nAvailable\nInjury/Illness\n-\nRight\nFinger\nSplint\nJames,\nBronny\nOut\nG\nLeague\n-\nOn\nAssignment\nThybulle,\nMatisse\nQuestionable\nInjury/Illness\n-\nBack\nSpasm",
       "player_level_assessment_complete": false
     },
     {
@@ -258,8 +264,8 @@
       "away": "LAL",
       "home": "NOP",
       "team": "NOP",
-      "status": "not_submitted",
-      "raw_text": "NOT YET SUBMITTED",
+      "status": "reported_raw",
+      "raw_text": "Dia,\nMalik\nDoubtful\nG\nLeague\n-\nTwo-\nWay\nJones,\nHerbert\nQuestionable\nInjury/Illness\n-\nRight\nKnee\nTendinitis\nMathurin,\nBennedict\nQuestionable\nInjury/Illness\n-\nLeft\nPlantar\nFasciitis\nMissi,\nYves\nQuestionable\nInjury/Illness\n-\nLeft\nKnee\nSoreness\nMurphy\nIII,\nTrey\nProbable\nInjury/Illness\n-\nBilateral\nPatellar\nTendinopathy\nMurray,\nDejounte\nOut\nInjury/Illness\n-\nLeft\nAnkle\nSprain\nPierre\nJr.,\nJaron\nQuestionable\nG\nLeague\n-\nTwo-\nWay\nReese,\nJulian\nDoubtful\nG\nLeague\n-\nTwo-\nWay",
       "player_level_assessment_complete": false
     },
     {
@@ -276,8 +282,8 @@
       "away": "NYK",
       "home": "MIL",
       "team": "MIL",
-      "status": "not_submitted",
-      "raw_text": "NOT YET SUBMITTED",
+      "status": "reported_raw",
+      "raw_text": "Jakucionis,\nKasparas\nOut\nG\nLeague\n-\nOn\nAssignment\nJaquez\nJr.,\nJaime\nQuestionable\nInjury/Illness\n-\nRight\nAnkle\nImpingement\nTurner,\nMyles\nOut\nInjury/Illness\n-\nRight\nMCL\nSprain",
       "player_level_assessment_complete": false
     },
     {
@@ -286,7 +292,7 @@
       "home": "DAL",
       "team": "ORL",
       "status": "reported_raw",
-      "raw_text": "Banchero,\nPaolo\nOut\nInjury/Illness\n-\nRight\nHigh\nAnkle\nSprain\n\n\n\nCastleton,\nColin\nOut\nG\nLeague\n-\nTwo-\nWay\nIsaac,\nJonathan\nOut\nInjury/Illness\n-\nLeft\nKnee\nInjury\nManagement\nNelson,\nIzaiyah\nOut\nInjury/Illness\n-\nLeft\nAnkle\ninjury\nrecovery\nPenda,\nNoah\nOut\nInjury/Illness\n-\nRight\nPartially\ntorn\nhamstring",
+      "raw_text": "Banchero,\nPaolo\nOut\nInjury/Illness\n-\nRight\nHigh\nAnkle\nSprain\nCastleton,\nColin\nOut\nG\nLeague\n-\nTwo-\nWay\nIsaac,\nJonathan\nOut\nInjury/Illness\n-\nLeft\nKnee\nInjury\nManagement\nNelson,\nIzaiyah\nOut\nInjury/Illness\n-\nLeft\nAnkle\ninjury\nrecovery\nPenda,\nNoah\nOut\nInjury/Illness\n-\nRight\nPartially\ntorn\nhamstring",
       "player_level_assessment_complete": false
     },
     {
@@ -294,8 +300,8 @@
       "away": "ORL",
       "home": "DAL",
       "team": "DAL",
-      "status": "not_submitted",
-      "raw_text": "NOT YET SUBMITTED",
+      "status": "reported_raw",
+      "raw_text": "Biberovic,\nTarik\nOut\nInjury/Illness\n-\nRight\nHeel\nBursitis\nde\nLarrea,\nSergio\nOut\nInjury/Illness\n-\nRight\nKnee\nSprain\nLawal,\nTobi\nOut\nInjury/Illness\n-\nRight\nGroin\nStrain\nLively\nII,\nDereck\nOut\nInjury/Illness\n-\nRight\nFoot\nSurgery\nMartin,\nCaleb\nDoubtful\nInjury/Illness\n-\nLeft\nAnkle\nSprain\nSasser,\nMarcus\nOut\nInjury/Illness\n-\nLeft\nTibialis\nPosterior\nTendinopathy",
       "player_level_assessment_complete": false
     },
     {
@@ -312,8 +318,8 @@
       "away": "TOR",
       "home": "SAS",
       "team": "SAS",
-      "status": "not_submitted",
-      "raw_text": "NOT YET SUBMITTED",
+      "status": "reported_raw",
+      "raw_text": "Castle,\nStephon\nOut\nInjury/Illness\n-\nRight\nHip\nInjury\nManagement\nChampagnie,\nJulian\nQuestionable\nInjury/Illness\n-\nLeft\nHamstring\nTightness\nHarris,\nTobias\nOut\nInjury/Illness\n-\nLeft\nCalf\nStrain\n\n\n\nQuaintance,\nJayden\nOut\nInjury/Illness\n-\nRight\nKnee\nSurgery",
       "player_level_assessment_complete": false
     },
     {

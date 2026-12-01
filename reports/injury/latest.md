@@ -1,6 +1,6 @@
 # Automatischer offizieller Personalstand
 
-Pruefzeit UTC: 2026-12-01T22:06:15.431744+00:00
+Pruefzeit UTC: 2026-12-01T23:15:00.297407+00:00
 Erfassung: captured_raw
 Keine Personalkorrektur, Empfehlung oder Wettfreigabe.
 
@@ -8,8 +8,18 @@ Tagesbericht ergaenzt: True
 
 [Letzter gesicherter Stand, nicht als neuer Abruf zu verstehen](last_good.json)
 
-Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-01_05_00PM.pdf
-Berichtszeit UTC: 2026-12-01T22:00:00+00:00
+Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-01_06_00PM.pdf
+Berichtszeit UTC: 2026-12-01T23:00:00+00:00
+
+## Abrufdiagnostik
+
+<pre>[
+  {
+    &quot;source&quot;: &quot;https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-01_06_15PM.pdf&quot;,
+    &quot;error&quot;: &quot;HTTPError&quot;,
+    &quot;detail&quot;: &quot;HTTP Error 403: Forbidden&quot;
+  }
+]</pre>
 
 ## 2026-12-01 IND@CLE IND
 Quellenstatus: reported_raw
@@ -26,7 +36,7 @@ Repair
 Surgery
 Haliburton,
 Tyrese
-Probable
+Available
 Injury/Illness
 -
 Left
@@ -34,7 +44,7 @@ Hamstring
 Strain
 McConnell,
 T.J.
-Questionable
+Available
 Injury/Illness
 -
 Left
@@ -63,7 +73,7 @@ Two-
 Way
 Harden,
 James
-Questionable
+Out
 Injury/Illness
 -
 Illness
@@ -183,7 +193,7 @@ Quellenstatus: reported_raw
 
 <pre>Barlow,
 Dominick
-Probable
+Available
 Injury/Illness
 -
 Low
@@ -234,13 +244,13 @@ Quellenstatus: reported_raw
 <pre>Alexander-
 Walker,
 Nickeil
-Questionable
+Available
 Injury/Illness
 -
 Illness
 Castro,
 Rafael
-Doubtful
+Out
 G
 League
 -
@@ -295,7 +305,7 @@ Repair
 Surgery
 Wilson,
 Jalen
-Doubtful
+Out
 G
 League
 -
@@ -307,7 +317,7 @@ Quellenstatus: reported_raw
 
 <pre>Antetokounmpo,
 Giannis
-Probable
+Available
 Injury/Illness
 -
 Left
@@ -342,7 +352,7 @@ Two-
 Way
 Larsson,
 Pelle
-Questionable
+Available
 Injury/Illness
 -
 Left
@@ -849,9 +859,75 @@ Quellenstatus: not_submitted
 <pre>NOT YET SUBMITTED</pre>
 
 ## 2026-12-02 MEM@DET DET
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Cunningham,
+Cade
+Questionable
+Injury/Illness
+-
+Right
+Knee
+Tendinopathy
+Duren,
+Jalen
+Out
+Injury/Illness
+-
+Right
+Hamstring
+Strain
+
+
+
+Huerter,
+Kevin
+Questionable
+Injury/Illness
+-
+Left
+Calf
+Contusion
+Jones,
+Isaac
+Questionable
+G
+League
+-
+Two-
+Way
+Okorie,
+Ebuka
+Out
+Injury/Illness
+-
+Left
+Oblique
+Strain
+Onyenso,
+Ugonna
+Out
+G
+League
+-
+Two-
+Way
+Prince,
+Taurean
+Out
+Injury/Illness
+-
+Right
+Knee
+Arthroscopy
+Reed,
+Paul
+Questionable
+Injury/Illness
+-
+Right
+Wrist
+Sprain</pre>
 
 ## 2026-12-02 CHA@BOS CHA
 Quellenstatus: reported_raw
@@ -872,9 +948,6 @@ League
 -
 Two-
 Way
-
-
-
 Hall,
 PJ
 Out
@@ -981,14 +1054,101 @@ Quellenstatus: not_submitted
 <pre>NOT YET SUBMITTED</pre>
 
 ## 2026-12-02 LAL@NOP LAL
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Grimes,
+Quentin
+Available
+Injury/Illness
+-
+Right
+Finger
+Splint
+James,
+Bronny
+Out
+G
+League
+-
+On
+Assignment
+Thybulle,
+Matisse
+Questionable
+Injury/Illness
+-
+Back
+Spasm</pre>
 
 ## 2026-12-02 LAL@NOP NOP
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Dia,
+Malik
+Doubtful
+G
+League
+-
+Two-
+Way
+Jones,
+Herbert
+Questionable
+Injury/Illness
+-
+Right
+Knee
+Tendinitis
+Mathurin,
+Bennedict
+Questionable
+Injury/Illness
+-
+Left
+Plantar
+Fasciitis
+Missi,
+Yves
+Questionable
+Injury/Illness
+-
+Left
+Knee
+Soreness
+Murphy
+III,
+Trey
+Probable
+Injury/Illness
+-
+Bilateral
+Patellar
+Tendinopathy
+Murray,
+Dejounte
+Out
+Injury/Illness
+-
+Left
+Ankle
+Sprain
+Pierre
+Jr.,
+Jaron
+Questionable
+G
+League
+-
+Two-
+Way
+Reese,
+Julian
+Doubtful
+G
+League
+-
+Two-
+Way</pre>
 
 ## 2026-12-02 NYK@MIL NYK
 Quellenstatus: not_submitted
@@ -996,9 +1156,33 @@ Quellenstatus: not_submitted
 <pre>NOT YET SUBMITTED</pre>
 
 ## 2026-12-02 NYK@MIL MIL
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Jakucionis,
+Kasparas
+Out
+G
+League
+-
+On
+Assignment
+Jaquez
+Jr.,
+Jaime
+Questionable
+Injury/Illness
+-
+Right
+Ankle
+Impingement
+Turner,
+Myles
+Out
+Injury/Illness
+-
+Right
+MCL
+Sprain</pre>
 
 ## 2026-12-02 ORL@DAL ORL
 Quellenstatus: reported_raw
@@ -1012,9 +1196,6 @@ Right
 High
 Ankle
 Sprain
-
-
-
 Castleton,
 Colin
 Out
@@ -1052,9 +1233,59 @@ torn
 hamstring</pre>
 
 ## 2026-12-02 ORL@DAL DAL
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Biberovic,
+Tarik
+Out
+Injury/Illness
+-
+Right
+Heel
+Bursitis
+de
+Larrea,
+Sergio
+Out
+Injury/Illness
+-
+Right
+Knee
+Sprain
+Lawal,
+Tobi
+Out
+Injury/Illness
+-
+Right
+Groin
+Strain
+Lively
+II,
+Dereck
+Out
+Injury/Illness
+-
+Right
+Foot
+Surgery
+Martin,
+Caleb
+Doubtful
+Injury/Illness
+-
+Left
+Ankle
+Sprain
+Sasser,
+Marcus
+Out
+Injury/Illness
+-
+Left
+Tibialis
+Posterior
+Tendinopathy</pre>
 
 ## 2026-12-02 TOR@SAS TOR
 Quellenstatus: not_submitted
@@ -1062,9 +1293,44 @@ Quellenstatus: not_submitted
 <pre>NOT YET SUBMITTED</pre>
 
 ## 2026-12-02 TOR@SAS SAS
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Castle,
+Stephon
+Out
+Injury/Illness
+-
+Right
+Hip
+Injury
+Management
+Champagnie,
+Julian
+Questionable
+Injury/Illness
+-
+Left
+Hamstring
+Tightness
+Harris,
+Tobias
+Out
+Injury/Illness
+-
+Left
+Calf
+Strain
+
+
+
+Quaintance,
+Jayden
+Out
+Injury/Illness
+-
+Right
+Knee
+Surgery</pre>
 
 ## 2026-12-02 SAC@PHX SAC
 Quellenstatus: not_submitted
