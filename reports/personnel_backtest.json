@@ -1,6 +1,6 @@
 {
   "schema": "personnel-backtest-v1",
-  "generated_at_utc": "2026-12-01T17:15:42.018636+00:00",
+  "generated_at_utc": "2026-12-01T17:29:19.374476+00:00",
   "execution_ok": true,
   "diagnostic_only": true,
   "betting_release": false,
@@ -25,10 +25,10 @@
       "test_games": 145,
       "coefficient_train_points_per_unit_share": -22.473754219729482,
       "coefficient_train_ci95": [
-        -28.33477867793443,
-        -15.96120920534409
+        -28.334778677934427,
+        -15.961209205344094
       ],
-      "coefficient_test_alone_points_per_unit_share": 2.6034957141509065,
+      "coefficient_test_alone_points_per_unit_share": 2.603495714150907,
       "coefficient_test_alone_ci95": [
         -16.415785536980994,
         21.06721664412543
@@ -36,10 +36,10 @@
       "points_per_10pp_missing_share_train": -2.247375421972948,
       "test_mae_baseline": 11.385712083895973,
       "test_mae_with_absence": 11.619663412937296,
-      "test_mae_change": 0.23395132904132201,
+      "test_mae_change": 0.23395132904132185,
       "test_mae_change_ci95": [
-        -0.25310924247896166,
-        0.7565272334068388
+        -0.25310924247896255,
+        0.7565272334068387
       ],
       "test_rmse_baseline": 14.511067807865208,
       "test_rmse_with_absence": 14.799378773220099,
@@ -60,9 +60,9 @@
         -25.220543770451854,
         -14.543165141640849
       ],
-      "coefficient_test_alone_points_per_unit_share": -1.5972802262716475,
+      "coefficient_test_alone_points_per_unit_share": -1.5972802262716477,
       "coefficient_test_alone_ci95": [
-        -19.49372098423161,
+        -19.493720984231608,
         15.651306912122356
       ],
       "points_per_10pp_missing_share_train": -2.0150191954811496,
