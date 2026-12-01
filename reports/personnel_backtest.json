@@ -1,0 +1,102 @@
+{
+  "schema": "personnel-backtest-v1",
+  "generated_at_utc": "2026-12-01T17:15:42.018636+00:00",
+  "execution_ok": true,
+  "diagnostic_only": true,
+  "betting_release": false,
+  "model_changed": false,
+  "method": "Retrospective test. Baseline: home margin ~ a + b*(recent mean margin difference), last 10 team games. Extension adds the difference of the rotation share missing in the game (regular players of the last 10 games who did not play, weighted by their recent minutes or production). Fit on train season, evaluate on test season; bootstrap 95% intervals, fixed seed.",
+  "limitations": [
+    "Absence is inferred from missing player log rows, not from official injury reports; rest, trades and coach decisions are not separated.",
+    "Regular means at least 3 appearances in the last 10 team games and last appearance for this team.",
+    "Baseline is a simple recent-margin model, not the paper model; the test shows whether absence share adds information, not a calibrated p.",
+    "Test season is the running season; small samples give wide intervals. min field is not a validated feature.",
+    "No betting release, no model change, no use in probabilities until reviewed."
+  ],
+  "input_sha256": {
+    "team_game_logs/season=2026": "7a1a3aa3f23325e9ef4ca97353ebd1c265fb1f6bad3586549f37658fc6c327a1",
+    "team_game_logs/season=2027": "e90d22b9e7c9a7668a4c66d0cf0cf36e1d2b969ca600c0034747f3aa7c29565d",
+    "player_game_logs/season=2026": "c24f8e9687b8b55bb8f0cc720a7184a8e76b79eb7a34ed8c5d19348e12e196ed",
+    "player_game_logs/season=2027": "00f0ffb9aac206cd01d379d316576d5538f289bc31cecc78839d84990fa1417a"
+  },
+  "results": {
+    "minutes": {
+      "train_games": 1069,
+      "test_games": 145,
+      "coefficient_train_points_per_unit_share": -22.473754219729482,
+      "coefficient_train_ci95": [
+        -28.33477867793443,
+        -15.96120920534409
+      ],
+      "coefficient_test_alone_points_per_unit_share": 2.6034957141509065,
+      "coefficient_test_alone_ci95": [
+        -16.415785536980994,
+        21.06721664412543
+      ],
+      "points_per_10pp_missing_share_train": -2.247375421972948,
+      "test_mae_baseline": 11.385712083895973,
+      "test_mae_with_absence": 11.619663412937296,
+      "test_mae_change": 0.23395132904132201,
+      "test_mae_change_ci95": [
+        -0.25310924247896166,
+        0.7565272334068388
+      ],
+      "test_rmse_baseline": 14.511067807865208,
+      "test_rmse_with_absence": 14.799378773220099,
+      "checks": {
+        "train_ci_excludes_zero_negative": true,
+        "test_coefficient_same_sign": false,
+        "test_mae_improves_with_ci": false
+      },
+      "effect_supported": false,
+      "status": "evaluated",
+      "games_without_player_rows": 0
+    },
+    "production": {
+      "train_games": 1069,
+      "test_games": 145,
+      "coefficient_train_points_per_unit_share": -20.150191954811497,
+      "coefficient_train_ci95": [
+        -25.220543770451854,
+        -14.543165141640849
+      ],
+      "coefficient_test_alone_points_per_unit_share": -1.5972802262716475,
+      "coefficient_test_alone_ci95": [
+        -19.49372098423161,
+        15.651306912122356
+      ],
+      "points_per_10pp_missing_share_train": -2.0150191954811496,
+      "test_mae_baseline": 11.385712083895973,
+      "test_mae_with_absence": 11.525046987530118,
+      "test_mae_change": 0.13933490363414516,
+      "test_mae_change_ci95": [
+        -0.3638472358254127,
+        0.6705265401302097
+      ],
+      "test_rmse_baseline": 14.511067807865208,
+      "test_rmse_with_absence": 14.66474164963071,
+      "checks": {
+        "train_ci_excludes_zero_negative": true,
+        "test_coefficient_same_sign": true,
+        "test_mae_improves_with_ci": false
+      },
+      "effect_supported": false,
+      "status": "evaluated",
+      "games_without_player_rows": 0
+    }
+  },
+  "data_quality": {
+    "2026": {
+      "games_used": 1225,
+      "games_skipped_invalid_pair": 5,
+      "player_rows": 26651,
+      "player_rows_min_unparsed": 0
+    },
+    "2027": {
+      "games_used": 302,
+      "games_skipped_invalid_pair": 1,
+      "player_rows": 6729,
+      "player_rows_min_unparsed": 0
+    }
+  }
+}
