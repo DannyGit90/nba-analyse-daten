@@ -1,11 +1,11 @@
 # Spieler-ID-Zuordnungen
 
-Verarbeitungszeit UTC: 2026-12-01T18:11:11.403665+00:00
+Verarbeitungszeit UTC: 2026-12-01T19:21:06.167279+00:00
 Ausfuehrung erfolgreich: True
 Datenbankabgleich, keine sportliche Bewertung und keine Wettfreigabe.
 
-Datensaetze: 79; zugeordnet: 75; offen: 4
-Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 23
+Datensaetze: 83; zugeordnet: 79; offen: 4
+Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 22
 [Quellen und Abgleichdetails](identities_latest.json) | [Spielerstatus](players_latest.md)
 
 | Spieltag ET / Partie / Team | Namenskandidat | Datenbankname | Spieler-ID (DB) | Abgleichstatus | Kaderdatum |
@@ -58,6 +58,10 @@ Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 23
 | 2026-12-01 TOR HOU TOR | Barrett, RJ | RJ Barrett | 1629628 | unique_exact_name_and_prior_team_reference | 2026-11-30 |
 | 2026-12-01 TOR HOU TOR | Graves, Allen | Allen Graves | 1643512 | unique_exact_name_and_prior_team_reference | 2026-11-30 |
 | 2026-12-01 TOR HOU TOR | Leonard, Kawhi | Kawhi Leonard | 202695 | unique_exact_name_and_prior_team_reference | 2026-11-30 |
+| 2026-12-01 TOR HOU HOU | Copeland, Quadir | Quadir Copeland | 1643595 | unique_exact_name_and_prior_team_reference | 2026-11-30 |
+| 2026-12-01 TOR HOU HOU | Crawford, Isaiah | Isaiah Crawford | 1642384 | unique_exact_name_and_prior_team_reference | 2026-11-30 |
+| 2026-12-01 TOR HOU HOU | Phillips, Julian | Julian Phillips | 1641763 | unique_exact_name_and_prior_team_reference | 2026-11-30 |
+| 2026-12-01 TOR HOU HOU | VanVleet, Fred | Fred VanVleet | 1627832 | unique_exact_name_and_prior_team_reference | 2026-11-30 |
 | 2026-12-01 LAC PHX LAC | Beal, Bradley | Bradley Beal | 203078 | unique_exact_name_and_prior_team_reference | 2026-11-30 |
 | 2026-12-01 LAC PHX LAC | Christie, Cam | Cam Christie | 1642353 | unique_exact_name_and_prior_team_reference | 2026-11-30 |
 | 2026-12-01 LAC PHX LAC | Martinelli, Nick | Nick Martinelli | 1643568 | unique_exact_name_and_prior_team_reference | 2026-11-30 |

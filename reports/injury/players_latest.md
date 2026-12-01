@@ -1,11 +1,11 @@
 # Strukturierte Spielerstatus-Daten
 
-Verarbeitungszeit UTC: 2026-12-01T18:11:08.784573+00:00
+Verarbeitungszeit UTC: 2026-12-01T19:21:03.870693+00:00
 Ausfuehrung erfolgreich: True
 Namenskandidaten ohne verifizierte Spieler-ID. Keine Rollenbewertung oder Wettfreigabe.
 
-Quellenzeit UTC: 2026-12-01T18:00:00+00:00
-Datensaetze: 79; ungeklaerte Abschnitte: 0
+Quellenzeit UTC: 2026-12-01T19:15:00+00:00
+Datensaetze: 83; ungeklaerte Abschnitte: 0
 [Vollstaendige Datensaetze und Originaltext](players_latest.json) | [Quellbericht](latest.json)
 
 ## 2026-12-01 IND CLE IND
@@ -92,9 +92,9 @@ Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
-| Clarkson, Jordan | Questionable | Injury/Illness -Right Plantar Fasciitis |
+| Clarkson, Jordan | Out | Injury/Illness -Right Plantar Fasciitis |
 | Drummond, Andre | Out | Injury/Illness -Concussion |
-| Hart, Josh | Questionable | Injury/Illness -Left Calf Tightness |
+| Hart, Josh | Out | Injury/Illness -Left Calf Tightness |
 
 ## 2026-12-01 NYK CHI CHI
 Quellenstatus: reported_raw; Parser vollstaendig: True
@@ -120,11 +120,15 @@ Offene Parserbefunde: keine
 | Leonard, Kawhi | Out | Injury/Illness -Left Knee Injury Management |
 
 ## 2026-12-01 TOR HOU HOU
-Quellenstatus: not_submitted; Parser vollstaendig: True
+Quellenstatus: reported_raw; Parser vollstaendig: True
 Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Copeland, Quadir | Out | G League -Two-Way |
+| Crawford, Isaiah | Out | Injury/Illness -Left Knee Hyperextension |
+| Phillips, Julian | Out | G League -Two-Way |
+| VanVleet, Fred | Out | Injury/Illness -Right Knee Injury Management |
 
 ## 2026-12-01 LAC PHX LAC
 Quellenstatus: reported_raw; Parser vollstaendig: True
@@ -136,7 +140,7 @@ Offene Parserbefunde: keine
 | Christie, Cam | Out | G League -Two-Way |
 | Martinelli, Nick | Out | G League -Two-Way |
 | Miller, Jordan | Out | Injury/Illness -Left Rotator Cuff Surgery |
-| Niederhauser, Yanic Konan | Questionable | Injury/Illness -Right Toe Soreness |
+| Niederhauser, Yanic Konan | Out | Injury/Illness -Right Toe Soreness |
 
 ## 2026-12-01 LAC PHX PHX
 Quellenstatus: reported_raw; Parser vollstaendig: True

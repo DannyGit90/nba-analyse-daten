@@ -1,6 +1,6 @@
 # Automatischer offizieller Personalstand
 
-Pruefzeit UTC: 2026-12-01T18:11:07.754984+00:00
+Pruefzeit UTC: 2026-12-01T19:21:03.383210+00:00
 Erfassung: captured_raw
 Keine Personalkorrektur, Empfehlung oder Wettfreigabe.
 
@@ -8,8 +8,8 @@ Tagesbericht ergaenzt: True
 
 [Letzter gesicherter Stand, nicht als neuer Abruf zu verstehen](last_good.json)
 
-Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-01_01_00PM.pdf
-Berichtszeit UTC: 2026-12-01T18:00:00+00:00
+Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-01_02_15PM.pdf
+Berichtszeit UTC: 2026-12-01T19:15:00+00:00
 
 ## 2026-12-01 IND@CLE IND
 Quellenstatus: reported_raw
@@ -356,7 +356,7 @@ Quellenstatus: reported_raw
 
 <pre>Clarkson,
 Jordan
-Questionable
+Out
 Injury/Illness
 -
 Right
@@ -370,7 +370,7 @@ Injury/Illness
 Concussion
 Hart,
 Josh
-Questionable
+Out
 Injury/Illness
 -
 Left
@@ -457,9 +457,41 @@ Injury
 Management</pre>
 
 ## 2026-12-01 TOR@HOU HOU
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Copeland,
+Quadir
+Out
+G
+League
+-
+Two-
+Way
+Crawford,
+Isaiah
+Out
+Injury/Illness
+-
+Left
+Knee
+Hyperextension
+Phillips,
+Julian
+Out
+G
+League
+-
+Two-
+Way
+VanVleet,
+Fred
+Out
+Injury/Illness
+-
+Right
+Knee
+Injury
+Management</pre>
 
 ## 2026-12-01 LAC@PHX LAC
 Quellenstatus: reported_raw
@@ -501,7 +533,7 @@ Surgery
 Niederhauser,
 Yanic
 Konan
-Questionable
+Out
 Injury/Illness
 -
 Right
@@ -547,6 +579,9 @@ League
 -
 Two-
 Way
+
+
+
 Jackson
 Jr.,
 Jaren
@@ -587,9 +622,6 @@ ACL
 Repair
 /
 Surgery
-
-
-
 Curry,
 Stephen
 Out
@@ -700,6 +732,9 @@ Injury/Illness
 Right
 Quadriceps
 Contusion
+
+
+
 Krejci,
 Vit
 Out
@@ -726,9 +761,6 @@ Injury/Illness
 Right
 Meniscus
 Surgery
-
-
-
 Williams
 III,
 Robert
