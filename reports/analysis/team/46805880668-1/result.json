@@ -1,0 +1,57 @@
+{
+  "schema": "team-analysis-v1",
+  "generated_at_utc": "2026-12-02T03:53:54.816425+00:00",
+  "source_generated_at_utc": "2026-12-02T03:52:52.973618+00:00",
+  "protocol": "season-prior10-paper-v1",
+  "execution_ok": true,
+  "method": "Unweighted per-game source means; not possession-weighted, opponent-adjusted or independent validation. Last10 is a subset of season, not independent confirmation.",
+  "fixtures": [],
+  "analysis_complete": false,
+  "betting_release": false,
+  "run_id": "46805880668",
+  "source_commit_sha": "eeb3932ec17083f8c4a65dc972f5a9d7421f5390",
+  "personnel_evidence": {
+    "status": "bound_snapshot_only",
+    "published_at_utc": "2026-12-02T03:45:00+00:00",
+    "source": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-01_10_45PM.pdf",
+    "raw_sha256": "6fadf6eccc57a03e5d6cc385e612820c0eb8b38ed96655d405a37078accacdc2",
+    "players_sha256": "47904799e0a873233ee2f8b955018e9a788e14daadf8010740428d3abc19b6ed",
+    "identities_sha256": "95fb540c272e05e1d9b0033961aad90dbcec10257bb5fe37cf28b6fc9278919d",
+    "latest_available_verified": false,
+    "role_assessment_complete": false,
+    "historical_publication_verified": false
+  },
+  "role_profiles": {
+    "status": "no_pregame_teams",
+    "source": "https://basketball-data.billmill.org/nba/nba.duckdb",
+    "read_only": true,
+    "source_read_attempted": false,
+    "role_assessment_complete": false,
+    "limitations": [
+      "Last ten source-known completed regular-season team games; no independent completion or publication verification.",
+      "Means use returned player records, not assumed appearances. Missing rows are not zero-filled or labelled injured.",
+      "Attempts, assists and rebounds describe recorded contributions, not causal impact or complete basketball roles.",
+      "Recent teammates are not verified current roster members, available replacements or lineup-compatible substitutes.",
+      "No minutes conversion, scenario weights, point adjustments or probability changes."
+    ],
+    "team_profiles": 0,
+    "errors": []
+  },
+  "replacement_review": {
+    "status": "no_pregame_teams",
+    "source": "https://basketball-data.billmill.org/nba/nba.duckdb",
+    "read_only": true,
+    "source_read_attempted": false,
+    "role_assessment_complete": false,
+    "historical_publication_verified": false,
+    "team_reviews": 0,
+    "errors": []
+  },
+  "offer_bridge": {
+    "status": "no_pregame_games",
+    "errors": [],
+    "games_bound": 0,
+    "selection_count": 0,
+    "analysis_complete": false
+  }
+}
