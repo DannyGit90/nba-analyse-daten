@@ -1,0 +1,301 @@
+{
+  "schema": "team-analysis-summary-v1",
+  "generated_at_utc": "2026-12-02T02:27:03.536597+00:00",
+  "source_commit_sha": "d3178c8607fa5a4a5cf3237a877a2fd8b17e319c",
+  "team_execution_ok": true,
+  "personnel_status": "bound_snapshot_only",
+  "role_profiles": {
+    "status": "observed_contributions_only",
+    "source": "https://basketball-data.billmill.org/nba/nba.duckdb",
+    "read_only": true,
+    "source_read_attempted": true,
+    "role_assessment_complete": false,
+    "limitations": [
+      "Last ten source-known completed regular-season team games; no independent completion or publication verification.",
+      "Means use returned player records, not assumed appearances. Missing rows are not zero-filled or labelled injured.",
+      "Attempts, assists and rebounds describe recorded contributions, not causal impact or complete basketball roles.",
+      "Recent teammates are not verified current roster members, available replacements or lineup-compatible substitutes.",
+      "No minutes conversion, scenario weights, point adjustments or probability changes."
+    ],
+    "team_profiles": 4,
+    "errors": []
+  },
+  "analysis_complete": false,
+  "betting_release": false,
+  "fixtures": [
+    {
+      "game_id": "0022600319",
+      "status": "started_not_assessed",
+      "profiles": {},
+      "replacement_review": {},
+      "offer_bridge": {
+        "status": null,
+        "selection_count": null,
+        "error": null,
+        "team_context": null
+      }
+    },
+    {
+      "game_id": "0022600320",
+      "status": "started_not_assessed",
+      "profiles": {},
+      "replacement_review": {},
+      "offer_bridge": {
+        "status": null,
+        "selection_count": null,
+        "error": null,
+        "team_context": null
+      }
+    },
+    {
+      "game_id": "0022600321",
+      "status": "started_not_assessed",
+      "profiles": {},
+      "replacement_review": {},
+      "offer_bridge": {
+        "status": null,
+        "selection_count": null,
+        "error": null,
+        "team_context": null
+      }
+    },
+    {
+      "game_id": "0022600322",
+      "status": "started_not_assessed",
+      "profiles": {},
+      "replacement_review": {},
+      "offer_bridge": {
+        "status": null,
+        "selection_count": null,
+        "error": null,
+        "team_context": null
+      }
+    },
+    {
+      "game_id": "0022600323",
+      "status": "started_not_assessed",
+      "profiles": {},
+      "replacement_review": {},
+      "offer_bridge": {
+        "status": null,
+        "selection_count": null,
+        "error": null,
+        "team_context": null
+      }
+    },
+    {
+      "game_id": "0022600324",
+      "status": "started_not_assessed",
+      "profiles": {},
+      "replacement_review": {},
+      "offer_bridge": {
+        "status": null,
+        "selection_count": null,
+        "error": null,
+        "team_context": null
+      }
+    },
+    {
+      "game_id": "0022600326",
+      "status": "descriptive_team_analysis_only",
+      "profiles": {
+        "home": {
+          "status": "observed_contributions_only",
+          "team_game_count": 10,
+          "error": null
+        },
+        "away": {
+          "status": "observed_contributions_only",
+          "team_game_count": 10,
+          "error": null
+        }
+      },
+      "replacement_review": {
+        "home": {
+          "status": "evidence_screen_only",
+          "candidate_count": 0,
+          "available_full_participation_count": 3,
+          "candidates": [],
+          "available_full_participants": [
+            {
+              "player_id": "1629001",
+              "source_name": "Melton, De'Anthony",
+              "participation_share": 1.0,
+              "recorded_fga_share": 0.10604332953249715,
+              "recorded_fga_rank": 3
+            },
+            {
+              "player_id": "1630611",
+              "source_name": "Santos, Gui",
+              "participation_share": 1.0,
+              "recorded_fga_share": 0.06955530216647662,
+              "recorded_fga_rank": 7
+            },
+            {
+              "player_id": "1641764",
+              "source_name": "Podziemski, Brandin",
+              "participation_share": 1.0,
+              "recorded_fga_share": 0.14367160775370583,
+              "recorded_fga_rank": 2
+            }
+          ],
+          "error": null
+        },
+        "away": {
+          "status": "evidence_screen_only",
+          "candidate_count": 0,
+          "available_full_participation_count": 0,
+          "candidates": [],
+          "available_full_participants": [],
+          "error": null
+        }
+      },
+      "offer_bridge": {
+        "status": "offers_bound_unassessed",
+        "selection_count": 6,
+        "error": null,
+        "team_context": {
+          "home": {
+            "personnel_status": "reported_statuses_only",
+            "reported_status_counts": {
+              "Out": 4,
+              "Available": 3
+            },
+            "unresolved_identity_names": [
+              "Porzingis, Kristaps"
+            ],
+            "rest_days": 1,
+            "reported_out_recorded_fga_share": 0.014823261117445839,
+            "reported_out_without_profile": 2,
+            "conditional_recorded_fga_share": 0.0,
+            "conditional_without_profile": 0,
+            "candidate_names": [],
+            "share_note": "Shares are recorded attempt shares of named players in the selected recent window; they are not expected loss or impact."
+          },
+          "away": {
+            "personnel_status": "reported_statuses_only",
+            "reported_status_counts": {
+              "Out": 6
+            },
+            "unresolved_identity_names": [],
+            "rest_days": 1,
+            "reported_out_recorded_fga_share": 0.08442330558858502,
+            "reported_out_without_profile": 2,
+            "conditional_recorded_fga_share": 0.0,
+            "conditional_without_profile": 0,
+            "candidate_names": [],
+            "share_note": "Shares are recorded attempt shares of named players in the selected recent window; they are not expected loss or impact."
+          }
+        }
+      }
+    },
+    {
+      "game_id": "0022600325",
+      "status": "descriptive_team_analysis_only",
+      "profiles": {
+        "home": {
+          "status": "observed_contributions_only",
+          "team_game_count": 10,
+          "error": null
+        },
+        "away": {
+          "status": "observed_contributions_only",
+          "team_game_count": 10,
+          "error": null
+        }
+      },
+      "replacement_review": {
+        "home": {
+          "status": "evidence_screen_only",
+          "candidate_count": 1,
+          "available_full_participation_count": 0,
+          "candidates": [
+            {
+              "player_id": "1630166",
+              "source_name": "Avdija, Deni",
+              "participation_share": 0.8,
+              "recorded_fga_share": 0.1516533637400228,
+              "recorded_fga_rank": 2
+            }
+          ],
+          "available_full_participants": [],
+          "error": null
+        },
+        "away": {
+          "status": "evidence_screen_only",
+          "candidate_count": 0,
+          "available_full_participation_count": 1,
+          "candidates": [],
+          "available_full_participants": [
+            {
+              "player_id": "1642866",
+              "source_name": "Beringer, Joan",
+              "participation_share": 1.0,
+              "recorded_fga_share": 0.017772511848341232,
+              "recorded_fga_rank": 9
+            }
+          ],
+          "error": null
+        }
+      },
+      "offer_bridge": {
+        "status": "offers_bound_unassessed",
+        "selection_count": 6,
+        "error": null,
+        "team_context": {
+          "home": {
+            "personnel_status": "reported_statuses_only",
+            "reported_status_counts": {
+              "Available": 1,
+              "Out": 6
+            },
+            "unresolved_identity_names": [
+              "Yang, Hansen"
+            ],
+            "rest_days": 1,
+            "reported_out_recorded_fga_share": 0.18244013683010263,
+            "reported_out_without_profile": 3,
+            "conditional_recorded_fga_share": 0.0,
+            "conditional_without_profile": 0,
+            "candidate_names": [
+              "Avdija, Deni"
+            ],
+            "share_note": "Shares are recorded attempt shares of named players in the selected recent window; they are not expected loss or impact."
+          },
+          "away": {
+            "personnel_status": "reported_statuses_only",
+            "reported_status_counts": {
+              "Out": 4,
+              "Available": 1
+            },
+            "unresolved_identity_names": [],
+            "rest_days": 1,
+            "reported_out_recorded_fga_share": 0.16587677725118483,
+            "reported_out_without_profile": 2,
+            "conditional_recorded_fga_share": 0.0,
+            "conditional_without_profile": 0,
+            "candidate_names": [],
+            "share_note": "Shares are recorded attempt shares of named players in the selected recent window; they are not expected loss or impact."
+          }
+        }
+      }
+    }
+  ],
+  "replacement_review": {
+    "status": "evidence_screen_only",
+    "source": "https://basketball-data.billmill.org/nba/nba.duckdb",
+    "read_only": true,
+    "source_read_attempted": true,
+    "role_assessment_complete": false,
+    "historical_publication_verified": false,
+    "team_reviews": 4,
+    "errors": []
+  },
+  "offer_bridge": {
+    "status": "offers_bound_unassessed",
+    "errors": [],
+    "games_bound": 2,
+    "selection_count": 12,
+    "analysis_complete": false
+  }
+}
