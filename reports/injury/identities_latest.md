@@ -1,11 +1,11 @@
 # Spieler-ID-Zuordnungen
 
-Verarbeitungszeit UTC: 2026-12-02T22:07:57.837307+00:00
+Verarbeitungszeit UTC: 2026-12-02T23:25:01.189884+00:00
 Ausfuehrung erfolgreich: True
 Datenbankabgleich, keine sportliche Bewertung und keine Wettfreigabe.
 
-Datensaetze: 120; zugeordnet: 113; offen: 7
-Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 3
+Datensaetze: 125; zugeordnet: 118; offen: 7
+Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 2
 [Quellen und Abgleichdetails](identities_latest.json) | [Spielerstatus](players_latest.md)
 
 | Spieltag ET / Partie / Team | Namenskandidat | Datenbankname | Spieler-ID (DB) | Abgleichstatus | Kaderdatum |
@@ -125,6 +125,11 @@ Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 3
 | 2026-12-03 WAS MIA MIA | Antetokounmpo, Giannis | Giannis Antetokounmpo | 203507 | unique_exact_name_and_prior_team_reference | 2026-12-01 |
 | 2026-12-03 WAS MIA MIA | Johnson, Keshad | Keshad Johnson | 1642352 | unique_exact_name_and_prior_team_reference | 2026-12-01 |
 | 2026-12-03 WAS MIA MIA | Larsson, Pelle | Pelle Larsson | 1641796 | unique_exact_name_and_prior_team_reference | 2026-12-01 |
+| 2026-12-03 CLE CHI CLE | Harden, James | James Harden | 201935 | unique_exact_name_and_prior_team_reference | 2026-12-01 |
+| 2026-12-03 CLE CHI CLE | Mobley, Evan | Evan Mobley | 1630596 | unique_exact_name_and_prior_team_reference | 2026-12-01 |
+| 2026-12-03 CLE CHI CLE | Omier, Norchad | Norchad Omier | 1641807 | unique_exact_name_and_prior_team_reference | 2026-12-01 |
+| 2026-12-03 CLE CHI CLE | Tomlin, Nae&#x27;Qwan | Nae&#x27;Qwan Tomlin | 1641772 | unique_exact_name_and_prior_team_reference | 2026-12-01 |
+| 2026-12-03 CLE CHI CLE | Udeh Jr., Ernest | Ernest Udeh Jr. | 1643640 | unique_exact_name_and_prior_team_reference | 2026-12-01 |
 | 2026-12-03 CLE CHI CHI | Awaka, Tobe | Tobe Awaka | 1643591 | unique_exact_name_and_prior_team_reference | 2026-12-01 |
 | 2026-12-03 CLE CHI CHI | Miller, Leonard | Leonard Miller | 1631159 | unique_exact_name_and_prior_team_reference | 2026-12-01 |
 | 2026-12-03 CLE CHI CHI | Powell, Norman | Norman Powell | 1626181 | unique_exact_name_and_prior_team_reference | 2026-12-01 |

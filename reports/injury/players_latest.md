@@ -1,11 +1,11 @@
 # Strukturierte Spielerstatus-Daten
 
-Verarbeitungszeit UTC: 2026-12-02T22:07:55.937627+00:00
+Verarbeitungszeit UTC: 2026-12-02T23:24:58.995265+00:00
 Ausfuehrung erfolgreich: True
 Namenskandidaten ohne verifizierte Spieler-ID. Keine Rollenbewertung oder Wettfreigabe.
 
-Quellenzeit UTC: 2026-12-02T22:00:00+00:00
-Datensaetze: 120; ungeklaerte Abschnitte: 0
+Quellenzeit UTC: 2026-12-02T23:15:00+00:00
+Datensaetze: 125; ungeklaerte Abschnitte: 0
 [Vollstaendige Datensaetze und Originaltext](players_latest.json) | [Quellbericht](latest.json)
 
 ## 2026-12-02 DEN PHI DEN
@@ -30,7 +30,7 @@ Offene Parserbefunde: keine
 | Brown, Jaylen | Out | Injury/Illness -Left Hamstring Injury Management |
 | Embiid, Joel | Out | Injury/Illness -Right Foot Plantar Fascia Injury Management |
 | Hukporti, Ariel | Out | Injury/Illness -Right Achilles Tendon Rupture / Tear |
-| James, LeBron | Doubtful | Injury/Illness -Low Back/Sciatica Management |
+| James, LeBron | Out | Injury/Illness -Low Back/Sciatica Management |
 | Wade, Dean | Out | Injury/Illness -Left Hamstring Injury Management |
 
 ## 2026-12-02 MEM DET MEM
@@ -54,12 +54,12 @@ Offene Parserbefunde: keine
 |---|---|---|
 | Cunningham, Cade | Out | Injury/Illness -Right Knee Tendinopathy |
 | Duren, Jalen | Out | Injury/Illness -Right Hamstring Strain |
-| Huerter, Kevin | Questionable | Injury/Illness -Left Calf Contusion |
-| Jones, Isaac | Questionable | G League -Two-Way |
+| Huerter, Kevin | Available | Injury/Illness -Left Calf Contusion |
+| Jones, Isaac | Out | G League -Two-Way |
 | Okorie, Ebuka | Out | Injury/Illness -Left Oblique Strain |
 | Onyenso, Ugonna | Out | G League -Two-Way |
 | Prince, Taurean | Out | Injury/Illness -Right Knee Arthroscopy |
-| Reed, Paul | Questionable | Injury/Illness -Right Wrist Sprain |
+| Reed, Paul | Available | Injury/Illness -Right Wrist Sprain |
 
 ## 2026-12-02 CHA BOS CHA
 Quellenstatus: reported_raw; Parser vollstaendig: True
@@ -125,7 +125,7 @@ Offene Parserbefunde: keine
 |---|---|---|
 | Castro, Rafael | Questionable | G League -Two-Way |
 | Gueye, Mouhamed | Out | Injury/Illness -Left Foot Fracture |
-| Landale, Jock | Questionable | Injury/Illness -Right Great Toe Sprain |
+| Landale, Jock | Available | Injury/Illness -Right Great Toe Sprain |
 | McCollum, CJ | Out | Injury/Illness -Left Calf Strain |
 | Newell, Asa | Out | Injury/Illness -Left Great Toe Surgery |
 | Veesaar, Henri | Out | Injury/Illness -Right ACL Repair / Surgery |
@@ -164,7 +164,7 @@ Offene Parserbefunde: keine
 |---|---|---|
 | Clarkson, Jordan | Out | Injury/Illness -Right Plantar Fasciitis |
 | Drummond, Andre | Out | Injury/Illness -Concussion |
-| Hart, Josh | Questionable | Injury/Illness -Left Calf Tightness |
+| Hart, Josh | Probable | Injury/Illness -Left Calf Tightness |
 
 ## 2026-12-02 NYK MIL MIL
 Quellenstatus: reported_raw; Parser vollstaendig: True
@@ -292,11 +292,16 @@ Offene Parserbefunde: keine
 | Larsson, Pelle | Available | Injury/Illness -Left Hip Inflammation |
 
 ## 2026-12-03 CLE CHI CLE
-Quellenstatus: not_submitted; Parser vollstaendig: True
+Quellenstatus: reported_raw; Parser vollstaendig: True
 Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Harden, James | Questionable | Injury/Illness -Illness |
+| Mobley, Evan | Out | Injury/Illness -Left Great Toe Sprain |
+| Omier, Norchad | Out | G League -Two-Way |
+| Tomlin, Nae&#x27;Qwan | Out | Injury/Illness -Low Back Stress Reaction |
+| Udeh Jr., Ernest | Out | G League -Two-Way |
 
 ## 2026-12-03 CLE CHI CHI
 Quellenstatus: reported_raw; Parser vollstaendig: True

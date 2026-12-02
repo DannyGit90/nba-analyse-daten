@@ -1,6 +1,6 @@
 # Automatischer offizieller Personalstand
 
-Pruefzeit UTC: 2026-12-02T22:07:54.866756+00:00
+Pruefzeit UTC: 2026-12-02T23:24:58.325778+00:00
 Erfassung: captured_raw
 Keine Personalkorrektur, Empfehlung oder Wettfreigabe.
 
@@ -8,8 +8,8 @@ Tagesbericht ergaenzt: True
 
 [Letzter gesicherter Stand, nicht als neuer Abruf zu verstehen](last_good.json)
 
-Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-02_05_00PM.pdf
-Berichtszeit UTC: 2026-12-02T22:00:00+00:00
+Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-02_06_15PM.pdf
+Berichtszeit UTC: 2026-12-02T23:15:00+00:00
 
 ## 2026-12-02 DEN@PHI DEN
 Quellenstatus: reported_raw
@@ -99,7 +99,7 @@ Rupture
 Tear
 James,
 LeBron
-Doubtful
+Out
 Injury/Illness
 -
 Low
@@ -194,7 +194,7 @@ Hamstring
 Strain
 Huerter,
 Kevin
-Questionable
+Available
 Injury/Illness
 -
 Left
@@ -202,7 +202,7 @@ Calf
 Contusion
 Jones,
 Isaac
-Questionable
+Out
 G
 League
 -
@@ -234,7 +234,7 @@ Knee
 Arthroscopy
 Reed,
 Paul
-Questionable
+Available
 Injury/Illness
 -
 Right
@@ -456,7 +456,7 @@ Foot
 Fracture
 Landale,
 Jock
-Questionable
+Available
 Injury/Illness
 -
 Right
@@ -616,7 +616,7 @@ Injury/Illness
 Concussion
 Hart,
 Josh
-Questionable
+Probable
 Injury/Illness
 -
 Left
@@ -1091,9 +1091,49 @@ Hip
 Inflammation</pre>
 
 ## 2026-12-03 CLE@CHI CLE
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Harden,
+James
+Questionable
+Injury/Illness
+-
+Illness
+Mobley,
+Evan
+Out
+Injury/Illness
+-
+Left
+Great
+Toe
+Sprain
+Omier,
+Norchad
+Out
+G
+League
+-
+Two-
+Way
+Tomlin,
+Nae&#x27;Qwan
+Out
+Injury/Illness
+-
+Low
+Back
+Stress
+Reaction
+Udeh
+Jr.,
+Ernest
+Out
+G
+League
+-
+Two-
+Way</pre>
 
 ## 2026-12-03 CLE@CHI CHI
 Quellenstatus: reported_raw
