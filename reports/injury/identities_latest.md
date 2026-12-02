@@ -1,11 +1,11 @@
 # Spieler-ID-Zuordnungen
 
-Verarbeitungszeit UTC: 2026-12-02T20:08:14.962009+00:00
+Verarbeitungszeit UTC: 2026-12-02T22:07:57.837307+00:00
 Ausfuehrung erfolgreich: True
 Datenbankabgleich, keine sportliche Bewertung und keine Wettfreigabe.
 
-Datensaetze: 95; zugeordnet: 90; offen: 5
-Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 9
+Datensaetze: 120; zugeordnet: 113; offen: 7
+Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 3
 [Quellen und Abgleichdetails](identities_latest.json) | [Spielerstatus](players_latest.md)
 
 | Spieltag ET / Partie / Team | Namenskandidat | Datenbankname | Spieler-ID (DB) | Abgleichstatus | Kaderdatum |
@@ -105,6 +105,31 @@ Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 9
 | 2026-12-02 SAC PHX SAC | Mogbo, Jonathan | Jonathan Mogbo | 1642367 | unique_exact_name_and_prior_team_reference | 2026-12-01 |
 | 2026-12-02 SAC PHX SAC | Pedulla, Sean | Sean Pedulla | 1642951 | unique_exact_name_and_prior_team_reference | 2026-12-01 |
 | 2026-12-02 SAC PHX SAC | Simmons, Ben | Ben Simmons | 1627732 | unique_exact_name_and_prior_team_reference | 2026-12-01 |
+| 2026-12-02 SAC PHX PHX | Green, Jalen | Jalen Green | 1630224 | unique_exact_name_and_prior_team_reference | 2026-12-01 |
+| 2026-12-02 SAC PHX PHX | Williams, Mark | Mark Williams | 1631109 | unique_exact_name_and_prior_team_reference | 2026-12-01 |
+| 2026-12-02 MIN LAC MIN | Ball, LaMelo | LaMelo Ball | 1630163 | unique_exact_name_and_prior_team_reference | 2026-12-01 |
+| 2026-12-02 MIN LAC MIN | Clark, Jaylen | Jaylen Clark | 1641740 | unique_exact_name_and_prior_team_reference | 2026-12-01 |
+| 2026-12-02 MIN LAC MIN | DiVincenzo, Donte | Donte DiVincenzo | 1628978 | unique_exact_name_and_prior_team_reference | 2026-12-01 |
+| 2026-12-02 MIN LAC MIN | Edwards, Anthony | Anthony Edwards | 1630162 | unique_exact_name_and_prior_team_reference | 2026-12-01 |
+| 2026-12-02 MIN LAC MIN | Gobert, Rudy | Rudy Gobert | 203497 | unique_exact_name_and_prior_team_reference | 2026-12-01 |
+| 2026-12-02 MIN LAC LAC | Beal, Bradley | Bradley Beal | 203078 | unique_exact_name_and_prior_team_reference | 2026-12-01 |
+| 2026-12-02 MIN LAC LAC | Hachimura, Rui | Rui Hachimura | 1629060 | unique_exact_name_and_prior_team_reference | 2026-12-01 |
+| 2026-12-02 MIN LAC LAC | Ingram, Brandon | Brandon Ingram | 1627742 | unique_exact_name_and_prior_team_reference | 2026-12-01 |
+| 2026-12-02 MIN LAC LAC | Miller, Jordan | Jordan Miller | 1641757 | unique_exact_name_and_prior_team_reference | 2026-12-01 |
+| 2026-12-02 MIN LAC LAC | Niederhauser, Yanic Konan | - | - | name_not_found | - |
+| 2026-12-03 WAS MIA WAS | Beekman, Reece | Reece Beekman | 1641736 | unique_exact_name_and_prior_team_reference | 2026-12-01 |
+| 2026-12-03 WAS MIA WAS | Champagnie, Justin | Justin Champagnie | 1630551 | unique_exact_name_and_prior_team_reference | 2026-12-01 |
+| 2026-12-03 WAS MIA WAS | Okpara, Felix | Felix Okpara | 1643590 | unique_exact_name_and_prior_team_reference | 2026-12-01 |
+| 2026-12-03 WAS MIA WAS | Vukcevic, Tristan | - | - | name_not_found | - |
+| 2026-12-03 WAS MIA WAS | Watkins, Jamir | Jamir Watkins | 1642364 | unique_exact_name_and_prior_team_reference | 2026-12-01 |
+| 2026-12-03 WAS MIA MIA | Antetokounmpo, Giannis | Giannis Antetokounmpo | 203507 | unique_exact_name_and_prior_team_reference | 2026-12-01 |
+| 2026-12-03 WAS MIA MIA | Johnson, Keshad | Keshad Johnson | 1642352 | unique_exact_name_and_prior_team_reference | 2026-12-01 |
+| 2026-12-03 WAS MIA MIA | Larsson, Pelle | Pelle Larsson | 1641796 | unique_exact_name_and_prior_team_reference | 2026-12-01 |
+| 2026-12-03 CLE CHI CHI | Awaka, Tobe | Tobe Awaka | 1643591 | unique_exact_name_and_prior_team_reference | 2026-12-01 |
+| 2026-12-03 CLE CHI CHI | Miller, Leonard | Leonard Miller | 1631159 | unique_exact_name_and_prior_team_reference | 2026-12-01 |
+| 2026-12-03 CLE CHI CHI | Powell, Norman | Norman Powell | 1626181 | unique_exact_name_and_prior_team_reference | 2026-12-01 |
+| 2026-12-03 CLE CHI CHI | Sellers, Jaylin | Jaylin Sellers | 1643637 | unique_exact_name_and_prior_team_reference | 2026-12-01 |
+| 2026-12-03 CLE CHI CHI | Wilson, Caleb | Caleb Wilson | 1643410 | unique_exact_name_and_prior_team_reference | 2026-12-01 |
 
 Only named source records are matched, not all roster players. Missing source entries do not mean healthy.
 Database matches use the exact policy from 5a and earlier dated team references; not independent identity-registry or historical publication verification.
