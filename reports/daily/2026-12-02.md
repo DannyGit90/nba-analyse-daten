@@ -1,21 +1,27 @@
 # NBA-Tagesbericht 2026-12-02
 
-Bericht erstellt: 2026-12-02T00:14:40+01:00 (Europe/Berlin).
-Laufbeginn UTC: 2026-12-01T23:13:53+00:00.
+Bericht erstellt: 2026-12-02T04:53:02+01:00 (Europe/Berlin).
+Laufbeginn UTC: 2026-12-02T03:52:36+00:00.
 
 ## Betriebsstand
 
-Workflow vor Veroeffentlichung: success.
-Quellstand UTC: 2026-12-01T23:14:12.586935+00:00.
-Health-Status: ready_paper_only.
+Workflow vor Veroeffentlichung: failure.
+Quellstand UTC: 2026-12-02T03:52:52.973618+00:00.
+Health-Status: blocked_freshness.
 
 Keine Echtgeldfreigabe. Papierberechnung ist keine abgeschlossene fachliche Bewertung.
 
+## Fehler / eingeschraenkter Lauf
+
+- Workflow vor Veroeffentlichung nicht erfolgreich: failure
+
+Fehlerstatus bleibt sichtbar; nur zeitlich und strukturell passende Teilberichte erscheinen unten.
+
 ## Erfassung und Berechnung
 
-Anstehende Spiele laut Quelle: 8.
-Prognosen: 8; uebersprungen: 0.
-Referenzangebote: 48; experimentell berechnet: 48.
+Anstehende Spiele laut Quelle: 12.
+Prognosen: 0; uebersprungen: 12.
+Referenzangebote: 0; experimentell berechnet: 0.
 
 Der Umfang folgt dem gespeicherten Lauf; der Bericht erfindet keine vollstaendige Alternativmarktabdeckung.
 
@@ -23,14 +29,6 @@ Der Umfang folgt dem gespeicherten Lauf; der Bericht erfindet keine vollstaendig
 
 | Beginn Berlin | Begegnung | Angebote | Sieger | Handicap | Gesamtpunkte |
 |---|---|---:|---|---|---|
-| 02.12. 01:00 | IND bei CLE | 6 | 2/2 Papierberechnungen; Bewertung: nicht dokumentiert | 2/2 Papierberechnungen; Bewertung: nicht dokumentiert | 2/2 Papierberechnungen; Bewertung: nicht dokumentiert |
-| 02.12. 01:00 | MEM bei PHI | 6 | 2/2 Papierberechnungen; Bewertung: nicht dokumentiert | 2/2 Papierberechnungen; Bewertung: nicht dokumentiert | 2/2 Papierberechnungen; Bewertung: nicht dokumentiert |
-| 02.12. 01:30 | ATL bei MIA | 6 | 2/2 Papierberechnungen; Bewertung: nicht dokumentiert | 2/2 Papierberechnungen; Bewertung: nicht dokumentiert | 2/2 Papierberechnungen; Bewertung: nicht dokumentiert |
-| 02.12. 02:00 | NYK bei CHI | 6 | 2/2 Papierberechnungen; Bewertung: nicht dokumentiert | 2/2 Papierberechnungen; Bewertung: nicht dokumentiert | 2/2 Papierberechnungen; Bewertung: nicht dokumentiert |
-| 02.12. 02:30 | TOR bei HOU | 6 | 2/2 Papierberechnungen; Bewertung: nicht dokumentiert | 2/2 Papierberechnungen; Bewertung: nicht dokumentiert | 2/2 Papierberechnungen; Bewertung: nicht dokumentiert |
-| 02.12. 03:00 | LAC bei PHX | 6 | 2/2 Papierberechnungen; Bewertung: nicht dokumentiert | 2/2 Papierberechnungen; Bewertung: nicht dokumentiert | 2/2 Papierberechnungen; Bewertung: nicht dokumentiert |
-| 02.12. 04:00 | UTA bei GSW | 6 | 2/2 Papierberechnungen; Bewertung: nicht dokumentiert | 2/2 Papierberechnungen; Bewertung: nicht dokumentiert | 2/2 Papierberechnungen; Bewertung: nicht dokumentiert |
-| 02.12. 05:00 | MIN bei POR | 6 | 2/2 Papierberechnungen; Bewertung: nicht dokumentiert | 2/2 Papierberechnungen; Bewertung: nicht dokumentiert | 2/2 Papierberechnungen; Bewertung: nicht dokumentiert |
 
 ## Fachlicher Abschluss
 
@@ -42,25 +40,3 @@ Detaildaten: [Marktindex](../chat_index.json), [Pruefstand](../pipeline_readines
 
 Der Tagesbericht dokumentiert den gespeicherten Lauf, nicht die erfolgreiche Ausfuehrung noch fehlender Analyseschritte.
 Ein fehlerhafter Lauf bleibt fehlerhaft; die Veroeffentlichung setzt seinen Status nicht auf erfolgreich.
-
-## Automatischer Personalstand
-
-Separater Abruf UTC: 2026-12-02T02:26:15.809384+00:00; Quellenstatus: captured_raw.
-Berichtszeit UTC: 2026-12-02T02:15:00+00:00.
-Ergaenzt den bestehenden Berichtsstand; keine neue Prognose- oder Preispruefung.
-Berichtsabschnitte eingelesen; Teamzuordnung siehe Tabelle. Spielerbezogene Bewertung offen.
-[Personalbelege und Quellzeit](../injury/latest.md) | [Maschinenlesbare Belege](../injury/latest.json)
-
-| Begegnung | Auswaertsteam | Heimteam |
-|---|---|---|
-| IND bei CLE | reported_raw | reported_raw |
-| MEM bei PHI | reported_raw | reported_raw |
-| ATL bei MIA | reported_raw | reported_raw |
-| NYK bei CHI | reported_raw | reported_raw |
-| TOR bei HOU | reported_raw | reported_raw |
-| LAC bei PHX | reported_raw | reported_raw |
-| UTA bei GSW | reported_raw | reported_raw |
-| MIN bei POR | reported_raw | reported_raw |
-
-not_submitted bedeutet nicht eingereicht, nicht gesund. reported_raw bedeutet nur Quelltext zugeordnet.
-Fehlende, alte oder nicht eindeutig zuordenbare Personalbelege sperren keine unabhaengige Quotenfassung.

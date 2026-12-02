@@ -1,6 +1,6 @@
 {
   "protocol": "season-prior10-paper-v1",
-  "checked_at_utc": "2026-12-01T23:14:40.713057+00:00",
+  "checked_at_utc": "2026-12-02T03:53:02.523050+00:00",
   "execution_ok": true,
   "status": "prospective_paper_only",
   "betting_release": false,
@@ -16,17 +16,17 @@
   "results_source_files": [
     "data/nba/team_game_logs/season=2027.jsonl"
   ],
-  "results_rows_read": 606,
-  "games_scored": 98,
-  "games_waiting_for_results": 8,
+  "results_rows_read": 610,
+  "games_scored": 100,
+  "games_waiting_for_results": 6,
   "invalid_result_pairs": [],
   "metrics": {
-    "model_brier": 0.2362901638492787,
-    "baseline_brier": 0.25133185865971386,
-    "margin_abs_error": 10.364846548710904,
-    "total_abs_error": 15.561145300587041,
-    "margin_coverage80": 0.8367346938775511,
-    "total_coverage80": 0.8163265306122449
+    "model_brier": 0.23898063475833645,
+    "baseline_brier": 0.25134786251519525,
+    "margin_abs_error": 10.460472854147946,
+    "total_abs_error": 15.578391692629381,
+    "margin_coverage80": 0.83,
+    "total_coverage80": 0.81
   },
   "calibration_home": [
     {
@@ -56,28 +56,28 @@
       "hi": 0.4
     },
     {
-      "n": 21,
-      "mean_probability": 0.5051690555581551,
-      "observed_win_rate": 0.3333333333333333,
-      "mean_probability_minus_observed": 0.17183572222482174,
+      "n": 22,
+      "mean_probability": 0.5029134688206375,
+      "observed_win_rate": 0.36363636363636365,
+      "mean_probability_minus_observed": 0.13927710518427383,
       "observed_rate_wilson95": [
-        0.17194752605083477,
-        0.5462654802574476
+        0.19733204670366125,
+        0.5704829190986899
       ],
-      "brier": 0.26523794134628226,
+      "brier": 0.2666557620889145,
       "lo": 0.4,
       "hi": 0.6
     },
     {
-      "n": 37,
-      "mean_probability": 0.6877091389633673,
-      "observed_win_rate": 0.5945945945945946,
-      "mean_probability_minus_observed": 0.09311454436877264,
+      "n": 38,
+      "mean_probability": 0.687170244781012,
+      "observed_win_rate": 0.5789473684210527,
+      "mean_probability_minus_observed": 0.10822287635995931,
       "observed_rate_wilson95": [
-        0.43485964730229365,
-        0.7365348180798572
+        0.42192345343670545,
+        0.7214749884224129
       ],
-      "brier": 0.2462883819278201,
+      "brier": 0.2515228303223549,
       "lo": 0.6,
       "hi": 0.8
     },
@@ -126,30 +126,30 @@
       0.7,
       0.75
     ],
-    "games_scored": 98,
-    "games_below_profile": 40,
+    "games_scored": 100,
+    "games_below_profile": 41,
     "selected": {
-      "n": 58,
-      "mean_probability": 0.7538187382651732,
-      "observed_win_rate": 0.6551724137931034,
-      "mean_probability_minus_observed": 0.09864632447206978,
+      "n": 59,
+      "mean_probability": 0.7523511521934563,
+      "observed_win_rate": 0.6440677966101694,
+      "mean_probability_minus_observed": 0.10828335558328683,
       "observed_rate_wilson95": [
-        0.5266777656614042,
-        0.7643891066804983
+        0.5165549598185499,
+        0.7539670859618668
       ],
-      "brier": 0.22660103392601977
+      "brier": 0.23030605743439475
     },
     "bands": [
       {
-        "n": 22,
-        "mean_probability": 0.6819218259235259,
-        "observed_win_rate": 0.5454545454545454,
-        "mean_probability_minus_observed": 0.1364672804689805,
+        "n": 23,
+        "mean_probability": 0.6812831013196279,
+        "observed_win_rate": 0.5217391304347826,
+        "mean_probability_minus_observed": 0.1595439708848453,
         "observed_rate_wilson95": [
-          0.3465979532073494,
-          0.7307970581918668
+          0.32962737336427406,
+          0.7076284258335335
         ],
-        "brier": 0.26738705441791527,
+        "brier": 0.27511793991801214,
         "lo": 0.65,
         "hi": 0.7,
         "upper_inclusive": false
