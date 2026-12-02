@@ -1,11 +1,11 @@
 # Spieler-ID-Zuordnungen
 
-Verarbeitungszeit UTC: 2026-12-02T15:47:05.257731+00:00
+Verarbeitungszeit UTC: 2026-12-02T18:02:38.614728+00:00
 Ausfuehrung erfolgreich: True
 Datenbankabgleich, keine sportliche Bewertung und keine Wettfreigabe.
 
-Datensaetze: 64; zugeordnet: 60; offen: 4
-Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 15
+Datensaetze: 77; zugeordnet: 73; offen: 4
+Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 13
 [Quellen und Abgleichdetails](identities_latest.json) | [Spielerstatus](players_latest.md)
 
 | Spieltag ET / Partie / Team | Namenskandidat | Datenbankname | Spieler-ID (DB) | Abgleichstatus | Kaderdatum |
@@ -15,6 +15,12 @@ Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 15
 | 2026-12-02 DEN PHI DEN | Hopkins, Bryce | Bryce Hopkins | 1643624 | unique_exact_name_and_prior_team_reference | 2026-12-01 |
 | 2026-12-02 DEN PHI DEN | Jones, Spencer | Spencer Jones | 1642461 | unique_exact_name_and_prior_team_reference | 2026-12-01 |
 | 2026-12-02 DEN PHI DEN | Whitmore, Cam | Cam Whitmore | 1641715 | unique_exact_name_and_prior_team_reference | 2026-12-01 |
+| 2026-12-02 DEN PHI PHI | Barlow, Dominick | Dominick Barlow | 1631230 | unique_exact_name_and_prior_team_reference | 2026-12-01 |
+| 2026-12-02 DEN PHI PHI | Brown, Jaylen | Jaylen Brown | 1627759 | unique_exact_name_and_prior_team_reference | 2026-12-01 |
+| 2026-12-02 DEN PHI PHI | Embiid, Joel | Joel Embiid | 203954 | unique_exact_name_and_prior_team_reference | 2026-12-01 |
+| 2026-12-02 DEN PHI PHI | Hukporti, Ariel | Ariel Hukporti | 1630574 | unique_exact_name_and_prior_team_reference | 2026-12-01 |
+| 2026-12-02 DEN PHI PHI | James, LeBron | LeBron James | 2544 | unique_exact_name_and_prior_team_reference | 2026-12-01 |
+| 2026-12-02 DEN PHI PHI | Wade, Dean | Dean Wade | 1629731 | unique_exact_name_and_prior_team_reference | 2026-12-01 |
 | 2026-12-02 MEM DET DET | Cunningham, Cade | Cade Cunningham | 1630595 | unique_exact_name_and_prior_team_reference | 2026-12-01 |
 | 2026-12-02 MEM DET DET | Duren, Jalen | Jalen Duren | 1631105 | unique_exact_name_and_prior_team_reference | 2026-12-01 |
 | 2026-12-02 MEM DET DET | Huerter, Kevin | Kevin Huerter | 1628989 | unique_exact_name_and_prior_team_reference | 2026-12-01 |
@@ -40,6 +46,13 @@ Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 15
 | 2026-12-02 BKN OKC OKC | Wallace, Cason | Cason Wallace | 1641717 | unique_exact_name_and_prior_team_reference | 2026-12-01 |
 | 2026-12-02 BKN OKC OKC | Williams, Jalen | Jalen Williams | 1631114 | unique_exact_name_and_prior_team_reference | 2026-12-01 |
 | 2026-12-02 BKN OKC OKC | Williams, Jaylin | Jaylin Williams | 1631119 | unique_exact_name_and_prior_team_reference | 2026-12-01 |
+| 2026-12-02 IND ATL ATL | Castro, Rafael | Rafael Castro | 1643572 | unique_exact_name_and_prior_team_reference | 2026-12-01 |
+| 2026-12-02 IND ATL ATL | Gueye, Mouhamed | Mouhamed Gueye | 1631243 | unique_exact_name_and_prior_team_reference | 2026-12-01 |
+| 2026-12-02 IND ATL ATL | Landale, Jock | Jock Landale | 1629111 | unique_exact_name_and_prior_team_reference | 2026-12-01 |
+| 2026-12-02 IND ATL ATL | McCollum, CJ | CJ McCollum | 203468 | unique_exact_name_and_prior_team_reference | 2026-12-01 |
+| 2026-12-02 IND ATL ATL | Newell, Asa | Asa Newell | 1642854 | unique_exact_name_and_prior_team_reference | 2026-12-01 |
+| 2026-12-02 IND ATL ATL | Veesaar, Henri | Henri Veesaar | 1643539 | unique_exact_name_and_prior_team_reference | 2026-12-01 |
+| 2026-12-02 IND ATL ATL | Wilson, Jalen | Jalen Wilson | 1630592 | unique_exact_name_and_prior_team_reference | 2026-12-01 |
 | 2026-12-02 LAL NOP LAL | Grimes, Quentin | Quentin Grimes | 1629656 | unique_exact_name_and_prior_team_reference | 2026-12-01 |
 | 2026-12-02 LAL NOP LAL | James, Bronny | Bronny James | 1642355 | unique_exact_name_and_prior_team_reference | 2026-12-01 |
 | 2026-12-02 LAL NOP LAL | Thybulle, Matisse | Matisse Thybulle | 1629680 | unique_exact_name_and_prior_team_reference | 2026-12-01 |

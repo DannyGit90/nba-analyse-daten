@@ -1,11 +1,11 @@
 # Strukturierte Spielerstatus-Daten
 
-Verarbeitungszeit UTC: 2026-12-02T15:47:03.006510+00:00
+Verarbeitungszeit UTC: 2026-12-02T18:02:36.696648+00:00
 Ausfuehrung erfolgreich: True
 Namenskandidaten ohne verifizierte Spieler-ID. Keine Rollenbewertung oder Wettfreigabe.
 
-Quellenzeit UTC: 2026-12-02T15:45:00+00:00
-Datensaetze: 64; ungeklaerte Abschnitte: 0
+Quellenzeit UTC: 2026-12-02T18:00:00+00:00
+Datensaetze: 77; ungeklaerte Abschnitte: 0
 [Vollstaendige Datensaetze und Originaltext](players_latest.json) | [Quellbericht](latest.json)
 
 ## 2026-12-02 DEN PHI DEN
@@ -21,11 +21,17 @@ Offene Parserbefunde: keine
 | Whitmore, Cam | Out | G League -Two-Way |
 
 ## 2026-12-02 DEN PHI PHI
-Quellenstatus: not_submitted; Parser vollstaendig: True
+Quellenstatus: reported_raw; Parser vollstaendig: True
 Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Barlow, Dominick | Out | Injury/Illness -Low Back Injury Management |
+| Brown, Jaylen | Out | Injury/Illness -Left Hamstring Injury Management |
+| Embiid, Joel | Out | Injury/Illness -Right Foot Plantar Fascia Injury Management |
+| Hukporti, Ariel | Out | Injury/Illness -Right Achilles Tendon Rupture / Tear |
+| James, LeBron | Doubtful | Injury/Illness -Low Back/Sciatica Management |
+| Wade, Dean | Out | Injury/Illness -Left Hamstring Injury Management |
 
 ## 2026-12-02 MEM DET MEM
 Quellenstatus: not_submitted; Parser vollstaendig: True
@@ -40,7 +46,7 @@ Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
-| Cunningham, Cade | Questionable | Injury/Illness -Right Knee Tendinopathy |
+| Cunningham, Cade | Out | Injury/Illness -Right Knee Tendinopathy |
 | Duren, Jalen | Out | Injury/Illness -Right Hamstring Strain |
 | Huerter, Kevin | Questionable | Injury/Illness -Left Calf Contusion |
 | Jones, Isaac | Questionable | G League -Two-Way |
@@ -102,11 +108,18 @@ Offene Parserbefunde: keine
 |---|---|---|
 
 ## 2026-12-02 IND ATL ATL
-Quellenstatus: not_submitted; Parser vollstaendig: True
+Quellenstatus: reported_raw; Parser vollstaendig: True
 Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Castro, Rafael | Questionable | G League -Two-Way |
+| Gueye, Mouhamed | Out | Injury/Illness -Left Foot Fracture |
+| Landale, Jock | Questionable | Injury/Illness -Right Great Toe Sprain |
+| McCollum, CJ | Out | Injury/Illness -Left Calf Strain |
+| Newell, Asa | Out | Injury/Illness -Left Great Toe Surgery |
+| Veesaar, Henri | Out | Injury/Illness -Right ACL Repair / Surgery |
+| Wilson, Jalen | Questionable | G League -Two-Way |
 
 ## 2026-12-02 LAL NOP LAL
 Quellenstatus: reported_raw; Parser vollstaendig: True

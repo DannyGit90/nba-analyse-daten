@@ -1,6 +1,6 @@
 # Automatischer offizieller Personalstand
 
-Pruefzeit UTC: 2026-12-02T15:47:01.845583+00:00
+Pruefzeit UTC: 2026-12-02T18:02:36.068181+00:00
 Erfassung: captured_raw
 Keine Personalkorrektur, Empfehlung oder Wettfreigabe.
 
@@ -8,8 +8,8 @@ Tagesbericht ergaenzt: True
 
 [Letzter gesicherter Stand, nicht als neuer Abruf zu verstehen](last_good.json)
 
-Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-02_10_45AM.pdf
-Berichtszeit UTC: 2026-12-02T15:45:00+00:00
+Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-02_01_00PM.pdf
+Berichtszeit UTC: 2026-12-02T18:00:00+00:00
 
 ## 2026-12-02 DEN@PHI DEN
 Quellenstatus: reported_raw
@@ -55,9 +55,65 @@ Two-
 Way</pre>
 
 ## 2026-12-02 DEN@PHI PHI
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Barlow,
+Dominick
+Out
+Injury/Illness
+-
+Low
+Back
+Injury
+Management
+Brown,
+Jaylen
+Out
+Injury/Illness
+-
+Left
+Hamstring
+Injury
+Management
+Embiid,
+Joel
+Out
+Injury/Illness
+-
+Right
+Foot
+Plantar
+Fascia
+Injury
+Management
+Hukporti,
+Ariel
+Out
+Injury/Illness
+-
+Right
+Achilles
+Tendon
+Rupture
+/
+Tear
+James,
+LeBron
+Doubtful
+Injury/Illness
+-
+Low
+Back/Sciatica
+Management
+Wade,
+Dean
+Out
+Injury/Illness
+-
+Left
+Hamstring
+Injury
+Management</pre>
 
 ## 2026-12-02 MEM@DET MEM
 Quellenstatus: not_submitted
@@ -69,12 +125,15 @@ Quellenstatus: reported_raw
 
 <pre>Cunningham,
 Cade
-Questionable
+Out
 Injury/Illness
 -
 Right
 Knee
 Tendinopathy
+
+
+
 Duren,
 Jalen
 Out
@@ -143,9 +202,6 @@ League
 -
 Two-
 Way
-
-
-
 Boswell,
 Kylan
 Out
@@ -242,6 +298,9 @@ Injury/Illness
 Left
 Knee
 Injury
+
+
+
 Management</pre>
 
 ## 2026-12-02 BKN@OKC OKC
@@ -295,9 +354,68 @@ Quellenstatus: not_submitted
 <pre>NOT YET SUBMITTED</pre>
 
 ## 2026-12-02 IND@ATL ATL
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Castro,
+Rafael
+Questionable
+G
+League
+-
+Two-
+Way
+Gueye,
+Mouhamed
+Out
+Injury/Illness
+-
+Left
+Foot
+Fracture
+Landale,
+Jock
+Questionable
+Injury/Illness
+-
+Right
+Great
+Toe
+Sprain
+McCollum,
+CJ
+Out
+Injury/Illness
+-
+Left
+Calf
+Strain
+Newell,
+Asa
+Out
+Injury/Illness
+-
+Left
+Great
+Toe
+Surgery
+Veesaar,
+Henri
+Out
+Injury/Illness
+-
+Right
+ACL
+Repair
+/
+Surgery
+Wilson,
+Jalen
+Questionable
+G
+League
+-
+Two-
+Way</pre>
 
 ## 2026-12-02 LAL@NOP LAL
 Quellenstatus: reported_raw
@@ -337,6 +455,9 @@ League
 -
 Two-
 Way
+
+
+
 Jones,
 Herbert
 Questionable
@@ -458,9 +579,6 @@ Injury/Illness
 Left
 Knee
 Injury
-
-
-
 Management
 Nelson,
 Izaiyah
@@ -598,9 +716,6 @@ Right
 Patellofemoral
 Pain
 Syndrome
-
-
-
 Mogbo,
 Jonathan
 Out
