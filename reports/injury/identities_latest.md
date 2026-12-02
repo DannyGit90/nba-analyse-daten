@@ -1,11 +1,11 @@
 # Spieler-ID-Zuordnungen
 
-Verarbeitungszeit UTC: 2026-12-02T18:02:38.614728+00:00
+Verarbeitungszeit UTC: 2026-12-02T19:28:31.262996+00:00
 Ausfuehrung erfolgreich: True
 Datenbankabgleich, keine sportliche Bewertung und keine Wettfreigabe.
 
-Datensaetze: 77; zugeordnet: 73; offen: 4
-Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 13
+Datensaetze: 95; zugeordnet: 90; offen: 5
+Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 9
 [Quellen und Abgleichdetails](identities_latest.json) | [Spielerstatus](players_latest.md)
 
 | Spieltag ET / Partie / Team | Namenskandidat | Datenbankname | Spieler-ID (DB) | Abgleichstatus | Kaderdatum |
@@ -21,6 +21,12 @@ Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 13
 | 2026-12-02 DEN PHI PHI | Hukporti, Ariel | Ariel Hukporti | 1630574 | unique_exact_name_and_prior_team_reference | 2026-12-01 |
 | 2026-12-02 DEN PHI PHI | James, LeBron | LeBron James | 2544 | unique_exact_name_and_prior_team_reference | 2026-12-01 |
 | 2026-12-02 DEN PHI PHI | Wade, Dean | Dean Wade | 1629731 | unique_exact_name_and_prior_team_reference | 2026-12-01 |
+| 2026-12-02 MEM DET MEM | Boozer, Cameron | Cameron Boozer | 1643409 | unique_exact_name_and_prior_team_reference | 2026-12-01 |
+| 2026-12-02 MEM DET MEM | Grant, Jerami | Jerami Grant | 203924 | unique_exact_name_and_prior_team_reference | 2026-12-01 |
+| 2026-12-02 MEM DET MEM | Jackson, GG | GG Jackson | 1641713 | unique_exact_name_and_prior_team_reference | 2026-12-01 |
+| 2026-12-02 MEM DET MEM | Lopez, Karim | Karim Lopez | - | prior_roster_missing | - |
+| 2026-12-02 MEM DET MEM | Pippen Jr., Scotty | Scotty Pippen Jr. | 1630590 | unique_exact_name_and_prior_team_reference | 2026-12-01 |
+| 2026-12-02 MEM DET MEM | Saunders, Richie | Richie Saunders | 1643563 | unique_exact_name_and_prior_team_reference | 2026-12-01 |
 | 2026-12-02 MEM DET DET | Cunningham, Cade | Cade Cunningham | 1630595 | unique_exact_name_and_prior_team_reference | 2026-12-01 |
 | 2026-12-02 MEM DET DET | Duren, Jalen | Jalen Duren | 1631105 | unique_exact_name_and_prior_team_reference | 2026-12-01 |
 | 2026-12-02 MEM DET DET | Huerter, Kevin | Kevin Huerter | 1628989 | unique_exact_name_and_prior_team_reference | 2026-12-01 |
@@ -46,6 +52,10 @@ Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 13
 | 2026-12-02 BKN OKC OKC | Wallace, Cason | Cason Wallace | 1641717 | unique_exact_name_and_prior_team_reference | 2026-12-01 |
 | 2026-12-02 BKN OKC OKC | Williams, Jalen | Jalen Williams | 1631114 | unique_exact_name_and_prior_team_reference | 2026-12-01 |
 | 2026-12-02 BKN OKC OKC | Williams, Jaylin | Jaylin Williams | 1631119 | unique_exact_name_and_prior_team_reference | 2026-12-01 |
+| 2026-12-02 IND ATL IND | Furphy, Johnny | Johnny Furphy | 1642277 | unique_exact_name_and_prior_team_reference | 2026-12-01 |
+| 2026-12-02 IND ATL IND | Haliburton, Tyrese | Tyrese Haliburton | 1630169 | unique_exact_name_and_prior_team_reference | 2026-12-01 |
+| 2026-12-02 IND ATL IND | McConnell, T.J. | T.J. McConnell | 204456 | unique_exact_name_and_prior_team_reference | 2026-12-01 |
+| 2026-12-02 IND ATL IND | Sheppard, Ben | Ben Sheppard | 1641767 | unique_exact_name_and_prior_team_reference | 2026-12-01 |
 | 2026-12-02 IND ATL ATL | Castro, Rafael | Rafael Castro | 1643572 | unique_exact_name_and_prior_team_reference | 2026-12-01 |
 | 2026-12-02 IND ATL ATL | Gueye, Mouhamed | Mouhamed Gueye | 1631243 | unique_exact_name_and_prior_team_reference | 2026-12-01 |
 | 2026-12-02 IND ATL ATL | Landale, Jock | Jock Landale | 1629111 | unique_exact_name_and_prior_team_reference | 2026-12-01 |
@@ -64,6 +74,9 @@ Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 13
 | 2026-12-02 LAL NOP NOP | Murray, Dejounte | Dejounte Murray | 1627749 | unique_exact_name_and_prior_team_reference | 2026-12-01 |
 | 2026-12-02 LAL NOP NOP | Pierre Jr., Jaron | Jaron Pierre Jr. | 1643555 | unique_exact_name_and_prior_team_reference | 2026-12-01 |
 | 2026-12-02 LAL NOP NOP | Reese, Julian | Julian Reese | 1642882 | unique_exact_name_and_prior_team_reference | 2026-12-01 |
+| 2026-12-02 NYK MIL NYK | Clarkson, Jordan | Jordan Clarkson | 203903 | unique_exact_name_and_prior_team_reference | 2026-12-01 |
+| 2026-12-02 NYK MIL NYK | Drummond, Andre | Andre Drummond | 203083 | unique_exact_name_and_prior_team_reference | 2026-12-01 |
+| 2026-12-02 NYK MIL NYK | Hart, Josh | Josh Hart | 1628404 | unique_exact_name_and_prior_team_reference | 2026-12-01 |
 | 2026-12-02 NYK MIL MIL | Jakucionis, Kasparas | - | - | name_not_found | - |
 | 2026-12-02 NYK MIL MIL | Jaquez Jr., Jaime | Jaime Jaquez Jr. | 1631170 | unique_exact_name_and_prior_team_reference | 2026-12-01 |
 | 2026-12-02 NYK MIL MIL | Turner, Myles | Myles Turner | 1626167 | unique_exact_name_and_prior_team_reference | 2026-12-01 |
@@ -78,6 +91,11 @@ Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 13
 | 2026-12-02 ORL DAL DAL | Lively II, Dereck | Dereck Lively II | 1641726 | unique_exact_name_and_prior_team_reference | 2026-12-01 |
 | 2026-12-02 ORL DAL DAL | Martin, Caleb | Caleb Martin | 1628997 | unique_exact_name_and_prior_team_reference | 2026-12-01 |
 | 2026-12-02 ORL DAL DAL | Sasser, Marcus | Marcus Sasser | 1631204 | unique_exact_name_and_prior_team_reference | 2026-12-01 |
+| 2026-12-02 TOR SAS TOR | Barnes, Scottie | Scottie Barnes | 1630567 | unique_exact_name_and_prior_team_reference | 2026-12-01 |
+| 2026-12-02 TOR SAS TOR | Barrett, RJ | RJ Barrett | 1629628 | unique_exact_name_and_prior_team_reference | 2026-12-01 |
+| 2026-12-02 TOR SAS TOR | Leonard, Kawhi | Kawhi Leonard | 202695 | unique_exact_name_and_prior_team_reference | 2026-12-01 |
+| 2026-12-02 TOR SAS TOR | Murray-Boyles, Collin | Collin Murray-Boyles | 1642867 | unique_exact_name_and_prior_team_reference | 2026-12-01 |
+| 2026-12-02 TOR SAS TOR | Quickley, Immanuel | Immanuel Quickley | 1630193 | unique_exact_name_and_prior_team_reference | 2026-12-01 |
 | 2026-12-02 TOR SAS SAS | Castle, Stephon | Stephon Castle | 1642264 | unique_exact_name_and_prior_team_reference | 2026-12-01 |
 | 2026-12-02 TOR SAS SAS | Champagnie, Julian | Julian Champagnie | 1630577 | unique_exact_name_and_prior_team_reference | 2026-12-01 |
 | 2026-12-02 TOR SAS SAS | Harris, Tobias | Tobias Harris | 202699 | unique_exact_name_and_prior_team_reference | 2026-12-01 |

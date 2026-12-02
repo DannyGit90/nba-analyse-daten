@@ -1,6 +1,6 @@
 # Automatischer offizieller Personalstand
 
-Pruefzeit UTC: 2026-12-02T18:02:36.068181+00:00
+Pruefzeit UTC: 2026-12-02T19:28:28.082411+00:00
 Erfassung: captured_raw
 Keine Personalkorrektur, Empfehlung oder Wettfreigabe.
 
@@ -8,8 +8,8 @@ Tagesbericht ergaenzt: True
 
 [Letzter gesicherter Stand, nicht als neuer Abruf zu verstehen](last_good.json)
 
-Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-02_01_00PM.pdf
-Berichtszeit UTC: 2026-12-02T18:00:00+00:00
+Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-02_02_15PM.pdf
+Berichtszeit UTC: 2026-12-02T19:15:00+00:00
 
 ## 2026-12-02 DEN@PHI DEN
 Quellenstatus: reported_raw
@@ -116,9 +116,62 @@ Injury
 Management</pre>
 
 ## 2026-12-02 MEM@DET MEM
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Boozer,
+Cameron
+Out
+Injury/Illness
+-
+Right
+Medial
+Ankle
+Sprain
+Grant,
+Jerami
+Out
+Injury/Illness
+-
+Left
+Calf
+Strain
+
+
+
+Jackson,
+GG
+Out
+Injury/Illness
+-
+Left
+5th
+Metatarsal
+Fracture
+Lopez,
+Karim
+Out
+G
+League
+-
+On
+Assignment
+Pippen
+Jr.,
+Scotty
+Out
+Injury/Illness
+-
+Lumbar
+Disc
+Herniation
+Saunders,
+Richie
+Out
+Injury/Illness
+-
+Right
+Knee
+Surgery</pre>
 
 ## 2026-12-02 MEM@DET DET
 Quellenstatus: reported_raw
@@ -131,9 +184,6 @@ Injury/Illness
 Right
 Knee
 Tendinopathy
-
-
-
 Duren,
 Jalen
 Out
@@ -298,9 +348,6 @@ Injury/Illness
 Left
 Knee
 Injury
-
-
-
 Management</pre>
 
 ## 2026-12-02 BKN@OKC OKC
@@ -349,9 +396,44 @@ Back
 Spasms</pre>
 
 ## 2026-12-02 IND@ATL IND
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Furphy,
+Johnny
+Out
+Injury/Illness
+-
+Right
+ACL
+Repair
+/
+Surgery
+Haliburton,
+Tyrese
+Out
+Injury/Illness
+-
+Left
+Hamstring
+Injury
+Management
+McConnell,
+T.J.
+Out
+Injury/Illness
+-
+Left
+Hamstring
+Injury
+Management
+Sheppard,
+Ben
+Out
+Injury/Illness
+-
+Left
+Meniscus
+Tear</pre>
 
 ## 2026-12-02 IND@ATL ATL
 Quellenstatus: reported_raw
@@ -438,29 +520,27 @@ On
 Assignment
 Thybulle,
 Matisse
-Questionable
+Available
 Injury/Illness
 -
-Back
-Spasm</pre>
+Left
+Finger
+Splint</pre>
 
 ## 2026-12-02 LAL@NOP NOP
 Quellenstatus: reported_raw
 
 <pre>Dia,
 Malik
-Doubtful
+Out
 G
 League
 -
 Two-
 Way
-
-
-
 Jones,
 Herbert
-Questionable
+Out
 Injury/Illness
 -
 Right
@@ -468,7 +548,7 @@ Knee
 Tendinitis
 Mathurin,
 Bennedict
-Questionable
+Out
 Injury/Illness
 -
 Left
@@ -476,7 +556,7 @@ Plantar
 Fasciitis
 Missi,
 Yves
-Questionable
+Probable
 Injury/Illness
 -
 Left
@@ -510,7 +590,7 @@ Two-
 Way
 Reese,
 Julian
-Doubtful
+Out
 G
 League
 -
@@ -518,9 +598,30 @@ Two-
 Way</pre>
 
 ## 2026-12-02 NYK@MIL NYK
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Clarkson,
+Jordan
+Out
+Injury/Illness
+-
+Right
+Plantar
+Fasciitis
+Drummond,
+Andre
+Out
+Injury/Illness
+-
+Concussion
+Hart,
+Josh
+Questionable
+Injury/Illness
+-
+Left
+Calf
+Tightness</pre>
 
 ## 2026-12-02 NYK@MIL MIL
 Quellenstatus: reported_raw
@@ -528,11 +629,8 @@ Quellenstatus: reported_raw
 <pre>Jakucionis,
 Kasparas
 Out
-G
-League
--
-On
-Assignment
+Coach&#x27;s
+Decision
 Jaquez
 Jr.,
 Jaime
@@ -644,6 +742,9 @@ Injury/Illness
 Left
 Ankle
 Sprain
+
+
+
 Sasser,
 Marcus
 Out
@@ -655,9 +756,55 @@ Posterior
 Tendinopathy</pre>
 
 ## 2026-12-02 TOR@SAS TOR
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Barnes,
+Scottie
+Questionable
+Injury/Illness
+-
+Right
+Knee
+Soreness
+Barrett,
+RJ
+Out
+Injury/Illness
+-
+Right
+Hamstring
+Strain
+Leonard,
+Kawhi
+Out
+Injury/Illness
+-
+Left
+Knee
+Injury
+Management
+Murray-
+Boyles,
+Collin
+Out
+Injury/Illness
+-
+Left
+Shin
+/
+Tibia
+Contusion
+Quickley,
+Immanuel
+Out
+Injury/Illness
+-
+Right
+Plantar
+fasciitis
+-
+injury
+management</pre>
 
 ## 2026-12-02 TOR@SAS SAS
 Quellenstatus: reported_raw
@@ -740,6 +887,9 @@ Injury/Illness
 Right
 Achilles
 Tendon
+
+
+
 Repair
 /
 Surgery</pre>
