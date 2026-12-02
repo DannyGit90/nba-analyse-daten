@@ -1,11 +1,11 @@
 # Spieler-ID-Zuordnungen
 
-Verarbeitungszeit UTC: 2026-12-01T23:55:27.749451+00:00
+Verarbeitungszeit UTC: 2026-12-02T02:26:19.142027+00:00
 Ausfuehrung erfolgreich: True
 Datenbankabgleich, keine sportliche Bewertung und keine Wettfreigabe.
 
-Datensaetze: 143; zugeordnet: 135; offen: 8
-Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 10
+Datensaetze: 151; zugeordnet: 143; offen: 8
+Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 9
 [Quellen und Abgleichdetails](identities_latest.json) | [Spielerstatus](players_latest.md)
 
 | Spieltag ET / Partie / Team | Namenskandidat | Datenbankname | Spieler-ID (DB) | Abgleichstatus | Kaderdatum |
@@ -68,6 +68,9 @@ Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 10
 | 2026-12-01 LAC PHX LAC | Martinelli, Nick | Nick Martinelli | 1643568 | unique_exact_name_and_prior_team_reference | 2026-11-30 |
 | 2026-12-01 LAC PHX LAC | Miller, Jordan | Jordan Miller | 1641757 | unique_exact_name_and_prior_team_reference | 2026-11-30 |
 | 2026-12-01 LAC PHX LAC | Niederhauser, Yanic Konan | - | - | name_not_found | - |
+| 2026-12-01 LAC PHX PHX | Reath, Duop | Duop Reath | 1641871 | unique_exact_name_and_prior_team_reference | 2026-11-30 |
+| 2026-12-01 LAC PHX PHX | Spencer, Pat | Pat Spencer | 1630311 | unique_exact_name_and_prior_team_reference | 2026-11-30 |
+| 2026-12-01 LAC PHX PHX | Timme, Drew | Drew Timme | 1631166 | unique_exact_name_and_prior_team_reference | 2026-11-30 |
 | 2026-12-01 LAC PHX PHX | Williams, Mark | Mark Williams | 1631109 | unique_exact_name_and_prior_team_reference | 2026-11-30 |
 | 2026-12-01 UTA GSW UTA | Aidoo, Jonas | Jonas Aidoo | 1643265 | unique_exact_name_and_prior_team_reference | 2026-11-30 |
 | 2026-12-01 UTA GSW UTA | Bufkin, Kobe | Kobe Bufkin | 1641723 | unique_exact_name_and_prior_team_reference | 2026-11-30 |
@@ -153,6 +156,11 @@ Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 10
 | 2026-12-02 TOR SAS SAS | Champagnie, Julian | Julian Champagnie | 1630577 | unique_exact_name_and_prior_team_reference | 2026-11-30 |
 | 2026-12-02 TOR SAS SAS | Harris, Tobias | Tobias Harris | 202699 | unique_exact_name_and_prior_team_reference | 2026-11-30 |
 | 2026-12-02 TOR SAS SAS | Quaintance, Jayden | Jayden Quaintance | 1643519 | unique_exact_name_and_prior_team_reference | 2026-11-30 |
+| 2026-12-02 SAC PHX SAC | Karaban, Alex | Alex Karaban | 1642284 | unique_exact_name_and_prior_team_reference | 2026-11-30 |
+| 2026-12-02 SAC PHX SAC | LaVine, Zach | Zach LaVine | 203897 | unique_exact_name_and_prior_team_reference | 2026-11-30 |
+| 2026-12-02 SAC PHX SAC | Mogbo, Jonathan | Jonathan Mogbo | 1642367 | unique_exact_name_and_prior_team_reference | 2026-11-30 |
+| 2026-12-02 SAC PHX SAC | Pedulla, Sean | Sean Pedulla | 1642951 | unique_exact_name_and_prior_team_reference | 2026-11-30 |
+| 2026-12-02 SAC PHX SAC | Simmons, Ben | Ben Simmons | 1627732 | unique_exact_name_and_prior_team_reference | 2026-11-30 |
 
 Only named source records are matched, not all roster players. Missing source entries do not mean healthy.
 Database matches use the exact policy from 5a and earlier dated team references; not independent identity-registry or historical publication verification.

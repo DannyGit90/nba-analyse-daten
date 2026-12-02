@@ -1,6 +1,6 @@
 # Automatischer offizieller Personalstand
 
-Pruefzeit UTC: 2026-12-01T23:55:24.764751+00:00
+Pruefzeit UTC: 2026-12-02T02:26:15.809384+00:00
 Erfassung: captured_raw
 Keine Personalkorrektur, Empfehlung oder Wettfreigabe.
 
@@ -8,8 +8,8 @@ Tagesbericht ergaenzt: True
 
 [Letzter gesicherter Stand, nicht als neuer Abruf zu verstehen](last_good.json)
 
-Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-01_06_45PM.pdf
-Berichtszeit UTC: 2026-12-01T23:45:00+00:00
+Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-01_09_15PM.pdf
+Berichtszeit UTC: 2026-12-02T02:15:00+00:00
 
 ## 2026-12-01 IND@CLE IND
 Quellenstatus: reported_raw
@@ -449,7 +449,7 @@ Hamstring
 Strain
 Graves,
 Allen
-Questionable
+Available
 Injury/Illness
 -
 Left
@@ -552,7 +552,34 @@ Soreness</pre>
 ## 2026-12-01 LAC@PHX PHX
 Quellenstatus: reported_raw
 
-<pre>Williams,
+<pre>Reath,
+Duop
+Out
+G
+League
+-
+Two-
+Way
+Spencer,
+Pat
+Out
+G
+League
+-
+Two-
+Way
+Timme,
+Drew
+Out
+G
+League
+-
+Two-
+Way
+
+
+
+Williams,
 Mark
 Out
 Injury/Illness
@@ -580,9 +607,6 @@ League
 -
 Two-
 Way
-
-
-
 Ingram,
 Harrison
 Out
@@ -641,7 +665,7 @@ Oblique
 Tear
 Melton,
 De&#x27;Anthony
-Questionable
+Available
 Injury/Illness
 -
 Right
@@ -660,7 +684,7 @@ Repair
 Surgery
 Podziemski,
 Brandin
-Questionable
+Available
 Injury/Illness
 -
 Left
@@ -677,7 +701,7 @@ With
 Team
 Santos,
 Gui
-Questionable
+Available
 Injury/Illness
 -
 Left
@@ -718,6 +742,9 @@ Injury/Illness
 Right
 Achilles
 Tendon
+
+
+
 Repair
 /
 Surgery
@@ -735,7 +762,7 @@ Quellenstatus: reported_raw
 
 <pre>Avdija,
 Deni
-Questionable
+Available
 Injury/Illness
 -
 Right
@@ -785,7 +812,7 @@ Ankle
 Sprain
 Youngblood,
 Chris
-Questionable
+Out
 Injury/Illness
 -
 Right
@@ -867,9 +894,6 @@ Injury/Illness
 Right
 Hamstring
 Strain
-
-
-
 Huerter,
 Kevin
 Questionable
@@ -1010,6 +1034,9 @@ League
 -
 On
 Assignment
+
+
+
 Traore,
 Nolan
 Out
@@ -1162,6 +1189,9 @@ Injury/Illness
 Left
 Ankle
 Sprain
+
+
+
 Pierre
 Jr.,
 Jaron
@@ -1307,6 +1337,9 @@ Injury/Illness
 Left
 Ankle
 Sprain
+
+
+
 Sasser,
 Marcus
 Out
@@ -1360,9 +1393,52 @@ Knee
 Surgery</pre>
 
 ## 2026-12-02 SAC@PHX SAC
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Karaban,
+Alex
+Out
+G
+League
+-
+On
+Assignment
+LaVine,
+Zach
+Out
+Injury/Illness
+-
+Right
+Patellofemoral
+Pain
+Syndrome
+Mogbo,
+Jonathan
+Out
+G
+League
+-
+Two-
+Way
+Pedulla,
+Sean
+Out
+G
+League
+-
+Two-
+Way
+Simmons,
+Ben
+Out
+Injury/Illness
+-
+Right
+Achilles
+Tendon
+Repair
+/
+Surgery</pre>
 
 ## 2026-12-02 SAC@PHX PHX
 Quellenstatus: not_submitted

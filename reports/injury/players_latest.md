@@ -1,11 +1,11 @@
 # Strukturierte Spielerstatus-Daten
 
-Verarbeitungszeit UTC: 2026-12-01T23:55:25.935550+00:00
+Verarbeitungszeit UTC: 2026-12-02T02:26:16.995992+00:00
 Ausfuehrung erfolgreich: True
 Namenskandidaten ohne verifizierte Spieler-ID. Keine Rollenbewertung oder Wettfreigabe.
 
-Quellenzeit UTC: 2026-12-01T23:45:00+00:00
-Datensaetze: 143; ungeklaerte Abschnitte: 0
+Quellenzeit UTC: 2026-12-02T02:15:00+00:00
+Datensaetze: 151; ungeklaerte Abschnitte: 0
 [Vollstaendige Datensaetze und Originaltext](players_latest.json) | [Quellbericht](latest.json)
 
 ## 2026-12-01 IND CLE IND
@@ -117,7 +117,7 @@ Offene Parserbefunde: keine
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
 | Barrett, RJ | Out | Injury/Illness -Right Hamstring Strain |
-| Graves, Allen | Questionable | Injury/Illness -Left Hip Pointer |
+| Graves, Allen | Available | Injury/Illness -Left Hip Pointer |
 | Leonard, Kawhi | Out | Injury/Illness -Left Knee Injury Management |
 
 ## 2026-12-01 TOR HOU HOU
@@ -149,6 +149,9 @@ Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Reath, Duop | Out | G League -Two-Way |
+| Spencer, Pat | Out | G League -Two-Way |
+| Timme, Drew | Out | G League -Two-Way |
 | Williams, Mark | Out | Injury/Illness -Left Shoulder Surgery |
 
 ## 2026-12-01 UTA GSW UTA
@@ -172,11 +175,11 @@ Offene Parserbefunde: keine
 |---|---|---|
 | Butler III, Jimmy | Out | Injury/Illness -Right ACL Repair / Surgery |
 | Curry, Stephen | Out | Injury/Illness -Right Oblique Tear |
-| Melton, De&#x27;Anthony | Questionable | Injury/Illness -Right Ankle Soreness |
+| Melton, De&#x27;Anthony | Available | Injury/Illness -Right Ankle Soreness |
 | Moody, Moses | Out | Injury/Illness -Left Patellar Tendon Repair / Surgery |
-| Podziemski, Brandin | Questionable | Injury/Illness -Left Knee Contusion / Bone Bruise |
+| Podziemski, Brandin | Available | Injury/Illness -Left Knee Contusion / Bone Bruise |
 | Porzingis, Kristaps | Out | Not With Team |
-| Santos, Gui | Questionable | Injury/Illness -Left Knee Soreness |
+| Santos, Gui | Available | Injury/Illness -Left Knee Soreness |
 
 ## 2026-12-01 MIN POR MIN
 Quellenstatus: reported_raw; Parser vollstaendig: True
@@ -196,13 +199,13 @@ Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
-| Avdija, Deni | Questionable | Injury/Illness -Right Quadriceps Contusion |
+| Avdija, Deni | Available | Injury/Illness -Right Quadriceps Contusion |
 | Krejci, Vit | Out | Injury/Illness -Left Ankle Fracture |
 | Lillard, Damian | Out | Injury/Illness -Right Calf Tightness / Soreness |
 | Sharpe, Shaedon | Out | Injury/Illness -Right Meniscus Surgery |
 | Williams III, Robert | Out | Injury/Illness -Gastrointestinal Illness |
 | Yang, Hansen | Out | Injury/Illness -Left Ankle Sprain |
-| Youngblood, Chris | Questionable | Injury/Illness -Right Heel Contusion / Bone Bruise |
+| Youngblood, Chris | Out | Injury/Illness -Right Heel Contusion / Bone Bruise |
 
 ## 2026-12-02 DEN PHI DEN
 Quellenstatus: reported_raw; Parser vollstaendig: True
@@ -390,11 +393,16 @@ Offene Parserbefunde: keine
 | Quaintance, Jayden | Out | Injury/Illness -Right Knee Surgery |
 
 ## 2026-12-02 SAC PHX SAC
-Quellenstatus: not_submitted; Parser vollstaendig: True
+Quellenstatus: reported_raw; Parser vollstaendig: True
 Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Karaban, Alex | Out | G League -On Assignment |
+| LaVine, Zach | Out | Injury/Illness -Right Patellofemoral Pain Syndrome |
+| Mogbo, Jonathan | Out | G League -Two-Way |
+| Pedulla, Sean | Out | G League -Two-Way |
+| Simmons, Ben | Out | Injury/Illness -Right Achilles Tendon Repair / Surgery |
 
 ## 2026-12-02 SAC PHX PHX
 Quellenstatus: not_submitted; Parser vollstaendig: True
