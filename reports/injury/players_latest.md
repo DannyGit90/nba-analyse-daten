@@ -1,11 +1,11 @@
 # Strukturierte Spielerstatus-Daten
 
-Verarbeitungszeit UTC: 2026-12-03T22:03:18.075442+00:00
+Verarbeitungszeit UTC: 2026-12-03T23:16:02.977853+00:00
 Ausfuehrung erfolgreich: True
 Namenskandidaten ohne verifizierte Spieler-ID. Keine Rollenbewertung oder Wettfreigabe.
 
-Quellenzeit UTC: 2026-12-03T22:00:00+00:00
-Datensaetze: 40; ungeklaerte Abschnitte: 0
+Quellenzeit UTC: 2026-12-03T23:15:00+00:00
+Datensaetze: 48; ungeklaerte Abschnitte: 0
 [Vollstaendige Datensaetze und Originaltext](players_latest.json) | [Quellbericht](latest.json)
 
 ## 2026-12-03 WAS MIA WAS
@@ -105,18 +105,26 @@ Offene Parserbefunde: keine
 | Wilson, Jalen | Questionable | G League -Two-Way |
 
 ## 2026-12-04 SAS DAL SAS
-Quellenstatus: not_submitted; Parser vollstaendig: True
+Quellenstatus: reported_raw; Parser vollstaendig: True
 Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Harris, Tobias | Out | Injury/Illness -Left Calf Strain |
+| Quaintance, Jayden | Out | Injury/Illness -Right Knee Surgery |
 
 ## 2026-12-04 SAS DAL DAL
-Quellenstatus: not_submitted; Parser vollstaendig: True
+Quellenstatus: reported_raw; Parser vollstaendig: True
 Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Biberovic, Tarik | Out | Injury/Illness -Right Heel Bursitis |
+| de Larrea, Sergio | Out | Injury/Illness -Right Knee Sprain |
+| Lawal, Tobi | Questionable | Injury/Illness -Right Groin Strain |
+| Lively II, Dereck | Out | Injury/Illness -Right Foot Surgery |
+| Martin, Caleb | Doubtful | Injury/Illness -Left Ankle Sprain |
+| Sasser, Marcus | Doubtful | Injury/Illness -Left Tibialis Posterior Tendinopathy |
 ## Spieler-ID-Abgleich
 
 [Zuordnungsbericht](identities_latest.md) | [Abgleichdaten](identities_latest.json)

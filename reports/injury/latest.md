@@ -1,6 +1,6 @@
 # Automatischer offizieller Personalstand
 
-Pruefzeit UTC: 2026-12-03T22:03:17.424649+00:00
+Pruefzeit UTC: 2026-12-03T23:16:02.148754+00:00
 Erfassung: captured_raw
 Keine Personalkorrektur, Empfehlung oder Wettfreigabe.
 
@@ -8,8 +8,8 @@ Tagesbericht ergaenzt: True
 
 [Letzter gesicherter Stand, nicht als neuer Abruf zu verstehen](last_good.json)
 
-Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-03_05_00PM.pdf
-Berichtszeit UTC: 2026-12-03T22:00:00+00:00
+Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-03_06_15PM.pdf
+Berichtszeit UTC: 2026-12-03T23:15:00+00:00
 
 ## 2026-12-03 WAS@MIA WAS
 Quellenstatus: reported_raw
@@ -383,14 +383,79 @@ Two-
 Way</pre>
 
 ## 2026-12-04 SAS@DAL SAS
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Harris,
+Tobias
+Out
+Injury/Illness
+-
+Left
+Calf
+Strain
+Quaintance,
+Jayden
+Out
+Injury/Illness
+-
+Right
+Knee
+Surgery</pre>
 
 ## 2026-12-04 SAS@DAL DAL
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Biberovic,
+Tarik
+Out
+Injury/Illness
+-
+Right
+Heel
+Bursitis
+de
+Larrea,
+Sergio
+Out
+Injury/Illness
+-
+Right
+Knee
+Sprain
+Lawal,
+Tobi
+Questionable
+Injury/Illness
+-
+Right
+Groin
+Strain
+Lively
+II,
+Dereck
+Out
+Injury/Illness
+-
+Right
+Foot
+Surgery
+Martin,
+Caleb
+Doubtful
+Injury/Illness
+-
+Left
+Ankle
+Sprain
+Sasser,
+Marcus
+Doubtful
+Injury/Illness
+-
+Left
+Tibialis
+Posterior
+Tendinopathy</pre>
 ## Strukturierte Spielerstatus-Daten
 
 [Spielerstatus-Bericht](players_latest.md) | [Datensaetze](players_latest.json)
