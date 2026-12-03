@@ -1,0 +1,43 @@
+name: Table of paper rows with p at or above 65 percent
+on:
+  workflow_dispatch:
+  workflow_run:
+    workflows: [Prospective NBA paper monitoring]
+    types: [completed]
+    branches: [main]
+permissions:
+  contents: write
+concurrency:
+  group: nba-paper-monitor
+  cancel-in-progress: false
+jobs:
+  table:
+    if: >-
+      github.event_name != 'workflow_run' ||
+      (github.event.workflow_run.conclusion == 'success' &&
+       github.event.workflow_run.head_branch == 'main' &&
+       github.event.workflow_run.head_repository.full_name == github.repository)
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Test table logic
+        run: python -m unittest discover -s scripts -p 'test_p65_table.py' -v
+      - name: Build table from the published market pages
+        run: python scripts/p65_table.py
+      - name: Save table
+        if: always()
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          if [ -f reports/p65_table.json ]; then git add reports/p65_table.json reports/p65_table.md; fi
+          if ! git diff --cached --quiet; then
+            git commit -m 'Record table of paper rows with p at or above 65 percent'
+            git pull --rebase --autostash origin main
+            git push origin HEAD:main
+          fi
