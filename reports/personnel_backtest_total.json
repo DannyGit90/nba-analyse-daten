@@ -1,0 +1,157 @@
+{
+  "schema": "personnel-backtest-total-v1",
+  "generated_at_utc": "2026-12-03T15:38:50.140230+00:00",
+  "execution_ok": true,
+  "diagnostic_only": true,
+  "betting_release": false,
+  "model_changed": false,
+  "preregistered_rule": "Fixed before first run. Target: total points of the game. Baseline: mean of the last 10 game totals of both teams. Extension: sum of the missing rotation shares of both teams (regular players of the last 10 games who did not play, weighted by recent minutes or recent points). Primary decision: chronological split inside 2026 (first 60 percent of games train, last 40 percent test). Effect counts as supported only if (1) the train coefficient interval lies below zero, (2) the interval of the coefficient fitted on the held-out part lies below zero, (3) held-out RMSE improves, and (4) the 2027 holdout coefficient is negative. Expected sign negative: more missing scorers, fewer points. No tuning of window or thresholds afterwards.",
+  "limitations": [
+    "Absence is inferred from missing player log rows, not official reports; rest and coach decisions are not separated.",
+    "Baseline is a simple recent-total model, not the paper model.",
+    "Bookmaker totals already price known absences; this test shows information content against the baseline, not value against a line.",
+    "No historical lines stored, no profitability test."
+  ],
+  "results": {
+    "minutes": {
+      "status": "evaluated",
+      "primary_train60_test40_2026": {
+        "train_games": 641,
+        "test_games": 428,
+        "coefficient_train_points_per_unit_share": 7.741546282047691,
+        "coefficient_train_ci95": [
+          -3.398607641177423,
+          18.438344318888984
+        ],
+        "coefficient_test_alone_points_per_unit_share": 1.8148639793135535,
+        "coefficient_test_alone_ci95": [
+          -7.754902680946445,
+          12.047606832665865
+        ],
+        "points_per_10pp_missing_share_train": 0.7741546282047691,
+        "test_mae_baseline": 15.04962191764765,
+        "test_mae_with_absence": 14.96513910476225,
+        "test_mae_change": -0.08448281288540146,
+        "test_mae_change_ci95": [
+          -0.2404519074158413,
+          0.06707275318227136
+        ],
+        "test_rmse_baseline": 19.030671708267658,
+        "test_rmse_with_absence": 19.008115537886745,
+        "checks": {
+          "train_ci_excludes_zero_negative": false,
+          "test_coefficient_same_sign": false,
+          "test_mae_improves_with_ci": false
+        },
+        "effect_supported": false
+      },
+      "holdout_train_2026_test_2027": {
+        "train_games": 1069,
+        "test_games": 164,
+        "coefficient_train_points_per_unit_share": 5.562041419490151,
+        "coefficient_train_ci95": [
+          -1.3305217429828522,
+          12.445752174832604
+        ],
+        "coefficient_test_alone_points_per_unit_share": 0.6014744388351554,
+        "coefficient_test_alone_ci95": [
+          -19.113374955864618,
+          19.065489876493803
+        ],
+        "points_per_10pp_missing_share_train": 0.5562041419490151,
+        "test_mae_baseline": 15.582296885484505,
+        "test_mae_with_absence": 15.515624699323498,
+        "test_mae_change": -0.06667218616100816,
+        "test_mae_change_ci95": [
+          -0.18848625353291742,
+          0.05514932558946002
+        ],
+        "test_rmse_baseline": 19.741798318871304,
+        "test_rmse_with_absence": 19.730972535126725,
+        "checks": {
+          "train_ci_excludes_zero_negative": false,
+          "test_coefficient_same_sign": false,
+          "test_mae_improves_with_ci": false
+        },
+        "effect_supported": false
+      },
+      "primary_checks": {
+        "train_ci_below_zero": false,
+        "heldout_ci_below_zero": false,
+        "heldout_rmse_improves": true,
+        "holdout_2027_coefficient_negative": false
+      },
+      "effect_supported": false
+    },
+    "points": {
+      "status": "evaluated",
+      "primary_train60_test40_2026": {
+        "train_games": 641,
+        "test_games": 428,
+        "coefficient_train_points_per_unit_share": -0.9871430825172469,
+        "coefficient_train_ci95": [
+          -10.80035627152462,
+          8.157656764411854
+        ],
+        "coefficient_test_alone_points_per_unit_share": -2.6337480270624543,
+        "coefficient_test_alone_ci95": [
+          -11.25928888059158,
+          5.944306211444411
+        ],
+        "points_per_10pp_missing_share_train": -0.0987143082517247,
+        "test_mae_baseline": 15.04962191764765,
+        "test_mae_with_absence": 15.056697959179541,
+        "test_mae_change": 0.007076041531891931,
+        "test_mae_change_ci95": [
+          -0.015429504211932111,
+          0.030055176318171086
+        ],
+        "test_rmse_baseline": 19.030671708267658,
+        "test_rmse_with_absence": 19.03429522228672,
+        "checks": {
+          "train_ci_excludes_zero_negative": false,
+          "test_coefficient_same_sign": true,
+          "test_mae_improves_with_ci": false
+        },
+        "effect_supported": false
+      },
+      "holdout_train_2026_test_2027": {
+        "train_games": 1069,
+        "test_games": 164,
+        "coefficient_train_points_per_unit_share": -0.7010912008018519,
+        "coefficient_train_ci95": [
+          -7.037577254182213,
+          5.256500893905431
+        ],
+        "coefficient_test_alone_points_per_unit_share": -4.9241805412236275,
+        "coefficient_test_alone_ci95": [
+          -24.031251954339258,
+          11.818857290414961
+        ],
+        "points_per_10pp_missing_share_train": -0.07010912008018519,
+        "test_mae_baseline": 15.582296885484505,
+        "test_mae_with_absence": 15.592378727671957,
+        "test_mae_change": 0.010081842187452521,
+        "test_mae_change_ci95": [
+          -0.0074237120953184015,
+          0.027970126708454196
+        ],
+        "test_rmse_baseline": 19.741798318871304,
+        "test_rmse_with_absence": 19.7410239064327,
+        "checks": {
+          "train_ci_excludes_zero_negative": false,
+          "test_coefficient_same_sign": true,
+          "test_mae_improves_with_ci": false
+        },
+        "effect_supported": false
+      },
+      "primary_checks": {
+        "train_ci_below_zero": false,
+        "heldout_ci_below_zero": false,
+        "heldout_rmse_improves": false,
+        "holdout_2027_coefficient_negative": true
+      },
+      "effect_supported": false
+    }
+  }
+}
