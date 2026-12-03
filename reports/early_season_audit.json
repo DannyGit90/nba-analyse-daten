@@ -1,0 +1,320 @@
+{
+  "created_at_utc": "2026-12-03T10:14:58.254981+00:00",
+  "execution_ok": true,
+  "diagnostic_only": true,
+  "betting_release": false,
+  "production_model_changed": false,
+  "rule": "Fixed before first run. Favorite events with model probability >= 0.65 only. Early = Oct-Dec games, late = Jan-Apr games. Gap = mean model probability minus observed win rate. Historical pooled seasons exclude the current season. Early-season overconfidence is supported only if the pooled early gap exceeds the pooled late gap with a bootstrap 95 percent interval above zero AND the early gap is larger than the late gap in at least 2/3 of the historical seasons. No threshold or window tuning afterwards.",
+  "limitations": [
+    "Forward probabilities come from the frozen model reproduction in scripts/test_model.py.",
+    "Gaps include no model uncertainty; seasons are not independent of model design.",
+    "Even a supported result would only justify a separate, pre-declared test of an early-season shrinkage; it would not change the model or release anything."
+  ],
+  "historical_pooled": {
+    "early": {
+      "n": 2907,
+      "mean_probability": 0.7474764915716232,
+      "observed_win_rate": 0.7306501547987616,
+      "gap": 0.016826336772861605
+    },
+    "late": {
+      "n": 4851,
+      "mean_probability": 0.7331733482524779,
+      "observed_win_rate": 0.7738610595753453,
+      "gap": -0.040687711322867415
+    },
+    "difference": {
+      "early_minus_late_gap": 0.05751404809572902,
+      "ci95": [
+        0.03787876651006191,
+        0.07679521057008605
+      ]
+    }
+  },
+  "historical_by_season": {
+    "2010": {
+      "early": {
+        "n": 0
+      },
+      "late": {
+        "n": 47,
+        "mean_probability": 0.7270867430441897,
+        "observed_win_rate": 0.7659574468085106,
+        "gap": -0.03887070376432089
+      }
+    },
+    "2011": {
+      "early": {
+        "n": 210,
+        "mean_probability": 0.744516327380677,
+        "observed_win_rate": 0.7476190476190476,
+        "gap": -0.00310272023837066
+      },
+      "late": {
+        "n": 303,
+        "mean_probability": 0.7417065522047481,
+        "observed_win_rate": 0.7986798679867987,
+        "gap": -0.05697331578205056
+      }
+    },
+    "2012": {
+      "early": {
+        "n": 5,
+        "mean_probability": 0.8366632337796087,
+        "observed_win_rate": 0.4,
+        "gap": 0.4366632337796087
+      },
+      "late": {
+        "n": 462,
+        "mean_probability": 0.7532116506226166,
+        "observed_win_rate": 0.7251082251082251,
+        "gap": 0.02810342551439149
+      }
+    },
+    "2013": {
+      "early": {
+        "n": 188,
+        "mean_probability": 0.7426456938793686,
+        "observed_win_rate": 0.7925531914893617,
+        "gap": -0.04990749760999302
+      },
+      "late": {
+        "n": 333,
+        "mean_probability": 0.739307949557972,
+        "observed_win_rate": 0.7957957957957958,
+        "gap": -0.05648784623782388
+      }
+    },
+    "2014": {
+      "early": {
+        "n": 206,
+        "mean_probability": 0.7590194426332412,
+        "observed_win_rate": 0.7087378640776699,
+        "gap": 0.05028157855557125
+      },
+      "late": {
+        "n": 280,
+        "mean_probability": 0.7409294766182654,
+        "observed_win_rate": 0.8107142857142857,
+        "gap": -0.06978480909602036
+      }
+    },
+    "2015": {
+      "early": {
+        "n": 215,
+        "mean_probability": 0.7624486425917553,
+        "observed_win_rate": 0.7767441860465116,
+        "gap": -0.014295543454756365
+      },
+      "late": {
+        "n": 357,
+        "mean_probability": 0.7426147081554711,
+        "observed_win_rate": 0.7843137254901961,
+        "gap": -0.04169901733472492
+      }
+    },
+    "2016": {
+      "early": {
+        "n": 232,
+        "mean_probability": 0.7603095172445016,
+        "observed_win_rate": 0.7370689655172413,
+        "gap": 0.02324055172726025
+      },
+      "late": {
+        "n": 339,
+        "mean_probability": 0.7435065895297308,
+        "observed_win_rate": 0.8200589970501475,
+        "gap": -0.0765524075204167
+      }
+    },
+    "2017": {
+      "early": {
+        "n": 214,
+        "mean_probability": 0.7604309016063149,
+        "observed_win_rate": 0.6869158878504673,
+        "gap": 0.07351501375584757
+      },
+      "late": {
+        "n": 320,
+        "mean_probability": 0.743768615171708,
+        "observed_win_rate": 0.721875,
+        "gap": 0.02189361517170796
+      }
+    },
+    "2018": {
+      "early": {
+        "n": 219,
+        "mean_probability": 0.7340819353388172,
+        "observed_win_rate": 0.6621004566210046,
+        "gap": 0.07198147871781257
+      },
+      "late": {
+        "n": 252,
+        "mean_probability": 0.7103894379857023,
+        "observed_win_rate": 0.7976190476190477,
+        "gap": -0.08722960963334536
+      }
+    },
+    "2019": {
+      "early": {
+        "n": 222,
+        "mean_probability": 0.7253730304295357,
+        "observed_win_rate": 0.6981981981981982,
+        "gap": 0.027174832231337542
+      },
+      "late": {
+        "n": 282,
+        "mean_probability": 0.7218320282265062,
+        "observed_win_rate": 0.7907801418439716,
+        "gap": -0.06894811361746545
+      }
+    },
+    "2020": {
+      "early": {
+        "n": 203,
+        "mean_probability": 0.7502932839514841,
+        "observed_win_rate": 0.7586206896551724,
+        "gap": -0.008327405703688284
+      },
+      "late": {
+        "n": 214,
+        "mean_probability": 0.7281994058496036,
+        "observed_win_rate": 0.7009345794392523,
+        "gap": 0.027264826410351328
+      }
+    },
+    "2021": {
+      "early": {
+        "n": 6,
+        "mean_probability": 0.7907431551499348,
+        "observed_win_rate": 0.0,
+        "gap": 0.7907431551499348
+      },
+      "late": {
+        "n": 293,
+        "mean_probability": 0.717289978628113,
+        "observed_win_rate": 0.7440273037542662,
+        "gap": -0.026737325126153233
+      }
+    },
+    "2022": {
+      "early": {
+        "n": 167,
+        "mean_probability": 0.7307312338609563,
+        "observed_win_rate": 0.718562874251497,
+        "gap": 0.012168359609459278
+      },
+      "late": {
+        "n": 220,
+        "mean_probability": 0.7078942822832252,
+        "observed_win_rate": 0.7545454545454545,
+        "gap": -0.04665117226222937
+      }
+    },
+    "2023": {
+      "early": {
+        "n": 159,
+        "mean_probability": 0.7114110215111726,
+        "observed_win_rate": 0.6918238993710691,
+        "gap": 0.019587122140103497
+      },
+      "late": {
+        "n": 218,
+        "mean_probability": 0.7129244169939756,
+        "observed_win_rate": 0.7431192660550459,
+        "gap": -0.030194849061070284
+      }
+    },
+    "2024": {
+      "early": {
+        "n": 198,
+        "mean_probability": 0.7473180870862371,
+        "observed_win_rate": 0.7424242424242424,
+        "gap": 0.004893844661994717
+      },
+      "late": {
+        "n": 332,
+        "mean_probability": 0.7301898615253338,
+        "observed_win_rate": 0.7710843373493976,
+        "gap": -0.0408944758240638
+      }
+    },
+    "2025": {
+      "early": {
+        "n": 228,
+        "mean_probability": 0.7516029321708207,
+        "observed_win_rate": 0.7763157894736842,
+        "gap": -0.024712857302863434
+      },
+      "late": {
+        "n": 304,
+        "mean_probability": 0.7300043311282954,
+        "observed_win_rate": 0.7894736842105263,
+        "gap": -0.05946935308223089
+      }
+    },
+    "2026": {
+      "early": {
+        "n": 235,
+        "mean_probability": 0.7660632805349344,
+        "observed_win_rate": 0.7531914893617021,
+        "gap": 0.012871791173232339
+      },
+      "late": {
+        "n": 295,
+        "mean_probability": 0.7350440771272058,
+        "observed_win_rate": 0.8271186440677966,
+        "gap": -0.0920745669405908
+      }
+    }
+  },
+  "seasons_early_gap_larger": 13,
+  "seasons_compared": 14,
+  "historical_by_min_prior_games": [
+    {
+      "n": 877,
+      "mean_probability": 0.762566549568156,
+      "observed_win_rate": 0.6704675028506272,
+      "gap": 0.09209904671752878,
+      "min_prior_games_from": 0,
+      "min_prior_games_to": 10
+    },
+    {
+      "n": 1103,
+      "mean_probability": 0.7481924154245839,
+      "observed_win_rate": 0.7470534904805077,
+      "gap": 0.0011389249440761917,
+      "min_prior_games_from": 10,
+      "min_prior_games_to": 20
+    },
+    {
+      "n": 1044,
+      "mean_probability": 0.7426672464591154,
+      "observed_win_rate": 0.7538314176245211,
+      "gap": -0.01116417116540569,
+      "min_prior_games_from": 20,
+      "min_prior_games_to": 30
+    },
+    {
+      "n": 4734,
+      "mean_probability": 0.7309181178461288,
+      "observed_win_rate": 0.7771440642163076,
+      "gap": -0.04622594637017874,
+      "min_prior_games_from": 30,
+      "min_prior_games_to": 200
+    }
+  ],
+  "current_season": {
+    "season": 2027,
+    "early": {
+      "n": 173,
+      "mean_probability": 0.7611053092771545,
+      "observed_win_rate": 0.6936416184971098,
+      "gap": 0.06746369078004466
+    },
+    "late": {
+      "n": 0
+    }
+  },
+  "early_season_overconfidence_supported": true
+}
