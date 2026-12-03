@@ -1,6 +1,6 @@
 # Automatischer offizieller Personalstand
 
-Pruefzeit UTC: 2026-12-03T16:01:50.737348+00:00
+Pruefzeit UTC: 2026-12-03T18:10:57.764417+00:00
 Erfassung: captured_raw
 Keine Personalkorrektur, Empfehlung oder Wettfreigabe.
 
@@ -8,8 +8,8 @@ Tagesbericht ergaenzt: True
 
 [Letzter gesicherter Stand, nicht als neuer Abruf zu verstehen](last_good.json)
 
-Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-03_11_00AM.pdf
-Berichtszeit UTC: 2026-12-03T16:00:00+00:00
+Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-03_01_00PM.pdf
+Berichtszeit UTC: 2026-12-03T18:00:00+00:00
 
 ## 2026-12-03 WAS@MIA WAS
 Quellenstatus: reported_raw
@@ -144,17 +144,8 @@ Two-
 Way
 Miller,
 Leonard
-Probable
-Injury/Illness
+Available
 -
-Right
-Hamstring
-Tightness
-/
-Soreness
-
-
-
 Powell,
 Norman
 Out
@@ -163,6 +154,9 @@ Injury/Illness
 Right
 Hamstring
 Strain
+
+
+
 Sellers,
 Jaylin
 Out
