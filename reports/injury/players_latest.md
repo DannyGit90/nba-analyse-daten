@@ -1,11 +1,11 @@
 # Strukturierte Spielerstatus-Daten
 
-Verarbeitungszeit UTC: 2026-12-03T00:06:36.378894+00:00
+Verarbeitungszeit UTC: 2026-12-03T02:37:45.706128+00:00
 Ausfuehrung erfolgreich: True
 Namenskandidaten ohne verifizierte Spieler-ID. Keine Rollenbewertung oder Wettfreigabe.
 
-Quellenzeit UTC: 2026-12-03T00:00:00+00:00
-Datensaetze: 126; ungeklaerte Abschnitte: 0
+Quellenzeit UTC: 2026-12-03T02:30:00+00:00
+Datensaetze: 140; ungeklaerte Abschnitte: 0
 [Vollstaendige Datensaetze und Originaltext](players_latest.json) | [Quellbericht](latest.json)
 
 ## 2026-12-02 DEN PHI DEN
@@ -123,13 +123,13 @@ Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
-| Castro, Rafael | Questionable | G League -Two-Way |
+| Castro, Rafael | Out | G League -Two-Way |
 | Gueye, Mouhamed | Out | Injury/Illness -Left Foot Fracture |
 | Landale, Jock | Available | Injury/Illness -Right Great Toe Sprain |
 | McCollum, CJ | Out | Injury/Illness -Left Calf Strain |
 | Newell, Asa | Out | Injury/Illness -Left Great Toe Surgery |
 | Veesaar, Henri | Out | Injury/Illness -Right ACL Repair / Surgery |
-| Wilson, Jalen | Questionable | G League -Two-Way |
+| Wilson, Jalen | Out | G League -Two-Way |
 
 ## 2026-12-02 LAL NOP LAL
 Quellenstatus: reported_raw; Parser vollstaendig: True
@@ -164,7 +164,7 @@ Offene Parserbefunde: keine
 |---|---|---|
 | Clarkson, Jordan | Out | Injury/Illness -Right Plantar Fasciitis |
 | Drummond, Andre | Out | Injury/Illness -Concussion |
-| Hart, Josh | Probable | Injury/Illness -Left Calf Tightness |
+| Hart, Josh | Available | Injury/Illness -Left Calf Tightness |
 | Towns, Karl-Anthony | Out | Injury/Illness -Right Achilles Soreness |
 
 ## 2026-12-02 NYK MIL MIL
@@ -174,7 +174,7 @@ Offene Parserbefunde: keine
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
 | Jakucionis, Kasparas | Out | Coach&#x27;s Decision |
-| Jaquez Jr., Jaime | Questionable | Injury/Illness -Right Ankle Impingement |
+| Jaquez Jr., Jaime | Available | Injury/Illness -Right Ankle Impingement |
 | Turner, Myles | Out | Injury/Illness -Right MCL Sprain |
 
 ## 2026-12-02 ORL DAL ORL
@@ -243,7 +243,8 @@ Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
-| Green, Jalen | Questionable | Injury/Illness -Illness |
+| Green, Jalen | Out | Injury/Illness -Illness |
+| Timme, Drew | Out | G League -Two-Way |
 | Williams, Mark | Out | Injury/Illness -Left Shoulder Surgery |
 
 ## 2026-12-02 MIN LAC MIN
@@ -256,7 +257,7 @@ Offene Parserbefunde: keine
 | Clark, Jaylen | Out | Injury/Illness -Right Hamstring Strain |
 | DiVincenzo, Donte | Out | Injury/Illness -Right Achilles Tendon Repair / Surgery |
 | Edwards, Anthony | Out | Injury/Illness -Right Knee Arthroscopy |
-| Gobert, Rudy | Questionable | Injury/Illness -Right Foot Inflammation / Soreness |
+| Gobert, Rudy | Out | Injury/Illness -Right Foot Inflammation / Soreness |
 
 ## 2026-12-02 MIN LAC LAC
 Quellenstatus: reported_raw; Parser vollstaendig: True
@@ -265,7 +266,7 @@ Offene Parserbefunde: keine
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
 | Beal, Bradley | Out | Injury/Illness -Right Knee Injury Management |
-| Hachimura, Rui | Questionable | Injury/Illness -Right Hamstring Tightness / Soreness |
+| Hachimura, Rui | Out | Injury/Illness -Right Hamstring Tightness / Soreness |
 | Ingram, Brandon | Out | Injury/Illness -Right Heel Injury Management |
 | Miller, Jordan | Out | Injury/Illness -Left Rotator Cuff Surgery |
 | Niederhauser, Yanic Konan | Out | Injury/Illness -Right Toe Injury Management |
@@ -317,18 +318,31 @@ Offene Parserbefunde: keine
 | Wilson, Caleb | Out | Injury/Illness -Right Metacarpal Fracture |
 
 ## 2026-12-03 UTA POR UTA
-Quellenstatus: not_submitted; Parser vollstaendig: True
+Quellenstatus: reported_raw; Parser vollstaendig: True
 Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Aidoo, Jonas | Out | G League -Two-Way |
+| Bufkin, Kobe | Out | G League -Two-Way |
+| Green, Josh | Out | Injury/Illness -Right Ankle Sprain |
+| Ingram, Harrison | Out | G League -Two-Way |
+| Jackson Jr., Jaren | Out | Injury/Illness -Right MCL Tear |
+| Markkanen, Lauri | Out | Injury/Illness -Right Hand Fracture |
+| Mykhailiuk, Svi | Out | Injury/Illness -Left Calf Strain |
 
 ## 2026-12-03 UTA POR POR
-Quellenstatus: not_submitted; Parser vollstaendig: True
+Quellenstatus: reported_raw; Parser vollstaendig: True
 Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Krejci, Vit | Out | Injury/Illness -Left Ankle Fracture |
+| Lillard, Damian | Out | Injury/Illness -Right Calf Injury Management |
+| Sharpe, Shaedon | Out | Injury/Illness -Right Meniscus Surgery |
+| Williams III, Robert | Questionable | Injury/Illness -Gastrointestinal Illness |
+| Yang, Hansen | Out | Injury/Illness -Left Ankle Sprain |
+| Youngblood, Chris | Questionable | Injury/Illness -Right Heel Contusion / Bone Bruise |
 ## Spieler-ID-Abgleich
 
 [Zuordnungsbericht](identities_latest.md) | [Abgleichdaten](identities_latest.json)

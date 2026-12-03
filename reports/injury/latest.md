@@ -1,6 +1,6 @@
 # Automatischer offizieller Personalstand
 
-Pruefzeit UTC: 2026-12-03T00:06:35.476544+00:00
+Pruefzeit UTC: 2026-12-03T02:37:44.983090+00:00
 Erfassung: captured_raw
 Keine Personalkorrektur, Empfehlung oder Wettfreigabe.
 
@@ -8,8 +8,8 @@ Tagesbericht ergaenzt: True
 
 [Letzter gesicherter Stand, nicht als neuer Abruf zu verstehen](last_good.json)
 
-Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-02_07_00PM.pdf
-Berichtszeit UTC: 2026-12-03T00:00:00+00:00
+Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-02_09_30PM.pdf
+Berichtszeit UTC: 2026-12-03T02:30:00+00:00
 
 ## 2026-12-02 DEN@PHI DEN
 Quellenstatus: reported_raw
@@ -440,7 +440,7 @@ Quellenstatus: reported_raw
 
 <pre>Castro,
 Rafael
-Questionable
+Out
 G
 League
 -
@@ -492,7 +492,7 @@ Repair
 Surgery
 Wilson,
 Jalen
-Questionable
+Out
 G
 League
 -
@@ -616,7 +616,7 @@ Injury/Illness
 Concussion
 Hart,
 Josh
-Probable
+Available
 Injury/Illness
 -
 Left
@@ -643,7 +643,7 @@ Decision
 Jaquez
 Jr.,
 Jaime
-Questionable
+Available
 Injury/Illness
 -
 Right
@@ -904,10 +904,18 @@ Quellenstatus: reported_raw
 
 <pre>Green,
 Jalen
-Questionable
+Out
 Injury/Illness
 -
 Illness
+Timme,
+Drew
+Out
+G
+League
+-
+Two-
+Way
 Williams,
 Mark
 Out
@@ -957,7 +965,7 @@ Knee
 Arthroscopy
 Gobert,
 Rudy
-Questionable
+Out
 Injury/Illness
 -
 Right
@@ -980,7 +988,7 @@ Injury
 Management
 Hachimura,
 Rui
-Questionable
+Out
 Injury/Illness
 -
 Right
@@ -1028,6 +1036,9 @@ League
 -
 Two-
 Way
+
+
+
 Champagnie,
 Justin
 Out
@@ -1036,9 +1047,6 @@ Injury/Illness
 Right
 Foot
 Surgery
-
-
-
 Okpara,
 Felix
 Out
@@ -1184,17 +1192,127 @@ Injury/Illness
 -
 Right
 Metacarpal
+
+
+
 Fracture</pre>
 
 ## 2026-12-03 UTA@POR UTA
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Aidoo,
+Jonas
+Out
+G
+League
+-
+Two-
+Way
+Bufkin,
+Kobe
+Out
+G
+League
+-
+Two-
+Way
+Green,
+Josh
+Out
+Injury/Illness
+-
+Right
+Ankle
+Sprain
+Ingram,
+Harrison
+Out
+G
+League
+-
+Two-
+Way
+Jackson
+Jr.,
+Jaren
+Out
+Injury/Illness
+-
+Right
+MCL
+Tear
+Markkanen,
+Lauri
+Out
+Injury/Illness
+-
+Right
+Hand
+Fracture
+Mykhailiuk,
+Svi
+Out
+Injury/Illness
+-
+Left
+Calf
+Strain</pre>
 
 ## 2026-12-03 UTA@POR POR
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Krejci,
+Vit
+Out
+Injury/Illness
+-
+Left
+Ankle
+Fracture
+Lillard,
+Damian
+Out
+Injury/Illness
+-
+Right
+Calf
+Injury
+Management
+Sharpe,
+Shaedon
+Out
+Injury/Illness
+-
+Right
+Meniscus
+Surgery
+Williams
+III,
+Robert
+Questionable
+Injury/Illness
+-
+Gastrointestinal
+Illness
+Yang,
+Hansen
+Out
+Injury/Illness
+-
+Left
+Ankle
+Sprain
+Youngblood,
+Chris
+Questionable
+Injury/Illness
+-
+Right
+Heel
+Contusion
+/
+Bone
+Bruise</pre>
 ## Strukturierte Spielerstatus-Daten
 
 [Spielerstatus-Bericht](players_latest.md) | [Datensaetze](players_latest.json)

@@ -1,11 +1,11 @@
 # Spieler-ID-Zuordnungen
 
-Verarbeitungszeit UTC: 2026-12-03T00:06:37.851113+00:00
+Verarbeitungszeit UTC: 2026-12-03T02:37:48.226213+00:00
 Ausfuehrung erfolgreich: True
 Datenbankabgleich, keine sportliche Bewertung und keine Wettfreigabe.
 
-Datensaetze: 126; zugeordnet: 119; offen: 7
-Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 2
+Datensaetze: 140; zugeordnet: 132; offen: 8
+Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 0
 [Quellen und Abgleichdetails](identities_latest.json) | [Spielerstatus](players_latest.md)
 
 | Spieltag ET / Partie / Team | Namenskandidat | Datenbankname | Spieler-ID (DB) | Abgleichstatus | Kaderdatum |
@@ -107,6 +107,7 @@ Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 2
 | 2026-12-02 SAC PHX SAC | Pedulla, Sean | Sean Pedulla | 1642951 | unique_exact_name_and_prior_team_reference | 2026-12-01 |
 | 2026-12-02 SAC PHX SAC | Simmons, Ben | Ben Simmons | 1627732 | unique_exact_name_and_prior_team_reference | 2026-12-01 |
 | 2026-12-02 SAC PHX PHX | Green, Jalen | Jalen Green | 1630224 | unique_exact_name_and_prior_team_reference | 2026-12-01 |
+| 2026-12-02 SAC PHX PHX | Timme, Drew | Drew Timme | 1631166 | unique_exact_name_and_prior_team_reference | 2026-12-01 |
 | 2026-12-02 SAC PHX PHX | Williams, Mark | Mark Williams | 1631109 | unique_exact_name_and_prior_team_reference | 2026-12-01 |
 | 2026-12-02 MIN LAC MIN | Ball, LaMelo | LaMelo Ball | 1630163 | unique_exact_name_and_prior_team_reference | 2026-12-01 |
 | 2026-12-02 MIN LAC MIN | Clark, Jaylen | Jaylen Clark | 1641740 | unique_exact_name_and_prior_team_reference | 2026-12-01 |
@@ -136,6 +137,19 @@ Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 2
 | 2026-12-03 CLE CHI CHI | Powell, Norman | Norman Powell | 1626181 | unique_exact_name_and_prior_team_reference | 2026-12-01 |
 | 2026-12-03 CLE CHI CHI | Sellers, Jaylin | Jaylin Sellers | 1643637 | unique_exact_name_and_prior_team_reference | 2026-12-01 |
 | 2026-12-03 CLE CHI CHI | Wilson, Caleb | Caleb Wilson | 1643410 | unique_exact_name_and_prior_team_reference | 2026-12-01 |
+| 2026-12-03 UTA POR UTA | Aidoo, Jonas | Jonas Aidoo | 1643265 | unique_exact_name_and_prior_team_reference | 2026-12-01 |
+| 2026-12-03 UTA POR UTA | Bufkin, Kobe | Kobe Bufkin | 1641723 | unique_exact_name_and_prior_team_reference | 2026-12-01 |
+| 2026-12-03 UTA POR UTA | Green, Josh | Josh Green | 1630182 | unique_exact_name_and_prior_team_reference | 2026-12-01 |
+| 2026-12-03 UTA POR UTA | Ingram, Harrison | Harrison Ingram | 1631127 | unique_exact_name_and_prior_team_reference | 2026-12-01 |
+| 2026-12-03 UTA POR UTA | Jackson Jr., Jaren | Jaren Jackson Jr. | 1628991 | unique_exact_name_and_prior_team_reference | 2026-12-01 |
+| 2026-12-03 UTA POR UTA | Markkanen, Lauri | Lauri Markkanen | 1628374 | unique_exact_name_and_prior_team_reference | 2026-12-01 |
+| 2026-12-03 UTA POR UTA | Mykhailiuk, Svi | Svi Mykhailiuk | 1629004 | unique_exact_name_and_prior_team_reference | 2026-12-01 |
+| 2026-12-03 UTA POR POR | Krejci, Vit | Vít Krejčí | 1630249 | unique_explicit_alias_and_prior_team_reference | 2026-12-01 |
+| 2026-12-03 UTA POR POR | Lillard, Damian | Damian Lillard | 203081 | unique_exact_name_and_prior_team_reference | 2026-12-01 |
+| 2026-12-03 UTA POR POR | Sharpe, Shaedon | Shaedon Sharpe | 1631101 | unique_exact_name_and_prior_team_reference | 2026-12-01 |
+| 2026-12-03 UTA POR POR | Williams III, Robert | Robert Williams III | 1629057 | unique_exact_name_and_prior_team_reference | 2026-12-01 |
+| 2026-12-03 UTA POR POR | Yang, Hansen | - | - | name_not_found | - |
+| 2026-12-03 UTA POR POR | Youngblood, Chris | Chris Youngblood | 1642959 | unique_exact_name_and_prior_team_reference | 2026-12-01 |
 
 Only named source records are matched, not all roster players. Missing source entries do not mean healthy.
 Database matches use the exact policy from 5a and earlier dated team references; not independent identity-registry or historical publication verification.
