@@ -1,11 +1,11 @@
 # Spieler-ID-Zuordnungen
 
-Verarbeitungszeit UTC: 2026-12-03T20:09:48.175420+00:00
+Verarbeitungszeit UTC: 2026-12-03T22:03:20.129637+00:00
 Ausfuehrung erfolgreich: True
 Datenbankabgleich, keine sportliche Bewertung und keine Wettfreigabe.
 
-Datensaetze: 31; zugeordnet: 29; offen: 2
-Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 4
+Datensaetze: 40; zugeordnet: 38; offen: 2
+Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 2
 [Quellen und Abgleichdetails](identities_latest.json) | [Spielerstatus](players_latest.md)
 
 | Spieltag ET / Partie / Team | Namenskandidat | Datenbankname | Spieler-ID (DB) | Abgleichstatus | Kaderdatum |
@@ -41,6 +41,15 @@ Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 4
 | 2026-12-03 UTA POR POR | Williams III, Robert | Robert Williams III | 1629057 | unique_exact_name_and_prior_team_reference | 2026-12-02 |
 | 2026-12-03 UTA POR POR | Yang, Hansen | - | - | name_not_found | - |
 | 2026-12-03 UTA POR POR | Youngblood, Chris | Chris Youngblood | 1642959 | unique_exact_name_and_prior_team_reference | 2026-12-02 |
+| 2026-12-04 PHI ATL PHI | Brown, Jaylen | Jaylen Brown | 1627759 | unique_exact_name_and_prior_team_reference | 2026-12-02 |
+| 2026-12-04 PHI ATL PHI | Hukporti, Ariel | Ariel Hukporti | 1630574 | unique_exact_name_and_prior_team_reference | 2026-12-02 |
+| 2026-12-04 PHI ATL PHI | Wade, Dean | Dean Wade | 1629731 | unique_exact_name_and_prior_team_reference | 2026-12-02 |
+| 2026-12-04 PHI ATL ATL | Castro, Rafael | Rafael Castro | 1643572 | unique_exact_name_and_prior_team_reference | 2026-12-02 |
+| 2026-12-04 PHI ATL ATL | Gueye, Mouhamed | Mouhamed Gueye | 1631243 | unique_exact_name_and_prior_team_reference | 2026-12-02 |
+| 2026-12-04 PHI ATL ATL | McCollum, CJ | CJ McCollum | 203468 | unique_exact_name_and_prior_team_reference | 2026-12-02 |
+| 2026-12-04 PHI ATL ATL | Newell, Asa | Asa Newell | 1642854 | unique_exact_name_and_prior_team_reference | 2026-12-02 |
+| 2026-12-04 PHI ATL ATL | Veesaar, Henri | Henri Veesaar | 1643539 | unique_exact_name_and_prior_team_reference | 2026-12-02 |
+| 2026-12-04 PHI ATL ATL | Wilson, Jalen | Jalen Wilson | 1630592 | unique_exact_name_and_prior_team_reference | 2026-12-02 |
 
 Only named source records are matched, not all roster players. Missing source entries do not mean healthy.
 Database matches use the exact policy from 5a and earlier dated team references; not independent identity-registry or historical publication verification.

@@ -1,6 +1,6 @@
 # Automatischer offizieller Personalstand
 
-Pruefzeit UTC: 2026-12-03T20:09:45.112513+00:00
+Pruefzeit UTC: 2026-12-03T22:03:17.424649+00:00
 Erfassung: captured_raw
 Keine Personalkorrektur, Empfehlung oder Wettfreigabe.
 
@@ -8,8 +8,8 @@ Tagesbericht ergaenzt: True
 
 [Letzter gesicherter Stand, nicht als neuer Abruf zu verstehen](last_good.json)
 
-Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-03_03_00PM.pdf
-Berichtszeit UTC: 2026-12-03T20:00:00+00:00
+Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-03_05_00PM.pdf
+Berichtszeit UTC: 2026-12-03T22:00:00+00:00
 
 ## 2026-12-03 WAS@MIA WAS
 Quellenstatus: reported_raw
@@ -266,7 +266,7 @@ Surgery
 Williams
 III,
 Robert
-Questionable
+Out
 Injury/Illness
 -
 Gastrointestinal
@@ -281,7 +281,7 @@ Ankle
 Sprain
 Youngblood,
 Chris
-Questionable
+Available
 Injury/Illness
 -
 Right
@@ -292,14 +292,95 @@ Bone
 Bruise</pre>
 
 ## 2026-12-04 PHI@ATL PHI
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Brown,
+Jaylen
+Out
+Injury/Illness
+-
+Left
+Hamstring
+Injury
+Management
+
+
+
+Hukporti,
+Ariel
+Out
+Injury/Illness
+-
+Right
+Achilles
+Tendon
+Rupture
+/
+Tear
+Wade,
+Dean
+Out
+Injury/Illness
+-
+Left
+Hamstring
+Injury
+Management</pre>
 
 ## 2026-12-04 PHI@ATL ATL
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Castro,
+Rafael
+Questionable
+G
+League
+-
+Two-
+Way
+Gueye,
+Mouhamed
+Out
+Injury/Illness
+-
+Left
+Foot
+Fracture
+McCollum,
+CJ
+Out
+Injury/Illness
+-
+Left
+Calf
+Strain
+Newell,
+Asa
+Out
+Injury/Illness
+-
+Left
+Great
+Toe
+Surgery
+Veesaar,
+Henri
+Out
+Injury/Illness
+-
+Right
+ACL
+Repair
+/
+Surgery
+Wilson,
+Jalen
+Questionable
+G
+League
+-
+Two-
+Way</pre>
 
 ## 2026-12-04 SAS@DAL SAS
 Quellenstatus: not_submitted

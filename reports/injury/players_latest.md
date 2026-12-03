@@ -1,11 +1,11 @@
 # Strukturierte Spielerstatus-Daten
 
-Verarbeitungszeit UTC: 2026-12-03T20:09:45.834941+00:00
+Verarbeitungszeit UTC: 2026-12-03T22:03:18.075442+00:00
 Ausfuehrung erfolgreich: True
 Namenskandidaten ohne verifizierte Spieler-ID. Keine Rollenbewertung oder Wettfreigabe.
 
-Quellenzeit UTC: 2026-12-03T20:00:00+00:00
-Datensaetze: 31; ungeklaerte Abschnitte: 0
+Quellenzeit UTC: 2026-12-03T22:00:00+00:00
+Datensaetze: 40; ungeklaerte Abschnitte: 0
 [Vollstaendige Datensaetze und Originaltext](players_latest.json) | [Quellbericht](latest.json)
 
 ## 2026-12-03 WAS MIA WAS
@@ -77,23 +77,32 @@ Offene Parserbefunde: keine
 | Krejci, Vit | Out | Injury/Illness -Left Ankle Fracture |
 | Lillard, Damian | Out | Injury/Illness -Right Calf Injury Management |
 | Sharpe, Shaedon | Out | Injury/Illness -Right Meniscus Surgery |
-| Williams III, Robert | Questionable | Injury/Illness -Gastrointestinal Illness |
+| Williams III, Robert | Out | Injury/Illness -Gastrointestinal Illness |
 | Yang, Hansen | Out | Injury/Illness -Left Ankle Sprain |
-| Youngblood, Chris | Questionable | Injury/Illness -Right Heel Contusion / Bone Bruise |
+| Youngblood, Chris | Available | Injury/Illness -Right Heel Contusion / Bone Bruise |
 
 ## 2026-12-04 PHI ATL PHI
-Quellenstatus: not_submitted; Parser vollstaendig: True
+Quellenstatus: reported_raw; Parser vollstaendig: True
 Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Brown, Jaylen | Out | Injury/Illness -Left Hamstring Injury Management |
+| Hukporti, Ariel | Out | Injury/Illness -Right Achilles Tendon Rupture / Tear |
+| Wade, Dean | Out | Injury/Illness -Left Hamstring Injury Management |
 
 ## 2026-12-04 PHI ATL ATL
-Quellenstatus: not_submitted; Parser vollstaendig: True
+Quellenstatus: reported_raw; Parser vollstaendig: True
 Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Castro, Rafael | Questionable | G League -Two-Way |
+| Gueye, Mouhamed | Out | Injury/Illness -Left Foot Fracture |
+| McCollum, CJ | Out | Injury/Illness -Left Calf Strain |
+| Newell, Asa | Out | Injury/Illness -Left Great Toe Surgery |
+| Veesaar, Henri | Out | Injury/Illness -Right ACL Repair / Surgery |
+| Wilson, Jalen | Questionable | G League -Two-Way |
 
 ## 2026-12-04 SAS DAL SAS
 Quellenstatus: not_submitted; Parser vollstaendig: True
