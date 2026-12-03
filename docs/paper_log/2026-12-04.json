@@ -1,0 +1,52 @@
+{
+  "schema": "manual-paper-log-v1",
+  "logged_at_cet": "2026-12-03T21:47:00+01:00",
+  "purpose": "Paper tracking only. No stake, no bet placed, no betting release. Logged at user request although paper EV is negative at the logged price; not a recommendation. Evaluate after the games against the archived pipeline forecasts.",
+  "money_bet": false,
+  "betting_release": false,
+  "price_snapshot": {
+    "source": "reports/p65_table.md and reports/chat/<game_id>-markets-0.json, generated 2026-12-03T19:22:35Z (20:22 CET); ESPN fallback, DraftKings only, odds rounded as shown in the table",
+    "price_status": "indirect_reference_time_unknown",
+    "rules_verified": false,
+    "covers_import": "failed in this run (36 rejected cells per game, no valid Covers offers)"
+  },
+  "picks": [
+    {
+      "id": "2026-12-04-MIA-ML",
+      "game_id": "0022600337",
+      "game": "WAS @ MIA",
+      "start_cet": "2026-12-04T01:30:00+01:00",
+      "logged_after_start": false,
+      "market": "moneyline",
+      "selection": "MIA",
+      "line": null,
+      "odds": 1.223,
+      "bookmaker": "DraftKings",
+      "p_experimental": 0.7738,
+      "paper_ev": -0.054,
+      "odds_needed_ev_above_zero": 1.292,
+      "odds_needed_ev_target_3pct": 1.331,
+      "personnel_note": "MIA: Giannis Antetokounmpo available (left posterior tibialis tightness), Larsson available. WAS: Champagnie out (foot surgery), Beekman out (G League).",
+      "caveats": ["p uncalibrated", "paper EV negative at the logged price", "single provider, price time unknown", "prospective evaluation: favorites in the 65-75 percent band hit about 51 percent (20 of 39), model p was too high"]
+    },
+    {
+      "id": "2026-12-04-POR-ML",
+      "game_id": "0022600340",
+      "game": "UTA @ POR",
+      "start_cet": "2026-12-04T04:00:00+01:00",
+      "logged_after_start": false,
+      "market": "moneyline",
+      "selection": "POR",
+      "line": null,
+      "odds": 1.236,
+      "bookmaker": "DraftKings",
+      "p_experimental": 0.7696,
+      "paper_ev": -0.048,
+      "odds_needed_ev_above_zero": 1.299,
+      "odds_needed_ev_target_3pct": 1.338,
+      "personnel_note": "POR: Lillard out (calf injury management, 4th straight game), Williams III (illness) and Youngblood (heel) questionable. UTA: 4 players out, 7 on the report. The model has no personnel adjustment; p for POR is probably overstated.",
+      "caveats": ["p uncalibrated", "paper EV negative at the logged price", "single provider, price time unknown", "personnel evidence contradicts the model direction", "prospective evaluation: favorites in the 65-75 percent band hit about 51 percent (20 of 39)"]
+    }
+  ],
+  "evaluation_plan": "After final scores: record win/loss per pick and the paper result at the logged odds; compare with the archived pipeline forecast. No stake escalation, no betting release derived from this log."
+}
