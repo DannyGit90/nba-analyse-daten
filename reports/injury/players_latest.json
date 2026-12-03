@@ -1,12 +1,12 @@
 {
   "schema": "personnel-records-v1",
-  "generated_at_utc": "2026-12-02T23:24:58.995265+00:00",
+  "generated_at_utc": "2026-12-03T00:06:36.378894+00:00",
   "execution_ok": true,
-  "source": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-02_06_15PM.pdf",
-  "source_checked_at_utc": "2026-12-02T23:24:58.325778+00:00",
-  "source_published_at_utc": "2026-12-02T23:15:00+00:00",
-  "source_retrieved_at_utc": "2026-12-02T23:24:58.325778+00:00",
-  "source_pdf_sha256": "5614e87cefdcc4565274b10392031db3dd0d70dd44f8634eb9c6f4fe04251171",
+  "source": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-02_07_00PM.pdf",
+  "source_checked_at_utc": "2026-12-03T00:06:35.476544+00:00",
+  "source_published_at_utc": "2026-12-03T00:00:00+00:00",
+  "source_retrieved_at_utc": "2026-12-03T00:06:35.476544+00:00",
+  "source_pdf_sha256": "71d5712752e6f29efa676430c7378a681f6bdab9837db0a54078fe43abdf8fbb",
   "sections": [
     {
       "game_date_et": "2026-12-02",
@@ -14,12 +14,12 @@
       "home": "PHI",
       "team": "DEN",
       "status": "reported_raw",
-      "raw_text": "Braun,\nChristian\nQuestionable\nInjury/Illness\n-\nIllness\nHolmes\nII,\nDaRon\nOut\nG\nLeague\n-\nOn\nAssignment\nHopkins,\nBryce\nOut\nG\nLeague\n-\nTwo-\nWay\nJones,\nSpencer\nOut\nInjury/Illness\n-\nLeft\nThumb\nSprain\nWhitmore,\nCam\nOut\nG\nLeague\n-\nTwo-\nWay",
+      "raw_text": "Braun,\nChristian\nAvailable\nInjury/Illness\n-\nIllness\nHolmes\nII,\nDaRon\nOut\nG\nLeague\n-\nOn\nAssignment\nHopkins,\nBryce\nOut\nG\nLeague\n-\nTwo-\nWay\nJones,\nSpencer\nOut\nInjury/Illness\n-\nLeft\nThumb\nSprain\nWhitmore,\nCam\nOut\nG\nLeague\n-\nTwo-\nWay",
       "players": [
         {
           "name_candidate": "Braun, Christian",
-          "status": "Questionable",
-          "status_raw": "Questionable",
+          "status": "Available",
+          "status_raw": "Available",
           "reason_text": "Injury/Illness -Illness",
           "source_line_start": 1,
           "source_status_line": 3,
@@ -941,7 +941,7 @@
       "home": "NOP",
       "team": "NOP",
       "status": "reported_raw",
-      "raw_text": "Dia,\nMalik\nOut\nG\nLeague\n-\nTwo-\nWay\nJones,\nHerbert\nOut\nInjury/Illness\n-\nRight\nKnee\nTendinitis\nMathurin,\nBennedict\nOut\nInjury/Illness\n-\nLeft\nPlantar\nFasciitis\nMissi,\nYves\nProbable\nInjury/Illness\n-\nLeft\nKnee\nSoreness\nMurphy\nIII,\nTrey\nProbable\nInjury/Illness\n-\nBilateral\nPatellar\nTendinopathy\nMurray,\nDejounte\nOut\nInjury/Illness\n-\nLeft\nAnkle\nSprain\nPierre\nJr.,\nJaron\nQuestionable\nG\nLeague\n-\nTwo-\nWay\nReese,\nJulian\nOut\nG\nLeague\n-\nTwo-\nWay",
+      "raw_text": "Dia,\nMalik\nOut\nG\nLeague\n-\nTwo-\nWay\nJones,\nHerbert\nOut\nInjury/Illness\n-\nRight\nKnee\nTendinitis\nMathurin,\nBennedict\nOut\nInjury/Illness\n-\nLeft\nPlantar\nFasciitis\nMissi,\nYves\nAvailable\nInjury/Illness\n-\nLeft\nKnee\nSoreness\nMurphy\nIII,\nTrey\nAvailable\nInjury/Illness\n-\nBilateral\nPatellar\nTendinopathy\nMurray,\nDejounte\nOut\nInjury/Illness\n-\nLeft\nAnkle\nSprain\nPierre\nJr.,\nJaron\nOut\nG\nLeague\n-\nTwo-\nWay\nReese,\nJulian\nOut\nG\nLeague\n-\nTwo-\nWay",
       "players": [
         {
           "name_candidate": "Dia, Malik",
@@ -987,8 +987,8 @@
         },
         {
           "name_candidate": "Missi, Yves",
-          "status": "Probable",
-          "status_raw": "Probable",
+          "status": "Available",
+          "status_raw": "Available",
           "reason_text": "Injury/Illness -Left Knee Soreness",
           "source_line_start": 25,
           "source_status_line": 27,
@@ -1001,8 +1001,8 @@
         },
         {
           "name_candidate": "Murphy III, Trey",
-          "status": "Probable",
-          "status_raw": "Probable",
+          "status": "Available",
+          "status_raw": "Available",
           "reason_text": "Injury/Illness -Bilateral Patellar Tendinopathy",
           "source_line_start": 33,
           "source_status_line": 36,
@@ -1029,8 +1029,8 @@
         },
         {
           "name_candidate": "Pierre Jr., Jaron",
-          "status": "Questionable",
-          "status_raw": "Questionable",
+          "status": "Out",
+          "status_raw": "Out",
           "reason_text": "G League -Two-Way",
           "source_line_start": 50,
           "source_status_line": 53,
@@ -1066,7 +1066,7 @@
       "home": "MIL",
       "team": "NYK",
       "status": "reported_raw",
-      "raw_text": "Clarkson,\nJordan\nOut\nInjury/Illness\n-\nRight\nPlantar\nFasciitis\nDrummond,\nAndre\nOut\nInjury/Illness\n-\nConcussion\nHart,\nJosh\nProbable\nInjury/Illness\n-\nLeft\nCalf\nTightness",
+      "raw_text": "Clarkson,\nJordan\nOut\nInjury/Illness\n-\nRight\nPlantar\nFasciitis\nDrummond,\nAndre\nOut\nInjury/Illness\n-\nConcussion\nHart,\nJosh\nProbable\nInjury/Illness\n-\nLeft\nCalf\nTightness\nTowns,\nKarl-\nAnthony\nOut\nInjury/Illness\n-\nRight\nAchilles\nSoreness",
       "players": [
         {
           "name_candidate": "Clarkson, Jordan",
@@ -1106,6 +1106,20 @@
           "source_line_end": 22,
           "raw_name_text": "Hart,\nJosh",
           "raw_reason_text": "Injury/Illness\n-\nLeft\nCalf\nTightness",
+          "player_id": null,
+          "identity_verified": false,
+          "usable_for_identity_lookup": true
+        },
+        {
+          "name_candidate": "Towns, Karl-Anthony",
+          "status": "Out",
+          "status_raw": "Out",
+          "reason_text": "Injury/Illness -Right Achilles Soreness",
+          "source_line_start": 23,
+          "source_status_line": 26,
+          "source_line_end": 31,
+          "raw_name_text": "Towns,\nKarl-\nAnthony",
+          "raw_reason_text": "Injury/Illness\n-\nRight\nAchilles\nSoreness",
           "player_id": null,
           "identity_verified": false,
           "usable_for_identity_lookup": true
@@ -1259,7 +1273,7 @@
       "home": "DAL",
       "team": "DAL",
       "status": "reported_raw",
-      "raw_text": "Biberovic,\nTarik\nOut\nInjury/Illness\n-\nRight\nHeel\nBursitis\nde\nLarrea,\nSergio\nOut\nInjury/Illness\n-\nRight\nKnee\nSprain\nLawal,\nTobi\nOut\nInjury/Illness\n-\nRight\nGroin\nStrain\nLively\nII,\nDereck\nOut\nInjury/Illness\n-\nRight\nFoot\nSurgery\nMartin,\nCaleb\nDoubtful\nInjury/Illness\n-\nLeft\nAnkle\nSprain\n\n\n\nSasser,\nMarcus\nOut\nInjury/Illness\n-\nLeft\nTibialis\nPosterior\nTendinopathy",
+      "raw_text": "Biberovic,\nTarik\nOut\nInjury/Illness\n-\nRight\nHeel\nBursitis\nde\nLarrea,\nSergio\nOut\nInjury/Illness\n-\nRight\nKnee\nSprain\nLawal,\nTobi\nOut\nInjury/Illness\n-\nRight\nGroin\nStrain\nLively\nII,\nDereck\nOut\nInjury/Illness\n-\nRight\nFoot\nSurgery\n\n\n\nMartin,\nCaleb\nOut\nInjury/Illness\n-\nLeft\nAnkle\nSprain\nSasser,\nMarcus\nOut\nInjury/Illness\n-\nLeft\nTibialis\nPosterior\nTendinopathy",
       "players": [
         {
           "name_candidate": "Biberovic, Tarik",
@@ -1319,12 +1333,12 @@
         },
         {
           "name_candidate": "Martin, Caleb",
-          "status": "Doubtful",
-          "status_raw": "Doubtful",
+          "status": "Out",
+          "status_raw": "Out",
           "reason_text": "Injury/Illness -Left Ankle Sprain",
-          "source_line_start": 35,
-          "source_status_line": 37,
-          "source_line_end": 42,
+          "source_line_start": 38,
+          "source_status_line": 40,
+          "source_line_end": 45,
           "raw_name_text": "Martin,\nCaleb",
           "raw_reason_text": "Injury/Illness\n-\nLeft\nAnkle\nSprain",
           "player_id": null,
@@ -1356,18 +1370,18 @@
       "home": "SAS",
       "team": "TOR",
       "status": "reported_raw",
-      "raw_text": "Barnes,\nScottie\nQuestionable\nInjury/Illness\n-\nRight\nKnee\nSoreness\nBarrett,\nRJ\nOut\nInjury/Illness\n-\nRight\nHamstring\nStrain\nLeonard,\nKawhi\nOut\nInjury/Illness\n-\nLeft\nKnee\nInjury\nManagement\nMurray-\nBoyles,\nCollin\nOut\nInjury/Illness\n-\nLeft\nShin\n/\nTibia\nContusion\nQuickley,\nImmanuel\nOut\nInjury/Illness\n-\nRight\nPlantar\nfasciitis\n-\ninjury\nmanagement",
+      "raw_text": "Barnes,\nScottie\nOut\nInjury/Illness\n-\nRight\nElbow\nContusion\nBarrett,\nRJ\nOut\nInjury/Illness\n-\nRight\nHamstring\nStrain\nLeonard,\nKawhi\nOut\nInjury/Illness\n-\nLeft\nKnee\nInjury\nManagement\nMurray-\nBoyles,\nCollin\nOut\nInjury/Illness\n-\nLeft\nShin\n/\nTibia\nContusion\nQuickley,\nImmanuel\nOut\nInjury/Illness\n-\nRight\nPlantar\nfasciitis\n-\ninjury\nmanagement",
       "players": [
         {
           "name_candidate": "Barnes, Scottie",
-          "status": "Questionable",
-          "status_raw": "Questionable",
-          "reason_text": "Injury/Illness -Right Knee Soreness",
+          "status": "Out",
+          "status_raw": "Out",
+          "reason_text": "Injury/Illness -Right Elbow Contusion",
           "source_line_start": 1,
           "source_status_line": 3,
           "source_line_end": 8,
           "raw_name_text": "Barnes,\nScottie",
-          "raw_reason_text": "Injury/Illness\n-\nRight\nKnee\nSoreness",
+          "raw_reason_text": "Injury/Illness\n-\nRight\nElbow\nContusion",
           "player_id": null,
           "identity_verified": false,
           "usable_for_identity_lookup": true
@@ -1439,7 +1453,7 @@
       "home": "SAS",
       "team": "SAS",
       "status": "reported_raw",
-      "raw_text": "Castle,\nStephon\nOut\nInjury/Illness\n-\nRight\nHip\nInjury\nManagement\nChampagnie,\nJulian\nQuestionable\nInjury/Illness\n-\nLeft\nHamstring\nTightness\nHarris,\nTobias\nOut\nInjury/Illness\n-\nLeft\nCalf\nStrain\nQuaintance,\nJayden\nOut\nInjury/Illness\n-\nRight\nKnee\nSurgery",
+      "raw_text": "Castle,\nStephon\nOut\nInjury/Illness\n-\nRight\nHip\nInjury\nManagement\nChampagnie,\nJulian\nAvailable\n-\nHarris,\nTobias\nOut\nInjury/Illness\n-\nLeft\nCalf\nStrain\nQuaintance,\nJayden\nOut\nInjury/Illness\n-\nRight\nKnee\nSurgery",
       "players": [
         {
           "name_candidate": "Castle, Stephon",
@@ -1457,14 +1471,14 @@
         },
         {
           "name_candidate": "Champagnie, Julian",
-          "status": "Questionable",
-          "status_raw": "Questionable",
-          "reason_text": "Injury/Illness -Left Hamstring Tightness",
+          "status": "Available",
+          "status_raw": "Available",
+          "reason_text": "-",
           "source_line_start": 10,
           "source_status_line": 12,
-          "source_line_end": 17,
+          "source_line_end": 13,
           "raw_name_text": "Champagnie,\nJulian",
-          "raw_reason_text": "Injury/Illness\n-\nLeft\nHamstring\nTightness",
+          "raw_reason_text": "-",
           "player_id": null,
           "identity_verified": false,
           "usable_for_identity_lookup": true
@@ -1474,9 +1488,9 @@
           "status": "Out",
           "status_raw": "Out",
           "reason_text": "Injury/Illness -Left Calf Strain",
-          "source_line_start": 18,
-          "source_status_line": 20,
-          "source_line_end": 25,
+          "source_line_start": 14,
+          "source_status_line": 16,
+          "source_line_end": 21,
           "raw_name_text": "Harris,\nTobias",
           "raw_reason_text": "Injury/Illness\n-\nLeft\nCalf\nStrain",
           "player_id": null,
@@ -1488,9 +1502,9 @@
           "status": "Out",
           "status_raw": "Out",
           "reason_text": "Injury/Illness -Right Knee Surgery",
-          "source_line_start": 26,
-          "source_status_line": 28,
-          "source_line_end": 33,
+          "source_line_start": 22,
+          "source_status_line": 24,
+          "source_line_end": 29,
           "raw_name_text": "Quaintance,\nJayden",
           "raw_reason_text": "Injury/Illness\n-\nRight\nKnee\nSurgery",
           "player_id": null,
@@ -2122,7 +2136,7 @@
     }
   ],
   "section_count": 28,
-  "player_record_count": 125,
+  "player_record_count": 126,
   "unresolved_section_count": 0,
   "not_submitted_section_count": 2,
   "parsing_complete": true,
@@ -2134,6 +2148,6 @@
     "Parsing completeness is not roster coverage, verified identity, personal impact assessment or recommendation.",
     "Only statuses explicitly present in the official source are represented. An omitted player is not inferred healthy."
   ],
-  "source_snapshot_sha256": "d0c43f807e5ec4257e72318d8dfc89d994a1b213da4113cfba15cb911a3a8f0e",
+  "source_snapshot_sha256": "fa85637dd9c9fa5d679900e106ada372c379eca59cc93268488c18b524cea327",
   "raw_report_linked": true
 }

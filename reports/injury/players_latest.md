@@ -1,11 +1,11 @@
 # Strukturierte Spielerstatus-Daten
 
-Verarbeitungszeit UTC: 2026-12-02T23:24:58.995265+00:00
+Verarbeitungszeit UTC: 2026-12-03T00:06:36.378894+00:00
 Ausfuehrung erfolgreich: True
 Namenskandidaten ohne verifizierte Spieler-ID. Keine Rollenbewertung oder Wettfreigabe.
 
-Quellenzeit UTC: 2026-12-02T23:15:00+00:00
-Datensaetze: 125; ungeklaerte Abschnitte: 0
+Quellenzeit UTC: 2026-12-03T00:00:00+00:00
+Datensaetze: 126; ungeklaerte Abschnitte: 0
 [Vollstaendige Datensaetze und Originaltext](players_latest.json) | [Quellbericht](latest.json)
 
 ## 2026-12-02 DEN PHI DEN
@@ -14,7 +14,7 @@ Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
-| Braun, Christian | Questionable | Injury/Illness -Illness |
+| Braun, Christian | Available | Injury/Illness -Illness |
 | Holmes II, DaRon | Out | G League -On Assignment |
 | Hopkins, Bryce | Out | G League -Two-Way |
 | Jones, Spencer | Out | Injury/Illness -Left Thumb Sprain |
@@ -150,10 +150,10 @@ Offene Parserbefunde: keine
 | Dia, Malik | Out | G League -Two-Way |
 | Jones, Herbert | Out | Injury/Illness -Right Knee Tendinitis |
 | Mathurin, Bennedict | Out | Injury/Illness -Left Plantar Fasciitis |
-| Missi, Yves | Probable | Injury/Illness -Left Knee Soreness |
-| Murphy III, Trey | Probable | Injury/Illness -Bilateral Patellar Tendinopathy |
+| Missi, Yves | Available | Injury/Illness -Left Knee Soreness |
+| Murphy III, Trey | Available | Injury/Illness -Bilateral Patellar Tendinopathy |
 | Murray, Dejounte | Out | Injury/Illness -Left Ankle Sprain |
-| Pierre Jr., Jaron | Questionable | G League -Two-Way |
+| Pierre Jr., Jaron | Out | G League -Two-Way |
 | Reese, Julian | Out | G League -Two-Way |
 
 ## 2026-12-02 NYK MIL NYK
@@ -165,6 +165,7 @@ Offene Parserbefunde: keine
 | Clarkson, Jordan | Out | Injury/Illness -Right Plantar Fasciitis |
 | Drummond, Andre | Out | Injury/Illness -Concussion |
 | Hart, Josh | Probable | Injury/Illness -Left Calf Tightness |
+| Towns, Karl-Anthony | Out | Injury/Illness -Right Achilles Soreness |
 
 ## 2026-12-02 NYK MIL MIL
 Quellenstatus: reported_raw; Parser vollstaendig: True
@@ -198,7 +199,7 @@ Offene Parserbefunde: keine
 | de Larrea, Sergio | Out | Injury/Illness -Right Knee Sprain |
 | Lawal, Tobi | Out | Injury/Illness -Right Groin Strain |
 | Lively II, Dereck | Out | Injury/Illness -Right Foot Surgery |
-| Martin, Caleb | Doubtful | Injury/Illness -Left Ankle Sprain |
+| Martin, Caleb | Out | Injury/Illness -Left Ankle Sprain |
 | Sasser, Marcus | Out | Injury/Illness -Left Tibialis Posterior Tendinopathy |
 
 ## 2026-12-02 TOR SAS TOR
@@ -207,7 +208,7 @@ Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
-| Barnes, Scottie | Questionable | Injury/Illness -Right Knee Soreness |
+| Barnes, Scottie | Out | Injury/Illness -Right Elbow Contusion |
 | Barrett, RJ | Out | Injury/Illness -Right Hamstring Strain |
 | Leonard, Kawhi | Out | Injury/Illness -Left Knee Injury Management |
 | Murray-Boyles, Collin | Out | Injury/Illness -Left Shin / Tibia Contusion |
@@ -220,7 +221,7 @@ Offene Parserbefunde: keine
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
 | Castle, Stephon | Out | Injury/Illness -Right Hip Injury Management |
-| Champagnie, Julian | Questionable | Injury/Illness -Left Hamstring Tightness |
+| Champagnie, Julian | Available | - |
 | Harris, Tobias | Out | Injury/Illness -Left Calf Strain |
 | Quaintance, Jayden | Out | Injury/Illness -Right Knee Surgery |
 

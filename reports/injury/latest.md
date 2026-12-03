@@ -1,6 +1,6 @@
 # Automatischer offizieller Personalstand
 
-Pruefzeit UTC: 2026-12-02T23:24:58.325778+00:00
+Pruefzeit UTC: 2026-12-03T00:06:35.476544+00:00
 Erfassung: captured_raw
 Keine Personalkorrektur, Empfehlung oder Wettfreigabe.
 
@@ -8,15 +8,15 @@ Tagesbericht ergaenzt: True
 
 [Letzter gesicherter Stand, nicht als neuer Abruf zu verstehen](last_good.json)
 
-Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-02_06_15PM.pdf
-Berichtszeit UTC: 2026-12-02T23:15:00+00:00
+Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-02_07_00PM.pdf
+Berichtszeit UTC: 2026-12-03T00:00:00+00:00
 
 ## 2026-12-02 DEN@PHI DEN
 Quellenstatus: reported_raw
 
 <pre>Braun,
 Christian
-Questionable
+Available
 Injury/Illness
 -
 Illness
@@ -556,7 +556,7 @@ Plantar
 Fasciitis
 Missi,
 Yves
-Probable
+Available
 Injury/Illness
 -
 Left
@@ -565,7 +565,7 @@ Soreness
 Murphy
 III,
 Trey
-Probable
+Available
 Injury/Illness
 -
 Bilateral
@@ -582,7 +582,7 @@ Sprain
 Pierre
 Jr.,
 Jaron
-Questionable
+Out
 G
 League
 -
@@ -621,7 +621,16 @@ Injury/Illness
 -
 Left
 Calf
-Tightness</pre>
+Tightness
+Towns,
+Karl-
+Anthony
+Out
+Injury/Illness
+-
+Right
+Achilles
+Soreness</pre>
 
 ## 2026-12-02 NYK@MIL MIL
 Quellenstatus: reported_raw
@@ -734,17 +743,17 @@ Injury/Illness
 Right
 Foot
 Surgery
+
+
+
 Martin,
 Caleb
-Doubtful
+Out
 Injury/Illness
 -
 Left
 Ankle
 Sprain
-
-
-
 Sasser,
 Marcus
 Out
@@ -760,12 +769,12 @@ Quellenstatus: reported_raw
 
 <pre>Barnes,
 Scottie
-Questionable
+Out
 Injury/Illness
 -
 Right
-Knee
-Soreness
+Elbow
+Contusion
 Barrett,
 RJ
 Out
@@ -820,12 +829,8 @@ Injury
 Management
 Champagnie,
 Julian
-Questionable
-Injury/Illness
+Available
 -
-Left
-Hamstring
-Tightness
 Harris,
 Tobias
 Out

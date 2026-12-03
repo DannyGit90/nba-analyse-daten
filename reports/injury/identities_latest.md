@@ -1,10 +1,10 @@
 # Spieler-ID-Zuordnungen
 
-Verarbeitungszeit UTC: 2026-12-02T23:25:01.189884+00:00
+Verarbeitungszeit UTC: 2026-12-03T00:06:37.851113+00:00
 Ausfuehrung erfolgreich: True
 Datenbankabgleich, keine sportliche Bewertung und keine Wettfreigabe.
 
-Datensaetze: 125; zugeordnet: 118; offen: 7
+Datensaetze: 126; zugeordnet: 119; offen: 7
 Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 2
 [Quellen und Abgleichdetails](identities_latest.json) | [Spielerstatus](players_latest.md)
 
@@ -77,6 +77,7 @@ Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 2
 | 2026-12-02 NYK MIL NYK | Clarkson, Jordan | Jordan Clarkson | 203903 | unique_exact_name_and_prior_team_reference | 2026-12-01 |
 | 2026-12-02 NYK MIL NYK | Drummond, Andre | Andre Drummond | 203083 | unique_exact_name_and_prior_team_reference | 2026-12-01 |
 | 2026-12-02 NYK MIL NYK | Hart, Josh | Josh Hart | 1628404 | unique_exact_name_and_prior_team_reference | 2026-12-01 |
+| 2026-12-02 NYK MIL NYK | Towns, Karl-Anthony | Karl-Anthony Towns | 1626157 | unique_exact_name_and_prior_team_reference | 2026-12-01 |
 | 2026-12-02 NYK MIL MIL | Jakucionis, Kasparas | - | - | name_not_found | - |
 | 2026-12-02 NYK MIL MIL | Jaquez Jr., Jaime | Jaime Jaquez Jr. | 1631170 | unique_exact_name_and_prior_team_reference | 2026-12-01 |
 | 2026-12-02 NYK MIL MIL | Turner, Myles | Myles Turner | 1626167 | unique_exact_name_and_prior_team_reference | 2026-12-01 |
