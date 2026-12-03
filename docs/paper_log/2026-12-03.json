@@ -1,0 +1,48 @@
+{
+  "schema": "manual-paper-log-v1",
+  "logged_at_cet": "2026-12-03T01:02:00+01:00",
+  "purpose": "Paper tracking only. No stake, no bet placed, no betting release. Evaluate after the games against the archived pipeline forecasts.",
+  "money_bet": false,
+  "betting_release": false,
+  "price_snapshot": {
+    "source": "reports/chat/<game_id>-markets-0.json, generated 2026-12-02T23:24:11Z (00:24 CET)",
+    "price_status": "indirect_reference_time_unknown",
+    "rules_verified": false
+  },
+  "picks": [
+    {
+      "id": "2026-12-03-ATL-ML",
+      "game_id": "0022600336",
+      "game": "IND @ ATL",
+      "start_cet": "2026-12-03T01:00:00+01:00",
+      "logged_after_start": true,
+      "market": "moneyline",
+      "selection": "ATL",
+      "line": null,
+      "odds": 1.4348,
+      "bookmaker": "Caesars",
+      "p_experimental": 0.7356,
+      "paper_ev": 0.0554,
+      "personnel_note": "IND: Haliburton, McConnell, Sheppard, Furphy out. ATL: McCollum, Gueye, Newell, Veesaar out; Landale available (report 2026-12-02 ~23:15 UTC). Supports ATL direction.",
+      "caveats": ["p uncalibrated", "logged after tip-off, not a clean prospective entry; pipeline forecast archived before the game is the valid reference", "small EV, depends on uncalibrated p"]
+    },
+    {
+      "id": "2026-12-03-NOP-LAL-U230.5",
+      "game_id": "0022600332",
+      "game": "LAL @ NOP",
+      "start_cet": "2026-12-03T02:00:00+01:00",
+      "logged_after_start": false,
+      "market": "total",
+      "selection": "under",
+      "line": 230.5,
+      "odds": 1.9524,
+      "bookmaker": "theScore Bet",
+      "p_experimental": 0.6720,
+      "paper_ev": 0.3121,
+      "model_total": 225.21,
+      "personnel_note": "NOP: Murray, H. Jones, Mathurin, Dia, Reese out; LAL no relevant absences (report 2026-12-02 ~23:15 UTC).",
+      "caveats": ["p uncalibrated", "model totals sit 2-5 points below market in 6 of 7 games read; the large EV is probably a model bias, this entry doubles as a test of that bias"]
+    }
+  ],
+  "evaluation_plan": "After final scores: record win/loss per pick; compare model_total with actual total; check model total bias across all games of the day. No stake escalation, no betting release derived from this log."
+}
