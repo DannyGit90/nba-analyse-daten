@@ -1,11 +1,11 @@
 # Spieler-ID-Zuordnungen
 
-Verarbeitungszeit UTC: 2026-12-04T20:30:47.722057+00:00
+Verarbeitungszeit UTC: 2026-12-04T21:34:53.694657+00:00
 Ausfuehrung erfolgreich: True
 Datenbankabgleich, keine sportliche Bewertung und keine Wettfreigabe.
 
 Datensaetze: 17; zugeordnet: 16; offen: 1
-Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 4
+Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 3
 [Quellen und Abgleichdetails](identities_latest.json) | [Spielerstatus](players_latest.md)
 
 | Spieltag ET / Partie / Team | Namenskandidat | Datenbankname | Spieler-ID (DB) | Abgleichstatus | Kaderdatum |

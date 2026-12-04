@@ -1,12 +1,12 @@
 {
   "schema": "personnel-records-v1",
-  "generated_at_utc": "2026-12-04T20:30:45.796601+00:00",
+  "generated_at_utc": "2026-12-04T21:34:51.690563+00:00",
   "execution_ok": true,
-  "source": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-04_03_30PM.pdf",
-  "source_checked_at_utc": "2026-12-04T20:30:45.162610+00:00",
-  "source_published_at_utc": "2026-12-04T20:30:00+00:00",
-  "source_retrieved_at_utc": "2026-12-04T20:30:45.162610+00:00",
-  "source_pdf_sha256": "3c22a4d5b60303abda8b5ad7820e907a0795a8140c29e4fe8355b6cc6f9a9c9a",
+  "source": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-04_04_30PM.pdf",
+  "source_checked_at_utc": "2026-12-04T21:34:50.832752+00:00",
+  "source_published_at_utc": "2026-12-04T21:30:00+00:00",
+  "source_retrieved_at_utc": "2026-12-04T21:34:50.832752+00:00",
+  "source_pdf_sha256": "3ae600be7ef5f2c5d1423adacdfdddcaae045ab7ad2c98d23af85c312276a294",
   "sections": [
     {
       "game_date_et": "2026-12-04",
@@ -302,18 +302,6 @@
       "game_date_et": "2026-12-05",
       "away": "BOS",
       "home": "DET",
-      "team": "BOS",
-      "status": "not_submitted",
-      "raw_text": "NOT YET SUBMITTED",
-      "players": [],
-      "errors": [],
-      "parsing_complete": true,
-      "player_level_assessment_complete": false
-    },
-    {
-      "game_date_et": "2026-12-05",
-      "away": "BOS",
-      "home": "DET",
       "team": "DET",
       "status": "not_submitted",
       "raw_text": "NOT YET SUBMITTED",
@@ -347,10 +335,10 @@
       "player_level_assessment_complete": false
     }
   ],
-  "section_count": 8,
+  "section_count": 7,
   "player_record_count": 17,
   "unresolved_section_count": 0,
-  "not_submitted_section_count": 4,
+  "not_submitted_section_count": 3,
   "parsing_complete": true,
   "identity_resolution_complete": false,
   "player_level_assessment_complete": false,
@@ -360,6 +348,6 @@
     "Parsing completeness is not roster coverage, verified identity, personal impact assessment or recommendation.",
     "Only statuses explicitly present in the official source are represented. An omitted player is not inferred healthy."
   ],
-  "source_snapshot_sha256": "291d03bb8a78fb977a11c2b6107ce8057c48429761b3539ab75e08019ddc3902",
+  "source_snapshot_sha256": "12bff6b684c8ceb8e409fdbb5637dae398e6900895e7cf251e6b9b64bb0694b6",
   "raw_report_linked": true
 }

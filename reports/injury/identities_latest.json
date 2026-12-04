@@ -1,6 +1,6 @@
 {
   "schema": "personnel-identities-v1",
-  "generated_at_utc": "2026-12-04T20:30:47.722057+00:00",
+  "generated_at_utc": "2026-12-04T21:34:53.694657+00:00",
   "execution_ok": true,
   "database_source": "https://basketball-data.billmill.org/nba/nba.duckdb",
   "database_read_only": true,
@@ -568,9 +568,9 @@
     "name_not_found": 1
   },
   "unresolved_source_sections": 0,
-  "not_submitted_source_sections": 4,
-  "source_published_at_utc": "2026-12-04T20:30:00+00:00",
-  "parser_generated_at_utc": "2026-12-04T20:30:45.796601+00:00",
+  "not_submitted_source_sections": 3,
+  "source_published_at_utc": "2026-12-04T21:30:00+00:00",
+  "parser_generated_at_utc": "2026-12-04T21:34:51.690563+00:00",
   "historical_publication_verified": false,
   "player_level_assessment_complete": false,
   "model_input_approved": false,
@@ -580,10 +580,10 @@
     "Database matches use the exact policy from 5a and earlier dated team references; not independent identity-registry or historical publication verification.",
     "Resource limits reject the lookup instead of silently omitting records. No probabilities, injury weights or recommendations."
   ],
-  "source": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-04_03_30PM.pdf",
-  "source_pdf_sha256": "3c22a4d5b60303abda8b5ad7820e907a0795a8140c29e4fe8355b6cc6f9a9c9a",
-  "source_checked_at_utc": "2026-12-04T20:30:45.162610+00:00",
-  "raw_snapshot_sha256": "291d03bb8a78fb977a11c2b6107ce8057c48429761b3539ab75e08019ddc3902",
-  "player_snapshot_sha256": "e49422f1fd01f2aa1fed9a3331b04f996e9aae767cfa642f5be589a42adf322b",
+  "source": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-04_04_30PM.pdf",
+  "source_pdf_sha256": "3ae600be7ef5f2c5d1423adacdfdddcaae045ab7ad2c98d23af85c312276a294",
+  "source_checked_at_utc": "2026-12-04T21:34:50.832752+00:00",
+  "raw_snapshot_sha256": "12bff6b684c8ceb8e409fdbb5637dae398e6900895e7cf251e6b9b64bb0694b6",
+  "player_snapshot_sha256": "273db9972c23a0c85c4b8d61d1e704c95ee30b122b30e62071957243adba98ee",
   "player_report_linked": true
 }

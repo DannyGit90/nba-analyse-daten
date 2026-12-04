@@ -1,10 +1,10 @@
 # Strukturierte Spielerstatus-Daten
 
-Verarbeitungszeit UTC: 2026-12-04T20:30:45.796601+00:00
+Verarbeitungszeit UTC: 2026-12-04T21:34:51.690563+00:00
 Ausfuehrung erfolgreich: True
 Namenskandidaten ohne verifizierte Spieler-ID. Keine Rollenbewertung oder Wettfreigabe.
 
-Quellenzeit UTC: 2026-12-04T20:30:00+00:00
+Quellenzeit UTC: 2026-12-04T21:30:00+00:00
 Datensaetze: 17; ungeklaerte Abschnitte: 0
 [Vollstaendige Datensaetze und Originaltext](players_latest.json) | [Quellbericht](latest.json)
 
@@ -52,13 +52,6 @@ Offene Parserbefunde: keine
 | Lively II, Dereck | Out | Injury/Illness -Right Foot Surgery |
 | Martin, Caleb | Doubtful | Injury/Illness -Left Ankle Sprain |
 | Sasser, Marcus | Doubtful | Injury/Illness -Left Tibialis Posterior Tendinopathy |
-
-## 2026-12-05 BOS DET BOS
-Quellenstatus: not_submitted; Parser vollstaendig: True
-Offene Parserbefunde: keine
-
-| Namenskandidat | Gemeldeter Status | Quellgrund |
-|---|---|---|
 
 ## 2026-12-05 BOS DET DET
 Quellenstatus: not_submitted; Parser vollstaendig: True

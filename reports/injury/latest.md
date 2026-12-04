@@ -1,6 +1,6 @@
 # Automatischer offizieller Personalstand
 
-Pruefzeit UTC: 2026-12-04T20:30:45.162610+00:00
+Pruefzeit UTC: 2026-12-04T21:34:50.832752+00:00
 Erfassung: captured_raw
 Keine Personalkorrektur, Empfehlung oder Wettfreigabe.
 
@@ -8,8 +8,8 @@ Tagesbericht ergaenzt: True
 
 [Letzter gesicherter Stand, nicht als neuer Abruf zu verstehen](last_good.json)
 
-Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-04_03_30PM.pdf
-Berichtszeit UTC: 2026-12-04T20:30:00+00:00
+Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-04_04_30PM.pdf
+Berichtszeit UTC: 2026-12-04T21:30:00+00:00
 
 ## 2026-12-04 PHI@ATL PHI
 Quellenstatus: reported_raw
@@ -176,11 +176,6 @@ Left
 Tibialis
 Posterior
 Tendinopathy</pre>
-
-## 2026-12-05 BOS@DET BOS
-Quellenstatus: not_submitted
-
-<pre>NOT YET SUBMITTED</pre>
 
 ## 2026-12-05 BOS@DET DET
 Quellenstatus: not_submitted
