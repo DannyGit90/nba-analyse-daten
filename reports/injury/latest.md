@@ -1,6 +1,6 @@
 # Automatischer offizieller Personalstand
 
-Pruefzeit UTC: 2026-12-04T04:00:08.755139+00:00
+Pruefzeit UTC: 2026-12-04T06:33:54.205766+00:00
 Erfassung: captured_raw
 Keine Personalkorrektur, Empfehlung oder Wettfreigabe.
 
@@ -8,288 +8,8 @@ Tagesbericht ergaenzt: True
 
 [Letzter gesicherter Stand, nicht als neuer Abruf zu verstehen](last_good.json)
 
-Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-03_11_00PM.pdf
-Berichtszeit UTC: 2026-12-04T04:00:00+00:00
-
-## 2026-12-03 WAS@MIA WAS
-Quellenstatus: reported_raw
-
-<pre>Beekman,
-Reece
-Out
-G
-League
--
-Two-
-Way
-Champagnie,
-Justin
-Out
-Injury/Illness
--
-Right
-Foot
-Surgery
-Okpara,
-Felix
-Out
-G
-League
--
-Two-
-Way
-Vukcevic,
-Tristan
-Out
-Injury/Illness
--
-Left
-Hip
-Impingement
-Watkins,
-Jamir
-Out
-Injury/Illness
--
-Left
-ACL
-Repair
-/
-Surgery</pre>
-
-## 2026-12-03 WAS@MIA MIA
-Quellenstatus: reported_raw
-
-<pre>Antetokounmpo,
-Giannis
-Available
-Injury/Illness
--
-Left
-Posterior
-Tibialis
-Tightness
-Johnson,
-Keshad
-Out
-G
-League
--
-Two-
-Way
-Larsson,
-Pelle
-Available
-Injury/Illness
--
-Left
-Hip
-Inflammation</pre>
-
-## 2026-12-03 CLE@CHI CLE
-Quellenstatus: reported_raw
-
-<pre>Harden,
-James
-Available
-Injury/Illness
--
-Illness
-Mobley,
-Evan
-Out
-Injury/Illness
--
-Left
-Great
-Toe
-Sprain
-Omier,
-Norchad
-Out
-G
-League
--
-Two-
-Way
-Tomlin,
-Nae&#x27;Qwan
-Out
-Injury/Illness
--
-Low
-Back
-Stress
-Reaction
-Udeh
-Jr.,
-Ernest
-Out
-G
-League
--
-Two-
-Way</pre>
-
-## 2026-12-03 CLE@CHI CHI
-Quellenstatus: reported_raw
-
-<pre>Awaka,
-Tobe
-Out
-G
-League
--
-Two-
-Way
-Miller,
-Leonard
-Available
--
-Powell,
-Norman
-Out
-Injury/Illness
--
-Right
-Hamstring
-Strain
-
-
-
-Sellers,
-Jaylin
-Out
-G
-League
--
-Two-
-Way
-Wilson,
-Caleb
-Out
-Injury/Illness
--
-Right
-Metacarpal
-Fracture</pre>
-
-## 2026-12-03 UTA@POR UTA
-Quellenstatus: reported_raw
-
-<pre>Aidoo,
-Jonas
-Out
-G
-League
--
-Two-
-Way
-Bufkin,
-Kobe
-Out
-G
-League
--
-Two-
-Way
-Green,
-Josh
-Out
-Injury/Illness
--
-Right
-Ankle
-Sprain
-Ingram,
-Harrison
-Out
-G
-League
--
-Two-
-Way
-Jackson
-Jr.,
-Jaren
-Out
-Injury/Illness
--
-Right
-MCL
-Tear
-Markkanen,
-Lauri
-Out
-Injury/Illness
--
-Right
-Hand
-Fracture
-Mykhailiuk,
-Svi
-Out
-Injury/Illness
--
-Left
-Calf
-Strain</pre>
-
-## 2026-12-03 UTA@POR POR
-Quellenstatus: reported_raw
-
-<pre>Krejci,
-Vit
-Out
-Injury/Illness
--
-Left
-Ankle
-Fracture
-Lillard,
-Damian
-Out
-Injury/Illness
--
-Right
-Calf
-Injury
-Management
-Sharpe,
-Shaedon
-Out
-Injury/Illness
--
-Right
-Meniscus
-Surgery
-Williams
-III,
-Robert
-Out
-Injury/Illness
--
-Gastrointestinal
-Illness
-Yang,
-Hansen
-Out
-Injury/Illness
--
-Left
-Ankle
-Sprain
-Youngblood,
-Chris
-Available
-Injury/Illness
--
-Right
-Heel
-Contusion
-/
-Bone
-Bruise</pre>
+Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-04_01_30AM.pdf
+Berichtszeit UTC: 2026-12-04T06:30:00+00:00
 
 ## 2026-12-04 PHI@ATL PHI
 Quellenstatus: reported_raw
@@ -303,9 +23,6 @@ Left
 Hamstring
 Injury
 Management
-
-
-
 Hukporti,
 Ariel
 Out
@@ -439,6 +156,9 @@ Injury/Illness
 Right
 Foot
 Surgery
+
+
+
 Martin,
 Caleb
 Doubtful
@@ -456,6 +176,26 @@ Left
 Tibialis
 Posterior
 Tendinopathy</pre>
+
+## 2026-12-05 BOS@DET BOS
+Quellenstatus: not_submitted
+
+<pre>NOT YET SUBMITTED</pre>
+
+## 2026-12-05 BOS@DET DET
+Quellenstatus: not_submitted
+
+<pre>NOT YET SUBMITTED</pre>
+
+## 2026-12-05 MEM@POR MEM
+Quellenstatus: not_submitted
+
+<pre>NOT YET SUBMITTED</pre>
+
+## 2026-12-05 MEM@POR POR
+Quellenstatus: not_submitted
+
+<pre>NOT YET SUBMITTED</pre>
 ## Strukturierte Spielerstatus-Daten
 
 [Spielerstatus-Bericht](players_latest.md) | [Datensaetze](players_latest.json)
