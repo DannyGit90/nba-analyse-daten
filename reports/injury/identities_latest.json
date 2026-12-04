@@ -1,6 +1,6 @@
 {
   "schema": "personnel-identities-v1",
-  "generated_at_utc": "2026-12-03T23:57:37.009691+00:00",
+  "generated_at_utc": "2026-12-04T02:31:41.201022+00:00",
   "execution_ok": true,
   "database_source": "https://basketball-data.billmill.org/nba/nba.duckdb",
   "database_read_only": true,
@@ -278,7 +278,7 @@
       "section_index": 2,
       "source_record_index": 0,
       "name_candidate": "Harden, James",
-      "status": "Questionable",
+      "status": "Available",
       "match": {
         "player_id": "201935",
         "match_verified": true,
@@ -1560,8 +1560,8 @@
   },
   "unresolved_source_sections": 0,
   "not_submitted_source_sections": 0,
-  "source_published_at_utc": "2026-12-03T23:45:00+00:00",
-  "parser_generated_at_utc": "2026-12-03T23:57:34.506402+00:00",
+  "source_published_at_utc": "2026-12-04T02:30:00+00:00",
+  "parser_generated_at_utc": "2026-12-04T02:31:38.553588+00:00",
   "historical_publication_verified": false,
   "player_level_assessment_complete": false,
   "model_input_approved": false,
@@ -1571,10 +1571,10 @@
     "Database matches use the exact policy from 5a and earlier dated team references; not independent identity-registry or historical publication verification.",
     "Resource limits reject the lookup instead of silently omitting records. No probabilities, injury weights or recommendations."
   ],
-  "source": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-03_06_45PM.pdf",
-  "source_pdf_sha256": "476671767d7a5755ea7e62c3893e8234fff2a893f95a04b8e96a84bb7c08504d",
-  "source_checked_at_utc": "2026-12-03T23:57:33.582290+00:00",
-  "raw_snapshot_sha256": "6845cd047993e76fc5ae4d5838fbde9f1747e6f3fce4cf0962f7fec80f615114",
-  "player_snapshot_sha256": "9b180729911ecaaf230ee3edc66c3e6f3012d92b6317a2bddd0109d20e072962",
+  "source": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-03_09_30PM.pdf",
+  "source_pdf_sha256": "8212c09250d3e327bb3b77db5b948978e2ad560c19d9bc138d4b0e7ca98328bf",
+  "source_checked_at_utc": "2026-12-04T02:31:37.812960+00:00",
+  "raw_snapshot_sha256": "98d70c533c8c24a9099eebb9cc3cb85bfa731ad5b05d23863d4cb98246019605",
+  "player_snapshot_sha256": "500ec420ee0760743c3a5f92ab5f2296e34532ba6be10f3fa08a0aaa619818fc",
   "player_report_linked": true
 }

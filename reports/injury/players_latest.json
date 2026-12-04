@@ -1,12 +1,12 @@
 {
   "schema": "personnel-records-v1",
-  "generated_at_utc": "2026-12-03T23:57:34.506402+00:00",
+  "generated_at_utc": "2026-12-04T02:31:38.553588+00:00",
   "execution_ok": true,
-  "source": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-03_06_45PM.pdf",
-  "source_checked_at_utc": "2026-12-03T23:57:33.582290+00:00",
-  "source_published_at_utc": "2026-12-03T23:45:00+00:00",
-  "source_retrieved_at_utc": "2026-12-03T23:57:33.582290+00:00",
-  "source_pdf_sha256": "476671767d7a5755ea7e62c3893e8234fff2a893f95a04b8e96a84bb7c08504d",
+  "source": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-03_09_30PM.pdf",
+  "source_checked_at_utc": "2026-12-04T02:31:37.812960+00:00",
+  "source_published_at_utc": "2026-12-04T02:30:00+00:00",
+  "source_retrieved_at_utc": "2026-12-04T02:31:37.812960+00:00",
+  "source_pdf_sha256": "8212c09250d3e327bb3b77db5b948978e2ad560c19d9bc138d4b0e7ca98328bf",
   "sections": [
     {
       "game_date_et": "2026-12-03",
@@ -152,12 +152,12 @@
       "home": "CHI",
       "team": "CLE",
       "status": "reported_raw",
-      "raw_text": "Harden,\nJames\nQuestionable\nInjury/Illness\n-\nIllness\nMobley,\nEvan\nOut\nInjury/Illness\n-\nLeft\nGreat\nToe\nSprain\nOmier,\nNorchad\nOut\nG\nLeague\n-\nTwo-\nWay\nTomlin,\nNae'Qwan\nOut\nInjury/Illness\n-\nLow\nBack\nStress\nReaction\nUdeh\nJr.,\nErnest\nOut\nG\nLeague\n-\nTwo-\nWay",
+      "raw_text": "Harden,\nJames\nAvailable\nInjury/Illness\n-\nIllness\nMobley,\nEvan\nOut\nInjury/Illness\n-\nLeft\nGreat\nToe\nSprain\nOmier,\nNorchad\nOut\nG\nLeague\n-\nTwo-\nWay\nTomlin,\nNae'Qwan\nOut\nInjury/Illness\n-\nLow\nBack\nStress\nReaction\nUdeh\nJr.,\nErnest\nOut\nG\nLeague\n-\nTwo-\nWay",
       "players": [
         {
           "name_candidate": "Harden, James",
-          "status": "Questionable",
-          "status_raw": "Questionable",
+          "status": "Available",
+          "status_raw": "Available",
           "reason_text": "Injury/Illness -Illness",
           "source_line_start": 1,
           "source_status_line": 3,
@@ -824,6 +824,6 @@
     "Parsing completeness is not roster coverage, verified identity, personal impact assessment or recommendation.",
     "Only statuses explicitly present in the official source are represented. An omitted player is not inferred healthy."
   ],
-  "source_snapshot_sha256": "6845cd047993e76fc5ae4d5838fbde9f1747e6f3fce4cf0962f7fec80f615114",
+  "source_snapshot_sha256": "98d70c533c8c24a9099eebb9cc3cb85bfa731ad5b05d23863d4cb98246019605",
   "raw_report_linked": true
 }

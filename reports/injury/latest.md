@@ -1,6 +1,6 @@
 # Automatischer offizieller Personalstand
 
-Pruefzeit UTC: 2026-12-03T23:57:33.582290+00:00
+Pruefzeit UTC: 2026-12-04T02:31:37.812960+00:00
 Erfassung: captured_raw
 Keine Personalkorrektur, Empfehlung oder Wettfreigabe.
 
@@ -8,8 +8,8 @@ Tagesbericht ergaenzt: True
 
 [Letzter gesicherter Stand, nicht als neuer Abruf zu verstehen](last_good.json)
 
-Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-03_06_45PM.pdf
-Berichtszeit UTC: 2026-12-03T23:45:00+00:00
+Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-03_09_30PM.pdf
+Berichtszeit UTC: 2026-12-04T02:30:00+00:00
 
 ## 2026-12-03 WAS@MIA WAS
 Quellenstatus: reported_raw
@@ -91,7 +91,7 @@ Quellenstatus: reported_raw
 
 <pre>Harden,
 James
-Questionable
+Available
 Injury/Illness
 -
 Illness

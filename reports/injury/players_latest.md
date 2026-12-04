@@ -1,10 +1,10 @@
 # Strukturierte Spielerstatus-Daten
 
-Verarbeitungszeit UTC: 2026-12-03T23:57:34.506402+00:00
+Verarbeitungszeit UTC: 2026-12-04T02:31:38.553588+00:00
 Ausfuehrung erfolgreich: True
 Namenskandidaten ohne verifizierte Spieler-ID. Keine Rollenbewertung oder Wettfreigabe.
 
-Quellenzeit UTC: 2026-12-03T23:45:00+00:00
+Quellenzeit UTC: 2026-12-04T02:30:00+00:00
 Datensaetze: 48; ungeklaerte Abschnitte: 0
 [Vollstaendige Datensaetze und Originaltext](players_latest.json) | [Quellbericht](latest.json)
 
@@ -36,7 +36,7 @@ Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
-| Harden, James | Questionable | Injury/Illness -Illness |
+| Harden, James | Available | Injury/Illness -Illness |
 | Mobley, Evan | Out | Injury/Illness -Left Great Toe Sprain |
 | Omier, Norchad | Out | G League -Two-Way |
 | Tomlin, Nae&#x27;Qwan | Out | Injury/Illness -Low Back Stress Reaction |
