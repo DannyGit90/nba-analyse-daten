@@ -1,10 +1,10 @@
 # Strukturierte Spielerstatus-Daten
 
-Verarbeitungszeit UTC: 2026-12-04T22:38:38.473205+00:00
+Verarbeitungszeit UTC: 2026-12-04T23:39:05.668348+00:00
 Ausfuehrung erfolgreich: True
 Namenskandidaten ohne verifizierte Spieler-ID. Keine Rollenbewertung oder Wettfreigabe.
 
-Quellenzeit UTC: 2026-12-04T22:30:00+00:00
+Quellenzeit UTC: 2026-12-04T23:30:00+00:00
 Datensaetze: 22; ungeklaerte Abschnitte: 1
 [Vollstaendige Datensaetze und Originaltext](players_latest.json) | [Quellbericht](latest.json)
 
@@ -24,12 +24,12 @@ Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
-| Castro, Rafael | Questionable | G League -Two-Way |
+| Castro, Rafael | Out | G League -Two-Way |
 | Gueye, Mouhamed | Out | Injury/Illness -Left Foot Fracture |
 | McCollum, CJ | Out | Injury/Illness -Left Calf Strain |
 | Newell, Asa | Out | Injury/Illness -Left Great Toe Surgery |
 | Veesaar, Henri | Out | Injury/Illness -Right ACL Repair / Surgery |
-| Wilson, Jalen | Questionable | G League -Two-Way |
+| Wilson, Jalen | Out | G League -Two-Way |
 
 ## 2026-12-04 SAS DAL SAS
 Quellenstatus: reported_raw; Parser vollstaendig: True
