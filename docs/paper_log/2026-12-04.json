@@ -1,6 +1,7 @@
 {
   "schema": "manual-paper-log-v1",
   "logged_at_cet": "2026-12-03T21:47:00+01:00",
+  "results_recorded_at_cet": "2026-12-04T11:35:00+01:00",
   "purpose": "Paper tracking only. No stake, no bet placed, no betting release. Logged at user request although paper EV is negative at the logged price; not a recommendation. Evaluate after the games against the archived pipeline forecasts.",
   "money_bet": false,
   "betting_release": false,
@@ -27,7 +28,8 @@
       "odds_needed_ev_above_zero": 1.292,
       "odds_needed_ev_target_3pct": 1.331,
       "personnel_note": "MIA: Giannis Antetokounmpo available (left posterior tibialis tightness), Larsson available. WAS: Champagnie out (foot surgery), Beekman out (G League).",
-      "caveats": ["p uncalibrated", "paper EV negative at the logged price", "single provider, price time unknown", "prospective evaluation: favorites in the 65-75 percent band hit about 51 percent (20 of 39), model p was too high"]
+      "caveats": ["p uncalibrated", "paper EV negative at the logged price", "single provider, price time unknown", "prospective evaluation: favorites in the 65-75 percent band hit about 51 percent (20 of 39), model p was too high"],
+      "result": {"status": "won", "final_score": "WAS 121 - MIA 125", "paper_units_at_1_unit": 0.223}
     },
     {
       "id": "2026-12-04-POR-ML",
@@ -45,7 +47,8 @@
       "odds_needed_ev_above_zero": 1.299,
       "odds_needed_ev_target_3pct": 1.338,
       "personnel_note": "POR: Lillard out (calf injury management, 4th straight game), Williams III (illness) and Youngblood (heel) questionable. UTA: 4 players out, 7 on the report. The model has no personnel adjustment; p for POR is probably overstated.",
-      "caveats": ["p uncalibrated", "paper EV negative at the logged price", "single provider, price time unknown", "personnel evidence contradicts the model direction", "prospective evaluation: favorites in the 65-75 percent band hit about 51 percent (20 of 39)"]
+      "caveats": ["p uncalibrated", "paper EV negative at the logged price", "single provider, price time unknown", "personnel evidence contradicts the model direction", "prospective evaluation: favorites in the 65-75 percent band hit about 51 percent (20 of 39)"],
+      "result": {"status": "won", "final_score": "UTA 109 - POR 118", "paper_units_at_1_unit": 0.236}
     }
   ],
   "evaluation_plan": "After final scores: record win/loss per pick and the paper result at the logged odds; compare with the archived pipeline forecast. No stake escalation, no betting release derived from this log."
