@@ -1,11 +1,11 @@
 # Spieler-ID-Zuordnungen
 
-Verarbeitungszeit UTC: 2026-12-04T21:34:53.694657+00:00
+Verarbeitungszeit UTC: 2026-12-04T22:28:41.158131+00:00
 Ausfuehrung erfolgreich: True
 Datenbankabgleich, keine sportliche Bewertung und keine Wettfreigabe.
 
-Datensaetze: 17; zugeordnet: 16; offen: 1
-Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 3
+Datensaetze: 22; zugeordnet: 16; offen: 6
+Ungeklaerte Quellabschnitte: 1; nicht eingereicht: 2
 [Quellen und Abgleichdetails](identities_latest.json) | [Spielerstatus](players_latest.md)
 
 | Spieltag ET / Partie / Team | Namenskandidat | Datenbankname | Spieler-ID (DB) | Abgleichstatus | Kaderdatum |
@@ -27,6 +27,11 @@ Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 3
 | 2026-12-04 SAS DAL DAL | Lively II, Dereck | Dereck Lively II | 1641726 | unique_exact_name_and_prior_team_reference | 2026-12-03 |
 | 2026-12-04 SAS DAL DAL | Martin, Caleb | Caleb Martin | 1628997 | unique_exact_name_and_prior_team_reference | 2026-12-03 |
 | 2026-12-04 SAS DAL DAL | Sasser, Marcus | Marcus Sasser | 1631204 | unique_exact_name_and_prior_team_reference | 2026-12-03 |
+| 2026-12-05 BOS DET DET | Cunningham, Cade | - | - | parser_unresolved | - |
+| 2026-12-05 BOS DET DET | Duren, Jalen | - | - | parser_unresolved | - |
+| 2026-12-05 BOS DET DET | Okorie, Ebuka | - | - | parser_unresolved | - |
+| 2026-12-05 BOS DET DET | Onyenso, Ugonna | - | - | parser_unresolved | - |
+| 2026-12-05 BOS DET DET | Prince, Taurean | - | - | parser_unresolved | - |
 
 Only named source records are matched, not all roster players. Missing source entries do not mean healthy.
 Database matches use the exact policy from 5a and earlier dated team references; not independent identity-registry or historical publication verification.

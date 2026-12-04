@@ -1,12 +1,12 @@
 {
   "schema": "personnel-records-v1",
-  "generated_at_utc": "2026-12-04T21:34:51.690563+00:00",
+  "generated_at_utc": "2026-12-04T22:28:38.900844+00:00",
   "execution_ok": true,
-  "source": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-04_04_30PM.pdf",
-  "source_checked_at_utc": "2026-12-04T21:34:50.832752+00:00",
-  "source_published_at_utc": "2026-12-04T21:30:00+00:00",
-  "source_retrieved_at_utc": "2026-12-04T21:34:50.832752+00:00",
-  "source_pdf_sha256": "3ae600be7ef5f2c5d1423adacdfdddcaae045ab7ad2c98d23af85c312276a294",
+  "source": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-04_05_15PM.pdf",
+  "source_checked_at_utc": "2026-12-04T22:28:38.109680+00:00",
+  "source_published_at_utc": "2026-12-04T22:15:00+00:00",
+  "source_retrieved_at_utc": "2026-12-04T22:28:38.109680+00:00",
+  "source_pdf_sha256": "91802282df81fb2081700e0dd70fe5be69215670c281961b4b5f8807f71b4f05",
   "sections": [
     {
       "game_date_et": "2026-12-04",
@@ -303,11 +303,85 @@
       "away": "BOS",
       "home": "DET",
       "team": "DET",
-      "status": "not_submitted",
-      "raw_text": "NOT YET SUBMITTED",
-      "players": [],
-      "errors": [],
-      "parsing_complete": true,
+      "status": "reported_raw",
+      "raw_text": "Cunningham,\nCade\nOut\nInjury/Illness\n-\nRight\nKnee\nTendinopathy\nDuren,\nJalen\nOut\nInjury/Illness\n-\nRight\nHamstring\nStrain,\nLeft\nAnkle\nSprain\nJones,\nIsaac\nQuestionable\nG\nLeague\n-\nTwo-\nWay\nOkorie,\nEbuka\nQuestionable\nInjury/Illness\n-\nLeft\nOblique\nStrain\nOnyenso,\nUgonna\nOut\nG\nLeague\n-\nTwo-\nWay\nPrince,\nTaurean\nOut\nInjury/Illness\n-\nRight\nKnee\nArthroscopy",
+      "players": [
+        {
+          "name_candidate": "Cunningham, Cade",
+          "status": "Out",
+          "status_raw": "Out",
+          "reason_text": "Injury/Illness -Right Knee Tendinopathy",
+          "source_line_start": 1,
+          "source_status_line": 3,
+          "source_line_end": 8,
+          "raw_name_text": "Cunningham,\nCade",
+          "raw_reason_text": "Injury/Illness\n-\nRight\nKnee\nTendinopathy",
+          "player_id": null,
+          "identity_verified": false,
+          "usable_for_identity_lookup": false
+        },
+        {
+          "name_candidate": "Duren, Jalen",
+          "status": "Out",
+          "status_raw": "Out",
+          "reason_text": "Injury/Illness -Right Hamstring Strain, Left Ankle Sprain Jones, Isaac Questionable G League -Two-Way",
+          "source_line_start": 9,
+          "source_status_line": 11,
+          "source_line_end": 27,
+          "raw_name_text": "Duren,\nJalen",
+          "raw_reason_text": "Injury/Illness\n-\nRight\nHamstring\nStrain,\nLeft\nAnkle\nSprain\nJones,\nIsaac\nQuestionable\nG\nLeague\n-\nTwo-\nWay",
+          "player_id": null,
+          "identity_verified": false,
+          "usable_for_identity_lookup": false
+        },
+        {
+          "name_candidate": "Okorie, Ebuka",
+          "status": "Questionable",
+          "status_raw": "Questionable",
+          "reason_text": "Injury/Illness -Left Oblique Strain",
+          "source_line_start": 28,
+          "source_status_line": 30,
+          "source_line_end": 35,
+          "raw_name_text": "Okorie,\nEbuka",
+          "raw_reason_text": "Injury/Illness\n-\nLeft\nOblique\nStrain",
+          "player_id": null,
+          "identity_verified": false,
+          "usable_for_identity_lookup": false
+        },
+        {
+          "name_candidate": "Onyenso, Ugonna",
+          "status": "Out",
+          "status_raw": "Out",
+          "reason_text": "G League -Two-Way",
+          "source_line_start": 36,
+          "source_status_line": 38,
+          "source_line_end": 43,
+          "raw_name_text": "Onyenso,\nUgonna",
+          "raw_reason_text": "G\nLeague\n-\nTwo-\nWay",
+          "player_id": null,
+          "identity_verified": false,
+          "usable_for_identity_lookup": false
+        },
+        {
+          "name_candidate": "Prince, Taurean",
+          "status": "Out",
+          "status_raw": "Out",
+          "reason_text": "Injury/Illness -Right Knee Arthroscopy",
+          "source_line_start": 44,
+          "source_status_line": 46,
+          "source_line_end": 51,
+          "raw_name_text": "Prince,\nTaurean",
+          "raw_reason_text": "Injury/Illness\n-\nRight\nKnee\nArthroscopy",
+          "player_id": null,
+          "identity_verified": false,
+          "usable_for_identity_lookup": false
+        }
+      ],
+      "errors": [
+        "status_without_unique_name",
+        "unparsed_name_or_comma"
+      ],
+      "parsing_complete": false,
       "player_level_assessment_complete": false
     },
     {
@@ -336,10 +410,10 @@
     }
   ],
   "section_count": 7,
-  "player_record_count": 17,
-  "unresolved_section_count": 0,
-  "not_submitted_section_count": 3,
-  "parsing_complete": true,
+  "player_record_count": 22,
+  "unresolved_section_count": 1,
+  "not_submitted_section_count": 2,
+  "parsing_complete": false,
   "identity_resolution_complete": false,
   "player_level_assessment_complete": false,
   "model_input_approved": false,
@@ -348,6 +422,6 @@
     "Parsing completeness is not roster coverage, verified identity, personal impact assessment or recommendation.",
     "Only statuses explicitly present in the official source are represented. An omitted player is not inferred healthy."
   ],
-  "source_snapshot_sha256": "12bff6b684c8ceb8e409fdbb5637dae398e6900895e7cf251e6b9b64bb0694b6",
+  "source_snapshot_sha256": "542c1d19bed37013a71627462d9ef9b1e9e9a76ea1d4757cd131524be4cab573",
   "raw_report_linked": true
 }

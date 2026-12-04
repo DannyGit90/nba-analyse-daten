@@ -1,11 +1,11 @@
 # Strukturierte Spielerstatus-Daten
 
-Verarbeitungszeit UTC: 2026-12-04T21:34:51.690563+00:00
+Verarbeitungszeit UTC: 2026-12-04T22:28:38.900844+00:00
 Ausfuehrung erfolgreich: True
 Namenskandidaten ohne verifizierte Spieler-ID. Keine Rollenbewertung oder Wettfreigabe.
 
-Quellenzeit UTC: 2026-12-04T21:30:00+00:00
-Datensaetze: 17; ungeklaerte Abschnitte: 0
+Quellenzeit UTC: 2026-12-04T22:15:00+00:00
+Datensaetze: 22; ungeklaerte Abschnitte: 1
 [Vollstaendige Datensaetze und Originaltext](players_latest.json) | [Quellbericht](latest.json)
 
 ## 2026-12-04 PHI ATL PHI
@@ -54,11 +54,16 @@ Offene Parserbefunde: keine
 | Sasser, Marcus | Doubtful | Injury/Illness -Left Tibialis Posterior Tendinopathy |
 
 ## 2026-12-05 BOS DET DET
-Quellenstatus: not_submitted; Parser vollstaendig: True
-Offene Parserbefunde: keine
+Quellenstatus: reported_raw; Parser vollstaendig: False
+Offene Parserbefunde: status_without_unique_name, unparsed_name_or_comma
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Cunningham, Cade | Out | Injury/Illness -Right Knee Tendinopathy |
+| Duren, Jalen | Out | Injury/Illness -Right Hamstring Strain, Left Ankle Sprain Jones, Isaac Questionable G League -Two-Way |
+| Okorie, Ebuka | Questionable | Injury/Illness -Left Oblique Strain |
+| Onyenso, Ugonna | Out | G League -Two-Way |
+| Prince, Taurean | Out | Injury/Illness -Right Knee Arthroscopy |
 
 ## 2026-12-05 MEM POR MEM
 Quellenstatus: not_submitted; Parser vollstaendig: True

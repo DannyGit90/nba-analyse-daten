@@ -1,6 +1,6 @@
 # Automatischer offizieller Personalstand
 
-Pruefzeit UTC: 2026-12-04T21:34:50.832752+00:00
+Pruefzeit UTC: 2026-12-04T22:28:38.109680+00:00
 Erfassung: captured_raw
 Keine Personalkorrektur, Empfehlung oder Wettfreigabe.
 
@@ -8,8 +8,8 @@ Tagesbericht ergaenzt: True
 
 [Letzter gesicherter Stand, nicht als neuer Abruf zu verstehen](last_good.json)
 
-Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-04_04_30PM.pdf
-Berichtszeit UTC: 2026-12-04T21:30:00+00:00
+Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-04_05_15PM.pdf
+Berichtszeit UTC: 2026-12-04T22:15:00+00:00
 
 ## 2026-12-04 PHI@ATL PHI
 Quellenstatus: reported_raw
@@ -178,9 +178,59 @@ Posterior
 Tendinopathy</pre>
 
 ## 2026-12-05 BOS@DET DET
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Cunningham,
+Cade
+Out
+Injury/Illness
+-
+Right
+Knee
+Tendinopathy
+Duren,
+Jalen
+Out
+Injury/Illness
+-
+Right
+Hamstring
+Strain,
+Left
+Ankle
+Sprain
+Jones,
+Isaac
+Questionable
+G
+League
+-
+Two-
+Way
+Okorie,
+Ebuka
+Questionable
+Injury/Illness
+-
+Left
+Oblique
+Strain
+Onyenso,
+Ugonna
+Out
+G
+League
+-
+Two-
+Way
+Prince,
+Taurean
+Out
+Injury/Illness
+-
+Right
+Knee
+Arthroscopy</pre>
 
 ## 2026-12-05 MEM@POR MEM
 Quellenstatus: not_submitted
