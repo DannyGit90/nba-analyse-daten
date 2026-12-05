@@ -1,11 +1,11 @@
 # Strukturierte Spielerstatus-Daten
 
-Verarbeitungszeit UTC: 2026-12-05T22:20:02.754992+00:00
+Verarbeitungszeit UTC: 2026-12-05T22:56:26.314038+00:00
 Ausfuehrung erfolgreich: True
 Namenskandidaten ohne verifizierte Spieler-ID. Keine Rollenbewertung oder Wettfreigabe.
 
-Quellenzeit UTC: 2026-12-05T22:15:00+00:00
-Datensaetze: 39; ungeklaerte Abschnitte: 1
+Quellenzeit UTC: 2026-12-05T22:45:00+00:00
+Datensaetze: 50; ungeklaerte Abschnitte: 1
 [Vollstaendige Datensaetze und Originaltext](players_latest.json) | [Quellbericht](latest.json)
 
 ## 2026-12-05 BOS DET DET
@@ -139,18 +139,29 @@ Offene Parserbefunde: keine
 | Edwards, Anthony | Out | Injury/Illness -Right Knee Arthroscopy |
 
 ## 2026-12-06 LAL OKC LAL
-Quellenstatus: not_submitted; Parser vollstaendig: True
+Quellenstatus: reported_raw; Parser vollstaendig: True
 Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Carr, Cameron | Out | G League -On Assignment |
+| Grimes, Quentin | Available | Injury/Illness -Right Finger Splint |
+| Thybulle, Matisse | Available | Injury/Illness -Left Finger Splint |
 
 ## 2026-12-06 LAL OKC OKC
-Quellenstatus: not_submitted; Parser vollstaendig: True
+Quellenstatus: reported_raw; Parser vollstaendig: True
 Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Barnhizer, Brooks | Probable | G League -Two-Way |
+| Clifford, Nique | Probable | G League -On Assignment |
+| Dix, Josh | Probable | G League -Two-Way |
+| Holmgren, Chet | Out | Injury/Illness -Right Knee/ Injury Recovery |
+| Sorber, Thomas | Out | Injury/Illness -Right Knee Surgery |
+| Wallace, Cason | Out | Injury/Illness -Left Shoulder Surgery |
+| Williams, Jalen | Out | Injury/Illness -Left Ankle Surgery |
+| Williams, Jaylin | Out | Injury/Illness -Low Back Spasms |
 
 ## 2026-12-06 SAC DEN SAC
 Quellenstatus: not_submitted; Parser vollstaendig: True

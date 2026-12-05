@@ -1,6 +1,6 @@
 # Automatischer offizieller Personalstand
 
-Pruefzeit UTC: 2026-12-05T22:20:01.720119+00:00
+Pruefzeit UTC: 2026-12-05T22:56:24.607858+00:00
 Erfassung: captured_raw
 Keine Personalkorrektur, Empfehlung oder Wettfreigabe.
 
@@ -8,8 +8,8 @@ Tagesbericht ergaenzt: True
 
 [Letzter gesicherter Stand, nicht als neuer Abruf zu verstehen](last_good.json)
 
-Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-05_05_15PM.pdf
-Berichtszeit UTC: 2026-12-05T22:15:00+00:00
+Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-05_05_45PM.pdf
+Berichtszeit UTC: 2026-12-05T22:45:00+00:00
 
 ## 2026-12-05 BOS@DET DET
 Quellenstatus: reported_raw
@@ -410,14 +410,101 @@ Knee
 Arthroscopy</pre>
 
 ## 2026-12-06 LAL@OKC LAL
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Carr,
+Cameron
+Out
+G
+League
+-
+On
+Assignment
+Grimes,
+Quentin
+Available
+Injury/Illness
+-
+Right
+Finger
+Splint
+Thybulle,
+Matisse
+Available
+Injury/Illness
+-
+Left
+Finger
+Splint</pre>
 
 ## 2026-12-06 LAL@OKC OKC
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Barnhizer,
+Brooks
+Probable
+G
+League
+-
+Two-
+Way
+Clifford,
+Nique
+Probable
+G
+League
+-
+On
+Assignment
+Dix,
+Josh
+Probable
+G
+League
+-
+Two-
+Way
+Holmgren,
+Chet
+Out
+Injury/Illness
+-
+Right
+Knee/
+Injury
+Recovery
+Sorber,
+Thomas
+Out
+Injury/Illness
+-
+Right
+Knee
+Surgery
+Wallace,
+Cason
+Out
+Injury/Illness
+-
+Left
+Shoulder
+Surgery
+Williams,
+Jalen
+Out
+Injury/Illness
+-
+Left
+Ankle
+Surgery
+Williams,
+Jaylin
+Out
+Injury/Illness
+-
+Low
+Back
+Spasms</pre>
 
 ## 2026-12-06 SAC@DEN SAC
 Quellenstatus: not_submitted

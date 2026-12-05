@@ -1,11 +1,11 @@
 # Spieler-ID-Zuordnungen
 
-Verarbeitungszeit UTC: 2026-12-05T22:20:05.342669+00:00
+Verarbeitungszeit UTC: 2026-12-05T22:56:28.710152+00:00
 Ausfuehrung erfolgreich: True
 Datenbankabgleich, keine sportliche Bewertung und keine Wettfreigabe.
 
-Datensaetze: 39; zugeordnet: 31; offen: 8
-Ungeklaerte Quellabschnitte: 1; nicht eingereicht: 9
+Datensaetze: 50; zugeordnet: 42; offen: 8
+Ungeklaerte Quellabschnitte: 1; nicht eingereicht: 7
 [Quellen und Abgleichdetails](identities_latest.json) | [Spielerstatus](players_latest.md)
 
 | Spieltag ET / Partie / Team | Namenskandidat | Datenbankname | Spieler-ID (DB) | Abgleichstatus | Kaderdatum |
@@ -49,6 +49,17 @@ Ungeklaerte Quellabschnitte: 1; nicht eingereicht: 9
 | 2026-12-06 LAC MIN MIN | Clark, Jaylen | Jaylen Clark | 1641740 | unique_exact_name_and_prior_team_reference | 2026-12-04 |
 | 2026-12-06 LAC MIN MIN | DiVincenzo, Donte | Donte DiVincenzo | 1628978 | unique_exact_name_and_prior_team_reference | 2026-12-04 |
 | 2026-12-06 LAC MIN MIN | Edwards, Anthony | Anthony Edwards | 1630162 | unique_exact_name_and_prior_team_reference | 2026-12-04 |
+| 2026-12-06 LAL OKC LAL | Carr, Cameron | Cameron Carr | 1643418 | unique_exact_name_and_prior_team_reference | 2026-12-04 |
+| 2026-12-06 LAL OKC LAL | Grimes, Quentin | Quentin Grimes | 1629656 | unique_exact_name_and_prior_team_reference | 2026-12-04 |
+| 2026-12-06 LAL OKC LAL | Thybulle, Matisse | Matisse Thybulle | 1629680 | unique_exact_name_and_prior_team_reference | 2026-12-04 |
+| 2026-12-06 LAL OKC OKC | Barnhizer, Brooks | Brooks Barnhizer | 1642964 | unique_exact_name_and_prior_team_reference | 2026-12-04 |
+| 2026-12-06 LAL OKC OKC | Clifford, Nique | Nique Clifford | 1642363 | unique_exact_name_and_prior_team_reference | 2026-12-04 |
+| 2026-12-06 LAL OKC OKC | Dix, Josh | Josh Dix | 1643717 | unique_exact_name_and_prior_team_reference | 2026-12-04 |
+| 2026-12-06 LAL OKC OKC | Holmgren, Chet | Chet Holmgren | 1631096 | unique_exact_name_and_prior_team_reference | 2026-12-04 |
+| 2026-12-06 LAL OKC OKC | Sorber, Thomas | Thomas Sorber | 1642850 | unique_exact_name_and_prior_team_reference | 2026-12-04 |
+| 2026-12-06 LAL OKC OKC | Wallace, Cason | Cason Wallace | 1641717 | unique_exact_name_and_prior_team_reference | 2026-12-04 |
+| 2026-12-06 LAL OKC OKC | Williams, Jalen | Jalen Williams | 1631114 | unique_exact_name_and_prior_team_reference | 2026-12-04 |
+| 2026-12-06 LAL OKC OKC | Williams, Jaylin | Jaylin Williams | 1631119 | unique_exact_name_and_prior_team_reference | 2026-12-04 |
 
 Only named source records are matched, not all roster players. Missing source entries do not mean healthy.
 Database matches use the exact policy from 5a and earlier dated team references; not independent identity-registry or historical publication verification.
