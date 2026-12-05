@@ -1,11 +1,11 @@
 # Strukturierte Spielerstatus-Daten
 
-Verarbeitungszeit UTC: 2026-12-05T22:56:26.314038+00:00
+Verarbeitungszeit UTC: 2026-12-05T23:54:24.190863+00:00
 Ausfuehrung erfolgreich: True
 Namenskandidaten ohne verifizierte Spieler-ID. Keine Rollenbewertung oder Wettfreigabe.
 
-Quellenzeit UTC: 2026-12-05T22:45:00+00:00
-Datensaetze: 50; ungeklaerte Abschnitte: 1
+Quellenzeit UTC: 2026-12-05T23:45:00+00:00
+Datensaetze: 71; ungeklaerte Abschnitte: 1
 [Vollstaendige Datensaetze und Originaltext](players_latest.json) | [Quellbericht](latest.json)
 
 ## 2026-12-05 BOS DET DET
@@ -47,25 +47,36 @@ Offene Parserbefunde: keine
 | Yang, Hansen | Out | Injury/Illness -Left Ankle Sprain |
 
 ## 2026-12-06 PHX HOU PHX
-Quellenstatus: not_submitted; Parser vollstaendig: True
+Quellenstatus: reported_raw; Parser vollstaendig: True
 Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Murray, Dejounte | Questionable | Return to Competition Reconditioning |
+| Williams, Mark | Out | Injury/Illness -Left Shoulder Surgery |
 
 ## 2026-12-06 PHX HOU HOU
-Quellenstatus: not_submitted; Parser vollstaendig: True
+Quellenstatus: reported_raw; Parser vollstaendig: True
 Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Copeland, Quadir | Out | G League -Two-Way |
+| Crawford, Isaiah | Questionable | Injury/Illness -Left Knee Hyperextension |
+| Eason, Tari | Questionable | Injury/Illness -Illness |
+| Phillips, Julian | Out | G League -Two-Way |
 
 ## 2026-12-06 MIL UTA MIL
-Quellenstatus: not_submitted; Parser vollstaendig: True
+Quellenstatus: reported_raw; Parser vollstaendig: True
 Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Jakucionis, Kasparas | Probable | Injury/Illness -Left Ankle Tenosynovitis |
+| Jones, Kam | Out | G League -Two-Way |
+| Markovic, Bogoljub | Out | G League -On Assignment |
+| Ryan, Cormac | Out | G League -Two-Way |
+| Turner, Myles | Out | Injury/Illness -Right MCL Sprain |
 
 ## 2026-12-06 MIL UTA UTA
 Quellenstatus: not_submitted; Parser vollstaendig: True
@@ -121,11 +132,16 @@ Offene Parserbefunde: keine
 | Clarkson, Jordan | Out | Injury/Illness -Right Plantar Fasciitis |
 
 ## 2026-12-06 LAC MIN LAC
-Quellenstatus: not_submitted; Parser vollstaendig: True
+Quellenstatus: reported_raw; Parser vollstaendig: True
 Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Beal, Bradley | Out | Injury/Illness -Right Knee Injury Management |
+| Christie, Cam | Out | G League -Two-Way |
+| Martinelli, Nick | Out | G League -Two-Way |
+| Miller, Jordan | Out | Injury/Illness -Left Rotator Cuff Surgery |
+| Niederhauser, Yanic Konan | Out | Injury/Illness -Right Toe Injury Management |
 
 ## 2026-12-06 LAC MIN MIN
 Quellenstatus: reported_raw; Parser vollstaendig: True
@@ -164,11 +180,16 @@ Offene Parserbefunde: keine
 | Williams, Jaylin | Out | Injury/Illness -Low Back Spasms |
 
 ## 2026-12-06 SAC DEN SAC
-Quellenstatus: not_submitted; Parser vollstaendig: True
+Quellenstatus: reported_raw; Parser vollstaendig: True
 Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Karaban, Alex | Out | G League -On Assignment |
+| LaVine, Zach | Out | Injury/Illness -Right Patellofemoral Pain Syndrome |
+| Mogbo, Jonathan | Out | G League -Two-Way |
+| Pedulla, Sean | Out | G League -Two-Way |
+| Simmons, Ben | Out | Injury/Illness -Right Achilles Tendon Repair / Surgery |
 
 ## 2026-12-06 SAC DEN DEN
 Quellenstatus: not_submitted; Parser vollstaendig: True

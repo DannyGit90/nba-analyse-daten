@@ -1,6 +1,6 @@
 # Automatischer offizieller Personalstand
 
-Pruefzeit UTC: 2026-12-05T22:56:24.607858+00:00
+Pruefzeit UTC: 2026-12-05T23:54:23.334119+00:00
 Erfassung: captured_raw
 Keine Personalkorrektur, Empfehlung oder Wettfreigabe.
 
@@ -8,8 +8,8 @@ Tagesbericht ergaenzt: True
 
 [Letzter gesicherter Stand, nicht als neuer Abruf zu verstehen](last_good.json)
 
-Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-05_05_45PM.pdf
-Berichtszeit UTC: 2026-12-05T22:45:00+00:00
+Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-05_06_45PM.pdf
+Berichtszeit UTC: 2026-12-05T23:45:00+00:00
 
 ## 2026-12-05 BOS@DET DET
 Quellenstatus: reported_raw
@@ -177,19 +177,101 @@ Ankle
 Sprain</pre>
 
 ## 2026-12-06 PHX@HOU PHX
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Murray,
+Dejounte
+Questionable
+Return
+to
+Competition
+Reconditioning
+Williams,
+Mark
+Out
+Injury/Illness
+-
+Left
+Shoulder
+Surgery</pre>
 
 ## 2026-12-06 PHX@HOU HOU
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Copeland,
+Quadir
+Out
+G
+League
+-
+Two-
+Way
+Crawford,
+Isaiah
+Questionable
+Injury/Illness
+-
+Left
+Knee
+Hyperextension
+Eason,
+Tari
+Questionable
+Injury/Illness
+-
+Illness
+Phillips,
+Julian
+Out
+G
+League
+-
+Two-
+Way</pre>
 
 ## 2026-12-06 MIL@UTA MIL
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Jakucionis,
+Kasparas
+Probable
+Injury/Illness
+-
+Left
+Ankle
+Tenosynovitis
+Jones,
+Kam
+Out
+G
+League
+-
+Two-
+Way
+Markovic,
+Bogoljub
+Out
+G
+League
+-
+On
+Assignment
+Ryan,
+Cormac
+Out
+G
+League
+-
+Two-
+Way
+Turner,
+Myles
+Out
+Injury/Illness
+-
+Right
+MCL
+Sprain</pre>
 
 ## 2026-12-06 MIL@UTA UTA
 Quellenstatus: not_submitted
@@ -263,9 +345,6 @@ Injury/Illness
 Right
 Oblique
 Strain
-
-
-
 Mobley,
 Evan
 Out
@@ -343,6 +422,9 @@ Left
 ACL
 Repair
 /
+
+
+
 Surgery</pre>
 
 ## 2026-12-06 WAS@NYK NYK
@@ -366,9 +448,52 @@ Plantar
 Fasciitis</pre>
 
 ## 2026-12-06 LAC@MIN LAC
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Beal,
+Bradley
+Out
+Injury/Illness
+-
+Right
+Knee
+Injury
+Management
+Christie,
+Cam
+Out
+G
+League
+-
+Two-
+Way
+Martinelli,
+Nick
+Out
+G
+League
+-
+Two-
+Way
+Miller,
+Jordan
+Out
+Injury/Illness
+-
+Left
+Rotator
+Cuff
+Surgery
+Niederhauser,
+Yanic
+Konan
+Out
+Injury/Illness
+-
+Right
+Toe
+Injury
+Management</pre>
 
 ## 2026-12-06 LAC@MIN MIN
 Quellenstatus: reported_raw
@@ -448,6 +573,9 @@ League
 -
 Two-
 Way
+
+
+
 Clifford,
 Nique
 Probable
@@ -507,9 +635,52 @@ Back
 Spasms</pre>
 
 ## 2026-12-06 SAC@DEN SAC
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Karaban,
+Alex
+Out
+G
+League
+-
+On
+Assignment
+LaVine,
+Zach
+Out
+Injury/Illness
+-
+Right
+Patellofemoral
+Pain
+Syndrome
+Mogbo,
+Jonathan
+Out
+G
+League
+-
+Two-
+Way
+Pedulla,
+Sean
+Out
+G
+League
+-
+Two-
+Way
+Simmons,
+Ben
+Out
+Injury/Illness
+-
+Right
+Achilles
+Tendon
+Repair
+/
+Surgery</pre>
 
 ## 2026-12-06 SAC@DEN DEN
 Quellenstatus: not_submitted
