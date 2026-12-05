@@ -1,11 +1,11 @@
 # Strukturierte Spielerstatus-Daten
 
-Verarbeitungszeit UTC: 2026-12-05T20:59:22.240933+00:00
+Verarbeitungszeit UTC: 2026-12-05T21:57:47.175824+00:00
 Ausfuehrung erfolgreich: True
 Namenskandidaten ohne verifizierte Spieler-ID. Keine Rollenbewertung oder Wettfreigabe.
 
-Quellenzeit UTC: 2026-12-05T20:45:00+00:00
-Datensaetze: 23; ungeklaerte Abschnitte: 1
+Quellenzeit UTC: 2026-12-05T21:45:00+00:00
+Datensaetze: 29; ungeklaerte Abschnitte: 1
 [Vollstaendige Datensaetze und Originaltext](players_latest.json) | [Quellbericht](latest.json)
 
 ## 2026-12-05 BOS DET DET
@@ -39,11 +39,11 @@ Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
-| Holiday, Jrue | Questionable | Injury/Illness -Left Shoulder Inflammation / Soreness |
+| Holiday, Jrue | Out | Injury/Illness -Left Shoulder Inflammation / Soreness |
 | Krejci, Vit | Out | Injury/Illness -Left Ankle Fracture |
 | Lillard, Damian | Out | Injury/Illness -Right Calf Injury Management |
 | Sharpe, Shaedon | Out | Injury/Illness -Right Meniscus Surgery |
-| Williams III, Robert | Questionable | Injury/Illness -Gastrointestinal Illness |
+| Williams III, Robert | Available | Injury/Illness -Gastrointestinal Illness |
 | Yang, Hansen | Out | Injury/Illness -Left Ankle Sprain |
 
 ## 2026-12-06 PHX HOU PHX
@@ -95,11 +95,17 @@ Offene Parserbefunde: keine
 |---|---|---|
 
 ## 2026-12-06 WAS NYK WAS
-Quellenstatus: not_submitted; Parser vollstaendig: True
+Quellenstatus: reported_raw; Parser vollstaendig: True
 Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Ayton, Deandre | Questionable | Injury/Illness -Illness |
+| Beekman, Reece | Out | G League -Two-Way |
+| Champagnie, Justin | Out | Injury/Illness -Right Foot Surgery |
+| Okpara, Felix | Out | G League -Two-Way |
+| Vukcevic, Tristan | Out | Injury/Illness -Left Hip Impingement |
+| Watkins, Jamir | Out | Injury/Illness -Left ACL Repair / Surgery |
 
 ## 2026-12-06 WAS NYK NYK
 Quellenstatus: not_submitted; Parser vollstaendig: True

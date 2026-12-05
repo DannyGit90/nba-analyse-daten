@@ -1,11 +1,11 @@
 # Spieler-ID-Zuordnungen
 
-Verarbeitungszeit UTC: 2026-12-05T20:59:24.273855+00:00
+Verarbeitungszeit UTC: 2026-12-05T21:57:48.814565+00:00
 Ausfuehrung erfolgreich: True
 Datenbankabgleich, keine sportliche Bewertung und keine Wettfreigabe.
 
-Datensaetze: 23; zugeordnet: 16; offen: 7
-Ungeklaerte Quellabschnitte: 1; nicht eingereicht: 13
+Datensaetze: 29; zugeordnet: 21; offen: 8
+Ungeklaerte Quellabschnitte: 1; nicht eingereicht: 12
 [Quellen und Abgleichdetails](identities_latest.json) | [Spielerstatus](players_latest.md)
 
 | Spieltag ET / Partie / Team | Namenskandidat | Datenbankname | Spieler-ID (DB) | Abgleichstatus | Kaderdatum |
@@ -33,6 +33,12 @@ Ungeklaerte Quellabschnitte: 1; nicht eingereicht: 13
 | 2026-12-06 ORL CLE ORL | Morales, Alex | Alex Morales | 1631457 | unique_exact_name_and_prior_team_reference | 2026-12-04 |
 | 2026-12-06 ORL CLE ORL | Nelson, Izaiyah | Izaiyah Nelson | 1643593 | unique_exact_name_and_prior_team_reference | 2026-12-04 |
 | 2026-12-06 ORL CLE ORL | Penda, Noah | Noah Penda | 1642869 | unique_exact_name_and_prior_team_reference | 2026-12-04 |
+| 2026-12-06 WAS NYK WAS | Ayton, Deandre | Deandre Ayton | 1629028 | unique_exact_name_and_prior_team_reference | 2026-12-04 |
+| 2026-12-06 WAS NYK WAS | Beekman, Reece | Reece Beekman | 1641736 | unique_exact_name_and_prior_team_reference | 2026-12-04 |
+| 2026-12-06 WAS NYK WAS | Champagnie, Justin | Justin Champagnie | 1630551 | unique_exact_name_and_prior_team_reference | 2026-12-04 |
+| 2026-12-06 WAS NYK WAS | Okpara, Felix | Felix Okpara | 1643590 | unique_exact_name_and_prior_team_reference | 2026-12-04 |
+| 2026-12-06 WAS NYK WAS | Vukcevic, Tristan | - | - | name_not_found | - |
+| 2026-12-06 WAS NYK WAS | Watkins, Jamir | Jamir Watkins | 1642364 | unique_exact_name_and_prior_team_reference | 2026-12-04 |
 
 Only named source records are matched, not all roster players. Missing source entries do not mean healthy.
 Database matches use the exact policy from 5a and earlier dated team references; not independent identity-registry or historical publication verification.

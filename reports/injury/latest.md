@@ -1,6 +1,6 @@
 # Automatischer offizieller Personalstand
 
-Pruefzeit UTC: 2026-12-05T20:59:21.164691+00:00
+Pruefzeit UTC: 2026-12-05T21:57:46.298572+00:00
 Erfassung: captured_raw
 Keine Personalkorrektur, Empfehlung oder Wettfreigabe.
 
@@ -8,8 +8,8 @@ Tagesbericht ergaenzt: True
 
 [Letzter gesicherter Stand, nicht als neuer Abruf zu verstehen](last_good.json)
 
-Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-05_03_45PM.pdf
-Berichtszeit UTC: 2026-12-05T20:45:00+00:00
+Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-05_04_45PM.pdf
+Berichtszeit UTC: 2026-12-05T21:45:00+00:00
 
 ## 2026-12-05 BOS@DET DET
 Quellenstatus: reported_raw
@@ -123,7 +123,7 @@ Quellenstatus: reported_raw
 
 <pre>Holiday,
 Jrue
-Questionable
+Out
 Injury/Illness
 -
 Left
@@ -162,7 +162,7 @@ Surgery
 Williams
 III,
 Robert
-Questionable
+Available
 Injury/Illness
 -
 Gastrointestinal
@@ -258,9 +258,56 @@ Quellenstatus: not_submitted
 <pre>NOT YET SUBMITTED</pre>
 
 ## 2026-12-06 WAS@NYK WAS
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Ayton,
+Deandre
+Questionable
+Injury/Illness
+-
+Illness
+Beekman,
+Reece
+Out
+G
+League
+-
+Two-
+Way
+Champagnie,
+Justin
+Out
+Injury/Illness
+-
+Right
+Foot
+Surgery
+Okpara,
+Felix
+Out
+G
+League
+-
+Two-
+Way
+Vukcevic,
+Tristan
+Out
+Injury/Illness
+-
+Left
+Hip
+Impingement
+Watkins,
+Jamir
+Out
+Injury/Illness
+-
+Left
+ACL
+Repair
+/
+Surgery</pre>
 
 ## 2026-12-06 WAS@NYK NYK
 Quellenstatus: not_submitted
