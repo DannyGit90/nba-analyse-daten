@@ -4,7 +4,7 @@
   "archive_root": "paper_log",
   "status": "complete",
   "execution_ok": true,
-  "files_read": 130,
+  "files_read": 131,
   "unreadable_files": [],
   "games": [
     {
@@ -3489,7 +3489,7 @@
     },
     {
       "game_id": "0022601201",
-      "valid_candidate_count": 1,
+      "valid_candidate_count": 2,
       "status": "selected",
       "source_path": "paper_log/20261205T024312025813Z.json",
       "generated_at_utc": "2026-12-05T02:43:12.025813+00:00",
@@ -3573,9 +3573,38 @@
         "baseline_home_probability": 0.5461741424802111,
         "betting_release": false
       }
+    },
+    {
+      "game_id": "0022601204",
+      "valid_candidate_count": 1,
+      "status": "selected",
+      "source_path": "paper_log/20261205T102945737892Z.json",
+      "generated_at_utc": "2026-12-05T10:29:45.737892+00:00",
+      "forecast": {
+        "game_id": "0022601204",
+        "start_time_utc": "2026-12-06T03:00:00+00:00",
+        "home_team_id": "1610612757",
+        "away_team_id": "1610612763",
+        "home": "POR",
+        "away": "MEM",
+        "p_home_experimental": 0.5527210884353742,
+        "p_away_experimental": 0.44727891156462585,
+        "home_margin_point": 2.0593317443345813,
+        "total_point": 221.7624363606673,
+        "margin_interval80": [
+          -17.056920941809544,
+          20.74267914269539
+        ],
+        "total_interval80": [
+          196.2928088831236,
+          244.50654748846927
+        ],
+        "baseline_home_probability": 0.5461741424802111,
+        "betting_release": false
+      }
     }
   ],
-  "selected_count": 123,
+  "selected_count": 124,
   "conflict_count": 0,
   "no_valid_forecast_count": 0,
   "forecasts_without_game_id": 0,
@@ -3583,12 +3612,12 @@
   "outcomes_used": false,
   "forecast_validation": "not_assessed",
   "betting_release": false,
-  "source_commit": "1438133ef7753f1d181b97990de95fe0986c3776",
-  "workflow_run_id": "47488930903",
+  "source_commit": "f7ddffc756a728df791cee4b9ce65d8c1bb22c1b",
+  "workflow_run_id": "47509701781",
   "trigger_event": "workflow_run",
   "tests_status": "success",
   "earliest_by_filename_comparison": {
-    "games_with_legacy_first_forecast": 123,
+    "games_with_legacy_first_forecast": 124,
     "selected_with_different_source": [],
     "legacy_first_without_selection": []
   },
