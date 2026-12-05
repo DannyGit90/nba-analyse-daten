@@ -1,10 +1,10 @@
 # Strukturierte Spielerstatus-Daten
 
-Verarbeitungszeit UTC: 2026-12-05T17:00:43.104097+00:00
+Verarbeitungszeit UTC: 2026-12-05T17:57:08.160335+00:00
 Ausfuehrung erfolgreich: True
 Namenskandidaten ohne verifizierte Spieler-ID. Keine Rollenbewertung oder Wettfreigabe.
 
-Quellenzeit UTC: 2026-12-05T17:00:00+00:00
+Quellenzeit UTC: 2026-12-05T17:45:00+00:00
 Datensaetze: 23; ungeklaerte Abschnitte: 1
 [Vollstaendige Datensaetze und Originaltext](players_latest.json) | [Quellbericht](latest.json)
 
@@ -15,8 +15,8 @@ Offene Parserbefunde: status_without_unique_name, unparsed_name_or_comma
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
 | Cunningham, Cade | Out | Injury/Illness -Right Knee Tendinopathy |
-| Duren, Jalen | Out | Injury/Illness -Right Hamstring Strain, Left Ankle Sprain Jones, Isaac Questionable G League -Two-Way |
-| Okorie, Ebuka | Questionable | Injury/Illness -Left Oblique Strain |
+| Duren, Jalen | Out | Injury/Illness -Right Hamstring Strain, Left Ankle Sprain Jones, Isaac Out Coach&#x27;s Decision |
+| Okorie, Ebuka | Available | Injury/Illness -Left Oblique Strain |
 | Onyenso, Ugonna | Out | G League -Two-Way |
 | Prince, Taurean | Out | Injury/Illness -Right Knee Arthroscopy |
 

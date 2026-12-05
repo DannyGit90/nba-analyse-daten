@@ -1,6 +1,6 @@
 # Automatischer offizieller Personalstand
 
-Pruefzeit UTC: 2026-12-05T17:00:42.463480+00:00
+Pruefzeit UTC: 2026-12-05T17:57:07.488909+00:00
 Erfassung: captured_raw
 Keine Personalkorrektur, Empfehlung oder Wettfreigabe.
 
@@ -8,8 +8,8 @@ Tagesbericht ergaenzt: True
 
 [Letzter gesicherter Stand, nicht als neuer Abruf zu verstehen](last_good.json)
 
-Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-05_12_00PM.pdf
-Berichtszeit UTC: 2026-12-05T17:00:00+00:00
+Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-05_12_45PM.pdf
+Berichtszeit UTC: 2026-12-05T17:45:00+00:00
 
 ## 2026-12-05 BOS@DET DET
 Quellenstatus: reported_raw
@@ -35,15 +35,12 @@ Ankle
 Sprain
 Jones,
 Isaac
-Questionable
-G
-League
--
-Two-
-Way
+Out
+Coach&#x27;s
+Decision
 Okorie,
 Ebuka
-Questionable
+Available
 Injury/Illness
 -
 Left
