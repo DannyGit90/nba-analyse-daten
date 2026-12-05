@@ -4,7 +4,7 @@
   "archive_root": "paper_log",
   "status": "complete",
   "execution_ok": true,
-  "files_read": 127,
+  "files_read": 130,
   "unreadable_files": [],
   "games": [
     {
@@ -3488,8 +3488,37 @@
       }
     },
     {
+      "game_id": "0022601201",
+      "valid_candidate_count": 1,
+      "status": "selected",
+      "source_path": "paper_log/20261205T024312025813Z.json",
+      "generated_at_utc": "2026-12-05T02:43:12.025813+00:00",
+      "forecast": {
+        "game_id": "0022601201",
+        "start_time_utc": "2026-12-06T00:30:00+00:00",
+        "home_team_id": "1610612765",
+        "away_team_id": "1610612738",
+        "home": "DET",
+        "away": "BOS",
+        "p_home_experimental": 0.514480408858603,
+        "p_away_experimental": 0.485519591141397,
+        "home_margin_point": 0.763703571780527,
+        "total_point": 208.56226538247222,
+        "margin_interval80": [
+          -18.35288163169903,
+          19.45765842440994
+        ],
+        "total_interval80": [
+          183.08219790962346,
+          231.24184419765874
+        ],
+        "baseline_home_probability": 0.5461741424802111,
+        "betting_release": false
+      }
+    },
+    {
       "game_id": "0022601202",
-      "valid_candidate_count": 4,
+      "valid_candidate_count": 5,
       "status": "selected",
       "source_path": "paper_log/20261204T031935313144Z.json",
       "generated_at_utc": "2026-12-04T03:19:35.313144+00:00",
@@ -3518,7 +3547,7 @@
     },
     {
       "game_id": "0022601203",
-      "valid_candidate_count": 4,
+      "valid_candidate_count": 5,
       "status": "selected",
       "source_path": "paper_log/20261204T031935313144Z.json",
       "generated_at_utc": "2026-12-04T03:19:35.313144+00:00",
@@ -3546,7 +3575,7 @@
       }
     }
   ],
-  "selected_count": 122,
+  "selected_count": 123,
   "conflict_count": 0,
   "no_valid_forecast_count": 0,
   "forecasts_without_game_id": 0,
@@ -3554,12 +3583,12 @@
   "outcomes_used": false,
   "forecast_validation": "not_assessed",
   "betting_release": false,
-  "source_commit": "f1d4e0ece0404da406310776ddbf527a34290ce8",
-  "workflow_run_id": "47398018483",
+  "source_commit": "1438133ef7753f1d181b97990de95fe0986c3776",
+  "workflow_run_id": "47488930903",
   "trigger_event": "workflow_run",
   "tests_status": "success",
   "earliest_by_filename_comparison": {
-    "games_with_legacy_first_forecast": 122,
+    "games_with_legacy_first_forecast": 123,
     "selected_with_different_source": [],
     "legacy_first_without_selection": []
   },
