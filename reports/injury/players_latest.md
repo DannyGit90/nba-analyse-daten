@@ -1,11 +1,11 @@
 # Strukturierte Spielerstatus-Daten
 
-Verarbeitungszeit UTC: 2026-12-05T00:43:24.546315+00:00
+Verarbeitungszeit UTC: 2026-12-05T02:14:44.987451+00:00
 Ausfuehrung erfolgreich: True
 Namenskandidaten ohne verifizierte Spieler-ID. Keine Rollenbewertung oder Wettfreigabe.
 
-Quellenzeit UTC: 2026-12-05T00:30:00+00:00
-Datensaetze: 22; ungeklaerte Abschnitte: 1
+Quellenzeit UTC: 2026-12-05T02:00:00+00:00
+Datensaetze: 34; ungeklaerte Abschnitte: 1
 [Vollstaendige Datensaetze und Originaltext](players_latest.json) | [Quellbericht](latest.json)
 
 ## 2026-12-04 PHI ATL PHI
@@ -48,10 +48,10 @@ Offene Parserbefunde: keine
 |---|---|---|
 | Biberovic, Tarik | Out | Injury/Illness -Right Heel Bursitis |
 | de Larrea, Sergio | Out | Injury/Illness -Right Knee Sprain |
-| Lawal, Tobi | Questionable | Injury/Illness -Right Groin Strain |
+| Lawal, Tobi | Available | Injury/Illness -Right Groin Strain |
 | Lively II, Dereck | Out | Injury/Illness -Right Foot Surgery |
-| Martin, Caleb | Doubtful | Injury/Illness -Left Ankle Sprain |
-| Sasser, Marcus | Doubtful | Injury/Illness -Left Tibialis Posterior Tendinopathy |
+| Martin, Caleb | Out | Injury/Illness -Left Ankle Sprain |
+| Sasser, Marcus | Out | Injury/Illness -Left Tibialis Posterior Tendinopathy |
 
 ## 2026-12-05 BOS DET DET
 Quellenstatus: reported_raw; Parser vollstaendig: False
@@ -66,18 +66,30 @@ Offene Parserbefunde: status_without_unique_name, unparsed_name_or_comma
 | Prince, Taurean | Out | Injury/Illness -Right Knee Arthroscopy |
 
 ## 2026-12-05 MEM POR MEM
-Quellenstatus: not_submitted; Parser vollstaendig: True
+Quellenstatus: reported_raw; Parser vollstaendig: True
 Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Boozer, Cameron | Out | Injury/Illness -Right Medial Ankle Sprain |
+| Grant, Jerami | Out | Injury/Illness -Left Calf Strain |
+| Jackson, GG | Out | Injury/Illness -Left 5th Metatarsal Fracture |
+| Lopez, Karim | Out | G League -On Assignment |
+| Pippen Jr., Scotty | Out | Injury/Illness -Lumbar Disc Herniation |
+| Saunders, Richie | Out | Injury/Illness -Right Knee Surgery |
 
 ## 2026-12-05 MEM POR POR
-Quellenstatus: not_submitted; Parser vollstaendig: True
+Quellenstatus: reported_raw; Parser vollstaendig: True
 Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Holiday, Jrue | Questionable | Injury/Illness -Left Shoulder Inflammation / Soreness |
+| Krejci, Vit | Out | Injury/Illness -Left Ankle Fracture |
+| Lillard, Damian | Out | Injury/Illness -Right Calf Injury Management |
+| Sharpe, Shaedon | Out | Injury/Illness -Right Meniscus Surgery |
+| Williams III, Robert | Questionable | Injury/Illness -Gastrointestinal Illness |
+| Yang, Hansen | Out | Injury/Illness -Left Ankle Sprain |
 ## Spieler-ID-Abgleich
 
 [Zuordnungsbericht](identities_latest.md) | [Abgleichdaten](identities_latest.json)

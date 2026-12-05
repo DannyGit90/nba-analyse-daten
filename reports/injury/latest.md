@@ -1,6 +1,6 @@
 # Automatischer offizieller Personalstand
 
-Pruefzeit UTC: 2026-12-05T00:43:23.936685+00:00
+Pruefzeit UTC: 2026-12-05T02:14:43.920279+00:00
 Erfassung: captured_raw
 Keine Personalkorrektur, Empfehlung oder Wettfreigabe.
 
@@ -8,8 +8,8 @@ Tagesbericht ergaenzt: True
 
 [Letzter gesicherter Stand, nicht als neuer Abruf zu verstehen](last_good.json)
 
-Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-04_07_30PM.pdf
-Berichtszeit UTC: 2026-12-05T00:30:00+00:00
+Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-04_09_00PM.pdf
+Berichtszeit UTC: 2026-12-05T02:00:00+00:00
 
 ## 2026-12-04 PHI@ATL PHI
 Quellenstatus: reported_raw
@@ -141,7 +141,7 @@ Knee
 Sprain
 Lawal,
 Tobi
-Questionable
+Available
 Injury/Illness
 -
 Right
@@ -161,7 +161,7 @@ Surgery
 
 Martin,
 Caleb
-Doubtful
+Out
 Injury/Illness
 -
 Left
@@ -169,7 +169,7 @@ Ankle
 Sprain
 Sasser,
 Marcus
-Doubtful
+Out
 Injury/Illness
 -
 Left
@@ -233,14 +233,117 @@ Knee
 Arthroscopy</pre>
 
 ## 2026-12-05 MEM@POR MEM
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Boozer,
+Cameron
+Out
+Injury/Illness
+-
+Right
+Medial
+Ankle
+Sprain
+Grant,
+Jerami
+Out
+Injury/Illness
+-
+Left
+Calf
+Strain
+Jackson,
+GG
+Out
+Injury/Illness
+-
+Left
+5th
+Metatarsal
+Fracture
+Lopez,
+Karim
+Out
+G
+League
+-
+On
+Assignment
+Pippen
+Jr.,
+Scotty
+Out
+Injury/Illness
+-
+Lumbar
+Disc
+Herniation
+Saunders,
+Richie
+Out
+Injury/Illness
+-
+Right
+Knee
+Surgery</pre>
 
 ## 2026-12-05 MEM@POR POR
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Holiday,
+Jrue
+Questionable
+Injury/Illness
+-
+Left
+Shoulder
+
+
+
+Inflammation
+/
+Soreness
+Krejci,
+Vit
+Out
+Injury/Illness
+-
+Left
+Ankle
+Fracture
+Lillard,
+Damian
+Out
+Injury/Illness
+-
+Right
+Calf
+Injury
+Management
+Sharpe,
+Shaedon
+Out
+Injury/Illness
+-
+Right
+Meniscus
+Surgery
+Williams
+III,
+Robert
+Questionable
+Injury/Illness
+-
+Gastrointestinal
+Illness
+Yang,
+Hansen
+Out
+Injury/Illness
+-
+Left
+Ankle
+Sprain</pre>
 ## Strukturierte Spielerstatus-Daten
 
 [Spielerstatus-Bericht](players_latest.md) | [Datensaetze](players_latest.json)
