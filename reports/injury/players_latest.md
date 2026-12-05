@@ -1,11 +1,11 @@
 # Strukturierte Spielerstatus-Daten
 
-Verarbeitungszeit UTC: 2026-12-05T14:27:57.450809+00:00
+Verarbeitungszeit UTC: 2026-12-05T17:00:43.104097+00:00
 Ausfuehrung erfolgreich: True
 Namenskandidaten ohne verifizierte Spieler-ID. Keine Rollenbewertung oder Wettfreigabe.
 
-Quellenzeit UTC: 2026-12-05T14:15:00+00:00
-Datensaetze: 17; ungeklaerte Abschnitte: 1
+Quellenzeit UTC: 2026-12-05T17:00:00+00:00
+Datensaetze: 23; ungeklaerte Abschnitte: 1
 [Vollstaendige Datensaetze und Originaltext](players_latest.json) | [Quellbericht](latest.json)
 
 ## 2026-12-05 BOS DET DET
@@ -75,11 +75,17 @@ Offene Parserbefunde: keine
 |---|---|---|
 
 ## 2026-12-06 ORL CLE ORL
-Quellenstatus: not_submitted; Parser vollstaendig: True
+Quellenstatus: reported_raw; Parser vollstaendig: True
 Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Banchero, Paolo | Out | Injury/Illness -Right High Ankle Spain |
+| Castleton, Colin | Out | G League -Two-Way |
+| Isaac, Jonathan | Out | Injury/Illness -Left Knee Injury Management |
+| Morales, Alex | Out | G League -Two-Way |
+| Nelson, Izaiyah | Out | Injury/Illness -Left Ankle Injury Recovery |
+| Penda, Noah | Out | Injury/Illness -Right Partially Torn Hamstring |
 
 ## 2026-12-06 ORL CLE CLE
 Quellenstatus: not_submitted; Parser vollstaendig: True

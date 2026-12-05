@@ -1,6 +1,6 @@
 # Automatischer offizieller Personalstand
 
-Pruefzeit UTC: 2026-12-05T14:27:56.361523+00:00
+Pruefzeit UTC: 2026-12-05T17:00:42.463480+00:00
 Erfassung: captured_raw
 Keine Personalkorrektur, Empfehlung oder Wettfreigabe.
 
@@ -8,8 +8,8 @@ Tagesbericht ergaenzt: True
 
 [Letzter gesicherter Stand, nicht als neuer Abruf zu verstehen](last_good.json)
 
-Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-05_09_15AM.pdf
-Berichtszeit UTC: 2026-12-05T14:15:00+00:00
+Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-05_12_00PM.pdf
+Berichtszeit UTC: 2026-12-05T17:00:00+00:00
 
 ## 2026-12-05 BOS@DET DET
 Quellenstatus: reported_raw
@@ -200,9 +200,60 @@ Quellenstatus: not_submitted
 <pre>NOT YET SUBMITTED</pre>
 
 ## 2026-12-06 ORL@CLE ORL
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Banchero,
+Paolo
+Out
+Injury/Illness
+-
+Right
+High
+Ankle
+Spain
+Castleton,
+Colin
+Out
+G
+League
+-
+Two-
+Way
+Isaac,
+Jonathan
+Out
+Injury/Illness
+-
+Left
+Knee
+Injury
+Management
+Morales,
+Alex
+Out
+G
+League
+-
+Two-
+Way
+Nelson,
+Izaiyah
+Out
+Injury/Illness
+-
+Left
+Ankle
+Injury
+Recovery
+Penda,
+Noah
+Out
+Injury/Illness
+-
+Right
+Partially
+Torn
+Hamstring</pre>
 
 ## 2026-12-06 ORL@CLE CLE
 Quellenstatus: not_submitted

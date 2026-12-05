@@ -1,11 +1,11 @@
 # Spieler-ID-Zuordnungen
 
-Verarbeitungszeit UTC: 2026-12-05T14:27:59.487965+00:00
+Verarbeitungszeit UTC: 2026-12-05T17:00:45.095381+00:00
 Ausfuehrung erfolgreich: True
 Datenbankabgleich, keine sportliche Bewertung und keine Wettfreigabe.
 
-Datensaetze: 17; zugeordnet: 10; offen: 7
-Ungeklaerte Quellabschnitte: 1; nicht eingereicht: 14
+Datensaetze: 23; zugeordnet: 16; offen: 7
+Ungeklaerte Quellabschnitte: 1; nicht eingereicht: 13
 [Quellen und Abgleichdetails](identities_latest.json) | [Spielerstatus](players_latest.md)
 
 | Spieltag ET / Partie / Team | Namenskandidat | Datenbankname | Spieler-ID (DB) | Abgleichstatus | Kaderdatum |
@@ -27,6 +27,12 @@ Ungeklaerte Quellabschnitte: 1; nicht eingereicht: 14
 | 2026-12-05 MEM POR POR | Sharpe, Shaedon | Shaedon Sharpe | 1631101 | unique_exact_name_and_prior_team_reference | 2026-12-04 |
 | 2026-12-05 MEM POR POR | Williams III, Robert | Robert Williams III | 1629057 | unique_exact_name_and_prior_team_reference | 2026-12-04 |
 | 2026-12-05 MEM POR POR | Yang, Hansen | - | - | name_not_found | - |
+| 2026-12-06 ORL CLE ORL | Banchero, Paolo | Paolo Banchero | 1631094 | unique_exact_name_and_prior_team_reference | 2026-12-04 |
+| 2026-12-06 ORL CLE ORL | Castleton, Colin | Colin Castleton | 1630658 | unique_exact_name_and_prior_team_reference | 2026-12-04 |
+| 2026-12-06 ORL CLE ORL | Isaac, Jonathan | Jonathan Isaac | 1628371 | unique_exact_name_and_prior_team_reference | 2026-12-04 |
+| 2026-12-06 ORL CLE ORL | Morales, Alex | Alex Morales | 1631457 | unique_exact_name_and_prior_team_reference | 2026-12-04 |
+| 2026-12-06 ORL CLE ORL | Nelson, Izaiyah | Izaiyah Nelson | 1643593 | unique_exact_name_and_prior_team_reference | 2026-12-04 |
+| 2026-12-06 ORL CLE ORL | Penda, Noah | Noah Penda | 1642869 | unique_exact_name_and_prior_team_reference | 2026-12-04 |
 
 Only named source records are matched, not all roster players. Missing source entries do not mean healthy.
 Database matches use the exact policy from 5a and earlier dated team references; not independent identity-registry or historical publication verification.
