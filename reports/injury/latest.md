@@ -1,6 +1,6 @@
 # Automatischer offizieller Personalstand
 
-Pruefzeit UTC: 2026-12-05T04:17:51.353295+00:00
+Pruefzeit UTC: 2026-12-05T06:26:32.614969+00:00
 Erfassung: captured_raw
 Keine Personalkorrektur, Empfehlung oder Wettfreigabe.
 
@@ -8,174 +8,8 @@ Tagesbericht ergaenzt: True
 
 [Letzter gesicherter Stand, nicht als neuer Abruf zu verstehen](last_good.json)
 
-Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-04_11_15PM.pdf
-Berichtszeit UTC: 2026-12-05T04:15:00+00:00
-
-## 2026-12-04 PHI@ATL PHI
-Quellenstatus: reported_raw
-
-<pre>Brown,
-Jaylen
-Out
-Injury/Illness
--
-Left
-Hamstring
-Injury
-Management
-Hukporti,
-Ariel
-Out
-Injury/Illness
--
-Right
-Achilles
-Tendon
-Rupture
-/
-Tear
-Wade,
-Dean
-Out
-Injury/Illness
--
-Left
-Hamstring
-Injury
-Management</pre>
-
-## 2026-12-04 PHI@ATL ATL
-Quellenstatus: reported_raw
-
-<pre>Castro,
-Rafael
-Out
-G
-League
--
-Two-
-Way
-Gueye,
-Mouhamed
-Out
-Injury/Illness
--
-Left
-Foot
-Fracture
-McCollum,
-CJ
-Out
-Injury/Illness
--
-Left
-Calf
-Strain
-Newell,
-Asa
-Out
-Injury/Illness
--
-Left
-Great
-Toe
-Surgery
-Veesaar,
-Henri
-Out
-Injury/Illness
--
-Right
-ACL
-Repair
-/
-Surgery
-Wilson,
-Jalen
-Out
-G
-League
--
-Two-
-Way</pre>
-
-## 2026-12-04 SAS@DAL SAS
-Quellenstatus: reported_raw
-
-<pre>Harris,
-Tobias
-Out
-Injury/Illness
--
-Left
-Calf
-Strain
-Quaintance,
-Jayden
-Out
-Injury/Illness
--
-Right
-Knee
-Surgery</pre>
-
-## 2026-12-04 SAS@DAL DAL
-Quellenstatus: reported_raw
-
-<pre>Biberovic,
-Tarik
-Out
-Injury/Illness
--
-Right
-Heel
-Bursitis
-de
-Larrea,
-Sergio
-Out
-Injury/Illness
--
-Right
-Knee
-Sprain
-Lawal,
-Tobi
-Available
-Injury/Illness
--
-Right
-Groin
-Strain
-Lively
-II,
-Dereck
-Out
-Injury/Illness
--
-Right
-Foot
-Surgery
-
-
-
-Martin,
-Caleb
-Out
-Injury/Illness
--
-Left
-Ankle
-Sprain
-Sasser,
-Marcus
-Out
-Injury/Illness
--
-Left
-Tibialis
-Posterior
-Tendinopathy</pre>
+Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-05_01_15AM.pdf
+Berichtszeit UTC: 2026-12-05T06:15:00+00:00
 
 ## 2026-12-05 BOS@DET DET
 Quellenstatus: reported_raw
@@ -297,12 +131,12 @@ Injury/Illness
 -
 Left
 Shoulder
-
-
-
 Inflammation
 /
 Soreness
+
+
+
 Krejci,
 Vit
 Out
@@ -344,6 +178,76 @@ Injury/Illness
 Left
 Ankle
 Sprain</pre>
+
+## 2026-12-06 PHX@HOU PHX
+Quellenstatus: not_submitted
+
+<pre>NOT YET SUBMITTED</pre>
+
+## 2026-12-06 PHX@HOU HOU
+Quellenstatus: not_submitted
+
+<pre>NOT YET SUBMITTED</pre>
+
+## 2026-12-06 MIL@UTA MIL
+Quellenstatus: not_submitted
+
+<pre>NOT YET SUBMITTED</pre>
+
+## 2026-12-06 MIL@UTA UTA
+Quellenstatus: not_submitted
+
+<pre>NOT YET SUBMITTED</pre>
+
+## 2026-12-06 ORL@CLE ORL
+Quellenstatus: not_submitted
+
+<pre>NOT YET SUBMITTED</pre>
+
+## 2026-12-06 ORL@CLE CLE
+Quellenstatus: not_submitted
+
+<pre>NOT YET SUBMITTED</pre>
+
+## 2026-12-06 WAS@NYK WAS
+Quellenstatus: not_submitted
+
+<pre>NOT YET SUBMITTED</pre>
+
+## 2026-12-06 WAS@NYK NYK
+Quellenstatus: not_submitted
+
+<pre>NOT YET SUBMITTED</pre>
+
+## 2026-12-06 LAC@MIN LAC
+Quellenstatus: not_submitted
+
+<pre>NOT YET SUBMITTED</pre>
+
+## 2026-12-06 LAC@MIN MIN
+Quellenstatus: not_submitted
+
+<pre>NOT YET SUBMITTED</pre>
+
+## 2026-12-06 LAL@OKC LAL
+Quellenstatus: not_submitted
+
+<pre>NOT YET SUBMITTED</pre>
+
+## 2026-12-06 LAL@OKC OKC
+Quellenstatus: not_submitted
+
+<pre>NOT YET SUBMITTED</pre>
+
+## 2026-12-06 SAC@DEN SAC
+Quellenstatus: not_submitted
+
+<pre>NOT YET SUBMITTED</pre>
+
+## 2026-12-06 SAC@DEN DEN
+Quellenstatus: not_submitted
+
+<pre>NOT YET SUBMITTED</pre>
 ## Strukturierte Spielerstatus-Daten
 
 [Spielerstatus-Bericht](players_latest.md) | [Datensaetze](players_latest.json)
