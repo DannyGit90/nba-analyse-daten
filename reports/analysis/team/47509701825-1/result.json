@@ -1,0 +1,4502 @@
+{
+  "schema": "team-analysis-v1",
+  "generated_at_utc": "2026-12-05T10:30:44.532874+00:00",
+  "source_generated_at_utc": "2026-12-05T10:29:45.737892+00:00",
+  "protocol": "season-prior10-paper-v1",
+  "execution_ok": true,
+  "method": "Unweighted per-game source means; not possession-weighted, opponent-adjusted or independent validation. Last10 is a subset of season, not independent confirmation.",
+  "fixtures": [
+    {
+      "game_id": "0022601201",
+      "home": "DET",
+      "away": "BOS",
+      "start_time_utc": "2026-12-06T00:30:00+00:00",
+      "status": "descriptive_team_analysis_only",
+      "teams": {
+        "home": {
+          "team": "DET",
+          "team_id": "1610612765",
+          "season_games": 21,
+          "last10_games": 10,
+          "latest_game_date": "2026-12-02",
+          "rest_days": 2,
+          "means": {
+            "season": {
+              "off_rating": 112.64761904761905,
+              "def_rating": 107.0,
+              "pace": 97.70952380952382,
+              "net_rating": 5.647619047619045
+            },
+            "last10": {
+              "off_rating": 111.27000000000002,
+              "def_rating": 107.33,
+              "pace": 96.1,
+              "net_rating": 3.940000000000026
+            }
+          },
+          "last10_minus_season": {
+            "off_rating": -1.3776190476190209,
+            "def_rating": 0.3299999999999983,
+            "pace": -1.6095238095238216,
+            "net_rating": -1.7076190476190192
+          }
+        },
+        "away": {
+          "team": "BOS",
+          "team_id": "1610612738",
+          "season_games": 22,
+          "last10_games": 10,
+          "latest_game_date": "2026-12-02",
+          "rest_days": 2,
+          "means": {
+            "season": {
+              "off_rating": 114.30909090909091,
+              "def_rating": 105.84090909090907,
+              "pace": 96.66045454545453,
+              "net_rating": 8.468181818181847
+            },
+            "last10": {
+              "off_rating": 110.72999999999999,
+              "def_rating": 106.03,
+              "pace": 96.75,
+              "net_rating": 4.699999999999989
+            }
+          },
+          "last10_minus_season": {
+            "off_rating": -3.5790909090909224,
+            "def_rating": 0.18909090909093607,
+            "pace": 0.08954545454547258,
+            "net_rating": -3.7681818181818585
+          }
+        }
+      },
+      "home_minus_away": {
+        "season": {
+          "off_rating": -1.6614718614718669,
+          "def_rating": 1.159090909090935,
+          "pace": 1.0490692640692885,
+          "net_rating": -2.820562770562802
+        },
+        "last10": {
+          "off_rating": 0.5400000000000347,
+          "def_rating": 1.2999999999999972,
+          "pace": -0.6500000000000057,
+          "net_rating": -0.7599999999999625
+        }
+      },
+      "findings": [
+        "Saison: DET minus BOS: Offensivrating -1.661, Defensivrating +1.159, Nettorating -2.821, Pace +1.049. Beim Defensivrating ist niedriger guenstiger.",
+        "letzte Spiele: DET minus BOS: Offensivrating +0.540, Defensivrating +1.300, Nettorating -0.760, Pace -0.650. Beim Defensivrating ist niedriger guenstiger.",
+        "DET: letzte 10 gegen Saison (21 Spiele): Offensivrating -1.378, Defensivrating +0.330; Ruhetage 2.",
+        "BOS: letzte 10 gegen Saison (22 Spiele): Offensivrating -3.579, Defensivrating +0.189; Ruhetage 2."
+      ],
+      "market_implications": {
+        "moneyline": "Deskriptiver Teamvergleich vorhanden; keine unabhaengige Siegchance nachgewiesen.",
+        "spread": "Nettorating-Differenz ist weder erwartete Siegmarge noch Handicap-Wahrscheinlichkeit.",
+        "total": "Pace und Effizienz getrennt ausgewiesen; kein Total oder Ueber/Unter-p aus Mittelwerten erfunden."
+      },
+      "missing": [
+        "current_personnel_and_replacement_roles",
+        "opponent_adjustment_and_schedule_strength",
+        "travel_and_home_away_splits",
+        "independent_line_probabilities",
+        "offer_bound_rules_and_price_assessment"
+      ],
+      "model_input_approved": false,
+      "betting_release": false,
+      "recommendation": null,
+      "context_path": "reports/chat/0022601201.json",
+      "context_sha256": "2e9167bb68a225bffd2a86f87671f5bef56f566b5778576d2a61e10a6653ae35",
+      "personnel": {
+        "home": {
+          "status": "unresolved_section",
+          "records": [],
+          "role_assessment_complete": false,
+          "absence_of_entry_means_healthy": false
+        },
+        "away": {
+          "status": "missing_section",
+          "records": [],
+          "role_assessment_complete": false,
+          "absence_of_entry_means_healthy": false
+        }
+      },
+      "contribution_profiles": {
+        "home": {
+          "status": "observed_contributions_only",
+          "team_game_count": 10,
+          "games": [
+            {
+              "game_id": "0022600327",
+              "game_date": "2026-12-02",
+              "matching_rows": 1
+            },
+            {
+              "game_id": "0022600313",
+              "game_date": "2026-11-30",
+              "matching_rows": 1
+            },
+            {
+              "game_id": "0022600306",
+              "game_date": "2026-11-29",
+              "matching_rows": 1
+            },
+            {
+              "game_id": "0022600065",
+              "game_date": "2026-11-27",
+              "matching_rows": 1
+            },
+            {
+              "game_id": "0022600052",
+              "game_date": "2026-11-24",
+              "matching_rows": 1
+            },
+            {
+              "game_id": "0022600280",
+              "game_date": "2026-11-22",
+              "matching_rows": 1
+            },
+            {
+              "game_id": "0022600046",
+              "game_date": "2026-11-20",
+              "matching_rows": 1
+            },
+            {
+              "game_id": "0022600264",
+              "game_date": "2026-11-18",
+              "matching_rows": 1
+            },
+            {
+              "game_id": "0022600255",
+              "game_date": "2026-11-17",
+              "matching_rows": 1
+            },
+            {
+              "game_id": "0022600233",
+              "game_date": "2026-11-14",
+              "matching_rows": 1
+            }
+          ],
+          "cutoff_date_exclusive": "2026-12-05",
+          "profiles": [
+            {
+              "player_id": "1627752",
+              "observed_records": 1,
+              "latest_game_date": "2026-11-14",
+              "mean_per_record": {
+                "pts": 2.0,
+                "fga": 3.0,
+                "fg3a": 1.0,
+                "ast": 1.0,
+                "reb": 0.0
+              },
+              "current_availability": "not_inferred",
+              "replacement_suitability": "not_assessed"
+            },
+            {
+              "player_id": "1628381",
+              "observed_records": 10,
+              "latest_game_date": "2026-12-02",
+              "mean_per_record": {
+                "pts": 13.0,
+                "fga": 8.6,
+                "fg3a": 4.4,
+                "ast": 0.7,
+                "reb": 4.9
+              },
+              "current_availability": "not_inferred",
+              "replacement_suitability": "not_assessed"
+            },
+            {
+              "player_id": "1628989",
+              "observed_records": 9,
+              "latest_game_date": "2026-12-02",
+              "mean_per_record": {
+                "pts": 11.0,
+                "fga": 10.222222222222221,
+                "fg3a": 4.666666666666667,
+                "ast": 4.111111111111111,
+                "reb": 4.0
+              },
+              "current_availability": "not_inferred",
+              "replacement_suitability": "not_assessed"
+            },
+            {
+              "player_id": "1629130",
+              "observed_records": 3,
+              "latest_game_date": "2026-12-02",
+              "mean_per_record": {
+                "pts": 9.333333333333334,
+                "fga": 8.333333333333334,
+                "fg3a": 6.666666666666667,
+                "ast": 1.3333333333333333,
+                "reb": 1.3333333333333333
+              },
+              "current_availability": "not_inferred",
+              "replacement_suitability": "not_assessed"
+            },
+            {
+              "player_id": "1629750",
+              "observed_records": 10,
+              "latest_game_date": "2026-12-02",
+              "mean_per_record": {
+                "pts": 8.6,
+                "fga": 6.5,
+                "fg3a": 4.2,
+                "ast": 0.3,
+                "reb": 3.8
+              },
+              "current_availability": "not_inferred",
+              "replacement_suitability": "not_assessed"
+            },
+            {
+              "player_id": "1630194",
+              "observed_records": 9,
+              "latest_game_date": "2026-12-02",
+              "mean_per_record": {
+                "pts": 12.0,
+                "fga": 8.333333333333334,
+                "fg3a": 0.6666666666666666,
+                "ast": 2.0,
+                "reb": 6.444444444444445
+              },
+              "current_availability": "not_inferred",
+              "replacement_suitability": "not_assessed"
+            },
+            {
+              "player_id": "1630198",
+              "observed_records": 8,
+              "latest_game_date": "2026-12-02",
+              "mean_per_record": {
+                "pts": 17.25,
+                "fga": 11.75,
+                "fg3a": 8.75,
+                "ast": 2.875,
+                "reb": 2.5
+              },
+              "current_availability": "not_inferred",
+              "replacement_suitability": "not_assessed"
+            },
+            {
+              "player_id": "1630595",
+              "observed_records": 4,
+              "latest_game_date": "2026-11-22",
+              "mean_per_record": {
+                "pts": 22.0,
+                "fga": 19.0,
+                "fg3a": 5.5,
+                "ast": 9.5,
+                "reb": 4.75
+              },
+              "current_availability": "not_inferred",
+              "replacement_suitability": "not_assessed"
+            },
+            {
+              "player_id": "1641709",
+              "observed_records": 10,
+              "latest_game_date": "2026-12-02",
+              "mean_per_record": {
+                "pts": 11.5,
+                "fga": 8.2,
+                "fg3a": 0.2,
+                "ast": 5.9,
+                "reb": 7.2
+              },
+              "current_availability": "not_inferred",
+              "replacement_suitability": "not_assessed"
+            },
+            {
+              "player_id": "1641842",
+              "observed_records": 7,
+              "latest_game_date": "2026-12-02",
+              "mean_per_record": {
+                "pts": 7.428571428571429,
+                "fga": 7.0,
+                "fg3a": 2.5714285714285716,
+                "ast": 1.8571428571428572,
+                "reb": 4.142857142857143
+              },
+              "current_availability": "not_inferred",
+              "replacement_suitability": "not_assessed"
+            },
+            {
+              "player_id": "1641989",
+              "observed_records": 8,
+              "latest_game_date": "2026-12-02",
+              "mean_per_record": {
+                "pts": 4.75,
+                "fga": 3.75,
+                "fg3a": 1.375,
+                "ast": 3.5,
+                "reb": 1.75
+              },
+              "current_availability": "not_inferred",
+              "replacement_suitability": "not_assessed"
+            },
+            {
+              "player_id": "1642403",
+              "observed_records": 2,
+              "latest_game_date": "2026-11-18",
+              "mean_per_record": {
+                "pts": 0.0,
+                "fga": 0.5,
+                "fg3a": 0.0,
+                "ast": 0.0,
+                "reb": 0.5
+              },
+              "current_availability": "not_inferred",
+              "replacement_suitability": "not_assessed"
+            },
+            {
+              "player_id": "1642404",
+              "observed_records": 6,
+              "latest_game_date": "2026-11-30",
+              "mean_per_record": {
+                "pts": 4.666666666666667,
+                "fga": 3.8333333333333335,
+                "fg3a": 3.1666666666666665,
+                "ast": 0.5,
+                "reb": 1.1666666666666667
+              },
+              "current_availability": "not_inferred",
+              "replacement_suitability": "not_assessed"
+            },
+            {
+              "player_id": "1642449",
+              "observed_records": 4,
+              "latest_game_date": "2026-11-30",
+              "mean_per_record": {
+                "pts": 4.0,
+                "fga": 2.5,
+                "fg3a": 0.0,
+                "ast": 0.25,
+                "reb": 3.25
+              },
+              "current_availability": "not_inferred",
+              "replacement_suitability": "not_assessed"
+            },
+            {
+              "player_id": "1642450",
+              "observed_records": 10,
+              "latest_game_date": "2026-12-02",
+              "mean_per_record": {
+                "pts": 14.2,
+                "fga": 13.9,
+                "fg3a": 5.6,
+                "ast": 4.6,
+                "reb": 3.5
+              },
+              "current_availability": "not_inferred",
+              "replacement_suitability": "not_assessed"
+            }
+          ],
+          "rows_sha256": "25ec05c9a35e8ceb80e78913119c75075f6ef6e30c638fe14bc3e13f04d91535"
+        },
+        "away": {
+          "status": "observed_contributions_only",
+          "team_game_count": 10,
+          "games": [
+            {
+              "game_id": "0022600329",
+              "game_date": "2026-12-02",
+              "matching_rows": 1
+            },
+            {
+              "game_id": "0022600316",
+              "game_date": "2026-11-30",
+              "matching_rows": 1
+            },
+            {
+              "game_id": "0022600303",
+              "game_date": "2026-11-29",
+              "matching_rows": 1
+            },
+            {
+              "game_id": "0022600068",
+              "game_date": "2026-11-27",
+              "matching_rows": 1
+            },
+            {
+              "game_id": "0022600053",
+              "game_date": "2026-11-24",
+              "matching_rows": 1
+            },
+            {
+              "game_id": "0022600286",
+              "game_date": "2026-11-22",
+              "matching_rows": 1
+            },
+            {
+              "game_id": "0022600279",
+              "game_date": "2026-11-21",
+              "matching_rows": 1
+            },
+            {
+              "game_id": "0022600266",
+              "game_date": "2026-11-18",
+              "matching_rows": 1
+            },
+            {
+              "game_id": "0022600245",
+              "game_date": "2026-11-16",
+              "matching_rows": 1
+            },
+            {
+              "game_id": "0022600240",
+              "game_date": "2026-11-15",
+              "matching_rows": 1
+            }
+          ],
+          "cutoff_date_exclusive": "2026-12-05",
+          "profiles": [
+            {
+              "player_id": "1628369",
+              "observed_records": 9,
+              "latest_game_date": "2026-12-02",
+              "mean_per_record": {
+                "pts": 25.555555555555557,
+                "fga": 20.555555555555557,
+                "fg3a": 8.777777777777779,
+                "ast": 6.222222222222222,
+                "reb": 8.444444444444445
+              },
+              "current_availability": "not_inferred",
+              "replacement_suitability": "not_assessed"
+            },
+            {
+              "player_id": "1628401",
+              "observed_records": 9,
+              "latest_game_date": "2026-12-02",
+              "mean_per_record": {
+                "pts": 12.666666666666666,
+                "fga": 12.555555555555555,
+                "fg3a": 6.666666666666667,
+                "ast": 4.333333333333333,
+                "reb": 3.4444444444444446
+              },
+              "current_availability": "not_inferred",
+              "replacement_suitability": "not_assessed"
+            },
+            {
+              "player_id": "1629011",
+              "observed_records": 5,
+              "latest_game_date": "2026-12-02",
+              "mean_per_record": {
+                "pts": 3.4,
+                "fga": 1.8,
+                "fg3a": 0.0,
+                "ast": 1.0,
+                "reb": 5.8
+              },
+              "current_availability": "not_inferred",
+              "replacement_suitability": "not_assessed"
+            },
+            {
+              "player_id": "1629674",
+              "observed_records": 9,
+              "latest_game_date": "2026-12-02",
+              "mean_per_record": {
+                "pts": 12.666666666666666,
+                "fga": 7.888888888888889,
+                "fg3a": 0.4444444444444444,
+                "ast": 1.8888888888888888,
+                "reb": 8.333333333333334
+              },
+              "current_availability": "not_inferred",
+              "replacement_suitability": "not_assessed"
+            },
+            {
+              "player_id": "1630202",
+              "observed_records": 10,
+              "latest_game_date": "2026-12-02",
+              "mean_per_record": {
+                "pts": 12.6,
+                "fga": 11.5,
+                "fg3a": 7.0,
+                "ast": 4.7,
+                "reb": 2.6
+              },
+              "current_availability": "not_inferred",
+              "replacement_suitability": "not_assessed"
+            },
+            {
+              "player_id": "1630568",
+              "observed_records": 10,
+              "latest_game_date": "2026-12-02",
+              "mean_per_record": {
+                "pts": 3.9,
+                "fga": 3.6,
+                "fg3a": 1.9,
+                "ast": 1.1,
+                "reb": 2.1
+              },
+              "current_availability": "not_inferred",
+              "replacement_suitability": "not_assessed"
+            },
+            {
+              "player_id": "1630573",
+              "observed_records": 10,
+              "latest_game_date": "2026-12-02",
+              "mean_per_record": {
+                "pts": 8.1,
+                "fga": 6.8,
+                "fg3a": 5.9,
+                "ast": 1.3,
+                "reb": 2.5
+              },
+              "current_availability": "not_inferred",
+              "replacement_suitability": "not_assessed"
+            },
+            {
+              "player_id": "1631199",
+              "observed_records": 7,
+              "latest_game_date": "2026-11-30",
+              "mean_per_record": {
+                "pts": 3.857142857142857,
+                "fga": 3.142857142857143,
+                "fg3a": 2.142857142857143,
+                "ast": 0.14285714285714285,
+                "reb": 0.5714285714285714
+              },
+              "current_availability": "not_inferred",
+              "replacement_suitability": "not_assessed"
+            },
+            {
+              "player_id": "1631248",
+              "observed_records": 10,
+              "latest_game_date": "2026-12-02",
+              "mean_per_record": {
+                "pts": 6.1,
+                "fga": 5.6,
+                "fg3a": 3.7,
+                "ast": 1.2,
+                "reb": 3.2
+              },
+              "current_availability": "not_inferred",
+              "replacement_suitability": "not_assessed"
+            },
+            {
+              "player_id": "1641775",
+              "observed_records": 8,
+              "latest_game_date": "2026-12-02",
+              "mean_per_record": {
+                "pts": 4.875,
+                "fga": 3.875,
+                "fg3a": 2.25,
+                "ast": 0.125,
+                "reb": 2.125
+              },
+              "current_availability": "not_inferred",
+              "replacement_suitability": "not_assessed"
+            },
+            {
+              "player_id": "1642269",
+              "observed_records": 2,
+              "latest_game_date": "2026-11-21",
+              "mean_per_record": {
+                "pts": 0.0,
+                "fga": 1.5,
+                "fg3a": 1.0,
+                "ast": 0.5,
+                "reb": 2.0
+              },
+              "current_availability": "not_inferred",
+              "replacement_suitability": "not_assessed"
+            },
+            {
+              "player_id": "1642864",
+              "observed_records": 10,
+              "latest_game_date": "2026-12-02",
+              "mean_per_record": {
+                "pts": 4.0,
+                "fga": 3.7,
+                "fg3a": 2.5,
+                "ast": 1.1,
+                "reb": 3.5
+              },
+              "current_availability": "not_inferred",
+              "replacement_suitability": "not_assessed"
+            },
+            {
+              "player_id": "1643416",
+              "observed_records": 7,
+              "latest_game_date": "2026-11-29",
+              "mean_per_record": {
+                "pts": 2.5714285714285716,
+                "fga": 3.142857142857143,
+                "fg3a": 1.2857142857142858,
+                "ast": 0.5714285714285714,
+                "reb": 3.2857142857142856
+              },
+              "current_availability": "not_inferred",
+              "replacement_suitability": "not_assessed"
+            },
+            {
+              "player_id": "201144",
+              "observed_records": 5,
+              "latest_game_date": "2026-12-02",
+              "mean_per_record": {
+                "pts": 7.8,
+                "fga": 3.8,
+                "fg3a": 2.2,
+                "ast": 2.4,
+                "reb": 1.6
+              },
+              "current_availability": "not_inferred",
+              "replacement_suitability": "not_assessed"
+            },
+            {
+              "player_id": "202331",
+              "observed_records": 8,
+              "latest_game_date": "2026-12-02",
+              "mean_per_record": {
+                "pts": 15.875,
+                "fga": 14.5,
+                "fg3a": 7.125,
+                "ast": 4.25,
+                "reb": 4.75
+              },
+              "current_availability": "not_inferred",
+              "replacement_suitability": "not_assessed"
+            }
+          ],
+          "rows_sha256": "b22bf6d74050fb4f3603d077705990fc487729ff625eca5a11db4fe7723d5ceb"
+        }
+      },
+      "replacement_review": {
+        "home": {
+          "status": "evidence_screen_only",
+          "cutoff_date_exclusive": "2026-12-05",
+          "team_game_count": 10,
+          "players": [
+            {
+              "player_id": "1627752",
+              "source_name": null,
+              "reported_status": null,
+              "availability_evidence": "not_verified",
+              "prior_roster_relation": "matching_prior_team",
+              "roster_as_of_date": "2026-12-04",
+              "prior_reference_age_days": 1,
+              "current_team_membership_verified": false,
+              "participation_share": 0.1,
+              "appeared_in_all_selected_games": false,
+              "recorded_fga_share": 0.0035294117647058825,
+              "recorded_fga_rank": 14,
+              "candidate_for_further_role_review": false,
+              "available_full_participation": false,
+              "replacement_confirmed": false,
+              "recent_profile": {
+                "player_id": "1627752",
+                "observed_records": 1,
+                "latest_game_date": "2026-11-14",
+                "mean_per_record": {
+                  "pts": 2.0,
+                  "fga": 3.0,
+                  "fg3a": 1.0,
+                  "ast": 1.0,
+                  "reb": 0.0
+                },
+                "current_availability": "not_inferred",
+                "replacement_suitability": "not_assessed"
+              }
+            },
+            {
+              "player_id": "1628381",
+              "source_name": null,
+              "reported_status": null,
+              "availability_evidence": "not_verified",
+              "prior_roster_relation": "matching_prior_team",
+              "roster_as_of_date": "2026-12-04",
+              "prior_reference_age_days": 1,
+              "current_team_membership_verified": false,
+              "participation_share": 1.0,
+              "appeared_in_all_selected_games": true,
+              "recorded_fga_share": 0.1011764705882353,
+              "recorded_fga_rank": 4,
+              "candidate_for_further_role_review": false,
+              "available_full_participation": false,
+              "replacement_confirmed": false,
+              "recent_profile": {
+                "player_id": "1628381",
+                "observed_records": 10,
+                "latest_game_date": "2026-12-02",
+                "mean_per_record": {
+                  "pts": 13.0,
+                  "fga": 8.6,
+                  "fg3a": 4.4,
+                  "ast": 0.7,
+                  "reb": 4.9
+                },
+                "current_availability": "not_inferred",
+                "replacement_suitability": "not_assessed"
+              }
+            },
+            {
+              "player_id": "1628989",
+              "source_name": null,
+              "reported_status": null,
+              "availability_evidence": "not_verified",
+              "prior_roster_relation": "matching_prior_team",
+              "roster_as_of_date": "2026-12-04",
+              "prior_reference_age_days": 1,
+              "current_team_membership_verified": false,
+              "participation_share": 0.9,
+              "appeared_in_all_selected_games": false,
+              "recorded_fga_share": 0.10823529411764705,
+              "recorded_fga_rank": 3,
+              "candidate_for_further_role_review": false,
+              "available_full_participation": false,
+              "replacement_confirmed": false,
+              "recent_profile": {
+                "player_id": "1628989",
+                "observed_records": 9,
+                "latest_game_date": "2026-12-02",
+                "mean_per_record": {
+                  "pts": 11.0,
+                  "fga": 10.222222222222221,
+                  "fg3a": 4.666666666666667,
+                  "ast": 4.111111111111111,
+                  "reb": 4.0
+                },
+                "current_availability": "not_inferred",
+                "replacement_suitability": "not_assessed"
+              }
+            },
+            {
+              "player_id": "1629130",
+              "source_name": null,
+              "reported_status": null,
+              "availability_evidence": "not_verified",
+              "prior_roster_relation": "matching_prior_team",
+              "roster_as_of_date": "2026-12-04",
+              "prior_reference_age_days": 1,
+              "current_team_membership_verified": false,
+              "participation_share": 0.3,
+              "appeared_in_all_selected_games": false,
+              "recorded_fga_share": 0.029411764705882353,
+              "recorded_fga_rank": 11,
+              "candidate_for_further_role_review": false,
+              "available_full_participation": false,
+              "replacement_confirmed": false,
+              "recent_profile": {
+                "player_id": "1629130",
+                "observed_records": 3,
+                "latest_game_date": "2026-12-02",
+                "mean_per_record": {
+                  "pts": 9.333333333333334,
+                  "fga": 8.333333333333334,
+                  "fg3a": 6.666666666666667,
+                  "ast": 1.3333333333333333,
+                  "reb": 1.3333333333333333
+                },
+                "current_availability": "not_inferred",
+                "replacement_suitability": "not_assessed"
+              }
+            },
+            {
+              "player_id": "1629750",
+              "source_name": null,
+              "reported_status": null,
+              "availability_evidence": "not_verified",
+              "prior_roster_relation": "matching_prior_team",
+              "roster_as_of_date": "2026-12-04",
+              "prior_reference_age_days": 1,
+              "current_team_membership_verified": false,
+              "participation_share": 1.0,
+              "appeared_in_all_selected_games": true,
+              "recorded_fga_share": 0.07647058823529412,
+              "recorded_fga_rank": 8,
+              "candidate_for_further_role_review": false,
+              "available_full_participation": false,
+              "replacement_confirmed": false,
+              "recent_profile": {
+                "player_id": "1629750",
+                "observed_records": 10,
+                "latest_game_date": "2026-12-02",
+                "mean_per_record": {
+                  "pts": 8.6,
+                  "fga": 6.5,
+                  "fg3a": 4.2,
+                  "ast": 0.3,
+                  "reb": 3.8
+                },
+                "current_availability": "not_inferred",
+                "replacement_suitability": "not_assessed"
+              }
+            },
+            {
+              "player_id": "1630194",
+              "source_name": null,
+              "reported_status": null,
+              "availability_evidence": "not_verified",
+              "prior_roster_relation": "matching_prior_team",
+              "roster_as_of_date": "2026-12-04",
+              "prior_reference_age_days": 1,
+              "current_team_membership_verified": false,
+              "participation_share": 0.9,
+              "appeared_in_all_selected_games": false,
+              "recorded_fga_share": 0.08823529411764706,
+              "recorded_fga_rank": 7,
+              "candidate_for_further_role_review": false,
+              "available_full_participation": false,
+              "replacement_confirmed": false,
+              "recent_profile": {
+                "player_id": "1630194",
+                "observed_records": 9,
+                "latest_game_date": "2026-12-02",
+                "mean_per_record": {
+                  "pts": 12.0,
+                  "fga": 8.333333333333334,
+                  "fg3a": 0.6666666666666666,
+                  "ast": 2.0,
+                  "reb": 6.444444444444445
+                },
+                "current_availability": "not_inferred",
+                "replacement_suitability": "not_assessed"
+              }
+            },
+            {
+              "player_id": "1630198",
+              "source_name": null,
+              "reported_status": null,
+              "availability_evidence": "not_verified",
+              "prior_roster_relation": "matching_prior_team",
+              "roster_as_of_date": "2026-12-04",
+              "prior_reference_age_days": 1,
+              "current_team_membership_verified": false,
+              "participation_share": 0.8,
+              "appeared_in_all_selected_games": false,
+              "recorded_fga_share": 0.11058823529411765,
+              "recorded_fga_rank": 2,
+              "candidate_for_further_role_review": false,
+              "available_full_participation": false,
+              "replacement_confirmed": false,
+              "recent_profile": {
+                "player_id": "1630198",
+                "observed_records": 8,
+                "latest_game_date": "2026-12-02",
+                "mean_per_record": {
+                  "pts": 17.25,
+                  "fga": 11.75,
+                  "fg3a": 8.75,
+                  "ast": 2.875,
+                  "reb": 2.5
+                },
+                "current_availability": "not_inferred",
+                "replacement_suitability": "not_assessed"
+              }
+            },
+            {
+              "player_id": "1630595",
+              "source_name": null,
+              "reported_status": null,
+              "availability_evidence": "not_verified",
+              "prior_roster_relation": "matching_prior_team",
+              "roster_as_of_date": "2026-12-04",
+              "prior_reference_age_days": 1,
+              "current_team_membership_verified": false,
+              "participation_share": 0.4,
+              "appeared_in_all_selected_games": false,
+              "recorded_fga_share": 0.08941176470588236,
+              "recorded_fga_rank": 6,
+              "candidate_for_further_role_review": false,
+              "available_full_participation": false,
+              "replacement_confirmed": false,
+              "recent_profile": {
+                "player_id": "1630595",
+                "observed_records": 4,
+                "latest_game_date": "2026-11-22",
+                "mean_per_record": {
+                  "pts": 22.0,
+                  "fga": 19.0,
+                  "fg3a": 5.5,
+                  "ast": 9.5,
+                  "reb": 4.75
+                },
+                "current_availability": "not_inferred",
+                "replacement_suitability": "not_assessed"
+              }
+            },
+            {
+              "player_id": "1641709",
+              "source_name": null,
+              "reported_status": null,
+              "availability_evidence": "not_verified",
+              "prior_roster_relation": "matching_prior_team",
+              "roster_as_of_date": "2026-12-04",
+              "prior_reference_age_days": 1,
+              "current_team_membership_verified": false,
+              "participation_share": 1.0,
+              "appeared_in_all_selected_games": true,
+              "recorded_fga_share": 0.09647058823529411,
+              "recorded_fga_rank": 5,
+              "candidate_for_further_role_review": false,
+              "available_full_participation": false,
+              "replacement_confirmed": false,
+              "recent_profile": {
+                "player_id": "1641709",
+                "observed_records": 10,
+                "latest_game_date": "2026-12-02",
+                "mean_per_record": {
+                  "pts": 11.5,
+                  "fga": 8.2,
+                  "fg3a": 0.2,
+                  "ast": 5.9,
+                  "reb": 7.2
+                },
+                "current_availability": "not_inferred",
+                "replacement_suitability": "not_assessed"
+              }
+            },
+            {
+              "player_id": "1641842",
+              "source_name": null,
+              "reported_status": null,
+              "availability_evidence": "not_verified",
+              "prior_roster_relation": "matching_prior_team",
+              "roster_as_of_date": "2026-12-04",
+              "prior_reference_age_days": 1,
+              "current_team_membership_verified": false,
+              "participation_share": 0.7,
+              "appeared_in_all_selected_games": false,
+              "recorded_fga_share": 0.05764705882352941,
+              "recorded_fga_rank": 9,
+              "candidate_for_further_role_review": false,
+              "available_full_participation": false,
+              "replacement_confirmed": false,
+              "recent_profile": {
+                "player_id": "1641842",
+                "observed_records": 7,
+                "latest_game_date": "2026-12-02",
+                "mean_per_record": {
+                  "pts": 7.428571428571429,
+                  "fga": 7.0,
+                  "fg3a": 2.5714285714285716,
+                  "ast": 1.8571428571428572,
+                  "reb": 4.142857142857143
+                },
+                "current_availability": "not_inferred",
+                "replacement_suitability": "not_assessed"
+              }
+            },
+            {
+              "player_id": "1641989",
+              "source_name": null,
+              "reported_status": null,
+              "availability_evidence": "not_verified",
+              "prior_roster_relation": "matching_prior_team",
+              "roster_as_of_date": "2026-12-04",
+              "prior_reference_age_days": 1,
+              "current_team_membership_verified": false,
+              "participation_share": 0.8,
+              "appeared_in_all_selected_games": false,
+              "recorded_fga_share": 0.03529411764705882,
+              "recorded_fga_rank": 10,
+              "candidate_for_further_role_review": false,
+              "available_full_participation": false,
+              "replacement_confirmed": false,
+              "recent_profile": {
+                "player_id": "1641989",
+                "observed_records": 8,
+                "latest_game_date": "2026-12-02",
+                "mean_per_record": {
+                  "pts": 4.75,
+                  "fga": 3.75,
+                  "fg3a": 1.375,
+                  "ast": 3.5,
+                  "reb": 1.75
+                },
+                "current_availability": "not_inferred",
+                "replacement_suitability": "not_assessed"
+              }
+            },
+            {
+              "player_id": "1642403",
+              "source_name": null,
+              "reported_status": null,
+              "availability_evidence": "not_verified",
+              "prior_roster_relation": "matching_prior_team",
+              "roster_as_of_date": "2026-12-04",
+              "prior_reference_age_days": 1,
+              "current_team_membership_verified": false,
+              "participation_share": 0.2,
+              "appeared_in_all_selected_games": false,
+              "recorded_fga_share": 0.001176470588235294,
+              "recorded_fga_rank": 15,
+              "candidate_for_further_role_review": false,
+              "available_full_participation": false,
+              "replacement_confirmed": false,
+              "recent_profile": {
+                "player_id": "1642403",
+                "observed_records": 2,
+                "latest_game_date": "2026-11-18",
+                "mean_per_record": {
+                  "pts": 0.0,
+                  "fga": 0.5,
+                  "fg3a": 0.0,
+                  "ast": 0.0,
+                  "reb": 0.5
+                },
+                "current_availability": "not_inferred",
+                "replacement_suitability": "not_assessed"
+              }
+            },
+            {
+              "player_id": "1642404",
+              "source_name": null,
+              "reported_status": null,
+              "availability_evidence": "not_verified",
+              "prior_roster_relation": "matching_prior_team",
+              "roster_as_of_date": "2026-12-04",
+              "prior_reference_age_days": 1,
+              "current_team_membership_verified": false,
+              "participation_share": 0.6,
+              "appeared_in_all_selected_games": false,
+              "recorded_fga_share": 0.027058823529411764,
+              "recorded_fga_rank": 12,
+              "candidate_for_further_role_review": false,
+              "available_full_participation": false,
+              "replacement_confirmed": false,
+              "recent_profile": {
+                "player_id": "1642404",
+                "observed_records": 6,
+                "latest_game_date": "2026-11-30",
+                "mean_per_record": {
+                  "pts": 4.666666666666667,
+                  "fga": 3.8333333333333335,
+                  "fg3a": 3.1666666666666665,
+                  "ast": 0.5,
+                  "reb": 1.1666666666666667
+                },
+                "current_availability": "not_inferred",
+                "replacement_suitability": "not_assessed"
+              }
+            },
+            {
+              "player_id": "1642449",
+              "source_name": null,
+              "reported_status": null,
+              "availability_evidence": "not_verified",
+              "prior_roster_relation": "matching_prior_team",
+              "roster_as_of_date": "2026-12-04",
+              "prior_reference_age_days": 1,
+              "current_team_membership_verified": false,
+              "participation_share": 0.4,
+              "appeared_in_all_selected_games": false,
+              "recorded_fga_share": 0.011764705882352941,
+              "recorded_fga_rank": 13,
+              "candidate_for_further_role_review": false,
+              "available_full_participation": false,
+              "replacement_confirmed": false,
+              "recent_profile": {
+                "player_id": "1642449",
+                "observed_records": 4,
+                "latest_game_date": "2026-11-30",
+                "mean_per_record": {
+                  "pts": 4.0,
+                  "fga": 2.5,
+                  "fg3a": 0.0,
+                  "ast": 0.25,
+                  "reb": 3.25
+                },
+                "current_availability": "not_inferred",
+                "replacement_suitability": "not_assessed"
+              }
+            },
+            {
+              "player_id": "1642450",
+              "source_name": null,
+              "reported_status": null,
+              "availability_evidence": "not_verified",
+              "prior_roster_relation": "matching_prior_team",
+              "roster_as_of_date": "2026-12-04",
+              "prior_reference_age_days": 1,
+              "current_team_membership_verified": false,
+              "participation_share": 1.0,
+              "appeared_in_all_selected_games": true,
+              "recorded_fga_share": 0.1635294117647059,
+              "recorded_fga_rank": 1,
+              "candidate_for_further_role_review": false,
+              "available_full_participation": false,
+              "replacement_confirmed": false,
+              "recent_profile": {
+                "player_id": "1642450",
+                "observed_records": 10,
+                "latest_game_date": "2026-12-02",
+                "mean_per_record": {
+                  "pts": 14.2,
+                  "fga": 13.9,
+                  "fg3a": 5.6,
+                  "ast": 4.6,
+                  "reb": 3.5
+                },
+                "current_availability": "not_inferred",
+                "replacement_suitability": "not_assessed"
+              }
+            }
+          ],
+          "candidate_count": 0,
+          "available_full_participation_count": 0,
+          "contribution_dimensions": {
+            "fga": {
+              "reported_out_observed_contributors": [],
+              "conditional_observed_contributors": [],
+              "review_candidates_with_observed_contribution": [],
+              "available_full_participants_with_observed_contribution": [],
+              "capacity_or_compensation_proven": false
+            },
+            "fg3a": {
+              "reported_out_observed_contributors": [],
+              "conditional_observed_contributors": [],
+              "review_candidates_with_observed_contribution": [],
+              "available_full_participants_with_observed_contribution": [],
+              "capacity_or_compensation_proven": false
+            },
+            "ast": {
+              "reported_out_observed_contributors": [],
+              "conditional_observed_contributors": [],
+              "review_candidates_with_observed_contribution": [],
+              "available_full_participants_with_observed_contribution": [],
+              "capacity_or_compensation_proven": false
+            },
+            "reb": {
+              "reported_out_observed_contributors": [],
+              "conditional_observed_contributors": [],
+              "review_candidates_with_observed_contribution": [],
+              "available_full_participants_with_observed_contribution": [],
+              "capacity_or_compensation_proven": false
+            }
+          },
+          "role_assessment_complete": false,
+          "replacement_assignment": null,
+          "note": "Candidates need explicit Available status, a matching prior dated roster reference, a recent profile and absence from at least one selected team game. Players present in every selected game are listed separately as regular participants, not added options. Prior roster references are not current-roster proof. Missing status is unknown. No contributions are added as an expected team loss.",
+          "roster_rows_sha256": "f5d337d6496a78cd77de575bb6d88f0f820cfc9a792aee1da684438fd4a3a226"
+        },
+        "away": {
+          "status": "evidence_screen_only",
+          "cutoff_date_exclusive": "2026-12-05",
+          "team_game_count": 10,
+          "players": [
+            {
+              "player_id": "1628369",
+              "source_name": null,
+              "reported_status": null,
+              "availability_evidence": "not_verified",
+              "prior_roster_relation": "matching_prior_team",
+              "roster_as_of_date": "2026-12-04",
+              "prior_reference_age_days": 1,
+              "current_team_membership_verified": false,
+              "participation_share": 0.9,
+              "appeared_in_all_selected_games": false,
+              "recorded_fga_share": 0.20487264673311184,
+              "recorded_fga_rank": 1,
+              "candidate_for_further_role_review": false,
+              "available_full_participation": false,
+              "replacement_confirmed": false,
+              "recent_profile": {
+                "player_id": "1628369",
+                "observed_records": 9,
+                "latest_game_date": "2026-12-02",
+                "mean_per_record": {
+                  "pts": 25.555555555555557,
+                  "fga": 20.555555555555557,
+                  "fg3a": 8.777777777777779,
+                  "ast": 6.222222222222222,
+                  "reb": 8.444444444444445
+                },
+                "current_availability": "not_inferred",
+                "replacement_suitability": "not_assessed"
+              }
+            },
+            {
+              "player_id": "1628401",
+              "source_name": null,
+              "reported_status": null,
+              "availability_evidence": "not_verified",
+              "prior_roster_relation": "matching_prior_team",
+              "roster_as_of_date": "2026-12-04",
+              "prior_reference_age_days": 1,
+              "current_team_membership_verified": false,
+              "participation_share": 0.9,
+              "appeared_in_all_selected_games": false,
+              "recorded_fga_share": 0.12513842746400886,
+              "recorded_fga_rank": 4,
+              "candidate_for_further_role_review": false,
+              "available_full_participation": false,
+              "replacement_confirmed": false,
+              "recent_profile": {
+                "player_id": "1628401",
+                "observed_records": 9,
+                "latest_game_date": "2026-12-02",
+                "mean_per_record": {
+                  "pts": 12.666666666666666,
+                  "fga": 12.555555555555555,
+                  "fg3a": 6.666666666666667,
+                  "ast": 4.333333333333333,
+                  "reb": 3.4444444444444446
+                },
+                "current_availability": "not_inferred",
+                "replacement_suitability": "not_assessed"
+              }
+            },
+            {
+              "player_id": "1629011",
+              "source_name": null,
+              "reported_status": null,
+              "availability_evidence": "not_verified",
+              "prior_roster_relation": "matching_prior_team",
+              "roster_as_of_date": "2026-12-04",
+              "prior_reference_age_days": 1,
+              "current_team_membership_verified": false,
+              "participation_share": 0.5,
+              "appeared_in_all_selected_games": false,
+              "recorded_fga_share": 0.009966777408637873,
+              "recorded_fga_rank": 13,
+              "candidate_for_further_role_review": false,
+              "available_full_participation": false,
+              "replacement_confirmed": false,
+              "recent_profile": {
+                "player_id": "1629011",
+                "observed_records": 5,
+                "latest_game_date": "2026-12-02",
+                "mean_per_record": {
+                  "pts": 3.4,
+                  "fga": 1.8,
+                  "fg3a": 0.0,
+                  "ast": 1.0,
+                  "reb": 5.8
+                },
+                "current_availability": "not_inferred",
+                "replacement_suitability": "not_assessed"
+              }
+            },
+            {
+              "player_id": "1629674",
+              "source_name": null,
+              "reported_status": null,
+              "availability_evidence": "not_verified",
+              "prior_roster_relation": "matching_prior_team",
+              "roster_as_of_date": "2026-12-04",
+              "prior_reference_age_days": 1,
+              "current_team_membership_verified": false,
+              "participation_share": 0.9,
+              "appeared_in_all_selected_games": false,
+              "recorded_fga_share": 0.07862679955703211,
+              "recorded_fga_rank": 5,
+              "candidate_for_further_role_review": false,
+              "available_full_participation": false,
+              "replacement_confirmed": false,
+              "recent_profile": {
+                "player_id": "1629674",
+                "observed_records": 9,
+                "latest_game_date": "2026-12-02",
+                "mean_per_record": {
+                  "pts": 12.666666666666666,
+                  "fga": 7.888888888888889,
+                  "fg3a": 0.4444444444444444,
+                  "ast": 1.8888888888888888,
+                  "reb": 8.333333333333334
+                },
+                "current_availability": "not_inferred",
+                "replacement_suitability": "not_assessed"
+              }
+            },
+            {
+              "player_id": "1630202",
+              "source_name": null,
+              "reported_status": null,
+              "availability_evidence": "not_verified",
+              "prior_roster_relation": "matching_prior_team",
+              "roster_as_of_date": "2026-12-04",
+              "prior_reference_age_days": 1,
+              "current_team_membership_verified": false,
+              "participation_share": 1.0,
+              "appeared_in_all_selected_games": true,
+              "recorded_fga_share": 0.1273532668881506,
+              "recorded_fga_rank": 3,
+              "candidate_for_further_role_review": false,
+              "available_full_participation": false,
+              "replacement_confirmed": false,
+              "recent_profile": {
+                "player_id": "1630202",
+                "observed_records": 10,
+                "latest_game_date": "2026-12-02",
+                "mean_per_record": {
+                  "pts": 12.6,
+                  "fga": 11.5,
+                  "fg3a": 7.0,
+                  "ast": 4.7,
+                  "reb": 2.6
+                },
+                "current_availability": "not_inferred",
+                "replacement_suitability": "not_assessed"
+              }
+            },
+            {
+              "player_id": "1630568",
+              "source_name": null,
+              "reported_status": null,
+              "availability_evidence": "not_verified",
+              "prior_roster_relation": "matching_prior_team",
+              "roster_as_of_date": "2026-12-04",
+              "prior_reference_age_days": 1,
+              "current_team_membership_verified": false,
+              "participation_share": 1.0,
+              "appeared_in_all_selected_games": true,
+              "recorded_fga_share": 0.03986710963455149,
+              "recorded_fga_rank": 9,
+              "candidate_for_further_role_review": false,
+              "available_full_participation": false,
+              "replacement_confirmed": false,
+              "recent_profile": {
+                "player_id": "1630568",
+                "observed_records": 10,
+                "latest_game_date": "2026-12-02",
+                "mean_per_record": {
+                  "pts": 3.9,
+                  "fga": 3.6,
+                  "fg3a": 1.9,
+                  "ast": 1.1,
+                  "reb": 2.1
+                },
+                "current_availability": "not_inferred",
+                "replacement_suitability": "not_assessed"
+              }
+            },
+            {
+              "player_id": "1630573",
+              "source_name": null,
+              "reported_status": null,
+              "availability_evidence": "not_verified",
+              "prior_roster_relation": "matching_prior_team",
+              "roster_as_of_date": "2026-12-04",
+              "prior_reference_age_days": 1,
+              "current_team_membership_verified": false,
+              "participation_share": 1.0,
+              "appeared_in_all_selected_games": true,
+              "recorded_fga_share": 0.0753045404208195,
+              "recorded_fga_rank": 6,
+              "candidate_for_further_role_review": false,
+              "available_full_participation": false,
+              "replacement_confirmed": false,
+              "recent_profile": {
+                "player_id": "1630573",
+                "observed_records": 10,
+                "latest_game_date": "2026-12-02",
+                "mean_per_record": {
+                  "pts": 8.1,
+                  "fga": 6.8,
+                  "fg3a": 5.9,
+                  "ast": 1.3,
+                  "reb": 2.5
+                },
+                "current_availability": "not_inferred",
+                "replacement_suitability": "not_assessed"
+              }
+            },
+            {
+              "player_id": "1631199",
+              "source_name": null,
+              "reported_status": null,
+              "availability_evidence": "not_verified",
+              "prior_roster_relation": "matching_prior_team",
+              "roster_as_of_date": "2026-12-04",
+              "prior_reference_age_days": 1,
+              "current_team_membership_verified": false,
+              "participation_share": 0.7,
+              "appeared_in_all_selected_games": false,
+              "recorded_fga_share": 0.024363233665559248,
+              "recorded_fga_rank": 11,
+              "candidate_for_further_role_review": false,
+              "available_full_participation": false,
+              "replacement_confirmed": false,
+              "recent_profile": {
+                "player_id": "1631199",
+                "observed_records": 7,
+                "latest_game_date": "2026-11-30",
+                "mean_per_record": {
+                  "pts": 3.857142857142857,
+                  "fga": 3.142857142857143,
+                  "fg3a": 2.142857142857143,
+                  "ast": 0.14285714285714285,
+                  "reb": 0.5714285714285714
+                },
+                "current_availability": "not_inferred",
+                "replacement_suitability": "not_assessed"
+              }
+            },
+            {
+              "player_id": "1631248",
+              "source_name": null,
+              "reported_status": null,
+              "availability_evidence": "not_verified",
+              "prior_roster_relation": "matching_prior_team",
+              "roster_as_of_date": "2026-12-04",
+              "prior_reference_age_days": 1,
+              "current_team_membership_verified": false,
+              "participation_share": 1.0,
+              "appeared_in_all_selected_games": true,
+              "recorded_fga_share": 0.06201550387596899,
+              "recorded_fga_rank": 7,
+              "candidate_for_further_role_review": false,
+              "available_full_participation": false,
+              "replacement_confirmed": false,
+              "recent_profile": {
+                "player_id": "1631248",
+                "observed_records": 10,
+                "latest_game_date": "2026-12-02",
+                "mean_per_record": {
+                  "pts": 6.1,
+                  "fga": 5.6,
+                  "fg3a": 3.7,
+                  "ast": 1.2,
+                  "reb": 3.2
+                },
+                "current_availability": "not_inferred",
+                "replacement_suitability": "not_assessed"
+              }
+            },
+            {
+              "player_id": "1641775",
+              "source_name": null,
+              "reported_status": null,
+              "availability_evidence": "not_verified",
+              "prior_roster_relation": "matching_prior_team",
+              "roster_as_of_date": "2026-12-04",
+              "prior_reference_age_days": 1,
+              "current_team_membership_verified": false,
+              "participation_share": 0.8,
+              "appeared_in_all_selected_games": false,
+              "recorded_fga_share": 0.03433001107419712,
+              "recorded_fga_rank": 10,
+              "candidate_for_further_role_review": false,
+              "available_full_participation": false,
+              "replacement_confirmed": false,
+              "recent_profile": {
+                "player_id": "1641775",
+                "observed_records": 8,
+                "latest_game_date": "2026-12-02",
+                "mean_per_record": {
+                  "pts": 4.875,
+                  "fga": 3.875,
+                  "fg3a": 2.25,
+                  "ast": 0.125,
+                  "reb": 2.125
+                },
+                "current_availability": "not_inferred",
+                "replacement_suitability": "not_assessed"
+              }
+            },
+            {
+              "player_id": "1642269",
+              "source_name": null,
+              "reported_status": null,
+              "availability_evidence": "not_verified",
+              "prior_roster_relation": "matching_prior_team",
+              "roster_as_of_date": "2026-12-04",
+              "prior_reference_age_days": 1,
+              "current_team_membership_verified": false,
+              "participation_share": 0.2,
+              "appeared_in_all_selected_games": false,
+              "recorded_fga_share": 0.0033222591362126247,
+              "recorded_fga_rank": 14,
+              "candidate_for_further_role_review": false,
+              "available_full_participation": false,
+              "replacement_confirmed": false,
+              "recent_profile": {
+                "player_id": "1642269",
+                "observed_records": 2,
+                "latest_game_date": "2026-11-21",
+                "mean_per_record": {
+                  "pts": 0.0,
+                  "fga": 1.5,
+                  "fg3a": 1.0,
+                  "ast": 0.5,
+                  "reb": 2.0
+                },
+                "current_availability": "not_inferred",
+                "replacement_suitability": "not_assessed"
+              }
+            },
+            {
+              "player_id": "1642864",
+              "source_name": null,
+              "reported_status": null,
+              "availability_evidence": "not_verified",
+              "prior_roster_relation": "matching_prior_team",
+              "roster_as_of_date": "2026-12-04",
+              "prior_reference_age_days": 1,
+              "current_team_membership_verified": false,
+              "participation_share": 1.0,
+              "appeared_in_all_selected_games": true,
+              "recorded_fga_share": 0.04097452934662237,
+              "recorded_fga_rank": 8,
+              "candidate_for_further_role_review": false,
+              "available_full_participation": false,
+              "replacement_confirmed": false,
+              "recent_profile": {
+                "player_id": "1642864",
+                "observed_records": 10,
+                "latest_game_date": "2026-12-02",
+                "mean_per_record": {
+                  "pts": 4.0,
+                  "fga": 3.7,
+                  "fg3a": 2.5,
+                  "ast": 1.1,
+                  "reb": 3.5
+                },
+                "current_availability": "not_inferred",
+                "replacement_suitability": "not_assessed"
+              }
+            },
+            {
+              "player_id": "1643416",
+              "source_name": null,
+              "reported_status": null,
+              "availability_evidence": "not_verified",
+              "prior_roster_relation": "matching_prior_team",
+              "roster_as_of_date": "2026-12-04",
+              "prior_reference_age_days": 1,
+              "current_team_membership_verified": false,
+              "participation_share": 0.7,
+              "appeared_in_all_selected_games": false,
+              "recorded_fga_share": 0.024363233665559248,
+              "recorded_fga_rank": 11,
+              "candidate_for_further_role_review": false,
+              "available_full_participation": false,
+              "replacement_confirmed": false,
+              "recent_profile": {
+                "player_id": "1643416",
+                "observed_records": 7,
+                "latest_game_date": "2026-11-29",
+                "mean_per_record": {
+                  "pts": 2.5714285714285716,
+                  "fga": 3.142857142857143,
+                  "fg3a": 1.2857142857142858,
+                  "ast": 0.5714285714285714,
+                  "reb": 3.2857142857142856
+                },
+                "current_availability": "not_inferred",
+                "replacement_suitability": "not_assessed"
+              }
+            },
+            {
+              "player_id": "201144",
+              "source_name": null,
+              "reported_status": null,
+              "availability_evidence": "not_verified",
+              "prior_roster_relation": "matching_prior_team",
+              "roster_as_of_date": "2026-12-04",
+              "prior_reference_age_days": 1,
+              "current_team_membership_verified": false,
+              "participation_share": 0.5,
+              "appeared_in_all_selected_games": false,
+              "recorded_fga_share": 0.021040974529346623,
+              "recorded_fga_rank": 12,
+              "candidate_for_further_role_review": false,
+              "available_full_participation": false,
+              "replacement_confirmed": false,
+              "recent_profile": {
+                "player_id": "201144",
+                "observed_records": 5,
+                "latest_game_date": "2026-12-02",
+                "mean_per_record": {
+                  "pts": 7.8,
+                  "fga": 3.8,
+                  "fg3a": 2.2,
+                  "ast": 2.4,
+                  "reb": 1.6
+                },
+                "current_availability": "not_inferred",
+                "replacement_suitability": "not_assessed"
+              }
+            },
+            {
+              "player_id": "202331",
+              "source_name": null,
+              "reported_status": null,
+              "availability_evidence": "not_verified",
+              "prior_roster_relation": "matching_prior_team",
+              "roster_as_of_date": "2026-12-04",
+              "prior_reference_age_days": 1,
+              "current_team_membership_verified": false,
+              "participation_share": 0.8,
+              "appeared_in_all_selected_games": false,
+              "recorded_fga_share": 0.12846068660022147,
+              "recorded_fga_rank": 2,
+              "candidate_for_further_role_review": false,
+              "available_full_participation": false,
+              "replacement_confirmed": false,
+              "recent_profile": {
+                "player_id": "202331",
+                "observed_records": 8,
+                "latest_game_date": "2026-12-02",
+                "mean_per_record": {
+                  "pts": 15.875,
+                  "fga": 14.5,
+                  "fg3a": 7.125,
+                  "ast": 4.25,
+                  "reb": 4.75
+                },
+                "current_availability": "not_inferred",
+                "replacement_suitability": "not_assessed"
+              }
+            }
+          ],
+          "candidate_count": 0,
+          "available_full_participation_count": 0,
+          "contribution_dimensions": {
+            "fga": {
+              "reported_out_observed_contributors": [],
+              "conditional_observed_contributors": [],
+              "review_candidates_with_observed_contribution": [],
+              "available_full_participants_with_observed_contribution": [],
+              "capacity_or_compensation_proven": false
+            },
+            "fg3a": {
+              "reported_out_observed_contributors": [],
+              "conditional_observed_contributors": [],
+              "review_candidates_with_observed_contribution": [],
+              "available_full_participants_with_observed_contribution": [],
+              "capacity_or_compensation_proven": false
+            },
+            "ast": {
+              "reported_out_observed_contributors": [],
+              "conditional_observed_contributors": [],
+              "review_candidates_with_observed_contribution": [],
+              "available_full_participants_with_observed_contribution": [],
+              "capacity_or_compensation_proven": false
+            },
+            "reb": {
+              "reported_out_observed_contributors": [],
+              "conditional_observed_contributors": [],
+              "review_candidates_with_observed_contribution": [],
+              "available_full_participants_with_observed_contribution": [],
+              "capacity_or_compensation_proven": false
+            }
+          },
+          "role_assessment_complete": false,
+          "replacement_assignment": null,
+          "note": "Candidates need explicit Available status, a matching prior dated roster reference, a recent profile and absence from at least one selected team game. Players present in every selected game are listed separately as regular participants, not added options. Prior roster references are not current-roster proof. Missing status is unknown. No contributions are added as an expected team loss.",
+          "roster_rows_sha256": "529bc12dee17853446df4186b5c1ae7963afde3bce1e148b324e485def8bfbdc"
+        }
+      },
+      "offer_bridge": {
+        "status": "offers_bound_unassessed",
+        "selection_count": 6,
+        "team_context": {
+          "home": {
+            "personnel_status": "unresolved_section",
+            "reported_status_counts": {},
+            "unresolved_identity_names": [],
+            "rest_days": 2,
+            "reported_out_recorded_fga_share": 0.0,
+            "reported_out_without_profile": 0,
+            "conditional_recorded_fga_share": 0.0,
+            "conditional_without_profile": 0,
+            "candidate_names": [],
+            "share_note": "Shares are recorded attempt shares of named players in the selected recent window; they are not expected loss or impact."
+          },
+          "away": {
+            "personnel_status": "missing_section",
+            "reported_status_counts": {},
+            "unresolved_identity_names": [],
+            "rest_days": 2,
+            "reported_out_recorded_fga_share": 0.0,
+            "reported_out_without_profile": 0,
+            "conditional_recorded_fga_share": 0.0,
+            "conditional_without_profile": 0,
+            "candidate_names": [],
+            "share_note": "Shares are recorded attempt shares of named players in the selected recent window; they are not expected loss or impact."
+          }
+        },
+        "game_gaps": [
+          "role_assessment_incomplete",
+          "opponent_adjustment_missing",
+          "independent_line_probabilities_missing"
+        ],
+        "selections": [
+          {
+            "market": "moneyline",
+            "side": "away",
+            "line": null,
+            "provider_count": 1,
+            "best_odds": 1.4878048780487805,
+            "best_bookmakers": [
+              "Draft Kings"
+            ],
+            "oldest_observation_age_minutes": 0.7133621833333332,
+            "prices": [
+              {
+                "bookmaker": "Draft Kings",
+                "odds": 1.4878048780487805,
+                "observed_at_utc": "2026-12-05T10:30:03.261451+00:00",
+                "price_status": "indirect_reference_time_unknown",
+                "price_timestamp_utc": null,
+                "rules_verified": false,
+                "calculation_status": "computed_reference_only",
+                "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261205"
+              }
+            ],
+            "paper_reference": {
+              "p_experimental": 0.48469387755102045,
+              "validated": false,
+              "usable_for_filter": false
+            },
+            "gaps": [
+              "independent_line_probability_missing",
+              "calibration_unvalidated",
+              "offer_rules_unverified",
+              "price_time_unknown",
+              "single_provider_reference"
+            ],
+            "assessment": {
+              "status": "UNGEPRUEFT",
+              "reason": "no independent line probability or validated calibration",
+              "color": null,
+              "recommendation": null
+            }
+          },
+          {
+            "market": "moneyline",
+            "side": "home",
+            "line": null,
+            "provider_count": 1,
+            "best_odds": 2.71,
+            "best_bookmakers": [
+              "Draft Kings"
+            ],
+            "oldest_observation_age_minutes": 0.7133621833333332,
+            "prices": [
+              {
+                "bookmaker": "Draft Kings",
+                "odds": 2.71,
+                "observed_at_utc": "2026-12-05T10:30:03.261451+00:00",
+                "price_status": "indirect_reference_time_unknown",
+                "price_timestamp_utc": null,
+                "rules_verified": false,
+                "calculation_status": "computed_reference_only",
+                "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261205"
+              }
+            ],
+            "paper_reference": {
+              "p_experimental": 0.5153061224489796,
+              "validated": false,
+              "usable_for_filter": false
+            },
+            "gaps": [
+              "independent_line_probability_missing",
+              "calibration_unvalidated",
+              "offer_rules_unverified",
+              "price_time_unknown",
+              "single_provider_reference"
+            ],
+            "assessment": {
+              "status": "UNGEPRUEFT",
+              "reason": "no independent line probability or validated calibration",
+              "color": null,
+              "recommendation": null
+            }
+          },
+          {
+            "market": "spread",
+            "side": "away",
+            "line": -5.5,
+            "provider_count": 1,
+            "best_odds": 1.9345794392523366,
+            "best_bookmakers": [
+              "Draft Kings"
+            ],
+            "oldest_observation_age_minutes": 0.7133621833333332,
+            "prices": [
+              {
+                "bookmaker": "Draft Kings",
+                "odds": 1.9345794392523366,
+                "observed_at_utc": "2026-12-05T10:30:03.261451+00:00",
+                "price_status": "indirect_reference_time_unknown",
+                "price_timestamp_utc": null,
+                "rules_verified": false,
+                "calculation_status": "computed_reference_only",
+                "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261205"
+              }
+            ],
+            "paper_reference": {
+              "p_experimental": 0.3239795918367347,
+              "validated": false,
+              "usable_for_filter": false
+            },
+            "gaps": [
+              "independent_line_probability_missing",
+              "calibration_unvalidated",
+              "offer_rules_unverified",
+              "price_time_unknown",
+              "single_provider_reference"
+            ],
+            "assessment": {
+              "status": "UNGEPRUEFT",
+              "reason": "no independent line probability or validated calibration",
+              "color": null,
+              "recommendation": null
+            }
+          },
+          {
+            "market": "spread",
+            "side": "home",
+            "line": 5.5,
+            "provider_count": 1,
+            "best_odds": 1.8849557522123894,
+            "best_bookmakers": [
+              "Draft Kings"
+            ],
+            "oldest_observation_age_minutes": 0.7133621833333332,
+            "prices": [
+              {
+                "bookmaker": "Draft Kings",
+                "odds": 1.8849557522123894,
+                "observed_at_utc": "2026-12-05T10:30:03.261451+00:00",
+                "price_status": "indirect_reference_time_unknown",
+                "price_timestamp_utc": null,
+                "rules_verified": false,
+                "calculation_status": "computed_reference_only",
+                "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261205"
+              }
+            ],
+            "paper_reference": {
+              "p_experimental": 0.6760204081632653,
+              "validated": false,
+              "usable_for_filter": false
+            },
+            "gaps": [
+              "independent_line_probability_missing",
+              "calibration_unvalidated",
+              "offer_rules_unverified",
+              "price_time_unknown",
+              "single_provider_reference"
+            ],
+            "assessment": {
+              "status": "UNGEPRUEFT",
+              "reason": "no independent line probability or validated calibration",
+              "color": null,
+              "recommendation": null
+            }
+          },
+          {
+            "market": "total",
+            "side": "over",
+            "line": 206.5,
+            "provider_count": 1,
+            "best_odds": 1.9090909090909092,
+            "best_bookmakers": [
+              "Draft Kings"
+            ],
+            "oldest_observation_age_minutes": 0.7133621833333332,
+            "prices": [
+              {
+                "bookmaker": "Draft Kings",
+                "odds": 1.9090909090909092,
+                "observed_at_utc": "2026-12-05T10:30:03.261451+00:00",
+                "price_status": "indirect_reference_time_unknown",
+                "price_timestamp_utc": null,
+                "rules_verified": false,
+                "calculation_status": "computed_reference_only",
+                "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261205"
+              }
+            ],
+            "paper_reference": {
+              "p_experimental": 0.4812925170068027,
+              "validated": false,
+              "usable_for_filter": false
+            },
+            "gaps": [
+              "independent_line_probability_missing",
+              "calibration_unvalidated",
+              "offer_rules_unverified",
+              "price_time_unknown",
+              "single_provider_reference"
+            ],
+            "assessment": {
+              "status": "UNGEPRUEFT",
+              "reason": "no independent line probability or validated calibration",
+              "color": null,
+              "recommendation": null
+            }
+          },
+          {
+            "market": "total",
+            "side": "under",
+            "line": 206.5,
+            "provider_count": 1,
+            "best_odds": 1.9090909090909092,
+            "best_bookmakers": [
+              "Draft Kings"
+            ],
+            "oldest_observation_age_minutes": 0.7133621833333332,
+            "prices": [
+              {
+                "bookmaker": "Draft Kings",
+                "odds": 1.9090909090909092,
+                "observed_at_utc": "2026-12-05T10:30:03.261451+00:00",
+                "price_status": "indirect_reference_time_unknown",
+                "price_timestamp_utc": null,
+                "rules_verified": false,
+                "calculation_status": "computed_reference_only",
+                "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261205"
+              }
+            ],
+            "paper_reference": {
+              "p_experimental": 0.5187074829931972,
+              "validated": false,
+              "usable_for_filter": false
+            },
+            "gaps": [
+              "independent_line_probability_missing",
+              "calibration_unvalidated",
+              "offer_rules_unverified",
+              "price_time_unknown",
+              "single_provider_reference"
+            ],
+            "assessment": {
+              "status": "UNGEPRUEFT",
+              "reason": "no independent line probability or validated calibration",
+              "color": null,
+              "recommendation": null
+            }
+          }
+        ]
+      }
+    },
+    {
+      "game_id": "0022601204",
+      "home": "POR",
+      "away": "MEM",
+      "start_time_utc": "2026-12-06T03:00:00+00:00",
+      "status": "descriptive_team_analysis_only",
+      "teams": {
+        "home": {
+          "team": "POR",
+          "team_id": "1610612757",
+          "season_games": 22,
+          "last10_games": 10,
+          "latest_game_date": "2026-12-03",
+          "rest_days": 1,
+          "means": {
+            "season": {
+              "off_rating": 116.0818181818182,
+              "def_rating": 109.68181818181819,
+              "pace": 99.93181818181819,
+              "net_rating": 6.40000000000002
+            },
+            "last10": {
+              "off_rating": 112.71,
+              "def_rating": 108.14000000000001,
+              "pace": 99.05,
+              "net_rating": 4.569999999999979
+            }
+          },
+          "last10_minus_season": {
+            "off_rating": -3.371818181818213,
+            "def_rating": -1.5418181818181722,
+            "pace": -0.8818181818181898,
+            "net_rating": -1.830000000000041
+          }
+        },
+        "away": {
+          "team": "MEM",
+          "team_id": "1610612763",
+          "season_games": 23,
+          "last10_games": 10,
+          "latest_game_date": "2026-12-02",
+          "rest_days": 2,
+          "means": {
+            "season": {
+              "off_rating": 117.3,
+              "def_rating": 110.4391304347826,
+              "pace": 98.66347826086958,
+              "net_rating": 6.860869565217399
+            },
+            "last10": {
+              "off_rating": 115.01000000000002,
+              "def_rating": 110.28000000000002,
+              "pace": 96.3,
+              "net_rating": 4.730000000000004
+            }
+          },
+          "last10_minus_season": {
+            "off_rating": -2.289999999999978,
+            "def_rating": -0.1591304347825826,
+            "pace": -2.3634782608695843,
+            "net_rating": -2.1308695652173952
+          }
+        }
+      },
+      "home_minus_away": {
+        "season": {
+          "off_rating": -1.2181818181817903,
+          "def_rating": -0.757312252964411,
+          "pace": 1.2683399209486055,
+          "net_rating": -0.4608695652173793
+        },
+        "last10": {
+          "off_rating": -2.3000000000000256,
+          "def_rating": -2.1400000000000006,
+          "pace": 2.75,
+          "net_rating": -0.160000000000025
+        }
+      },
+      "findings": [
+        "Saison: POR minus MEM: Offensivrating -1.218, Defensivrating -0.757, Nettorating -0.461, Pace +1.268. Beim Defensivrating ist niedriger guenstiger.",
+        "letzte Spiele: POR minus MEM: Offensivrating -2.300, Defensivrating -2.140, Nettorating -0.160, Pace +2.750. Beim Defensivrating ist niedriger guenstiger.",
+        "POR: letzte 10 gegen Saison (22 Spiele): Offensivrating -3.372, Defensivrating -1.542; Ruhetage 1.",
+        "MEM: letzte 10 gegen Saison (23 Spiele): Offensivrating -2.290, Defensivrating -0.159; Ruhetage 2.",
+        "POR: gemeldete Personalstatus verknuepft; Rollen, Ersatz und Wirkung noch nicht bewertet.",
+        "MEM: gemeldete Personalstatus verknuepft; Rollen, Ersatz und Wirkung noch nicht bewertet."
+      ],
+      "market_implications": {
+        "moneyline": "Deskriptiver Teamvergleich vorhanden; keine unabhaengige Siegchance nachgewiesen.",
+        "spread": "Nettorating-Differenz ist weder erwartete Siegmarge noch Handicap-Wahrscheinlichkeit.",
+        "total": "Pace und Effizienz getrennt ausgewiesen; kein Total oder Ueber/Unter-p aus Mittelwerten erfunden."
+      },
+      "missing": [
+        "current_personnel_and_replacement_roles",
+        "opponent_adjustment_and_schedule_strength",
+        "travel_and_home_away_splits",
+        "independent_line_probabilities",
+        "offer_bound_rules_and_price_assessment"
+      ],
+      "model_input_approved": false,
+      "betting_release": false,
+      "recommendation": null,
+      "context_path": "reports/chat/0022601204.json",
+      "context_sha256": "d61bc0497a9acf5f7d2a626d301d2ae35b3b5783626ad4c7b435c199d5e15a67",
+      "personnel": {
+        "home": {
+          "status": "reported_statuses_only",
+          "records": [
+            {
+              "source_name": "Holiday, Jrue",
+              "reported_status": "Questionable",
+              "reason": "Injury/Illness -Left Shoulder Inflammation / Soreness",
+              "player_id": "201950",
+              "database_match_verified": true,
+              "source_section_index": 2,
+              "source_record_index": 0,
+              "availability_scenarios": [
+                "plays",
+                "does_not_play"
+              ],
+              "scenario_weights": null,
+              "replacement_roles": null,
+              "impact_quantified": false,
+              "historical_contributions": {
+                "player_id": "201950",
+                "observed_records": 10,
+                "latest_game_date": "2026-12-03",
+                "mean_per_record": {
+                  "pts": 15.1,
+                  "fga": 13.2,
+                  "fg3a": 6.3,
+                  "ast": 5.2,
+                  "reb": 4.3
+                },
+                "current_availability": "not_inferred",
+                "replacement_suitability": "not_assessed"
+              },
+              "contribution_status": "matched_recent_records"
+            },
+            {
+              "source_name": "Krejci, Vit",
+              "reported_status": "Out",
+              "reason": "Injury/Illness -Left Ankle Fracture",
+              "player_id": "1630249",
+              "database_match_verified": true,
+              "source_section_index": 2,
+              "source_record_index": 1,
+              "availability_scenarios": [
+                "reported_unavailable"
+              ],
+              "scenario_weights": null,
+              "replacement_roles": null,
+              "impact_quantified": false,
+              "historical_contributions": null,
+              "contribution_status": "no_records_in_selected_window"
+            },
+            {
+              "source_name": "Lillard, Damian",
+              "reported_status": "Out",
+              "reason": "Injury/Illness -Right Calf Injury Management",
+              "player_id": "203081",
+              "database_match_verified": true,
+              "source_section_index": 2,
+              "source_record_index": 2,
+              "availability_scenarios": [
+                "reported_unavailable"
+              ],
+              "scenario_weights": null,
+              "replacement_roles": null,
+              "impact_quantified": false,
+              "historical_contributions": {
+                "player_id": "203081",
+                "observed_records": 6,
+                "latest_game_date": "2026-11-25",
+                "mean_per_record": {
+                  "pts": 21.5,
+                  "fga": 17.166666666666668,
+                  "fg3a": 9.666666666666666,
+                  "ast": 4.0,
+                  "reb": 3.3333333333333335
+                },
+                "current_availability": "not_inferred",
+                "replacement_suitability": "not_assessed"
+              },
+              "contribution_status": "matched_recent_records"
+            },
+            {
+              "source_name": "Sharpe, Shaedon",
+              "reported_status": "Out",
+              "reason": "Injury/Illness -Right Meniscus Surgery",
+              "player_id": "1631101",
+              "database_match_verified": true,
+              "source_section_index": 2,
+              "source_record_index": 3,
+              "availability_scenarios": [
+                "reported_unavailable"
+              ],
+              "scenario_weights": null,
+              "replacement_roles": null,
+              "impact_quantified": false,
+              "historical_contributions": null,
+              "contribution_status": "no_records_in_selected_window"
+            },
+            {
+              "source_name": "Williams III, Robert",
+              "reported_status": "Questionable",
+              "reason": "Injury/Illness -Gastrointestinal Illness",
+              "player_id": "1629057",
+              "database_match_verified": true,
+              "source_section_index": 2,
+              "source_record_index": 4,
+              "availability_scenarios": [
+                "plays",
+                "does_not_play"
+              ],
+              "scenario_weights": null,
+              "replacement_roles": null,
+              "impact_quantified": false,
+              "historical_contributions": {
+                "player_id": "1629057",
+                "observed_records": 6,
+                "latest_game_date": "2026-11-27",
+                "mean_per_record": {
+                  "pts": 5.666666666666667,
+                  "fga": 3.1666666666666665,
+                  "fg3a": 0.0,
+                  "ast": 1.1666666666666667,
+                  "reb": 5.5
+                },
+                "current_availability": "not_inferred",
+                "replacement_suitability": "not_assessed"
+              },
+              "contribution_status": "matched_recent_records"
+            },
+            {
+              "source_name": "Yang, Hansen",
+              "reported_status": "Out",
+              "reason": "Injury/Illness -Left Ankle Sprain",
+              "player_id": null,
+              "database_match_verified": false,
+              "source_section_index": 2,
+              "source_record_index": 5,
+              "availability_scenarios": [
+                "reported_unavailable"
+              ],
+              "scenario_weights": null,
+              "replacement_roles": null,
+              "impact_quantified": false,
+              "historical_contributions": null,
+              "contribution_status": "identity_unresolved"
+            }
+          ],
+          "role_assessment_complete": false,
+          "absence_of_entry_means_healthy": false
+        },
+        "away": {
+          "status": "reported_statuses_only",
+          "records": [
+            {
+              "source_name": "Boozer, Cameron",
+              "reported_status": "Out",
+              "reason": "Injury/Illness -Right Medial Ankle Sprain",
+              "player_id": "1643409",
+              "database_match_verified": true,
+              "source_section_index": 1,
+              "source_record_index": 0,
+              "availability_scenarios": [
+                "reported_unavailable"
+              ],
+              "scenario_weights": null,
+              "replacement_roles": null,
+              "impact_quantified": false,
+              "historical_contributions": {
+                "player_id": "1643409",
+                "observed_records": 3,
+                "latest_game_date": "2026-11-19",
+                "mean_per_record": {
+                  "pts": 21.0,
+                  "fga": 12.0,
+                  "fg3a": 5.333333333333333,
+                  "ast": 5.666666666666667,
+                  "reb": 7.0
+                },
+                "current_availability": "not_inferred",
+                "replacement_suitability": "not_assessed"
+              },
+              "contribution_status": "matched_recent_records"
+            },
+            {
+              "source_name": "Grant, Jerami",
+              "reported_status": "Out",
+              "reason": "Injury/Illness -Left Calf Strain",
+              "player_id": "203924",
+              "database_match_verified": true,
+              "source_section_index": 1,
+              "source_record_index": 1,
+              "availability_scenarios": [
+                "reported_unavailable"
+              ],
+              "scenario_weights": null,
+              "replacement_roles": null,
+              "impact_quantified": false,
+              "historical_contributions": {
+                "player_id": "203924",
+                "observed_records": 3,
+                "latest_game_date": "2026-11-19",
+                "mean_per_record": {
+                  "pts": 6.333333333333333,
+                  "fga": 5.333333333333333,
+                  "fg3a": 3.3333333333333335,
+                  "ast": 1.0,
+                  "reb": 0.3333333333333333
+                },
+                "current_availability": "not_inferred",
+                "replacement_suitability": "not_assessed"
+              },
+              "contribution_status": "matched_recent_records"
+            },
+            {
+              "source_name": "Jackson, GG",
+              "reported_status": "Out",
+              "reason": "Injury/Illness -Left 5th Metatarsal Fracture",
+              "player_id": "1641713",
+              "database_match_verified": true,
+              "source_section_index": 1,
+              "source_record_index": 2,
+              "availability_scenarios": [
+                "reported_unavailable"
+              ],
+              "scenario_weights": null,
+              "replacement_roles": null,
+              "impact_quantified": false,
+              "historical_contributions": null,
+              "contribution_status": "no_records_in_selected_window"
+            },
+            {
+              "source_name": "Lopez, Karim",
+              "reported_status": "Out",
+              "reason": "G League -On Assignment",
+              "player_id": null,
+              "database_match_verified": false,
+              "source_section_index": 1,
+              "source_record_index": 3,
+              "availability_scenarios": [
+                "reported_unavailable"
+              ],
+              "scenario_weights": null,
+              "replacement_roles": null,
+              "impact_quantified": false,
+              "historical_contributions": null,
+              "contribution_status": "identity_unresolved"
+            },
+            {
+              "source_name": "Pippen Jr., Scotty",
+              "reported_status": "Out",
+              "reason": "Injury/Illness -Lumbar Disc Herniation",
+              "player_id": "1630590",
+              "database_match_verified": true,
+              "source_section_index": 1,
+              "source_record_index": 4,
+              "availability_scenarios": [
+                "reported_unavailable"
+              ],
+              "scenario_weights": null,
+              "replacement_roles": null,
+              "impact_quantified": false,
+              "historical_contributions": null,
+              "contribution_status": "no_records_in_selected_window"
+            },
+            {
+              "source_name": "Saunders, Richie",
+              "reported_status": "Out",
+              "reason": "Injury/Illness -Right Knee Surgery",
+              "player_id": "1643563",
+              "database_match_verified": true,
+              "source_section_index": 1,
+              "source_record_index": 5,
+              "availability_scenarios": [
+                "reported_unavailable"
+              ],
+              "scenario_weights": null,
+              "replacement_roles": null,
+              "impact_quantified": false,
+              "historical_contributions": null,
+              "contribution_status": "no_records_in_selected_window"
+            }
+          ],
+          "role_assessment_complete": false,
+          "absence_of_entry_means_healthy": false
+        }
+      },
+      "contribution_profiles": {
+        "home": {
+          "status": "observed_contributions_only",
+          "team_game_count": 10,
+          "games": [
+            {
+              "game_id": "0022600340",
+              "game_date": "2026-12-03",
+              "matching_rows": 1
+            },
+            {
+              "game_id": "0022600325",
+              "game_date": "2026-12-01",
+              "matching_rows": 1
+            },
+            {
+              "game_id": "0022600309",
+              "game_date": "2026-11-29",
+              "matching_rows": 1
+            },
+            {
+              "game_id": "0022600074",
+              "game_date": "2026-11-27",
+              "matching_rows": 1
+            },
+            {
+              "game_id": "0022600063",
+              "game_date": "2026-11-25",
+              "matching_rows": 1
+            },
+            {
+              "game_id": "0022600288",
+              "game_date": "2026-11-23",
+              "matching_rows": 1
+            },
+            {
+              "game_id": "0022600275",
+              "game_date": "2026-11-21",
+              "matching_rows": 1
+            },
+            {
+              "game_id": "0022600271",
+              "game_date": "2026-11-19",
+              "matching_rows": 1
+            },
+            {
+              "game_id": "0022600254",
+              "game_date": "2026-11-17",
+              "matching_rows": 1
+            },
+            {
+              "game_id": "0022600250",
+              "game_date": "2026-11-16",
+              "matching_rows": 1
+            }
+          ],
+          "cutoff_date_exclusive": "2026-12-05",
+          "profiles": [
+            {
+              "player_id": "1629057",
+              "observed_records": 6,
+              "latest_game_date": "2026-11-27",
+              "mean_per_record": {
+                "pts": 5.666666666666667,
+                "fga": 3.1666666666666665,
+                "fg3a": 0.0,
+                "ast": 1.1666666666666667,
+                "reb": 5.5
+              },
+              "current_availability": "not_inferred",
+              "replacement_suitability": "not_assessed"
+            },
+            {
+              "player_id": "1629630",
+              "observed_records": 3,
+              "latest_game_date": "2026-12-03",
+              "mean_per_record": {
+                "pts": 16.666666666666668,
+                "fga": 15.666666666666666,
+                "fg3a": 5.333333333333333,
+                "ast": 5.666666666666667,
+                "reb": 2.6666666666666665
+              },
+              "current_availability": "not_inferred",
+              "replacement_suitability": "not_assessed"
+            },
+            {
+              "player_id": "1630166",
+              "observed_records": 8,
+              "latest_game_date": "2026-12-03",
+              "mean_per_record": {
+                "pts": 23.875,
+                "fga": 15.625,
+                "fg3a": 5.375,
+                "ast": 5.875,
+                "reb": 8.625
+              },
+              "current_availability": "not_inferred",
+              "replacement_suitability": "not_assessed"
+            },
+            {
+              "player_id": "1630695",
+              "observed_records": 7,
+              "latest_game_date": "2026-12-03",
+              "mean_per_record": {
+                "pts": 3.142857142857143,
+                "fga": 2.857142857142857,
+                "fg3a": 1.7142857142857142,
+                "ast": 0.8571428571428571,
+                "reb": 3.142857142857143
+              },
+              "current_availability": "not_inferred",
+              "replacement_suitability": "not_assessed"
+            },
+            {
+              "player_id": "1630703",
+              "observed_records": 10,
+              "latest_game_date": "2026-12-03",
+              "mean_per_record": {
+                "pts": 15.1,
+                "fga": 12.2,
+                "fg3a": 5.7,
+                "ast": 2.4,
+                "reb": 3.5
+              },
+              "current_availability": "not_inferred",
+              "replacement_suitability": "not_assessed"
+            },
+            {
+              "player_id": "1631321",
+              "observed_records": 10,
+              "latest_game_date": "2026-12-03",
+              "mean_per_record": {
+                "pts": 8.4,
+                "fga": 6.9,
+                "fg3a": 4.6,
+                "ast": 1.5,
+                "reb": 4.0
+              },
+              "current_availability": "not_inferred",
+              "replacement_suitability": "not_assessed"
+            },
+            {
+              "player_id": "1641739",
+              "observed_records": 10,
+              "latest_game_date": "2026-12-03",
+              "mean_per_record": {
+                "pts": 12.0,
+                "fga": 11.1,
+                "fg3a": 7.2,
+                "ast": 1.4,
+                "reb": 5.3
+              },
+              "current_availability": "not_inferred",
+              "replacement_suitability": "not_assessed"
+            },
+            {
+              "player_id": "1642270",
+              "observed_records": 10,
+              "latest_game_date": "2026-12-03",
+              "mean_per_record": {
+                "pts": 12.2,
+                "fga": 8.8,
+                "fg3a": 2.5,
+                "ast": 2.7,
+                "reb": 12.6
+              },
+              "current_availability": "not_inferred",
+              "replacement_suitability": "not_assessed"
+            },
+            {
+              "player_id": "1642382",
+              "observed_records": 8,
+              "latest_game_date": "2026-12-01",
+              "mean_per_record": {
+                "pts": 2.125,
+                "fga": 2.25,
+                "fg3a": 1.125,
+                "ast": 0.25,
+                "reb": 2.0
+              },
+              "current_availability": "not_inferred",
+              "replacement_suitability": "not_assessed"
+            },
+            {
+              "player_id": "1642905",
+              "observed_records": 4,
+              "latest_game_date": "2026-11-25",
+              "mean_per_record": {
+                "pts": 1.0,
+                "fga": 1.25,
+                "fg3a": 0.25,
+                "ast": 1.5,
+                "reb": 1.0
+              },
+              "current_availability": "not_inferred",
+              "replacement_suitability": "not_assessed"
+            },
+            {
+              "player_id": "1642910",
+              "observed_records": 4,
+              "latest_game_date": "2026-11-27",
+              "mean_per_record": {
+                "pts": 2.25,
+                "fga": 2.75,
+                "fg3a": 1.5,
+                "ast": 1.0,
+                "reb": 1.75
+              },
+              "current_availability": "not_inferred",
+              "replacement_suitability": "not_assessed"
+            },
+            {
+              "player_id": "1642959",
+              "observed_records": 1,
+              "latest_game_date": "2026-12-03",
+              "mean_per_record": {
+                "pts": 0.0,
+                "fga": 2.0,
+                "fg3a": 2.0,
+                "ast": 0.0,
+                "reb": 2.0
+              },
+              "current_availability": "not_inferred",
+              "replacement_suitability": "not_assessed"
+            },
+            {
+              "player_id": "1643257",
+              "observed_records": 8,
+              "latest_game_date": "2026-12-03",
+              "mean_per_record": {
+                "pts": 4.125,
+                "fga": 3.625,
+                "fg3a": 2.75,
+                "ast": 0.375,
+                "reb": 1.75
+              },
+              "current_availability": "not_inferred",
+              "replacement_suitability": "not_assessed"
+            },
+            {
+              "player_id": "201950",
+              "observed_records": 10,
+              "latest_game_date": "2026-12-03",
+              "mean_per_record": {
+                "pts": 15.1,
+                "fga": 13.2,
+                "fg3a": 6.3,
+                "ast": 5.2,
+                "reb": 4.3
+              },
+              "current_availability": "not_inferred",
+              "replacement_suitability": "not_assessed"
+            },
+            {
+              "player_id": "203081",
+              "observed_records": 6,
+              "latest_game_date": "2026-11-25",
+              "mean_per_record": {
+                "pts": 21.5,
+                "fga": 17.166666666666668,
+                "fg3a": 9.666666666666666,
+                "ast": 4.0,
+                "reb": 3.3333333333333335
+              },
+              "current_availability": "not_inferred",
+              "replacement_suitability": "not_assessed"
+            }
+          ],
+          "rows_sha256": "1b4733860aa0b785914a18b0e4305c49a2088a9a2baac84d30c63f8ace68ce46"
+        },
+        "away": {
+          "status": "observed_contributions_only",
+          "team_game_count": 10,
+          "games": [
+            {
+              "game_id": "0022600327",
+              "game_date": "2026-12-02",
+              "matching_rows": 1
+            },
+            {
+              "game_id": "0022600320",
+              "game_date": "2026-12-01",
+              "matching_rows": 1
+            },
+            {
+              "game_id": "0022600302",
+              "game_date": "2026-11-29",
+              "matching_rows": 1
+            },
+            {
+              "game_id": "0022600069",
+              "game_date": "2026-11-27",
+              "matching_rows": 1
+            },
+            {
+              "game_id": "0022600059",
+              "game_date": "2026-11-25",
+              "matching_rows": 1
+            },
+            {
+              "game_id": "0022600287",
+              "game_date": "2026-11-23",
+              "matching_rows": 1
+            },
+            {
+              "game_id": "0022600277",
+              "game_date": "2026-11-21",
+              "matching_rows": 1
+            },
+            {
+              "game_id": "0022600270",
+              "game_date": "2026-11-19",
+              "matching_rows": 1
+            },
+            {
+              "game_id": "0022600258",
+              "game_date": "2026-11-18",
+              "matching_rows": 1
+            },
+            {
+              "game_id": "0022600247",
+              "game_date": "2026-11-16",
+              "matching_rows": 1
+            }
+          ],
+          "cutoff_date_exclusive": "2026-12-05",
+          "profiles": [
+            {
+              "player_id": "1629660",
+              "observed_records": 7,
+              "latest_game_date": "2026-12-02",
+              "mean_per_record": {
+                "pts": 17.428571428571427,
+                "fga": 16.428571428571427,
+                "fg3a": 7.142857142857143,
+                "ast": 4.428571428571429,
+                "reb": 3.5714285714285716
+              },
+              "current_availability": "not_inferred",
+              "replacement_suitability": "not_assessed"
+            },
+            {
+              "player_id": "1630191",
+              "observed_records": 7,
+              "latest_game_date": "2026-12-02",
+              "mean_per_record": {
+                "pts": 9.714285714285714,
+                "fga": 8.285714285714286,
+                "fg3a": 3.0,
+                "ast": 0.42857142857142855,
+                "reb": 4.571428571428571
+              },
+              "current_availability": "not_inferred",
+              "replacement_suitability": "not_assessed"
+            },
+            {
+              "player_id": "1631200",
+              "observed_records": 10,
+              "latest_game_date": "2026-12-02",
+              "mean_per_record": {
+                "pts": 6.0,
+                "fga": 4.9,
+                "fg3a": 2.4,
+                "ast": 1.2,
+                "reb": 3.0
+              },
+              "current_availability": "not_inferred",
+              "replacement_suitability": "not_assessed"
+            },
+            {
+              "player_id": "1641707",
+              "observed_records": 10,
+              "latest_game_date": "2026-12-02",
+              "mean_per_record": {
+                "pts": 9.7,
+                "fga": 7.2,
+                "fg3a": 3.3,
+                "ast": 0.9,
+                "reb": 3.7
+              },
+              "current_availability": "not_inferred",
+              "replacement_suitability": "not_assessed"
+            },
+            {
+              "player_id": "1641744",
+              "observed_records": 7,
+              "latest_game_date": "2026-12-02",
+              "mean_per_record": {
+                "pts": 10.0,
+                "fga": 6.0,
+                "fg3a": 0.0,
+                "ast": 0.7142857142857143,
+                "reb": 5.714285714285714
+              },
+              "current_availability": "not_inferred",
+              "replacement_suitability": "not_assessed"
+            },
+            {
+              "player_id": "1641765",
+              "observed_records": 9,
+              "latest_game_date": "2026-12-01",
+              "mean_per_record": {
+                "pts": 6.666666666666667,
+                "fga": 5.333333333333333,
+                "fg3a": 2.3333333333333335,
+                "ast": 0.6666666666666666,
+                "reb": 2.888888888888889
+              },
+              "current_availability": "not_inferred",
+              "replacement_suitability": "not_assessed"
+            },
+            {
+              "player_id": "1642285",
+              "observed_records": 10,
+              "latest_game_date": "2026-12-02",
+              "mean_per_record": {
+                "pts": 14.9,
+                "fga": 10.1,
+                "fg3a": 4.7,
+                "ast": 6.3,
+                "reb": 3.2
+              },
+              "current_availability": "not_inferred",
+              "replacement_suitability": "not_assessed"
+            },
+            {
+              "player_id": "1642366",
+              "observed_records": 6,
+              "latest_game_date": "2026-11-27",
+              "mean_per_record": {
+                "pts": 2.8333333333333335,
+                "fga": 3.5,
+                "fg3a": 2.1666666666666665,
+                "ast": 0.3333333333333333,
+                "reb": 2.5
+              },
+              "current_availability": "not_inferred",
+              "replacement_suitability": "not_assessed"
+            },
+            {
+              "player_id": "1642377",
+              "observed_records": 10,
+              "latest_game_date": "2026-12-02",
+              "mean_per_record": {
+                "pts": 10.8,
+                "fga": 7.6,
+                "fg3a": 3.9,
+                "ast": 1.1,
+                "reb": 3.8
+              },
+              "current_availability": "not_inferred",
+              "replacement_suitability": "not_assessed"
+            },
+            {
+              "player_id": "1642907",
+              "observed_records": 10,
+              "latest_game_date": "2026-12-02",
+              "mean_per_record": {
+                "pts": 18.4,
+                "fga": 13.9,
+                "fg3a": 6.5,
+                "ast": 3.5,
+                "reb": 7.0
+              },
+              "current_availability": "not_inferred",
+              "replacement_suitability": "not_assessed"
+            },
+            {
+              "player_id": "1642914",
+              "observed_records": 9,
+              "latest_game_date": "2026-12-02",
+              "mean_per_record": {
+                "pts": 7.555555555555555,
+                "fga": 7.777777777777778,
+                "fg3a": 3.0,
+                "ast": 4.333333333333333,
+                "reb": 3.4444444444444446
+              },
+              "current_availability": "not_inferred",
+              "replacement_suitability": "not_assessed"
+            },
+            {
+              "player_id": "1642942",
+              "observed_records": 8,
+              "latest_game_date": "2026-12-02",
+              "mean_per_record": {
+                "pts": 1.375,
+                "fga": 1.75,
+                "fg3a": 0.75,
+                "ast": 1.625,
+                "reb": 2.0
+              },
+              "current_availability": "not_inferred",
+              "replacement_suitability": "not_assessed"
+            },
+            {
+              "player_id": "1643133",
+              "observed_records": 4,
+              "latest_game_date": "2026-12-02",
+              "mean_per_record": {
+                "pts": 1.75,
+                "fga": 1.75,
+                "fg3a": 0.0,
+                "ast": 0.5,
+                "reb": 2.0
+              },
+              "current_availability": "not_inferred",
+              "replacement_suitability": "not_assessed"
+            },
+            {
+              "player_id": "1643409",
+              "observed_records": 3,
+              "latest_game_date": "2026-11-19",
+              "mean_per_record": {
+                "pts": 21.0,
+                "fga": 12.0,
+                "fg3a": 5.333333333333333,
+                "ast": 5.666666666666667,
+                "reb": 7.0
+              },
+              "current_availability": "not_inferred",
+              "replacement_suitability": "not_assessed"
+            },
+            {
+              "player_id": "1643510",
+              "observed_records": 3,
+              "latest_game_date": "2026-11-25",
+              "mean_per_record": {
+                "pts": 1.6666666666666667,
+                "fga": 1.6666666666666667,
+                "fg3a": 1.3333333333333333,
+                "ast": 0.0,
+                "reb": 0.6666666666666666
+              },
+              "current_availability": "not_inferred",
+              "replacement_suitability": "not_assessed"
+            },
+            {
+              "player_id": "203924",
+              "observed_records": 3,
+              "latest_game_date": "2026-11-19",
+              "mean_per_record": {
+                "pts": 6.333333333333333,
+                "fga": 5.333333333333333,
+                "fg3a": 3.3333333333333335,
+                "ast": 1.0,
+                "reb": 0.3333333333333333
+              },
+              "current_availability": "not_inferred",
+              "replacement_suitability": "not_assessed"
+            }
+          ],
+          "rows_sha256": "782bee289501e00f5fd44913d1b5f766ee77efbc18be9b44ce4504f6bb6a278d"
+        }
+      },
+      "replacement_review": {
+        "home": {
+          "status": "evidence_screen_only",
+          "cutoff_date_exclusive": "2026-12-05",
+          "team_game_count": 10,
+          "players": [
+            {
+              "player_id": "1629057",
+              "source_name": "Williams III, Robert",
+              "reported_status": "Questionable",
+              "availability_evidence": "conditional",
+              "prior_roster_relation": "matching_prior_team",
+              "roster_as_of_date": "2026-12-04",
+              "prior_reference_age_days": 1,
+              "current_team_membership_verified": false,
+              "participation_share": 0.6,
+              "appeared_in_all_selected_games": false,
+              "recorded_fga_share": 0.021087680355160933,
+              "recorded_fga_rank": 11,
+              "candidate_for_further_role_review": false,
+              "available_full_participation": false,
+              "replacement_confirmed": false,
+              "recent_profile": {
+                "player_id": "1629057",
+                "observed_records": 6,
+                "latest_game_date": "2026-11-27",
+                "mean_per_record": {
+                  "pts": 5.666666666666667,
+                  "fga": 3.1666666666666665,
+                  "fg3a": 0.0,
+                  "ast": 1.1666666666666667,
+                  "reb": 5.5
+                },
+                "current_availability": "not_inferred",
+                "replacement_suitability": "not_assessed"
+              }
+            },
+            {
+              "player_id": "1629630",
+              "source_name": null,
+              "reported_status": null,
+              "availability_evidence": "not_verified",
+              "prior_roster_relation": "matching_prior_team",
+              "roster_as_of_date": "2026-12-04",
+              "prior_reference_age_days": 1,
+              "current_team_membership_verified": false,
+              "participation_share": 0.3,
+              "appeared_in_all_selected_games": false,
+              "recorded_fga_share": 0.05216426193118757,
+              "recorded_fga_rank": 8,
+              "candidate_for_further_role_review": false,
+              "available_full_participation": false,
+              "replacement_confirmed": false,
+              "recent_profile": {
+                "player_id": "1629630",
+                "observed_records": 3,
+                "latest_game_date": "2026-12-03",
+                "mean_per_record": {
+                  "pts": 16.666666666666668,
+                  "fga": 15.666666666666666,
+                  "fg3a": 5.333333333333333,
+                  "ast": 5.666666666666667,
+                  "reb": 2.6666666666666665
+                },
+                "current_availability": "not_inferred",
+                "replacement_suitability": "not_assessed"
+              }
+            },
+            {
+              "player_id": "1630166",
+              "source_name": null,
+              "reported_status": null,
+              "availability_evidence": "not_verified",
+              "prior_roster_relation": "matching_prior_team",
+              "roster_as_of_date": "2026-12-04",
+              "prior_reference_age_days": 1,
+              "current_team_membership_verified": false,
+              "participation_share": 0.8,
+              "appeared_in_all_selected_games": false,
+              "recorded_fga_share": 0.13873473917869034,
+              "recorded_fga_rank": 2,
+              "candidate_for_further_role_review": false,
+              "available_full_participation": false,
+              "replacement_confirmed": false,
+              "recent_profile": {
+                "player_id": "1630166",
+                "observed_records": 8,
+                "latest_game_date": "2026-12-03",
+                "mean_per_record": {
+                  "pts": 23.875,
+                  "fga": 15.625,
+                  "fg3a": 5.375,
+                  "ast": 5.875,
+                  "reb": 8.625
+                },
+                "current_availability": "not_inferred",
+                "replacement_suitability": "not_assessed"
+              }
+            },
+            {
+              "player_id": "1630249",
+              "source_name": "Krejci, Vit",
+              "reported_status": "Out",
+              "availability_evidence": "reported_out",
+              "prior_roster_relation": "matching_prior_team",
+              "roster_as_of_date": "2026-12-04",
+              "prior_reference_age_days": 1,
+              "current_team_membership_verified": false,
+              "participation_share": null,
+              "appeared_in_all_selected_games": null,
+              "recorded_fga_share": null,
+              "recorded_fga_rank": null,
+              "candidate_for_further_role_review": false,
+              "available_full_participation": false,
+              "replacement_confirmed": false,
+              "recent_profile": null
+            },
+            {
+              "player_id": "1630695",
+              "source_name": null,
+              "reported_status": null,
+              "availability_evidence": "not_verified",
+              "prior_roster_relation": "matching_prior_team",
+              "roster_as_of_date": "2026-12-04",
+              "prior_reference_age_days": 1,
+              "current_team_membership_verified": false,
+              "participation_share": 0.7,
+              "appeared_in_all_selected_games": false,
+              "recorded_fga_share": 0.022197558268590455,
+              "recorded_fga_rank": 10,
+              "candidate_for_further_role_review": false,
+              "available_full_participation": false,
+              "replacement_confirmed": false,
+              "recent_profile": {
+                "player_id": "1630695",
+                "observed_records": 7,
+                "latest_game_date": "2026-12-03",
+                "mean_per_record": {
+                  "pts": 3.142857142857143,
+                  "fga": 2.857142857142857,
+                  "fg3a": 1.7142857142857142,
+                  "ast": 0.8571428571428571,
+                  "reb": 3.142857142857143
+                },
+                "current_availability": "not_inferred",
+                "replacement_suitability": "not_assessed"
+              }
+            },
+            {
+              "player_id": "1630703",
+              "source_name": null,
+              "reported_status": null,
+              "availability_evidence": "not_verified",
+              "prior_roster_relation": "matching_prior_team",
+              "roster_as_of_date": "2026-12-04",
+              "prior_reference_age_days": 1,
+              "current_team_membership_verified": false,
+              "participation_share": 1.0,
+              "appeared_in_all_selected_games": true,
+              "recorded_fga_share": 0.13540510543840178,
+              "recorded_fga_rank": 3,
+              "candidate_for_further_role_review": false,
+              "available_full_participation": false,
+              "replacement_confirmed": false,
+              "recent_profile": {
+                "player_id": "1630703",
+                "observed_records": 10,
+                "latest_game_date": "2026-12-03",
+                "mean_per_record": {
+                  "pts": 15.1,
+                  "fga": 12.2,
+                  "fg3a": 5.7,
+                  "ast": 2.4,
+                  "reb": 3.5
+                },
+                "current_availability": "not_inferred",
+                "replacement_suitability": "not_assessed"
+              }
+            },
+            {
+              "player_id": "1631101",
+              "source_name": "Sharpe, Shaedon",
+              "reported_status": "Out",
+              "availability_evidence": "reported_out",
+              "prior_roster_relation": "matching_prior_team",
+              "roster_as_of_date": "2026-12-04",
+              "prior_reference_age_days": 1,
+              "current_team_membership_verified": false,
+              "participation_share": null,
+              "appeared_in_all_selected_games": null,
+              "recorded_fga_share": null,
+              "recorded_fga_rank": null,
+              "candidate_for_further_role_review": false,
+              "available_full_participation": false,
+              "replacement_confirmed": false,
+              "recent_profile": null
+            },
+            {
+              "player_id": "1631321",
+              "source_name": null,
+              "reported_status": null,
+              "availability_evidence": "not_verified",
+              "prior_roster_relation": "matching_prior_team",
+              "roster_as_of_date": "2026-12-04",
+              "prior_reference_age_days": 1,
+              "current_team_membership_verified": false,
+              "participation_share": 1.0,
+              "appeared_in_all_selected_games": true,
+              "recorded_fga_share": 0.07658157602663707,
+              "recorded_fga_rank": 7,
+              "candidate_for_further_role_review": false,
+              "available_full_participation": false,
+              "replacement_confirmed": false,
+              "recent_profile": {
+                "player_id": "1631321",
+                "observed_records": 10,
+                "latest_game_date": "2026-12-03",
+                "mean_per_record": {
+                  "pts": 8.4,
+                  "fga": 6.9,
+                  "fg3a": 4.6,
+                  "ast": 1.5,
+                  "reb": 4.0
+                },
+                "current_availability": "not_inferred",
+                "replacement_suitability": "not_assessed"
+              }
+            },
+            {
+              "player_id": "1641739",
+              "source_name": null,
+              "reported_status": null,
+              "availability_evidence": "not_verified",
+              "prior_roster_relation": "matching_prior_team",
+              "roster_as_of_date": "2026-12-04",
+              "prior_reference_age_days": 1,
+              "current_team_membership_verified": false,
+              "participation_share": 1.0,
+              "appeared_in_all_selected_games": true,
+              "recorded_fga_share": 0.12319644839067703,
+              "recorded_fga_rank": 4,
+              "candidate_for_further_role_review": false,
+              "available_full_participation": false,
+              "replacement_confirmed": false,
+              "recent_profile": {
+                "player_id": "1641739",
+                "observed_records": 10,
+                "latest_game_date": "2026-12-03",
+                "mean_per_record": {
+                  "pts": 12.0,
+                  "fga": 11.1,
+                  "fg3a": 7.2,
+                  "ast": 1.4,
+                  "reb": 5.3
+                },
+                "current_availability": "not_inferred",
+                "replacement_suitability": "not_assessed"
+              }
+            },
+            {
+              "player_id": "1642270",
+              "source_name": null,
+              "reported_status": null,
+              "availability_evidence": "not_verified",
+              "prior_roster_relation": "matching_prior_team",
+              "roster_as_of_date": "2026-12-04",
+              "prior_reference_age_days": 1,
+              "current_team_membership_verified": false,
+              "participation_share": 1.0,
+              "appeared_in_all_selected_games": true,
+              "recorded_fga_share": 0.097669256381798,
+              "recorded_fga_rank": 6,
+              "candidate_for_further_role_review": false,
+              "available_full_participation": false,
+              "replacement_confirmed": false,
+              "recent_profile": {
+                "player_id": "1642270",
+                "observed_records": 10,
+                "latest_game_date": "2026-12-03",
+                "mean_per_record": {
+                  "pts": 12.2,
+                  "fga": 8.8,
+                  "fg3a": 2.5,
+                  "ast": 2.7,
+                  "reb": 12.6
+                },
+                "current_availability": "not_inferred",
+                "replacement_suitability": "not_assessed"
+              }
+            },
+            {
+              "player_id": "1642382",
+              "source_name": null,
+              "reported_status": null,
+              "availability_evidence": "not_verified",
+              "prior_roster_relation": "matching_prior_team",
+              "roster_as_of_date": "2026-12-04",
+              "prior_reference_age_days": 1,
+              "current_team_membership_verified": false,
+              "participation_share": 0.8,
+              "appeared_in_all_selected_games": false,
+              "recorded_fga_share": 0.01997780244173141,
+              "recorded_fga_rank": 12,
+              "candidate_for_further_role_review": false,
+              "available_full_participation": false,
+              "replacement_confirmed": false,
+              "recent_profile": {
+                "player_id": "1642382",
+                "observed_records": 8,
+                "latest_game_date": "2026-12-01",
+                "mean_per_record": {
+                  "pts": 2.125,
+                  "fga": 2.25,
+                  "fg3a": 1.125,
+                  "ast": 0.25,
+                  "reb": 2.0
+                },
+                "current_availability": "not_inferred",
+                "replacement_suitability": "not_assessed"
+              }
+            },
+            {
+              "player_id": "1642905",
+              "source_name": null,
+              "reported_status": null,
+              "availability_evidence": "not_verified",
+              "prior_roster_relation": "matching_prior_team",
+              "roster_as_of_date": "2026-12-04",
+              "prior_reference_age_days": 1,
+              "current_team_membership_verified": false,
+              "participation_share": 0.4,
+              "appeared_in_all_selected_games": false,
+              "recorded_fga_share": 0.005549389567147614,
+              "recorded_fga_rank": 14,
+              "candidate_for_further_role_review": false,
+              "available_full_participation": false,
+              "replacement_confirmed": false,
+              "recent_profile": {
+                "player_id": "1642905",
+                "observed_records": 4,
+                "latest_game_date": "2026-11-25",
+                "mean_per_record": {
+                  "pts": 1.0,
+                  "fga": 1.25,
+                  "fg3a": 0.25,
+                  "ast": 1.5,
+                  "reb": 1.0
+                },
+                "current_availability": "not_inferred",
+                "replacement_suitability": "not_assessed"
+              }
+            },
+            {
+              "player_id": "1642910",
+              "source_name": null,
+              "reported_status": null,
+              "availability_evidence": "not_verified",
+              "prior_roster_relation": "matching_prior_team",
+              "roster_as_of_date": "2026-12-04",
+              "prior_reference_age_days": 1,
+              "current_team_membership_verified": false,
+              "participation_share": 0.4,
+              "appeared_in_all_selected_games": false,
+              "recorded_fga_share": 0.01220865704772475,
+              "recorded_fga_rank": 13,
+              "candidate_for_further_role_review": false,
+              "available_full_participation": false,
+              "replacement_confirmed": false,
+              "recent_profile": {
+                "player_id": "1642910",
+                "observed_records": 4,
+                "latest_game_date": "2026-11-27",
+                "mean_per_record": {
+                  "pts": 2.25,
+                  "fga": 2.75,
+                  "fg3a": 1.5,
+                  "ast": 1.0,
+                  "reb": 1.75
+                },
+                "current_availability": "not_inferred",
+                "replacement_suitability": "not_assessed"
+              }
+            },
+            {
+              "player_id": "1642959",
+              "source_name": null,
+              "reported_status": null,
+              "availability_evidence": "not_verified",
+              "prior_roster_relation": "matching_prior_team",
+              "roster_as_of_date": "2026-12-04",
+              "prior_reference_age_days": 1,
+              "current_team_membership_verified": false,
+              "participation_share": 0.1,
+              "appeared_in_all_selected_games": false,
+              "recorded_fga_share": 0.0022197558268590455,
+              "recorded_fga_rank": 15,
+              "candidate_for_further_role_review": false,
+              "available_full_participation": false,
+              "replacement_confirmed": false,
+              "recent_profile": {
+                "player_id": "1642959",
+                "observed_records": 1,
+                "latest_game_date": "2026-12-03",
+                "mean_per_record": {
+                  "pts": 0.0,
+                  "fga": 2.0,
+                  "fg3a": 2.0,
+                  "ast": 0.0,
+                  "reb": 2.0
+                },
+                "current_availability": "not_inferred",
+                "replacement_suitability": "not_assessed"
+              }
+            },
+            {
+              "player_id": "1643257",
+              "source_name": null,
+              "reported_status": null,
+              "availability_evidence": "not_verified",
+              "prior_roster_relation": "matching_prior_team",
+              "roster_as_of_date": "2026-12-04",
+              "prior_reference_age_days": 1,
+              "current_team_membership_verified": false,
+              "participation_share": 0.8,
+              "appeared_in_all_selected_games": false,
+              "recorded_fga_share": 0.03218645948945616,
+              "recorded_fga_rank": 9,
+              "candidate_for_further_role_review": false,
+              "available_full_participation": false,
+              "replacement_confirmed": false,
+              "recent_profile": {
+                "player_id": "1643257",
+                "observed_records": 8,
+                "latest_game_date": "2026-12-03",
+                "mean_per_record": {
+                  "pts": 4.125,
+                  "fga": 3.625,
+                  "fg3a": 2.75,
+                  "ast": 0.375,
+                  "reb": 1.75
+                },
+                "current_availability": "not_inferred",
+                "replacement_suitability": "not_assessed"
+              }
+            },
+            {
+              "player_id": "201950",
+              "source_name": "Holiday, Jrue",
+              "reported_status": "Questionable",
+              "availability_evidence": "conditional",
+              "prior_roster_relation": "matching_prior_team",
+              "roster_as_of_date": "2026-12-04",
+              "prior_reference_age_days": 1,
+              "current_team_membership_verified": false,
+              "participation_share": 1.0,
+              "appeared_in_all_selected_games": true,
+              "recorded_fga_share": 0.146503884572697,
+              "recorded_fga_rank": 1,
+              "candidate_for_further_role_review": false,
+              "available_full_participation": false,
+              "replacement_confirmed": false,
+              "recent_profile": {
+                "player_id": "201950",
+                "observed_records": 10,
+                "latest_game_date": "2026-12-03",
+                "mean_per_record": {
+                  "pts": 15.1,
+                  "fga": 13.2,
+                  "fg3a": 6.3,
+                  "ast": 5.2,
+                  "reb": 4.3
+                },
+                "current_availability": "not_inferred",
+                "replacement_suitability": "not_assessed"
+              }
+            },
+            {
+              "player_id": "203081",
+              "source_name": "Lillard, Damian",
+              "reported_status": "Out",
+              "availability_evidence": "reported_out",
+              "prior_roster_relation": "matching_prior_team",
+              "roster_as_of_date": "2026-12-04",
+              "prior_reference_age_days": 1,
+              "current_team_membership_verified": false,
+              "participation_share": 0.6,
+              "appeared_in_all_selected_games": false,
+              "recorded_fga_share": 0.11431742508324085,
+              "recorded_fga_rank": 5,
+              "candidate_for_further_role_review": false,
+              "available_full_participation": false,
+              "replacement_confirmed": false,
+              "recent_profile": {
+                "player_id": "203081",
+                "observed_records": 6,
+                "latest_game_date": "2026-11-25",
+                "mean_per_record": {
+                  "pts": 21.5,
+                  "fga": 17.166666666666668,
+                  "fg3a": 9.666666666666666,
+                  "ast": 4.0,
+                  "reb": 3.3333333333333335
+                },
+                "current_availability": "not_inferred",
+                "replacement_suitability": "not_assessed"
+              }
+            }
+          ],
+          "candidate_count": 0,
+          "available_full_participation_count": 0,
+          "contribution_dimensions": {
+            "fga": {
+              "reported_out_observed_contributors": [
+                {
+                  "player_id": "203081",
+                  "mean_per_record": 17.166666666666668,
+                  "observed_records": 6
+                }
+              ],
+              "conditional_observed_contributors": [
+                {
+                  "player_id": "1629057",
+                  "mean_per_record": 3.1666666666666665,
+                  "observed_records": 6
+                },
+                {
+                  "player_id": "201950",
+                  "mean_per_record": 13.2,
+                  "observed_records": 10
+                }
+              ],
+              "review_candidates_with_observed_contribution": [],
+              "available_full_participants_with_observed_contribution": [],
+              "capacity_or_compensation_proven": false
+            },
+            "fg3a": {
+              "reported_out_observed_contributors": [
+                {
+                  "player_id": "203081",
+                  "mean_per_record": 9.666666666666666,
+                  "observed_records": 6
+                }
+              ],
+              "conditional_observed_contributors": [
+                {
+                  "player_id": "201950",
+                  "mean_per_record": 6.3,
+                  "observed_records": 10
+                }
+              ],
+              "review_candidates_with_observed_contribution": [],
+              "available_full_participants_with_observed_contribution": [],
+              "capacity_or_compensation_proven": false
+            },
+            "ast": {
+              "reported_out_observed_contributors": [
+                {
+                  "player_id": "203081",
+                  "mean_per_record": 4.0,
+                  "observed_records": 6
+                }
+              ],
+              "conditional_observed_contributors": [
+                {
+                  "player_id": "1629057",
+                  "mean_per_record": 1.1666666666666667,
+                  "observed_records": 6
+                },
+                {
+                  "player_id": "201950",
+                  "mean_per_record": 5.2,
+                  "observed_records": 10
+                }
+              ],
+              "review_candidates_with_observed_contribution": [],
+              "available_full_participants_with_observed_contribution": [],
+              "capacity_or_compensation_proven": false
+            },
+            "reb": {
+              "reported_out_observed_contributors": [
+                {
+                  "player_id": "203081",
+                  "mean_per_record": 3.3333333333333335,
+                  "observed_records": 6
+                }
+              ],
+              "conditional_observed_contributors": [
+                {
+                  "player_id": "1629057",
+                  "mean_per_record": 5.5,
+                  "observed_records": 6
+                },
+                {
+                  "player_id": "201950",
+                  "mean_per_record": 4.3,
+                  "observed_records": 10
+                }
+              ],
+              "review_candidates_with_observed_contribution": [],
+              "available_full_participants_with_observed_contribution": [],
+              "capacity_or_compensation_proven": false
+            }
+          },
+          "role_assessment_complete": false,
+          "replacement_assignment": null,
+          "note": "Candidates need explicit Available status, a matching prior dated roster reference, a recent profile and absence from at least one selected team game. Players present in every selected game are listed separately as regular participants, not added options. Prior roster references are not current-roster proof. Missing status is unknown. No contributions are added as an expected team loss.",
+          "roster_rows_sha256": "8e07164f4b98b04978f48ef29c8b7f44b26025d4bb928a86a6ab21d1a55bcdaa"
+        },
+        "away": {
+          "status": "evidence_screen_only",
+          "cutoff_date_exclusive": "2026-12-05",
+          "team_game_count": 10,
+          "players": [
+            {
+              "player_id": "1629660",
+              "source_name": null,
+              "reported_status": null,
+              "availability_evidence": "not_verified",
+              "prior_roster_relation": "matching_prior_team",
+              "roster_as_of_date": "2026-12-04",
+              "prior_reference_age_days": 1,
+              "current_team_membership_verified": false,
+              "participation_share": 0.7,
+              "appeared_in_all_selected_games": false,
+              "recorded_fga_share": 0.13233601841196777,
+              "recorded_fga_rank": 2,
+              "candidate_for_further_role_review": false,
+              "available_full_participation": false,
+              "replacement_confirmed": false,
+              "recent_profile": {
+                "player_id": "1629660",
+                "observed_records": 7,
+                "latest_game_date": "2026-12-02",
+                "mean_per_record": {
+                  "pts": 17.428571428571427,
+                  "fga": 16.428571428571427,
+                  "fg3a": 7.142857142857143,
+                  "ast": 4.428571428571429,
+                  "reb": 3.5714285714285716
+                },
+                "current_availability": "not_inferred",
+                "replacement_suitability": "not_assessed"
+              }
+            },
+            {
+              "player_id": "1630191",
+              "source_name": null,
+              "reported_status": null,
+              "availability_evidence": "not_verified",
+              "prior_roster_relation": "matching_prior_team",
+              "roster_as_of_date": "2026-12-04",
+              "prior_reference_age_days": 1,
+              "current_team_membership_verified": false,
+              "participation_share": 0.7,
+              "appeared_in_all_selected_games": false,
+              "recorded_fga_share": 0.06674338319907941,
+              "recorded_fga_rank": 7,
+              "candidate_for_further_role_review": false,
+              "available_full_participation": false,
+              "replacement_confirmed": false,
+              "recent_profile": {
+                "player_id": "1630191",
+                "observed_records": 7,
+                "latest_game_date": "2026-12-02",
+                "mean_per_record": {
+                  "pts": 9.714285714285714,
+                  "fga": 8.285714285714286,
+                  "fg3a": 3.0,
+                  "ast": 0.42857142857142855,
+                  "reb": 4.571428571428571
+                },
+                "current_availability": "not_inferred",
+                "replacement_suitability": "not_assessed"
+              }
+            },
+            {
+              "player_id": "1630590",
+              "source_name": "Pippen Jr., Scotty",
+              "reported_status": "Out",
+              "availability_evidence": "reported_out",
+              "prior_roster_relation": "matching_prior_team",
+              "roster_as_of_date": "2026-12-04",
+              "prior_reference_age_days": 1,
+              "current_team_membership_verified": false,
+              "participation_share": null,
+              "appeared_in_all_selected_games": null,
+              "recorded_fga_share": null,
+              "recorded_fga_rank": null,
+              "candidate_for_further_role_review": false,
+              "available_full_participation": false,
+              "replacement_confirmed": false,
+              "recent_profile": null
+            },
+            {
+              "player_id": "1631200",
+              "source_name": null,
+              "reported_status": null,
+              "availability_evidence": "not_verified",
+              "prior_roster_relation": "matching_prior_team",
+              "roster_as_of_date": "2026-12-04",
+              "prior_reference_age_days": 1,
+              "current_team_membership_verified": false,
+              "participation_share": 1.0,
+              "appeared_in_all_selected_games": true,
+              "recorded_fga_share": 0.05638665132336018,
+              "recorded_fga_rank": 8,
+              "candidate_for_further_role_review": false,
+              "available_full_participation": false,
+              "replacement_confirmed": false,
+              "recent_profile": {
+                "player_id": "1631200",
+                "observed_records": 10,
+                "latest_game_date": "2026-12-02",
+                "mean_per_record": {
+                  "pts": 6.0,
+                  "fga": 4.9,
+                  "fg3a": 2.4,
+                  "ast": 1.2,
+                  "reb": 3.0
+                },
+                "current_availability": "not_inferred",
+                "replacement_suitability": "not_assessed"
+              }
+            },
+            {
+              "player_id": "1641707",
+              "source_name": null,
+              "reported_status": null,
+              "availability_evidence": "not_verified",
+              "prior_roster_relation": "matching_prior_team",
+              "roster_as_of_date": "2026-12-04",
+              "prior_reference_age_days": 1,
+              "current_team_membership_verified": false,
+              "participation_share": 1.0,
+              "appeared_in_all_selected_games": true,
+              "recorded_fga_share": 0.08285385500575373,
+              "recorded_fga_rank": 5,
+              "candidate_for_further_role_review": false,
+              "available_full_participation": false,
+              "replacement_confirmed": false,
+              "recent_profile": {
+                "player_id": "1641707",
+                "observed_records": 10,
+                "latest_game_date": "2026-12-02",
+                "mean_per_record": {
+                  "pts": 9.7,
+                  "fga": 7.2,
+                  "fg3a": 3.3,
+                  "ast": 0.9,
+                  "reb": 3.7
+                },
+                "current_availability": "not_inferred",
+                "replacement_suitability": "not_assessed"
+              }
+            },
+            {
+              "player_id": "1641713",
+              "source_name": "Jackson, GG",
+              "reported_status": "Out",
+              "availability_evidence": "reported_out",
+              "prior_roster_relation": "matching_prior_team",
+              "roster_as_of_date": "2026-12-04",
+              "prior_reference_age_days": 1,
+              "current_team_membership_verified": false,
+              "participation_share": null,
+              "appeared_in_all_selected_games": null,
+              "recorded_fga_share": null,
+              "recorded_fga_rank": null,
+              "candidate_for_further_role_review": false,
+              "available_full_participation": false,
+              "replacement_confirmed": false,
+              "recent_profile": null
+            },
+            {
+              "player_id": "1641744",
+              "source_name": null,
+              "reported_status": null,
+              "availability_evidence": "not_verified",
+              "prior_roster_relation": "matching_prior_team",
+              "roster_as_of_date": "2026-12-04",
+              "prior_reference_age_days": 1,
+              "current_team_membership_verified": false,
+              "participation_share": 0.7,
+              "appeared_in_all_selected_games": false,
+              "recorded_fga_share": 0.04833141542002301,
+              "recorded_fga_rank": 10,
+              "candidate_for_further_role_review": false,
+              "available_full_participation": false,
+              "replacement_confirmed": false,
+              "recent_profile": {
+                "player_id": "1641744",
+                "observed_records": 7,
+                "latest_game_date": "2026-12-02",
+                "mean_per_record": {
+                  "pts": 10.0,
+                  "fga": 6.0,
+                  "fg3a": 0.0,
+                  "ast": 0.7142857142857143,
+                  "reb": 5.714285714285714
+                },
+                "current_availability": "not_inferred",
+                "replacement_suitability": "not_assessed"
+              }
+            },
+            {
+              "player_id": "1641765",
+              "source_name": null,
+              "reported_status": null,
+              "availability_evidence": "not_verified",
+              "prior_roster_relation": "matching_prior_team",
+              "roster_as_of_date": "2026-12-04",
+              "prior_reference_age_days": 1,
+              "current_team_membership_verified": false,
+              "participation_share": 0.9,
+              "appeared_in_all_selected_games": false,
+              "recorded_fga_share": 0.05523590333716916,
+              "recorded_fga_rank": 9,
+              "candidate_for_further_role_review": false,
+              "available_full_participation": false,
+              "replacement_confirmed": false,
+              "recent_profile": {
+                "player_id": "1641765",
+                "observed_records": 9,
+                "latest_game_date": "2026-12-01",
+                "mean_per_record": {
+                  "pts": 6.666666666666667,
+                  "fga": 5.333333333333333,
+                  "fg3a": 2.3333333333333335,
+                  "ast": 0.6666666666666666,
+                  "reb": 2.888888888888889
+                },
+                "current_availability": "not_inferred",
+                "replacement_suitability": "not_assessed"
+              }
+            },
+            {
+              "player_id": "1642285",
+              "source_name": null,
+              "reported_status": null,
+              "availability_evidence": "not_verified",
+              "prior_roster_relation": "matching_prior_team",
+              "roster_as_of_date": "2026-12-04",
+              "prior_reference_age_days": 1,
+              "current_team_membership_verified": false,
+              "participation_share": 1.0,
+              "appeared_in_all_selected_games": true,
+              "recorded_fga_share": 0.11622554660529344,
+              "recorded_fga_rank": 3,
+              "candidate_for_further_role_review": false,
+              "available_full_participation": false,
+              "replacement_confirmed": false,
+              "recent_profile": {
+                "player_id": "1642285",
+                "observed_records": 10,
+                "latest_game_date": "2026-12-02",
+                "mean_per_record": {
+                  "pts": 14.9,
+                  "fga": 10.1,
+                  "fg3a": 4.7,
+                  "ast": 6.3,
+                  "reb": 3.2
+                },
+                "current_availability": "not_inferred",
+                "replacement_suitability": "not_assessed"
+              }
+            },
+            {
+              "player_id": "1642366",
+              "source_name": null,
+              "reported_status": null,
+              "availability_evidence": "not_verified",
+              "prior_roster_relation": "matching_prior_team",
+              "roster_as_of_date": "2026-12-04",
+              "prior_reference_age_days": 1,
+              "current_team_membership_verified": false,
+              "participation_share": 0.6,
+              "appeared_in_all_selected_games": false,
+              "recorded_fga_share": 0.024165707710011506,
+              "recorded_fga_rank": 12,
+              "candidate_for_further_role_review": false,
+              "available_full_participation": false,
+              "replacement_confirmed": false,
+              "recent_profile": {
+                "player_id": "1642366",
+                "observed_records": 6,
+                "latest_game_date": "2026-11-27",
+                "mean_per_record": {
+                  "pts": 2.8333333333333335,
+                  "fga": 3.5,
+                  "fg3a": 2.1666666666666665,
+                  "ast": 0.3333333333333333,
+                  "reb": 2.5
+                },
+                "current_availability": "not_inferred",
+                "replacement_suitability": "not_assessed"
+              }
+            },
+            {
+              "player_id": "1642377",
+              "source_name": null,
+              "reported_status": null,
+              "availability_evidence": "not_verified",
+              "prior_roster_relation": "matching_prior_team",
+              "roster_as_of_date": "2026-12-04",
+              "prior_reference_age_days": 1,
+              "current_team_membership_verified": false,
+              "participation_share": 1.0,
+              "appeared_in_all_selected_games": true,
+              "recorded_fga_share": 0.08745684695051784,
+              "recorded_fga_rank": 4,
+              "candidate_for_further_role_review": false,
+              "available_full_participation": false,
+              "replacement_confirmed": false,
+              "recent_profile": {
+                "player_id": "1642377",
+                "observed_records": 10,
+                "latest_game_date": "2026-12-02",
+                "mean_per_record": {
+                  "pts": 10.8,
+                  "fga": 7.6,
+                  "fg3a": 3.9,
+                  "ast": 1.1,
+                  "reb": 3.8
+                },
+                "current_availability": "not_inferred",
+                "replacement_suitability": "not_assessed"
+              }
+            },
+            {
+              "player_id": "1642907",
+              "source_name": null,
+              "reported_status": null,
+              "availability_evidence": "not_verified",
+              "prior_roster_relation": "matching_prior_team",
+              "roster_as_of_date": "2026-12-04",
+              "prior_reference_age_days": 1,
+              "current_team_membership_verified": false,
+              "participation_share": 1.0,
+              "appeared_in_all_selected_games": true,
+              "recorded_fga_share": 0.15995397008055237,
+              "recorded_fga_rank": 1,
+              "candidate_for_further_role_review": false,
+              "available_full_participation": false,
+              "replacement_confirmed": false,
+              "recent_profile": {
+                "player_id": "1642907",
+                "observed_records": 10,
+                "latest_game_date": "2026-12-02",
+                "mean_per_record": {
+                  "pts": 18.4,
+                  "fga": 13.9,
+                  "fg3a": 6.5,
+                  "ast": 3.5,
+                  "reb": 7.0
+                },
+                "current_availability": "not_inferred",
+                "replacement_suitability": "not_assessed"
+              }
+            },
+            {
+              "player_id": "1642914",
+              "source_name": null,
+              "reported_status": null,
+              "availability_evidence": "not_verified",
+              "prior_roster_relation": "matching_prior_team",
+              "roster_as_of_date": "2026-12-04",
+              "prior_reference_age_days": 1,
+              "current_team_membership_verified": false,
+              "participation_share": 0.9,
+              "appeared_in_all_selected_games": false,
+              "recorded_fga_share": 0.0805523590333717,
+              "recorded_fga_rank": 6,
+              "candidate_for_further_role_review": false,
+              "available_full_participation": false,
+              "replacement_confirmed": false,
+              "recent_profile": {
+                "player_id": "1642914",
+                "observed_records": 9,
+                "latest_game_date": "2026-12-02",
+                "mean_per_record": {
+                  "pts": 7.555555555555555,
+                  "fga": 7.777777777777778,
+                  "fg3a": 3.0,
+                  "ast": 4.333333333333333,
+                  "reb": 3.4444444444444446
+                },
+                "current_availability": "not_inferred",
+                "replacement_suitability": "not_assessed"
+              }
+            },
+            {
+              "player_id": "1642942",
+              "source_name": null,
+              "reported_status": null,
+              "availability_evidence": "not_verified",
+              "prior_roster_relation": "matching_prior_team",
+              "roster_as_of_date": "2026-12-04",
+              "prior_reference_age_days": 1,
+              "current_team_membership_verified": false,
+              "participation_share": 0.8,
+              "appeared_in_all_selected_games": false,
+              "recorded_fga_share": 0.01611047180667434,
+              "recorded_fga_rank": 14,
+              "candidate_for_further_role_review": false,
+              "available_full_participation": false,
+              "replacement_confirmed": false,
+              "recent_profile": {
+                "player_id": "1642942",
+                "observed_records": 8,
+                "latest_game_date": "2026-12-02",
+                "mean_per_record": {
+                  "pts": 1.375,
+                  "fga": 1.75,
+                  "fg3a": 0.75,
+                  "ast": 1.625,
+                  "reb": 2.0
+                },
+                "current_availability": "not_inferred",
+                "replacement_suitability": "not_assessed"
+              }
+            },
+            {
+              "player_id": "1643133",
+              "source_name": null,
+              "reported_status": null,
+              "availability_evidence": "not_verified",
+              "prior_roster_relation": "matching_prior_team",
+              "roster_as_of_date": "2026-12-04",
+              "prior_reference_age_days": 1,
+              "current_team_membership_verified": false,
+              "participation_share": 0.4,
+              "appeared_in_all_selected_games": false,
+              "recorded_fga_share": 0.00805523590333717,
+              "recorded_fga_rank": 15,
+              "candidate_for_further_role_review": false,
+              "available_full_participation": false,
+              "replacement_confirmed": false,
+              "recent_profile": {
+                "player_id": "1643133",
+                "observed_records": 4,
+                "latest_game_date": "2026-12-02",
+                "mean_per_record": {
+                  "pts": 1.75,
+                  "fga": 1.75,
+                  "fg3a": 0.0,
+                  "ast": 0.5,
+                  "reb": 2.0
+                },
+                "current_availability": "not_inferred",
+                "replacement_suitability": "not_assessed"
+              }
+            },
+            {
+              "player_id": "1643409",
+              "source_name": "Boozer, Cameron",
+              "reported_status": "Out",
+              "availability_evidence": "reported_out",
+              "prior_roster_relation": "matching_prior_team",
+              "roster_as_of_date": "2026-12-04",
+              "prior_reference_age_days": 1,
+              "current_team_membership_verified": false,
+              "participation_share": 0.3,
+              "appeared_in_all_selected_games": false,
+              "recorded_fga_share": 0.04142692750287687,
+              "recorded_fga_rank": 11,
+              "candidate_for_further_role_review": false,
+              "available_full_participation": false,
+              "replacement_confirmed": false,
+              "recent_profile": {
+                "player_id": "1643409",
+                "observed_records": 3,
+                "latest_game_date": "2026-11-19",
+                "mean_per_record": {
+                  "pts": 21.0,
+                  "fga": 12.0,
+                  "fg3a": 5.333333333333333,
+                  "ast": 5.666666666666667,
+                  "reb": 7.0
+                },
+                "current_availability": "not_inferred",
+                "replacement_suitability": "not_assessed"
+              }
+            },
+            {
+              "player_id": "1643510",
+              "source_name": null,
+              "reported_status": null,
+              "availability_evidence": "not_verified",
+              "prior_roster_relation": "matching_prior_team",
+              "roster_as_of_date": "2026-12-04",
+              "prior_reference_age_days": 1,
+              "current_team_membership_verified": false,
+              "participation_share": 0.3,
+              "appeared_in_all_selected_games": false,
+              "recorded_fga_share": 0.005753739930955121,
+              "recorded_fga_rank": 16,
+              "candidate_for_further_role_review": false,
+              "available_full_participation": false,
+              "replacement_confirmed": false,
+              "recent_profile": {
+                "player_id": "1643510",
+                "observed_records": 3,
+                "latest_game_date": "2026-11-25",
+                "mean_per_record": {
+                  "pts": 1.6666666666666667,
+                  "fga": 1.6666666666666667,
+                  "fg3a": 1.3333333333333333,
+                  "ast": 0.0,
+                  "reb": 0.6666666666666666
+                },
+                "current_availability": "not_inferred",
+                "replacement_suitability": "not_assessed"
+              }
+            },
+            {
+              "player_id": "1643563",
+              "source_name": "Saunders, Richie",
+              "reported_status": "Out",
+              "availability_evidence": "reported_out",
+              "prior_roster_relation": "matching_prior_team",
+              "roster_as_of_date": "2026-12-04",
+              "prior_reference_age_days": 1,
+              "current_team_membership_verified": false,
+              "participation_share": null,
+              "appeared_in_all_selected_games": null,
+              "recorded_fga_share": null,
+              "recorded_fga_rank": null,
+              "candidate_for_further_role_review": false,
+              "available_full_participation": false,
+              "replacement_confirmed": false,
+              "recent_profile": null
+            },
+            {
+              "player_id": "203924",
+              "source_name": "Grant, Jerami",
+              "reported_status": "Out",
+              "availability_evidence": "reported_out",
+              "prior_roster_relation": "matching_prior_team",
+              "roster_as_of_date": "2026-12-04",
+              "prior_reference_age_days": 1,
+              "current_team_membership_verified": false,
+              "participation_share": 0.3,
+              "appeared_in_all_selected_games": false,
+              "recorded_fga_share": 0.018411967779056387,
+              "recorded_fga_rank": 13,
+              "candidate_for_further_role_review": false,
+              "available_full_participation": false,
+              "replacement_confirmed": false,
+              "recent_profile": {
+                "player_id": "203924",
+                "observed_records": 3,
+                "latest_game_date": "2026-11-19",
+                "mean_per_record": {
+                  "pts": 6.333333333333333,
+                  "fga": 5.333333333333333,
+                  "fg3a": 3.3333333333333335,
+                  "ast": 1.0,
+                  "reb": 0.3333333333333333
+                },
+                "current_availability": "not_inferred",
+                "replacement_suitability": "not_assessed"
+              }
+            }
+          ],
+          "candidate_count": 0,
+          "available_full_participation_count": 0,
+          "contribution_dimensions": {
+            "fga": {
+              "reported_out_observed_contributors": [
+                {
+                  "player_id": "1643409",
+                  "mean_per_record": 12.0,
+                  "observed_records": 3
+                },
+                {
+                  "player_id": "203924",
+                  "mean_per_record": 5.333333333333333,
+                  "observed_records": 3
+                }
+              ],
+              "conditional_observed_contributors": [],
+              "review_candidates_with_observed_contribution": [],
+              "available_full_participants_with_observed_contribution": [],
+              "capacity_or_compensation_proven": false
+            },
+            "fg3a": {
+              "reported_out_observed_contributors": [
+                {
+                  "player_id": "1643409",
+                  "mean_per_record": 5.333333333333333,
+                  "observed_records": 3
+                },
+                {
+                  "player_id": "203924",
+                  "mean_per_record": 3.3333333333333335,
+                  "observed_records": 3
+                }
+              ],
+              "conditional_observed_contributors": [],
+              "review_candidates_with_observed_contribution": [],
+              "available_full_participants_with_observed_contribution": [],
+              "capacity_or_compensation_proven": false
+            },
+            "ast": {
+              "reported_out_observed_contributors": [
+                {
+                  "player_id": "1643409",
+                  "mean_per_record": 5.666666666666667,
+                  "observed_records": 3
+                },
+                {
+                  "player_id": "203924",
+                  "mean_per_record": 1.0,
+                  "observed_records": 3
+                }
+              ],
+              "conditional_observed_contributors": [],
+              "review_candidates_with_observed_contribution": [],
+              "available_full_participants_with_observed_contribution": [],
+              "capacity_or_compensation_proven": false
+            },
+            "reb": {
+              "reported_out_observed_contributors": [
+                {
+                  "player_id": "1643409",
+                  "mean_per_record": 7.0,
+                  "observed_records": 3
+                },
+                {
+                  "player_id": "203924",
+                  "mean_per_record": 0.3333333333333333,
+                  "observed_records": 3
+                }
+              ],
+              "conditional_observed_contributors": [],
+              "review_candidates_with_observed_contribution": [],
+              "available_full_participants_with_observed_contribution": [],
+              "capacity_or_compensation_proven": false
+            }
+          },
+          "role_assessment_complete": false,
+          "replacement_assignment": null,
+          "note": "Candidates need explicit Available status, a matching prior dated roster reference, a recent profile and absence from at least one selected team game. Players present in every selected game are listed separately as regular participants, not added options. Prior roster references are not current-roster proof. Missing status is unknown. No contributions are added as an expected team loss.",
+          "roster_rows_sha256": "9ac8978dd4d8e865e38fd3e71d4facdbf1350439d23fe72c0c6ec2277f316e08"
+        }
+      },
+      "offer_bridge": {
+        "status": "offers_bound_unassessed",
+        "selection_count": 6,
+        "team_context": {
+          "home": {
+            "personnel_status": "reported_statuses_only",
+            "reported_status_counts": {
+              "Questionable": 2,
+              "Out": 4
+            },
+            "unresolved_identity_names": [
+              "Yang, Hansen"
+            ],
+            "rest_days": 1,
+            "reported_out_recorded_fga_share": 0.11431742508324085,
+            "reported_out_without_profile": 2,
+            "conditional_recorded_fga_share": 0.16759156492785793,
+            "conditional_without_profile": 0,
+            "candidate_names": [],
+            "share_note": "Shares are recorded attempt shares of named players in the selected recent window; they are not expected loss or impact."
+          },
+          "away": {
+            "personnel_status": "reported_statuses_only",
+            "reported_status_counts": {
+              "Out": 6
+            },
+            "unresolved_identity_names": [
+              "Lopez, Karim"
+            ],
+            "rest_days": 2,
+            "reported_out_recorded_fga_share": 0.05983889528193326,
+            "reported_out_without_profile": 3,
+            "conditional_recorded_fga_share": 0.0,
+            "conditional_without_profile": 0,
+            "candidate_names": [],
+            "share_note": "Shares are recorded attempt shares of named players in the selected recent window; they are not expected loss or impact."
+          }
+        },
+        "game_gaps": [
+          "role_assessment_incomplete",
+          "opponent_adjustment_missing",
+          "independent_line_probabilities_missing"
+        ],
+        "selections": [
+          {
+            "market": "moneyline",
+            "side": "away",
+            "line": null,
+            "provider_count": 1,
+            "best_odds": 2.46,
+            "best_bookmakers": [
+              "Draft Kings"
+            ],
+            "oldest_observation_age_minutes": 0.7133621833333332,
+            "prices": [
+              {
+                "bookmaker": "Draft Kings",
+                "odds": 2.46,
+                "observed_at_utc": "2026-12-05T10:30:03.261451+00:00",
+                "price_status": "indirect_reference_time_unknown",
+                "price_timestamp_utc": null,
+                "rules_verified": false,
+                "calculation_status": "computed_reference_only",
+                "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261205"
+              }
+            ],
+            "paper_reference": {
+              "p_experimental": 0.44727891156462585,
+              "validated": false,
+              "usable_for_filter": false
+            },
+            "gaps": [
+              "independent_line_probability_missing",
+              "calibration_unvalidated",
+              "offer_rules_unverified",
+              "price_time_unknown",
+              "single_provider_reference"
+            ],
+            "assessment": {
+              "status": "UNGEPRUEFT",
+              "reason": "no independent line probability or validated calibration",
+              "color": null,
+              "recommendation": null
+            }
+          },
+          {
+            "market": "moneyline",
+            "side": "home",
+            "line": null,
+            "provider_count": 1,
+            "best_odds": 1.5747126436781609,
+            "best_bookmakers": [
+              "Draft Kings"
+            ],
+            "oldest_observation_age_minutes": 0.7133621833333332,
+            "prices": [
+              {
+                "bookmaker": "Draft Kings",
+                "odds": 1.5747126436781609,
+                "observed_at_utc": "2026-12-05T10:30:03.261451+00:00",
+                "price_status": "indirect_reference_time_unknown",
+                "price_timestamp_utc": null,
+                "rules_verified": false,
+                "calculation_status": "computed_reference_only",
+                "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261205"
+              }
+            ],
+            "paper_reference": {
+              "p_experimental": 0.5527210884353742,
+              "validated": false,
+              "usable_for_filter": false
+            },
+            "gaps": [
+              "independent_line_probability_missing",
+              "calibration_unvalidated",
+              "offer_rules_unverified",
+              "price_time_unknown",
+              "single_provider_reference"
+            ],
+            "assessment": {
+              "status": "UNGEPRUEFT",
+              "reason": "no independent line probability or validated calibration",
+              "color": null,
+              "recommendation": null
+            }
+          },
+          {
+            "market": "spread",
+            "side": "away",
+            "line": 4.5,
+            "provider_count": 1,
+            "best_odds": 1.8695652173913042,
+            "best_bookmakers": [
+              "Draft Kings"
+            ],
+            "oldest_observation_age_minutes": 0.7133621833333332,
+            "prices": [
+              {
+                "bookmaker": "Draft Kings",
+                "odds": 1.8695652173913042,
+                "observed_at_utc": "2026-12-05T10:30:03.261451+00:00",
+                "price_status": "indirect_reference_time_unknown",
+                "price_timestamp_utc": null,
+                "rules_verified": false,
+                "calculation_status": "computed_reference_only",
+                "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261205"
+              }
+            ],
+            "paper_reference": {
+              "p_experimental": 0.5773809523809523,
+              "validated": false,
+              "usable_for_filter": false
+            },
+            "gaps": [
+              "independent_line_probability_missing",
+              "calibration_unvalidated",
+              "offer_rules_unverified",
+              "price_time_unknown",
+              "single_provider_reference"
+            ],
+            "assessment": {
+              "status": "UNGEPRUEFT",
+              "reason": "no independent line probability or validated calibration",
+              "color": null,
+              "recommendation": null
+            }
+          },
+          {
+            "market": "spread",
+            "side": "home",
+            "line": -4.5,
+            "provider_count": 1,
+            "best_odds": 1.9523809523809523,
+            "best_bookmakers": [
+              "Draft Kings"
+            ],
+            "oldest_observation_age_minutes": 0.7133621833333332,
+            "prices": [
+              {
+                "bookmaker": "Draft Kings",
+                "odds": 1.9523809523809523,
+                "observed_at_utc": "2026-12-05T10:30:03.261451+00:00",
+                "price_status": "indirect_reference_time_unknown",
+                "price_timestamp_utc": null,
+                "rules_verified": false,
+                "calculation_status": "computed_reference_only",
+                "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261205"
+              }
+            ],
+            "paper_reference": {
+              "p_experimental": 0.4226190476190476,
+              "validated": false,
+              "usable_for_filter": false
+            },
+            "gaps": [
+              "independent_line_probability_missing",
+              "calibration_unvalidated",
+              "offer_rules_unverified",
+              "price_time_unknown",
+              "single_provider_reference"
+            ],
+            "assessment": {
+              "status": "UNGEPRUEFT",
+              "reason": "no independent line probability or validated calibration",
+              "color": null,
+              "recommendation": null
+            }
+          },
+          {
+            "market": "total",
+            "side": "over",
+            "line": 223.5,
+            "provider_count": 1,
+            "best_odds": 1.8695652173913042,
+            "best_bookmakers": [
+              "Draft Kings"
+            ],
+            "oldest_observation_age_minutes": 0.7133621833333332,
+            "prices": [
+              {
+                "bookmaker": "Draft Kings",
+                "odds": 1.8695652173913042,
+                "observed_at_utc": "2026-12-05T10:30:03.261451+00:00",
+                "price_status": "indirect_reference_time_unknown",
+                "price_timestamp_utc": null,
+                "rules_verified": false,
+                "calculation_status": "computed_reference_only",
+                "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261205"
+              }
+            ],
+            "paper_reference": {
+              "p_experimental": 0.4064625850340136,
+              "validated": false,
+              "usable_for_filter": false
+            },
+            "gaps": [
+              "independent_line_probability_missing",
+              "calibration_unvalidated",
+              "offer_rules_unverified",
+              "price_time_unknown",
+              "single_provider_reference"
+            ],
+            "assessment": {
+              "status": "UNGEPRUEFT",
+              "reason": "no independent line probability or validated calibration",
+              "color": null,
+              "recommendation": null
+            }
+          },
+          {
+            "market": "total",
+            "side": "under",
+            "line": 223.5,
+            "provider_count": 1,
+            "best_odds": 1.9523809523809523,
+            "best_bookmakers": [
+              "Draft Kings"
+            ],
+            "oldest_observation_age_minutes": 0.7133621833333332,
+            "prices": [
+              {
+                "bookmaker": "Draft Kings",
+                "odds": 1.9523809523809523,
+                "observed_at_utc": "2026-12-05T10:30:03.261451+00:00",
+                "price_status": "indirect_reference_time_unknown",
+                "price_timestamp_utc": null,
+                "rules_verified": false,
+                "calculation_status": "computed_reference_only",
+                "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261205"
+              }
+            ],
+            "paper_reference": {
+              "p_experimental": 0.5935374149659864,
+              "validated": false,
+              "usable_for_filter": false
+            },
+            "gaps": [
+              "independent_line_probability_missing",
+              "calibration_unvalidated",
+              "offer_rules_unverified",
+              "price_time_unknown",
+              "single_provider_reference"
+            ],
+            "assessment": {
+              "status": "UNGEPRUEFT",
+              "reason": "no independent line probability or validated calibration",
+              "color": null,
+              "recommendation": null
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "analysis_complete": false,
+  "betting_release": false,
+  "run_id": "47509701825",
+  "source_commit_sha": "f7ddffc756a728df791cee4b9ce65d8c1bb22c1b",
+  "personnel_evidence": {
+    "status": "bound_snapshot_only",
+    "published_at_utc": "2026-12-05T06:15:00+00:00",
+    "source": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-05_01_15AM.pdf",
+    "raw_sha256": "3a90702a9fed220dfcb9580b98368c200c1081ab25afef3a2af6fb64ed4cea0f",
+    "players_sha256": "d68e3fc807129f1075ed6b360f7aa611df1e29ca5cd3d0c20645b55b15f8aae5",
+    "identities_sha256": "ec7ffabcd1ca10d3b6f2ef22360a24b1b51f7aed1cd4a35870e44a39a647d4d6",
+    "latest_available_verified": false,
+    "role_assessment_complete": false,
+    "historical_publication_verified": false
+  },
+  "role_profiles": {
+    "status": "observed_contributions_only",
+    "source": "https://basketball-data.billmill.org/nba/nba.duckdb",
+    "read_only": true,
+    "source_read_attempted": true,
+    "role_assessment_complete": false,
+    "limitations": [
+      "Last ten source-known completed regular-season team games; no independent completion or publication verification.",
+      "Means use returned player records, not assumed appearances. Missing rows are not zero-filled or labelled injured.",
+      "Attempts, assists and rebounds describe recorded contributions, not causal impact or complete basketball roles.",
+      "Recent teammates are not verified current roster members, available replacements or lineup-compatible substitutes.",
+      "No minutes conversion, scenario weights, point adjustments or probability changes."
+    ],
+    "team_profiles": 4,
+    "errors": []
+  },
+  "replacement_review": {
+    "status": "evidence_screen_only",
+    "source": "https://basketball-data.billmill.org/nba/nba.duckdb",
+    "read_only": true,
+    "source_read_attempted": true,
+    "role_assessment_complete": false,
+    "historical_publication_verified": false,
+    "team_reviews": 4,
+    "errors": []
+  },
+  "offer_bridge": {
+    "status": "offers_bound_unassessed",
+    "errors": [],
+    "games_bound": 2,
+    "selection_count": 12,
+    "analysis_complete": false
+  }
+}
