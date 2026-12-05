@@ -1,11 +1,11 @@
 # Strukturierte Spielerstatus-Daten
 
-Verarbeitungszeit UTC: 2026-12-05T21:57:47.175824+00:00
+Verarbeitungszeit UTC: 2026-12-05T22:20:02.754992+00:00
 Ausfuehrung erfolgreich: True
 Namenskandidaten ohne verifizierte Spieler-ID. Keine Rollenbewertung oder Wettfreigabe.
 
-Quellenzeit UTC: 2026-12-05T21:45:00+00:00
-Datensaetze: 29; ungeklaerte Abschnitte: 1
+Quellenzeit UTC: 2026-12-05T22:15:00+00:00
+Datensaetze: 39; ungeklaerte Abschnitte: 1
 [Vollstaendige Datensaetze und Originaltext](players_latest.json) | [Quellbericht](latest.json)
 
 ## 2026-12-05 BOS DET DET
@@ -88,11 +88,15 @@ Offene Parserbefunde: keine
 | Penda, Noah | Out | Injury/Illness -Right Partially Torn Hamstring |
 
 ## 2026-12-06 ORL CLE CLE
-Quellenstatus: not_submitted; Parser vollstaendig: True
+Quellenstatus: reported_raw; Parser vollstaendig: True
 Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Allen, Jarrett | Questionable | Injury/Illness -Right Oblique Strain |
+| Mobley, Evan | Out | Injury/Illness -Left Great Toe Sprain |
+| Omier, Norchad | Out | G League -Two-Way |
+| Tomlin, Nae&#x27;Qwan | Out | Injury/Illness -Low Back Stress Reaction |
 
 ## 2026-12-06 WAS NYK WAS
 Quellenstatus: reported_raw; Parser vollstaendig: True
@@ -108,11 +112,13 @@ Offene Parserbefunde: keine
 | Watkins, Jamir | Out | Injury/Illness -Left ACL Repair / Surgery |
 
 ## 2026-12-06 WAS NYK NYK
-Quellenstatus: not_submitted; Parser vollstaendig: True
+Quellenstatus: reported_raw; Parser vollstaendig: True
 Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Anunoby, OG | Questionable | Injury/Illness -Right Hamstring Tightness |
+| Clarkson, Jordan | Out | Injury/Illness -Right Plantar Fasciitis |
 
 ## 2026-12-06 LAC MIN LAC
 Quellenstatus: not_submitted; Parser vollstaendig: True
@@ -122,11 +128,15 @@ Offene Parserbefunde: keine
 |---|---|---|
 
 ## 2026-12-06 LAC MIN MIN
-Quellenstatus: not_submitted; Parser vollstaendig: True
+Quellenstatus: reported_raw; Parser vollstaendig: True
 Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Ball, LaMelo | Out | Injury/Illness -Left Ankle Sprain |
+| Clark, Jaylen | Out | Injury/Illness -Right Hamstring Strain |
+| DiVincenzo, Donte | Out | Injury/Illness -Right Achilles Tendon Repair / Surgery |
+| Edwards, Anthony | Out | Injury/Illness -Right Knee Arthroscopy |
 
 ## 2026-12-06 LAL OKC LAL
 Quellenstatus: not_submitted; Parser vollstaendig: True

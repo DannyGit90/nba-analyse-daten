@@ -1,11 +1,11 @@
 # Spieler-ID-Zuordnungen
 
-Verarbeitungszeit UTC: 2026-12-05T21:57:48.814565+00:00
+Verarbeitungszeit UTC: 2026-12-05T22:20:05.342669+00:00
 Ausfuehrung erfolgreich: True
 Datenbankabgleich, keine sportliche Bewertung und keine Wettfreigabe.
 
-Datensaetze: 29; zugeordnet: 21; offen: 8
-Ungeklaerte Quellabschnitte: 1; nicht eingereicht: 12
+Datensaetze: 39; zugeordnet: 31; offen: 8
+Ungeklaerte Quellabschnitte: 1; nicht eingereicht: 9
 [Quellen und Abgleichdetails](identities_latest.json) | [Spielerstatus](players_latest.md)
 
 | Spieltag ET / Partie / Team | Namenskandidat | Datenbankname | Spieler-ID (DB) | Abgleichstatus | Kaderdatum |
@@ -33,12 +33,22 @@ Ungeklaerte Quellabschnitte: 1; nicht eingereicht: 12
 | 2026-12-06 ORL CLE ORL | Morales, Alex | Alex Morales | 1631457 | unique_exact_name_and_prior_team_reference | 2026-12-04 |
 | 2026-12-06 ORL CLE ORL | Nelson, Izaiyah | Izaiyah Nelson | 1643593 | unique_exact_name_and_prior_team_reference | 2026-12-04 |
 | 2026-12-06 ORL CLE ORL | Penda, Noah | Noah Penda | 1642869 | unique_exact_name_and_prior_team_reference | 2026-12-04 |
+| 2026-12-06 ORL CLE CLE | Allen, Jarrett | Jarrett Allen | 1628386 | unique_exact_name_and_prior_team_reference | 2026-12-04 |
+| 2026-12-06 ORL CLE CLE | Mobley, Evan | Evan Mobley | 1630596 | unique_exact_name_and_prior_team_reference | 2026-12-04 |
+| 2026-12-06 ORL CLE CLE | Omier, Norchad | Norchad Omier | 1641807 | unique_exact_name_and_prior_team_reference | 2026-12-04 |
+| 2026-12-06 ORL CLE CLE | Tomlin, Nae&#x27;Qwan | Nae&#x27;Qwan Tomlin | 1641772 | unique_exact_name_and_prior_team_reference | 2026-12-04 |
 | 2026-12-06 WAS NYK WAS | Ayton, Deandre | Deandre Ayton | 1629028 | unique_exact_name_and_prior_team_reference | 2026-12-04 |
 | 2026-12-06 WAS NYK WAS | Beekman, Reece | Reece Beekman | 1641736 | unique_exact_name_and_prior_team_reference | 2026-12-04 |
 | 2026-12-06 WAS NYK WAS | Champagnie, Justin | Justin Champagnie | 1630551 | unique_exact_name_and_prior_team_reference | 2026-12-04 |
 | 2026-12-06 WAS NYK WAS | Okpara, Felix | Felix Okpara | 1643590 | unique_exact_name_and_prior_team_reference | 2026-12-04 |
 | 2026-12-06 WAS NYK WAS | Vukcevic, Tristan | - | - | name_not_found | - |
 | 2026-12-06 WAS NYK WAS | Watkins, Jamir | Jamir Watkins | 1642364 | unique_exact_name_and_prior_team_reference | 2026-12-04 |
+| 2026-12-06 WAS NYK NYK | Anunoby, OG | OG Anunoby | 1628384 | unique_exact_name_and_prior_team_reference | 2026-12-04 |
+| 2026-12-06 WAS NYK NYK | Clarkson, Jordan | Jordan Clarkson | 203903 | unique_exact_name_and_prior_team_reference | 2026-12-04 |
+| 2026-12-06 LAC MIN MIN | Ball, LaMelo | LaMelo Ball | 1630163 | unique_exact_name_and_prior_team_reference | 2026-12-04 |
+| 2026-12-06 LAC MIN MIN | Clark, Jaylen | Jaylen Clark | 1641740 | unique_exact_name_and_prior_team_reference | 2026-12-04 |
+| 2026-12-06 LAC MIN MIN | DiVincenzo, Donte | Donte DiVincenzo | 1628978 | unique_exact_name_and_prior_team_reference | 2026-12-04 |
+| 2026-12-06 LAC MIN MIN | Edwards, Anthony | Anthony Edwards | 1630162 | unique_exact_name_and_prior_team_reference | 2026-12-04 |
 
 Only named source records are matched, not all roster players. Missing source entries do not mean healthy.
 Database matches use the exact policy from 5a and earlier dated team references; not independent identity-registry or historical publication verification.

@@ -1,6 +1,6 @@
 # Automatischer offizieller Personalstand
 
-Pruefzeit UTC: 2026-12-05T21:57:46.298572+00:00
+Pruefzeit UTC: 2026-12-05T22:20:01.720119+00:00
 Erfassung: captured_raw
 Keine Personalkorrektur, Empfehlung oder Wettfreigabe.
 
@@ -8,8 +8,8 @@ Tagesbericht ergaenzt: True
 
 [Letzter gesicherter Stand, nicht als neuer Abruf zu verstehen](last_good.json)
 
-Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-05_04_45PM.pdf
-Berichtszeit UTC: 2026-12-05T21:45:00+00:00
+Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-05_05_15PM.pdf
+Berichtszeit UTC: 2026-12-05T22:15:00+00:00
 
 ## 2026-12-05 BOS@DET DET
 Quellenstatus: reported_raw
@@ -253,9 +253,45 @@ Torn
 Hamstring</pre>
 
 ## 2026-12-06 ORL@CLE CLE
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Allen,
+Jarrett
+Questionable
+Injury/Illness
+-
+Right
+Oblique
+Strain
+
+
+
+Mobley,
+Evan
+Out
+Injury/Illness
+-
+Left
+Great
+Toe
+Sprain
+Omier,
+Norchad
+Out
+G
+League
+-
+Two-
+Way
+Tomlin,
+Nae&#x27;Qwan
+Out
+Injury/Illness
+-
+Low
+Back
+Stress
+Reaction</pre>
 
 ## 2026-12-06 WAS@NYK WAS
 Quellenstatus: reported_raw
@@ -310,9 +346,24 @@ Repair
 Surgery</pre>
 
 ## 2026-12-06 WAS@NYK NYK
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Anunoby,
+OG
+Questionable
+Injury/Illness
+-
+Right
+Hamstring
+Tightness
+Clarkson,
+Jordan
+Out
+Injury/Illness
+-
+Right
+Plantar
+Fasciitis</pre>
 
 ## 2026-12-06 LAC@MIN LAC
 Quellenstatus: not_submitted
@@ -320,9 +371,43 @@ Quellenstatus: not_submitted
 <pre>NOT YET SUBMITTED</pre>
 
 ## 2026-12-06 LAC@MIN MIN
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Ball,
+LaMelo
+Out
+Injury/Illness
+-
+Left
+Ankle
+Sprain
+Clark,
+Jaylen
+Out
+Injury/Illness
+-
+Right
+Hamstring
+Strain
+DiVincenzo,
+Donte
+Out
+Injury/Illness
+-
+Right
+Achilles
+Tendon
+Repair
+/
+Surgery
+Edwards,
+Anthony
+Out
+Injury/Illness
+-
+Right
+Knee
+Arthroscopy</pre>
 
 ## 2026-12-06 LAL@OKC LAL
 Quellenstatus: not_submitted
