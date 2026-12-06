@@ -1,6 +1,6 @@
 # Automatischer offizieller Personalstand
 
-Pruefzeit UTC: 2026-12-06T16:59:28.935964+00:00
+Pruefzeit UTC: 2026-12-06T17:56:48.184379+00:00
 Erfassung: captured_raw
 Keine Personalkorrektur, Empfehlung oder Wettfreigabe.
 
@@ -8,8 +8,8 @@ Tagesbericht ergaenzt: True
 
 [Letzter gesicherter Stand, nicht als neuer Abruf zu verstehen](last_good.json)
 
-Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-06_11_45AM.pdf
-Berichtszeit UTC: 2026-12-06T16:45:00+00:00
+Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-06_12_45PM.pdf
+Berichtszeit UTC: 2026-12-06T17:45:00+00:00
 
 ## 2026-12-06 PHX@HOU PHX
 Quellenstatus: reported_raw
@@ -256,6 +256,12 @@ League
 -
 Two-
 Way
+Thomas,
+Meleek
+Questionable
+Injury/Illness
+-
+Illness
 Tomlin,
 Nae&#x27;Qwan
 Out
@@ -271,7 +277,7 @@ Quellenstatus: reported_raw
 
 <pre>Ayton,
 Deandre
-Questionable
+Out
 Injury/Illness
 -
 Illness
@@ -299,6 +305,9 @@ League
 -
 Two-
 Way
+
+
+
 Vukcevic,
 Tristan
 Out
@@ -307,9 +316,6 @@ Injury/Illness
 Left
 Hip
 Impingement
-
-
-
 Watkins,
 Jamir
 Out
@@ -426,7 +432,13 @@ Injury/Illness
 -
 Right
 Knee
-Arthroscopy</pre>
+Arthroscopy
+McDaniels,
+Jaden
+Questionable
+Injury/Illness
+-
+Illness</pre>
 
 ## 2026-12-06 LAL@OKC LAL
 Quellenstatus: reported_raw
@@ -439,6 +451,9 @@ League
 -
 On
 Assignment
+
+
+
 Grimes,
 Quentin
 Available
@@ -601,6 +616,9 @@ League
 -
 Two-
 Way
+
+
+
 Jones,
 Spencer
 Out

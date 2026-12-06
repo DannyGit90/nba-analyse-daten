@@ -1,10 +1,10 @@
 # Spieler-ID-Zuordnungen
 
-Verarbeitungszeit UTC: 2026-12-06T16:59:31.561819+00:00
+Verarbeitungszeit UTC: 2026-12-06T17:56:50.485202+00:00
 Ausfuehrung erfolgreich: True
 Datenbankabgleich, keine sportliche Bewertung und keine Wettfreigabe.
 
-Datensaetze: 66; zugeordnet: 63; offen: 3
+Datensaetze: 68; zugeordnet: 65; offen: 3
 Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 8
 [Quellen und Abgleichdetails](identities_latest.json) | [Spielerstatus](players_latest.md)
 
@@ -37,6 +37,7 @@ Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 8
 | 2026-12-06 ORL CLE CLE | Allen, Jarrett | Jarrett Allen | 1628386 | unique_exact_name_and_prior_team_reference | 2026-12-05 |
 | 2026-12-06 ORL CLE CLE | Mobley, Evan | Evan Mobley | 1630596 | unique_exact_name_and_prior_team_reference | 2026-12-05 |
 | 2026-12-06 ORL CLE CLE | Omier, Norchad | Norchad Omier | 1641807 | unique_exact_name_and_prior_team_reference | 2026-12-05 |
+| 2026-12-06 ORL CLE CLE | Thomas, Meleek | Meleek Thomas | 1643509 | unique_exact_name_and_prior_team_reference | 2026-12-05 |
 | 2026-12-06 ORL CLE CLE | Tomlin, Nae&#x27;Qwan | Nae&#x27;Qwan Tomlin | 1641772 | unique_exact_name_and_prior_team_reference | 2026-12-05 |
 | 2026-12-06 WAS NYK WAS | Ayton, Deandre | Deandre Ayton | 1629028 | unique_exact_name_and_prior_team_reference | 2026-12-05 |
 | 2026-12-06 WAS NYK WAS | Beekman, Reece | Reece Beekman | 1641736 | unique_exact_name_and_prior_team_reference | 2026-12-05 |
@@ -55,6 +56,7 @@ Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 8
 | 2026-12-06 LAC MIN MIN | Clark, Jaylen | Jaylen Clark | 1641740 | unique_exact_name_and_prior_team_reference | 2026-12-05 |
 | 2026-12-06 LAC MIN MIN | DiVincenzo, Donte | Donte DiVincenzo | 1628978 | unique_exact_name_and_prior_team_reference | 2026-12-05 |
 | 2026-12-06 LAC MIN MIN | Edwards, Anthony | Anthony Edwards | 1630162 | unique_exact_name_and_prior_team_reference | 2026-12-05 |
+| 2026-12-06 LAC MIN MIN | McDaniels, Jaden | Jaden McDaniels | 1630183 | unique_exact_name_and_prior_team_reference | 2026-12-05 |
 | 2026-12-06 LAL OKC LAL | Carr, Cameron | Cameron Carr | 1643418 | unique_exact_name_and_prior_team_reference | 2026-12-05 |
 | 2026-12-06 LAL OKC LAL | Grimes, Quentin | Quentin Grimes | 1629656 | unique_exact_name_and_prior_team_reference | 2026-12-05 |
 | 2026-12-06 LAL OKC LAL | Thybulle, Matisse | Matisse Thybulle | 1629680 | unique_exact_name_and_prior_team_reference | 2026-12-05 |

@@ -1,11 +1,11 @@
 # Strukturierte Spielerstatus-Daten
 
-Verarbeitungszeit UTC: 2026-12-06T16:59:29.483580+00:00
+Verarbeitungszeit UTC: 2026-12-06T17:56:48.678840+00:00
 Ausfuehrung erfolgreich: True
 Namenskandidaten ohne verifizierte Spieler-ID. Keine Rollenbewertung oder Wettfreigabe.
 
-Quellenzeit UTC: 2026-12-06T16:45:00+00:00
-Datensaetze: 66; ungeklaerte Abschnitte: 0
+Quellenzeit UTC: 2026-12-06T17:45:00+00:00
+Datensaetze: 68; ungeklaerte Abschnitte: 0
 [Vollstaendige Datensaetze und Originaltext](players_latest.json) | [Quellbericht](latest.json)
 
 ## 2026-12-06 PHX HOU PHX
@@ -76,6 +76,7 @@ Offene Parserbefunde: keine
 | Allen, Jarrett | Questionable | Injury/Illness -Right Oblique Strain |
 | Mobley, Evan | Out | Injury/Illness -Left Great Toe Sprain |
 | Omier, Norchad | Out | G League -Two-Way |
+| Thomas, Meleek | Questionable | Injury/Illness -Illness |
 | Tomlin, Nae&#x27;Qwan | Out | Injury/Illness -Low Back Stress Reaction |
 
 ## 2026-12-06 WAS NYK WAS
@@ -84,7 +85,7 @@ Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
-| Ayton, Deandre | Questionable | Injury/Illness -Illness |
+| Ayton, Deandre | Out | Injury/Illness -Illness |
 | Beekman, Reece | Out | G League -Two-Way |
 | Champagnie, Justin | Out | Injury/Illness -Right Foot Surgery |
 | Okpara, Felix | Out | G League -Two-Way |
@@ -122,6 +123,7 @@ Offene Parserbefunde: keine
 | Clark, Jaylen | Out | Injury/Illness -Right Hamstring Strain |
 | DiVincenzo, Donte | Out | Injury/Illness -Right Achilles Tendon Repair / Surgery |
 | Edwards, Anthony | Out | Injury/Illness -Right Knee Arthroscopy |
+| McDaniels, Jaden | Questionable | Injury/Illness -Illness |
 
 ## 2026-12-06 LAL OKC LAL
 Quellenstatus: reported_raw; Parser vollstaendig: True
