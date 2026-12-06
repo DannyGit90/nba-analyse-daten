@@ -1,12 +1,12 @@
 {
   "schema": "personnel-records-v1",
-  "generated_at_utc": "2026-12-06T22:24:14.445904+00:00",
+  "generated_at_utc": "2026-12-06T22:57:40.396567+00:00",
   "execution_ok": true,
-  "source": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-06_05_15PM.pdf",
-  "source_checked_at_utc": "2026-12-06T22:24:13.675247+00:00",
-  "source_published_at_utc": "2026-12-06T22:15:00+00:00",
-  "source_retrieved_at_utc": "2026-12-06T22:24:13.675247+00:00",
-  "source_pdf_sha256": "b86945aaf01b2f3b1eea14bb9e837d570ce2ca41ba29438ffa4a85baec8ed754",
+  "source": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-06_05_45PM.pdf",
+  "source_checked_at_utc": "2026-12-06T22:57:39.985255+00:00",
+  "source_published_at_utc": "2026-12-06T22:45:00+00:00",
+  "source_retrieved_at_utc": "2026-12-06T22:57:39.985255+00:00",
+  "source_pdf_sha256": "21195ff2144e31bfcc7148f53aebea8390c44c79343abd57784279607b119f21",
   "sections": [
     {
       "game_date_et": "2026-12-06",
@@ -747,7 +747,7 @@
       "home": "MIN",
       "team": "MIN",
       "status": "reported_raw",
-      "raw_text": "Ball,\nLaMelo\nOut\nInjury/Illness\n-\nLeft\nAnkle\nSprain\nClark,\nJaylen\nOut\nInjury/Illness\n-\nRight\nHamstring\nStrain\nDiVincenzo,\nDonte\nOut\nInjury/Illness\n-\nRight\nAchilles\nTendon\nRepair\n/\nSurgery\nEdwards,\nAnthony\nOut\nInjury/Illness\n-\nRight\nKnee\nArthroscopy\n\n\n\nMcDaniels,\nJaden\nQuestionable\nInjury/Illness\n-\nIllness",
+      "raw_text": "Ball,\nLaMelo\nOut\nInjury/Illness\n-\nLeft\nAnkle\nSprain\nClark,\nJaylen\nOut\nInjury/Illness\n-\nRight\nHamstring\nStrain\nDiVincenzo,\nDonte\nOut\nInjury/Illness\n-\nRight\nAchilles\nTendon\nRepair\n/\nSurgery\nEdwards,\nAnthony\nOut\nInjury/Illness\n-\nRight\nKnee\nArthroscopy\n\n\n\nMcDaniels,\nJaden\nOut\nInjury/Illness\n-\nIllness",
       "players": [
         {
           "name_candidate": "Ball, LaMelo",
@@ -807,8 +807,8 @@
         },
         {
           "name_candidate": "McDaniels, Jaden",
-          "status": "Questionable",
-          "status_raw": "Questionable",
+          "status": "Out",
+          "status_raw": "Out",
           "reason_text": "Injury/Illness -Illness",
           "source_line_start": 39,
           "source_status_line": 41,
@@ -1763,6 +1763,6 @@
     "Parsing completeness is not roster coverage, verified identity, personal impact assessment or recommendation.",
     "Only statuses explicitly present in the official source are represented. An omitted player is not inferred healthy."
   ],
-  "source_snapshot_sha256": "1b95b9b16d7085e5bda002cac066c9a8fbca99d4f99b1538a44e1cfb2d631180",
+  "source_snapshot_sha256": "0c6b17983639cccf03fea9a90cb37f554d573c409956220dd00c7a194ef31c93",
   "raw_report_linked": true
 }

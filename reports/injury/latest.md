@@ -1,6 +1,6 @@
 # Automatischer offizieller Personalstand
 
-Pruefzeit UTC: 2026-12-06T22:24:13.675247+00:00
+Pruefzeit UTC: 2026-12-06T22:57:39.985255+00:00
 Erfassung: captured_raw
 Keine Personalkorrektur, Empfehlung oder Wettfreigabe.
 
@@ -8,8 +8,8 @@ Tagesbericht ergaenzt: True
 
 [Letzter gesicherter Stand, nicht als neuer Abruf zu verstehen](last_good.json)
 
-Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-06_05_15PM.pdf
-Berichtszeit UTC: 2026-12-06T22:15:00+00:00
+Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-06_05_45PM.pdf
+Berichtszeit UTC: 2026-12-06T22:45:00+00:00
 
 ## 2026-12-06 PHX@HOU PHX
 Quellenstatus: reported_raw
@@ -454,7 +454,7 @@ Arthroscopy
 
 McDaniels,
 Jaden
-Questionable
+Out
 Injury/Illness
 -
 Illness</pre>
