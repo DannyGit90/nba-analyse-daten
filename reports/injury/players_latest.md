@@ -1,50 +1,12 @@
 # Strukturierte Spielerstatus-Daten
 
-Verarbeitungszeit UTC: 2026-12-06T04:45:33.234901+00:00
+Verarbeitungszeit UTC: 2026-12-06T10:28:56.494639+00:00
 Ausfuehrung erfolgreich: True
 Namenskandidaten ohne verifizierte Spieler-ID. Keine Rollenbewertung oder Wettfreigabe.
 
-Quellenzeit UTC: 2026-12-06T04:45:00+00:00
-Datensaetze: 82; ungeklaerte Abschnitte: 1
+Quellenzeit UTC: 2026-12-06T10:15:00+00:00
+Datensaetze: 65; ungeklaerte Abschnitte: 0
 [Vollstaendige Datensaetze und Originaltext](players_latest.json) | [Quellbericht](latest.json)
-
-## 2026-12-05 BOS DET DET
-Quellenstatus: reported_raw; Parser vollstaendig: False
-Offene Parserbefunde: status_without_unique_name, unparsed_name_or_comma
-
-| Namenskandidat | Gemeldeter Status | Quellgrund |
-|---|---|---|
-| Cunningham, Cade | Out | Injury/Illness -Right Knee Tendinopathy |
-| Duren, Jalen | Out | Injury/Illness -Right Hamstring Strain, Left Ankle Sprain Jones, Isaac Out Coach&#x27;s Decision |
-| Okorie, Ebuka | Available | Injury/Illness -Left Oblique Strain |
-| Onyenso, Ugonna | Out | G League -Two-Way |
-| Prince, Taurean | Out | Injury/Illness -Right Knee Arthroscopy |
-
-## 2026-12-05 MEM POR MEM
-Quellenstatus: reported_raw; Parser vollstaendig: True
-Offene Parserbefunde: keine
-
-| Namenskandidat | Gemeldeter Status | Quellgrund |
-|---|---|---|
-| Boozer, Cameron | Out | Injury/Illness -Right Medial Ankle Sprain |
-| Grant, Jerami | Out | Injury/Illness -Left Calf Strain |
-| Jackson, GG | Out | Injury/Illness -Left 5th Metatarsal Fracture |
-| Lopez, Karim | Out | G League -On Assignment |
-| Pippen Jr., Scotty | Out | Injury/Illness -Lumbar Disc Herniation |
-| Saunders, Richie | Out | Injury/Illness -Right Knee Surgery |
-
-## 2026-12-05 MEM POR POR
-Quellenstatus: reported_raw; Parser vollstaendig: True
-Offene Parserbefunde: keine
-
-| Namenskandidat | Gemeldeter Status | Quellgrund |
-|---|---|---|
-| Holiday, Jrue | Out | Injury/Illness -Left Shoulder Inflammation / Soreness |
-| Krejci, Vit | Out | Injury/Illness -Left Ankle Fracture |
-| Lillard, Damian | Out | Injury/Illness -Right Calf Injury Management |
-| Sharpe, Shaedon | Out | Injury/Illness -Right Meniscus Surgery |
-| Williams III, Robert | Available | Injury/Illness -Gastrointestinal Illness |
-| Yang, Hansen | Out | Injury/Illness -Left Ankle Sprain |
 
 ## 2026-12-06 PHX HOU PHX
 Quellenstatus: reported_raw; Parser vollstaendig: True
@@ -208,6 +170,62 @@ Offene Parserbefunde: keine
 | Hopkins, Bryce | Out | G League -Two-Way |
 | Jones, Spencer | Out | Injury/Illness -Left Thumb Sprain |
 | Whitmore, Cam | Out | G League -Two-Way |
+
+## 2026-12-07 MIA IND MIA
+Quellenstatus: not_submitted; Parser vollstaendig: True
+Offene Parserbefunde: keine
+
+| Namenskandidat | Gemeldeter Status | Quellgrund |
+|---|---|---|
+
+## 2026-12-07 MIA IND IND
+Quellenstatus: not_submitted; Parser vollstaendig: True
+Offene Parserbefunde: keine
+
+| Namenskandidat | Gemeldeter Status | Quellgrund |
+|---|---|---|
+
+## 2026-12-07 CHA TOR CHA
+Quellenstatus: not_submitted; Parser vollstaendig: True
+Offene Parserbefunde: keine
+
+| Namenskandidat | Gemeldeter Status | Quellgrund |
+|---|---|---|
+
+## 2026-12-07 CHA TOR TOR
+Quellenstatus: not_submitted; Parser vollstaendig: True
+Offene Parserbefunde: keine
+
+| Namenskandidat | Gemeldeter Status | Quellgrund |
+|---|---|---|
+
+## 2026-12-07 BKN CHI BKN
+Quellenstatus: not_submitted; Parser vollstaendig: True
+Offene Parserbefunde: keine
+
+| Namenskandidat | Gemeldeter Status | Quellgrund |
+|---|---|---|
+
+## 2026-12-07 BKN CHI CHI
+Quellenstatus: not_submitted; Parser vollstaendig: True
+Offene Parserbefunde: keine
+
+| Namenskandidat | Gemeldeter Status | Quellgrund |
+|---|---|---|
+
+## 2026-12-07 GSW NOP GSW
+Quellenstatus: not_submitted; Parser vollstaendig: True
+Offene Parserbefunde: keine
+
+| Namenskandidat | Gemeldeter Status | Quellgrund |
+|---|---|---|
+
+## 2026-12-07 GSW NOP NOP
+Quellenstatus: not_submitted; Parser vollstaendig: True
+Offene Parserbefunde: keine
+
+| Namenskandidat | Gemeldeter Status | Quellgrund |
+|---|---|---|
 ## Spieler-ID-Abgleich
 
 [Zuordnungsbericht](identities_latest.md) | [Abgleichdaten](identities_latest.json)

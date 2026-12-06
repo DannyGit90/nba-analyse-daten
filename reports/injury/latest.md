@@ -1,6 +1,6 @@
 # Automatischer offizieller Personalstand
 
-Pruefzeit UTC: 2026-12-06T04:45:32.604107+00:00
+Pruefzeit UTC: 2026-12-06T10:28:55.577403+00:00
 Erfassung: captured_raw
 Keine Personalkorrektur, Empfehlung oder Wettfreigabe.
 
@@ -8,173 +8,8 @@ Tagesbericht ergaenzt: True
 
 [Letzter gesicherter Stand, nicht als neuer Abruf zu verstehen](last_good.json)
 
-Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-05_11_45PM.pdf
-Berichtszeit UTC: 2026-12-06T04:45:00+00:00
-
-## 2026-12-05 BOS@DET DET
-Quellenstatus: reported_raw
-
-<pre>Cunningham,
-Cade
-Out
-Injury/Illness
--
-Right
-Knee
-Tendinopathy
-Duren,
-Jalen
-Out
-Injury/Illness
--
-Right
-Hamstring
-Strain,
-Left
-Ankle
-Sprain
-Jones,
-Isaac
-Out
-Coach&#x27;s
-Decision
-Okorie,
-Ebuka
-Available
-Injury/Illness
--
-Left
-Oblique
-Strain
-Onyenso,
-Ugonna
-Out
-G
-League
--
-Two-
-Way
-Prince,
-Taurean
-Out
-Injury/Illness
--
-Right
-Knee
-Arthroscopy</pre>
-
-## 2026-12-05 MEM@POR MEM
-Quellenstatus: reported_raw
-
-<pre>Boozer,
-Cameron
-Out
-Injury/Illness
--
-Right
-Medial
-Ankle
-Sprain
-Grant,
-Jerami
-Out
-Injury/Illness
--
-Left
-Calf
-Strain
-Jackson,
-GG
-Out
-Injury/Illness
--
-Left
-5th
-Metatarsal
-Fracture
-Lopez,
-Karim
-Out
-G
-League
--
-On
-Assignment
-Pippen
-Jr.,
-Scotty
-Out
-Injury/Illness
--
-Lumbar
-Disc
-Herniation
-Saunders,
-Richie
-Out
-Injury/Illness
--
-Right
-Knee
-Surgery</pre>
-
-## 2026-12-05 MEM@POR POR
-Quellenstatus: reported_raw
-
-<pre>Holiday,
-Jrue
-Out
-Injury/Illness
--
-Left
-Shoulder
-Inflammation
-/
-Soreness
-
-
-
-Krejci,
-Vit
-Out
-Injury/Illness
--
-Left
-Ankle
-Fracture
-Lillard,
-Damian
-Out
-Injury/Illness
--
-Right
-Calf
-Injury
-Management
-Sharpe,
-Shaedon
-Out
-Injury/Illness
--
-Right
-Meniscus
-Surgery
-Williams
-III,
-Robert
-Available
-Injury/Illness
--
-Gastrointestinal
-Illness
-Yang,
-Hansen
-Out
-Injury/Illness
--
-Left
-Ankle
-Sprain</pre>
+Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-06_05_15AM.pdf
+Berichtszeit UTC: 2026-12-06T10:15:00+00:00
 
 ## 2026-12-06 PHX@HOU PHX
 Quellenstatus: reported_raw
@@ -317,6 +152,9 @@ Injury/Illness
 Right
 MCL
 Tear
+
+
+
 Markkanen,
 Lauri
 Out
@@ -469,6 +307,9 @@ Injury/Illness
 Left
 Hip
 Impingement
+
+
+
 Watkins,
 Jamir
 Out
@@ -578,9 +419,6 @@ Tendon
 Repair
 /
 Surgery
-
-
-
 Edwards,
 Anthony
 Out
@@ -771,6 +609,46 @@ League
 -
 Two-
 Way</pre>
+
+## 2026-12-07 MIA@IND MIA
+Quellenstatus: not_submitted
+
+<pre>NOT YET SUBMITTED</pre>
+
+## 2026-12-07 MIA@IND IND
+Quellenstatus: not_submitted
+
+<pre>NOT YET SUBMITTED</pre>
+
+## 2026-12-07 CHA@TOR CHA
+Quellenstatus: not_submitted
+
+<pre>NOT YET SUBMITTED</pre>
+
+## 2026-12-07 CHA@TOR TOR
+Quellenstatus: not_submitted
+
+<pre>NOT YET SUBMITTED</pre>
+
+## 2026-12-07 BKN@CHI BKN
+Quellenstatus: not_submitted
+
+<pre>NOT YET SUBMITTED</pre>
+
+## 2026-12-07 BKN@CHI CHI
+Quellenstatus: not_submitted
+
+<pre>NOT YET SUBMITTED</pre>
+
+## 2026-12-07 GSW@NOP GSW
+Quellenstatus: not_submitted
+
+<pre>NOT YET SUBMITTED</pre>
+
+## 2026-12-07 GSW@NOP NOP
+Quellenstatus: not_submitted
+
+<pre>NOT YET SUBMITTED</pre>
 ## Strukturierte Spielerstatus-Daten
 
 [Spielerstatus-Bericht](players_latest.md) | [Datensaetze](players_latest.json)
