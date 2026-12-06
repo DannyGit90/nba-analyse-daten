@@ -1,6 +1,6 @@
 # Automatischer offizieller Personalstand
 
-Pruefzeit UTC: 2026-12-06T21:59:12.089534+00:00
+Pruefzeit UTC: 2026-12-06T22:24:13.675247+00:00
 Erfassung: captured_raw
 Keine Personalkorrektur, Empfehlung oder Wettfreigabe.
 
@@ -8,8 +8,8 @@ Tagesbericht ergaenzt: True
 
 [Letzter gesicherter Stand, nicht als neuer Abruf zu verstehen](last_good.json)
 
-Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-06_04_45PM.pdf
-Berichtszeit UTC: 2026-12-06T21:45:00+00:00
+Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-06_05_15PM.pdf
+Berichtszeit UTC: 2026-12-06T22:15:00+00:00
 
 ## 2026-12-06 PHX@HOU PHX
 Quellenstatus: reported_raw
@@ -249,7 +249,7 @@ Quellenstatus: reported_raw
 
 <pre>Allen,
 Jarrett
-Questionable
+Available
 Injury/Illness
 -
 Right
@@ -274,7 +274,7 @@ Two-
 Way
 Thomas,
 Meleek
-Questionable
+Out
 Injury/Illness
 -
 Illness
@@ -686,14 +686,94 @@ Ankle
 Sprain</pre>
 
 ## 2026-12-07 MIA@IND IND
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Furphy,
+Johnny
+Out
+Return
+to
+Competition
+Reconditioning
+Jackson,
+Quenton
+Out
+Injury/Illness
+-
+Left
+5th
+Metatarsal
+Fracture
+(Jones
+Fracture)
+Sheppard,
+Ben
+Out
+Injury/Illness
+-
+Left
+Meniscus
+Surgery</pre>
 
 ## 2026-12-07 CHA@TOR CHA
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Ajayi,
+Michael
+Out
+G
+League
+-
+Two-
+Way
+Boswell,
+Kylan
+Out
+G
+League
+-
+Two-
+Way
+Hall,
+PJ
+Out
+G
+League
+-
+Two-
+Way
+Knueppel,
+Kon
+Out
+Injury/Illness
+-
+Left
+Hamstring
+Strain
+McNeeley,
+Liam
+Out
+G
+League
+-
+On
+Assignment
+Steinbach,
+Hannes
+Out
+G
+League
+-
+On
+Assignment
+White,
+Coby
+Questionable
+Injury/Illness
+-
+Low
+Back
+Soreness</pre>
 
 ## 2026-12-07 CHA@TOR TOR
 Quellenstatus: reported_raw
@@ -766,9 +846,6 @@ League
 -
 On
 Assignment
-
-
-
 Traore,
 Nolan
 Out
@@ -847,6 +924,9 @@ League
 -
 On
 Assignment
+
+
+
 Mathurin,
 Bennedict
 Questionable

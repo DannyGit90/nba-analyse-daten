@@ -1,11 +1,11 @@
 # Strukturierte Spielerstatus-Daten
 
-Verarbeitungszeit UTC: 2026-12-06T21:59:12.924834+00:00
+Verarbeitungszeit UTC: 2026-12-06T22:24:14.445904+00:00
 Ausfuehrung erfolgreich: True
 Namenskandidaten ohne verifizierte Spieler-ID. Keine Rollenbewertung oder Wettfreigabe.
 
-Quellenzeit UTC: 2026-12-06T21:45:00+00:00
-Datensaetze: 94; ungeklaerte Abschnitte: 0
+Quellenzeit UTC: 2026-12-06T22:15:00+00:00
+Datensaetze: 104; ungeklaerte Abschnitte: 0
 [Vollstaendige Datensaetze und Originaltext](players_latest.json) | [Quellbericht](latest.json)
 
 ## 2026-12-06 PHX HOU PHX
@@ -75,10 +75,10 @@ Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
-| Allen, Jarrett | Questionable | Injury/Illness -Right Oblique Strain |
+| Allen, Jarrett | Available | Injury/Illness -Right Oblique Strain |
 | Mobley, Evan | Out | Injury/Illness -Left Great Toe Sprain |
 | Omier, Norchad | Out | G League -Two-Way |
-| Thomas, Meleek | Questionable | Injury/Illness -Illness |
+| Thomas, Meleek | Out | Injury/Illness -Illness |
 | Tomlin, Nae&#x27;Qwan | Out | Injury/Illness -Low Back Stress Reaction |
 
 ## 2026-12-06 WAS NYK WAS
@@ -188,18 +188,28 @@ Offene Parserbefunde: keine
 | Larsson, Pelle | Questionable | Injury/Illness -Right Ankle Sprain |
 
 ## 2026-12-07 MIA IND IND
-Quellenstatus: not_submitted; Parser vollstaendig: True
+Quellenstatus: reported_raw; Parser vollstaendig: True
 Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Furphy, Johnny | Out | Return to Competition Reconditioning |
+| Jackson, Quenton | Out | Injury/Illness -Left 5th Metatarsal Fracture (Jones Fracture) |
+| Sheppard, Ben | Out | Injury/Illness -Left Meniscus Surgery |
 
 ## 2026-12-07 CHA TOR CHA
-Quellenstatus: not_submitted; Parser vollstaendig: True
+Quellenstatus: reported_raw; Parser vollstaendig: True
 Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Ajayi, Michael | Out | G League -Two-Way |
+| Boswell, Kylan | Out | G League -Two-Way |
+| Hall, PJ | Out | G League -Two-Way |
+| Knueppel, Kon | Out | Injury/Illness -Left Hamstring Strain |
+| McNeeley, Liam | Out | G League -On Assignment |
+| Steinbach, Hannes | Out | G League -On Assignment |
+| White, Coby | Questionable | Injury/Illness -Low Back Soreness |
 
 ## 2026-12-07 CHA TOR TOR
 Quellenstatus: reported_raw; Parser vollstaendig: True

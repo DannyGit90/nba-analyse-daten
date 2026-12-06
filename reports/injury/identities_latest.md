@@ -1,11 +1,11 @@
 # Spieler-ID-Zuordnungen
 
-Verarbeitungszeit UTC: 2026-12-06T21:59:15.182519+00:00
+Verarbeitungszeit UTC: 2026-12-06T22:24:16.751448+00:00
 Ausfuehrung erfolgreich: True
 Datenbankabgleich, keine sportliche Bewertung und keine Wettfreigabe.
 
-Datensaetze: 94; zugeordnet: 87; offen: 7
-Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 3
+Datensaetze: 104; zugeordnet: 97; offen: 7
+Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 1
 [Quellen und Abgleichdetails](identities_latest.json) | [Spielerstatus](players_latest.md)
 
 | Spieltag ET / Partie / Team | Namenskandidat | Datenbankname | Spieler-ID (DB) | Abgleichstatus | Kaderdatum |
@@ -84,6 +84,16 @@ Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 3
 | 2026-12-07 MIA IND MIA | Donaldson, Tre | Tre Donaldson | 1643621 | unique_exact_name_and_prior_team_reference | 2026-12-05 |
 | 2026-12-07 MIA IND MIA | Johnson, Keshad | Keshad Johnson | 1642352 | unique_exact_name_and_prior_team_reference | 2026-12-05 |
 | 2026-12-07 MIA IND MIA | Larsson, Pelle | Pelle Larsson | 1641796 | unique_exact_name_and_prior_team_reference | 2026-12-05 |
+| 2026-12-07 MIA IND IND | Furphy, Johnny | Johnny Furphy | 1642277 | unique_exact_name_and_prior_team_reference | 2026-12-05 |
+| 2026-12-07 MIA IND IND | Jackson, Quenton | Quenton Jackson | 1631245 | unique_exact_name_and_prior_team_reference | 2026-12-05 |
+| 2026-12-07 MIA IND IND | Sheppard, Ben | Ben Sheppard | 1641767 | unique_exact_name_and_prior_team_reference | 2026-12-05 |
+| 2026-12-07 CHA TOR CHA | Ajayi, Michael | Michael Ajayi | 1642369 | unique_exact_name_and_prior_team_reference | 2026-12-05 |
+| 2026-12-07 CHA TOR CHA | Boswell, Kylan | Kylan Boswell | 1643573 | unique_exact_name_and_prior_team_reference | 2026-12-05 |
+| 2026-12-07 CHA TOR CHA | Hall, PJ | PJ Hall | 1641790 | unique_exact_name_and_prior_team_reference | 2026-12-05 |
+| 2026-12-07 CHA TOR CHA | Knueppel, Kon | Kon Knueppel | 1642851 | unique_exact_name_and_prior_team_reference | 2026-12-05 |
+| 2026-12-07 CHA TOR CHA | McNeeley, Liam | Liam McNeeley | 1642862 | unique_exact_name_and_prior_team_reference | 2026-12-05 |
+| 2026-12-07 CHA TOR CHA | Steinbach, Hannes | Hannes Steinbach | 1643419 | unique_exact_name_and_prior_team_reference | 2026-12-05 |
+| 2026-12-07 CHA TOR CHA | White, Coby | Coby White | 1629632 | unique_exact_name_and_prior_team_reference | 2026-12-05 |
 | 2026-12-07 CHA TOR TOR | Barrett, RJ | RJ Barrett | 1629628 | unique_exact_name_and_prior_team_reference | 2026-12-05 |
 | 2026-12-07 CHA TOR TOR | Jackson-Davis, Trayce | Trayce Jackson-Davis | 1631218 | unique_exact_name_and_prior_team_reference | 2026-12-05 |
 | 2026-12-07 CHA TOR TOR | Leonard, Kawhi | Kawhi Leonard | 202695 | unique_exact_name_and_prior_team_reference | 2026-12-05 |
