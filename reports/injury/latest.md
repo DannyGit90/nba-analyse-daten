@@ -1,6 +1,6 @@
 # Automatischer offizieller Personalstand
 
-Pruefzeit UTC: 2026-12-06T20:05:22.494687+00:00
+Pruefzeit UTC: 2026-12-06T21:00:30.628828+00:00
 Erfassung: captured_raw
 Keine Personalkorrektur, Empfehlung oder Wettfreigabe.
 
@@ -8,8 +8,8 @@ Tagesbericht ergaenzt: True
 
 [Letzter gesicherter Stand, nicht als neuer Abruf zu verstehen](last_good.json)
 
-Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-06_03_00PM.pdf
-Berichtszeit UTC: 2026-12-06T20:00:00+00:00
+Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-06_04_00PM.pdf
+Berichtszeit UTC: 2026-12-06T21:00:00+00:00
 
 ## 2026-12-06 PHX@HOU PHX
 Quellenstatus: reported_raw
@@ -85,7 +85,7 @@ Quellenstatus: reported_raw
 
 <pre>Jakucionis,
 Kasparas
-Probable
+Available
 Injury/Illness
 -
 Left
@@ -650,9 +650,40 @@ Two-
 Way</pre>
 
 ## 2026-12-07 MIA@IND MIA
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Antetokounmpo,
+Giannis
+Questionable
+Injury/Illness
+-
+Left
+Toe
+Soreness
+Donaldson,
+Tre
+Out
+G
+League
+-
+Two-
+Way
+Johnson,
+Keshad
+Out
+G
+League
+-
+Two-
+Way
+Larsson,
+Pelle
+Questionable
+Injury/Illness
+-
+Right
+Ankle
+Sprain</pre>
 
 ## 2026-12-07 MIA@IND IND
 Quellenstatus: not_submitted
@@ -670,9 +701,64 @@ Quellenstatus: not_submitted
 <pre>NOT YET SUBMITTED</pre>
 
 ## 2026-12-07 BKN@CHI BKN
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Demin,
+Egor
+Probable
+Injury/Illness
+-
+Back
+Stiffness
+Jefferson,
+Joshua
+Out
+G
+League
+-
+On
+Assignment
+Johnson,
+Chaney
+Out
+G
+League
+-
+Two-
+Way
+Powell,
+Drake
+Out
+G
+League
+-
+On
+Assignment
+Saraf,
+Ben
+Out
+G
+League
+-
+On
+Assignment
+Traore,
+Nolan
+Out
+Injury/Illness
+-
+Right
+Hamstring
+Strain
+Wagner,
+Moritz
+Out
+Injury/Illness
+-
+Left
+Knee
+Injury
+Management</pre>
 
 ## 2026-12-07 BKN@CHI CHI
 Quellenstatus: reported_raw
@@ -685,6 +771,9 @@ League
 -
 Two-
 Way
+
+
+
 Powell,
 Norman
 Doubtful

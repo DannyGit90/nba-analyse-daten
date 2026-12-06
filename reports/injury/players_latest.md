@@ -1,11 +1,11 @@
 # Strukturierte Spielerstatus-Daten
 
-Verarbeitungszeit UTC: 2026-12-06T20:05:23.748989+00:00
+Verarbeitungszeit UTC: 2026-12-06T21:00:31.426556+00:00
 Ausfuehrung erfolgreich: True
 Namenskandidaten ohne verifizierte Spieler-ID. Keine Rollenbewertung oder Wettfreigabe.
 
-Quellenzeit UTC: 2026-12-06T20:00:00+00:00
-Datensaetze: 74; ungeklaerte Abschnitte: 0
+Quellenzeit UTC: 2026-12-06T21:00:00+00:00
+Datensaetze: 85; ungeklaerte Abschnitte: 0
 [Vollstaendige Datensaetze und Originaltext](players_latest.json) | [Quellbericht](latest.json)
 
 ## 2026-12-06 PHX HOU PHX
@@ -36,7 +36,7 @@ Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
-| Jakucionis, Kasparas | Probable | Injury/Illness -Left Ankle Tenosynovitis |
+| Jakucionis, Kasparas | Available | Injury/Illness -Left Ankle Tenosynovitis |
 | Jones, Kam | Out | G League -Two-Way |
 | Markovic, Bogoljub | Out | G League -On Assignment |
 | Ryan, Cormac | Out | G League -Two-Way |
@@ -177,11 +177,15 @@ Offene Parserbefunde: keine
 | Whitmore, Cam | Out | G League -Two-Way |
 
 ## 2026-12-07 MIA IND MIA
-Quellenstatus: not_submitted; Parser vollstaendig: True
+Quellenstatus: reported_raw; Parser vollstaendig: True
 Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Antetokounmpo, Giannis | Questionable | Injury/Illness -Left Toe Soreness |
+| Donaldson, Tre | Out | G League -Two-Way |
+| Johnson, Keshad | Out | G League -Two-Way |
+| Larsson, Pelle | Questionable | Injury/Illness -Right Ankle Sprain |
 
 ## 2026-12-07 MIA IND IND
 Quellenstatus: not_submitted; Parser vollstaendig: True
@@ -205,11 +209,18 @@ Offene Parserbefunde: keine
 |---|---|---|
 
 ## 2026-12-07 BKN CHI BKN
-Quellenstatus: not_submitted; Parser vollstaendig: True
+Quellenstatus: reported_raw; Parser vollstaendig: True
 Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Demin, Egor | Probable | Injury/Illness -Back Stiffness |
+| Jefferson, Joshua | Out | G League -On Assignment |
+| Johnson, Chaney | Out | G League -Two-Way |
+| Powell, Drake | Out | G League -On Assignment |
+| Saraf, Ben | Out | G League -On Assignment |
+| Traore, Nolan | Out | Injury/Illness -Right Hamstring Strain |
+| Wagner, Moritz | Out | Injury/Illness -Left Knee Injury Management |
 
 ## 2026-12-07 BKN CHI CHI
 Quellenstatus: reported_raw; Parser vollstaendig: True

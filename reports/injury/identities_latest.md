@@ -1,11 +1,11 @@
 # Spieler-ID-Zuordnungen
 
-Verarbeitungszeit UTC: 2026-12-06T20:05:25.852070+00:00
+Verarbeitungszeit UTC: 2026-12-06T21:00:33.979341+00:00
 Ausfuehrung erfolgreich: True
 Datenbankabgleich, keine sportliche Bewertung und keine Wettfreigabe.
 
-Datensaetze: 74; zugeordnet: 71; offen: 3
-Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 7
+Datensaetze: 85; zugeordnet: 79; offen: 6
+Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 5
 [Quellen und Abgleichdetails](identities_latest.json) | [Spielerstatus](players_latest.md)
 
 | Spieltag ET / Partie / Team | Namenskandidat | Datenbankname | Spieler-ID (DB) | Abgleichstatus | Kaderdatum |
@@ -80,6 +80,17 @@ Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 7
 | 2026-12-06 SAC DEN DEN | Hopkins, Bryce | Bryce Hopkins | 1643624 | unique_exact_name_and_prior_team_reference | 2026-12-05 |
 | 2026-12-06 SAC DEN DEN | Jones, Spencer | Spencer Jones | 1642461 | unique_exact_name_and_prior_team_reference | 2026-12-05 |
 | 2026-12-06 SAC DEN DEN | Whitmore, Cam | Cam Whitmore | 1641715 | unique_exact_name_and_prior_team_reference | 2026-12-05 |
+| 2026-12-07 MIA IND MIA | Antetokounmpo, Giannis | Giannis Antetokounmpo | 203507 | unique_exact_name_and_prior_team_reference | 2026-12-05 |
+| 2026-12-07 MIA IND MIA | Donaldson, Tre | Tre Donaldson | 1643621 | unique_exact_name_and_prior_team_reference | 2026-12-05 |
+| 2026-12-07 MIA IND MIA | Johnson, Keshad | Keshad Johnson | 1642352 | unique_exact_name_and_prior_team_reference | 2026-12-05 |
+| 2026-12-07 MIA IND MIA | Larsson, Pelle | Pelle Larsson | 1641796 | unique_exact_name_and_prior_team_reference | 2026-12-05 |
+| 2026-12-07 BKN CHI BKN | Demin, Egor | - | - | name_not_found | - |
+| 2026-12-07 BKN CHI BKN | Jefferson, Joshua | Joshua Jefferson | 1643538 | unique_exact_name_and_prior_team_reference | 2026-12-05 |
+| 2026-12-07 BKN CHI BKN | Johnson, Chaney | Chaney Johnson | 1643052 | unique_exact_name_and_prior_team_reference | 2026-12-05 |
+| 2026-12-07 BKN CHI BKN | Powell, Drake | Drake Powell | 1642962 | unique_exact_name_and_prior_team_reference | 2026-12-05 |
+| 2026-12-07 BKN CHI BKN | Saraf, Ben | - | - | ambiguous_name | - |
+| 2026-12-07 BKN CHI BKN | Traore, Nolan | Nolan Traore | 1642849 | unique_exact_name_and_prior_team_reference | 2026-12-05 |
+| 2026-12-07 BKN CHI BKN | Wagner, Moritz | - | - | ambiguous_name | - |
 | 2026-12-07 BKN CHI CHI | Awaka, Tobe | Tobe Awaka | 1643591 | unique_exact_name_and_prior_team_reference | 2026-12-05 |
 | 2026-12-07 BKN CHI CHI | Powell, Norman | Norman Powell | 1626181 | unique_exact_name_and_prior_team_reference | 2026-12-05 |
 | 2026-12-07 BKN CHI CHI | Sellers, Jaylin | Jaylin Sellers | 1643637 | unique_exact_name_and_prior_team_reference | 2026-12-05 |
