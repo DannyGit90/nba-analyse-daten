@@ -1,11 +1,11 @@
 # Spieler-ID-Zuordnungen
 
-Verarbeitungszeit UTC: 2026-12-06T22:57:42.987208+00:00
+Verarbeitungszeit UTC: 2026-12-06T23:56:02.205957+00:00
 Ausfuehrung erfolgreich: True
 Datenbankabgleich, keine sportliche Bewertung und keine Wettfreigabe.
 
-Datensaetze: 104; zugeordnet: 97; offen: 7
-Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 1
+Datensaetze: 109; zugeordnet: 101; offen: 8
+Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 0
 [Quellen und Abgleichdetails](identities_latest.json) | [Spielerstatus](players_latest.md)
 
 | Spieltag ET / Partie / Team | Namenskandidat | Datenbankname | Spieler-ID (DB) | Abgleichstatus | Kaderdatum |
@@ -108,6 +108,11 @@ Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 1
 | 2026-12-07 BKN CHI CHI | Powell, Norman | Norman Powell | 1626181 | unique_exact_name_and_prior_team_reference | 2026-12-05 |
 | 2026-12-07 BKN CHI CHI | Sellers, Jaylin | Jaylin Sellers | 1643637 | unique_exact_name_and_prior_team_reference | 2026-12-05 |
 | 2026-12-07 BKN CHI CHI | Wilson, Caleb | Caleb Wilson | 1643410 | unique_exact_name_and_prior_team_reference | 2026-12-05 |
+| 2026-12-07 GSW NOP GSW | Butler III, Jimmy | Jimmy Butler III | 202710 | unique_exact_name_and_prior_team_reference | 2026-12-05 |
+| 2026-12-07 GSW NOP GSW | Curry, Stephen | Stephen Curry | 201939 | unique_exact_name_and_prior_team_reference | 2026-12-05 |
+| 2026-12-07 GSW NOP GSW | Moody, Moses | Moses Moody | 1630541 | unique_exact_name_and_prior_team_reference | 2026-12-05 |
+| 2026-12-07 GSW NOP GSW | Payton II, Gary | Gary Payton II | 1627780 | unique_exact_name_and_prior_team_reference | 2026-12-05 |
+| 2026-12-07 GSW NOP GSW | Porzingis, Kristaps | - | - | name_not_found | - |
 | 2026-12-07 GSW NOP NOP | Dia, Malik | Malik Dia | 1643738 | unique_exact_name_and_prior_team_reference | 2026-12-05 |
 | 2026-12-07 GSW NOP NOP | Johnson, AJ | AJ Johnson | 1642358 | unique_exact_name_and_prior_team_reference | 2026-12-05 |
 | 2026-12-07 GSW NOP NOP | Mathurin, Bennedict | Bennedict Mathurin | 1631097 | unique_exact_name_and_prior_team_reference | 2026-12-05 |

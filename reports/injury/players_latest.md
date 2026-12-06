@@ -1,11 +1,11 @@
 # Strukturierte Spielerstatus-Daten
 
-Verarbeitungszeit UTC: 2026-12-06T22:57:40.396567+00:00
+Verarbeitungszeit UTC: 2026-12-06T23:56:00.151123+00:00
 Ausfuehrung erfolgreich: True
 Namenskandidaten ohne verifizierte Spieler-ID. Keine Rollenbewertung oder Wettfreigabe.
 
-Quellenzeit UTC: 2026-12-06T22:45:00+00:00
-Datensaetze: 104; ungeklaerte Abschnitte: 0
+Quellenzeit UTC: 2026-12-06T23:45:00+00:00
+Datensaetze: 109; ungeklaerte Abschnitte: 0
 [Vollstaendige Datensaetze und Originaltext](players_latest.json) | [Quellbericht](latest.json)
 
 ## 2026-12-06 PHX HOU PHX
@@ -143,9 +143,9 @@ Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
-| Barnhizer, Brooks | Probable | G League -Two-Way |
+| Barnhizer, Brooks | Available | G League -Two-Way |
 | Clifford, Nique | Available | G League -On Assignment |
-| Dix, Josh | Probable | G League -Two-Way |
+| Dix, Josh | Out | G League -Two-Way |
 | Holmgren, Chet | Out | Injury/Illness -Right Knee/ Injury Recovery |
 | Sorber, Thomas | Out | Injury/Illness -Right Knee Surgery |
 | Topic, Nikola | Out | G League -On Assignment |
@@ -247,11 +247,16 @@ Offene Parserbefunde: keine
 | Wilson, Caleb | Out | Injury/Illness -Right Metacarpal Fracture |
 
 ## 2026-12-07 GSW NOP GSW
-Quellenstatus: not_submitted; Parser vollstaendig: True
+Quellenstatus: reported_raw; Parser vollstaendig: True
 Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Butler III, Jimmy | Out | Injury/Illness -Right ACL Repair / Surgery |
+| Curry, Stephen | Questionable | Injury/Illness -Right Oblique Tear |
+| Moody, Moses | Out | Injury/Illness -Left Patellar Tendon Repair / Surgery |
+| Payton II, Gary | Out | Injury/Illness -Left Knee Effusion / Swelling |
+| Porzingis, Kristaps | Out | Not With Team |
 
 ## 2026-12-07 GSW NOP NOP
 Quellenstatus: reported_raw; Parser vollstaendig: True

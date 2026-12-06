@@ -1,6 +1,6 @@
 # Automatischer offizieller Personalstand
 
-Pruefzeit UTC: 2026-12-06T22:57:39.985255+00:00
+Pruefzeit UTC: 2026-12-06T23:55:59.433444+00:00
 Erfassung: captured_raw
 Keine Personalkorrektur, Empfehlung oder Wettfreigabe.
 
@@ -8,8 +8,8 @@ Tagesbericht ergaenzt: True
 
 [Letzter gesicherter Stand, nicht als neuer Abruf zu verstehen](last_good.json)
 
-Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-06_05_45PM.pdf
-Berichtszeit UTC: 2026-12-06T22:45:00+00:00
+Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-06_06_45PM.pdf
+Berichtszeit UTC: 2026-12-06T23:45:00+00:00
 
 ## 2026-12-06 PHX@HOU PHX
 Quellenstatus: reported_raw
@@ -492,7 +492,7 @@ Quellenstatus: reported_raw
 
 <pre>Barnhizer,
 Brooks
-Probable
+Available
 G
 League
 -
@@ -508,7 +508,7 @@ On
 Assignment
 Dix,
 Josh
-Probable
+Out
 G
 League
 -
@@ -901,9 +901,58 @@ Metacarpal
 Fracture</pre>
 
 ## 2026-12-07 GSW@NOP GSW
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Butler
+III,
+Jimmy
+Out
+Injury/Illness
+-
+Right
+ACL
+Repair
+/
+Surgery
+Curry,
+Stephen
+Questionable
+Injury/Illness
+-
+Right
+Oblique
+Tear
+
+
+
+Moody,
+Moses
+Out
+Injury/Illness
+-
+Left
+Patellar
+Tendon
+Repair
+/
+Surgery
+Payton
+II,
+Gary
+Out
+Injury/Illness
+-
+Left
+Knee
+Effusion
+/
+Swelling
+Porzingis,
+Kristaps
+Out
+Not
+With
+Team</pre>
 
 ## 2026-12-07 GSW@NOP NOP
 Quellenstatus: reported_raw
@@ -924,9 +973,6 @@ League
 -
 On
 Assignment
-
-
-
 Mathurin,
 Bennedict
 Questionable
