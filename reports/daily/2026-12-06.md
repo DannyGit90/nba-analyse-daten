@@ -45,8 +45,8 @@ Ein fehlerhafter Lauf bleibt fehlerhaft; die Veroeffentlichung setzt seinen Stat
 
 ## Automatischer Personalstand
 
-Separater Abruf UTC: 2026-12-06T03:39:40.913546+00:00; Quellenstatus: captured_raw.
-Berichtszeit UTC: 2026-12-06T03:30:00+00:00.
+Separater Abruf UTC: 2026-12-06T04:45:32.604107+00:00; Quellenstatus: captured_raw.
+Berichtszeit UTC: 2026-12-06T04:45:00+00:00.
 Ergaenzt den bestehenden Berichtsstand; keine neue Prognose- oder Preispruefung.
 Berichtsabschnitte eingelesen; Teamzuordnung siehe Tabelle. Spielerbezogene Bewertung offen.
 [Personalbelege und Quellzeit](../injury/latest.md) | [Maschinenlesbare Belege](../injury/latest.json)
