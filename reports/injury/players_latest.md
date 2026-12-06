@@ -1,11 +1,11 @@
 # Strukturierte Spielerstatus-Daten
 
-Verarbeitungszeit UTC: 2026-12-05T23:54:24.190863+00:00
+Verarbeitungszeit UTC: 2026-12-06T01:27:19.477251+00:00
 Ausfuehrung erfolgreich: True
 Namenskandidaten ohne verifizierte Spieler-ID. Keine Rollenbewertung oder Wettfreigabe.
 
-Quellenzeit UTC: 2026-12-05T23:45:00+00:00
-Datensaetze: 71; ungeklaerte Abschnitte: 1
+Quellenzeit UTC: 2026-12-06T01:15:00+00:00
+Datensaetze: 82; ungeklaerte Abschnitte: 1
 [Vollstaendige Datensaetze und Originaltext](players_latest.json) | [Quellbericht](latest.json)
 
 ## 2026-12-05 BOS DET DET
@@ -79,11 +79,18 @@ Offene Parserbefunde: keine
 | Turner, Myles | Out | Injury/Illness -Right MCL Sprain |
 
 ## 2026-12-06 MIL UTA UTA
-Quellenstatus: not_submitted; Parser vollstaendig: True
+Quellenstatus: reported_raw; Parser vollstaendig: True
 Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Aidoo, Jonas | Out | G League -Two-Way |
+| Bufkin, Kobe | Out | G League -Two-Way |
+| Green, Josh | Out | Injury/Illness -Right Ankle Sprain |
+| Ingram, Harrison | Out | G League -Two-Way |
+| Jackson Jr., Jaren | Out | Injury/Illness -Right MCL Tear |
+| Markkanen, Lauri | Out | Injury/Illness -Right Hand Fracture |
+| Mykhailiuk, Svi | Out | Injury/Illness -Left Calf Strain |
 
 ## 2026-12-06 ORL CLE ORL
 Quellenstatus: reported_raw; Parser vollstaendig: True
@@ -192,11 +199,15 @@ Offene Parserbefunde: keine
 | Simmons, Ben | Out | Injury/Illness -Right Achilles Tendon Repair / Surgery |
 
 ## 2026-12-06 SAC DEN DEN
-Quellenstatus: not_submitted; Parser vollstaendig: True
+Quellenstatus: reported_raw; Parser vollstaendig: True
 Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Holmes II, DaRon | Out | G League -On Assignment |
+| Hopkins, Bryce | Out | G League -Two-Way |
+| Jones, Spencer | Out | Injury/Illness -Left Thumb Sprain |
+| Whitmore, Cam | Out | G League -Two-Way |
 ## Spieler-ID-Abgleich
 
 [Zuordnungsbericht](identities_latest.md) | [Abgleichdaten](identities_latest.json)

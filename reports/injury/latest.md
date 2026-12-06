@@ -1,6 +1,6 @@
 # Automatischer offizieller Personalstand
 
-Pruefzeit UTC: 2026-12-05T23:54:23.334119+00:00
+Pruefzeit UTC: 2026-12-06T01:27:18.590861+00:00
 Erfassung: captured_raw
 Keine Personalkorrektur, Empfehlung oder Wettfreigabe.
 
@@ -8,8 +8,8 @@ Tagesbericht ergaenzt: True
 
 [Letzter gesicherter Stand, nicht als neuer Abruf zu verstehen](last_good.json)
 
-Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-05_06_45PM.pdf
-Berichtszeit UTC: 2026-12-05T23:45:00+00:00
+Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-05_08_15PM.pdf
+Berichtszeit UTC: 2026-12-06T01:15:00+00:00
 
 ## 2026-12-05 BOS@DET DET
 Quellenstatus: reported_raw
@@ -274,9 +274,65 @@ MCL
 Sprain</pre>
 
 ## 2026-12-06 MIL@UTA UTA
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Aidoo,
+Jonas
+Out
+G
+League
+-
+Two-
+Way
+Bufkin,
+Kobe
+Out
+G
+League
+-
+Two-
+Way
+Green,
+Josh
+Out
+Injury/Illness
+-
+Right
+Ankle
+Sprain
+Ingram,
+Harrison
+Out
+G
+League
+-
+Two-
+Way
+Jackson
+Jr.,
+Jaren
+Out
+Injury/Illness
+-
+Right
+MCL
+Tear
+Markkanen,
+Lauri
+Out
+Injury/Illness
+-
+Right
+Hand
+Fracture
+Mykhailiuk,
+Svi
+Out
+Injury/Illness
+-
+Left
+Calf
+Strain</pre>
 
 ## 2026-12-06 ORL@CLE ORL
 Quellenstatus: reported_raw
@@ -422,9 +478,6 @@ Left
 ACL
 Repair
 /
-
-
-
 Surgery</pre>
 
 ## 2026-12-06 WAS@NYK NYK
@@ -525,6 +578,9 @@ Tendon
 Repair
 /
 Surgery
+
+
+
 Edwards,
 Anthony
 Out
@@ -573,9 +629,6 @@ League
 -
 Two-
 Way
-
-
-
 Clifford,
 Nique
 Probable
@@ -683,9 +736,41 @@ Repair
 Surgery</pre>
 
 ## 2026-12-06 SAC@DEN DEN
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Holmes
+II,
+DaRon
+Out
+G
+League
+-
+On
+Assignment
+Hopkins,
+Bryce
+Out
+G
+League
+-
+Two-
+Way
+Jones,
+Spencer
+Out
+Injury/Illness
+-
+Left
+Thumb
+Sprain
+Whitmore,
+Cam
+Out
+G
+League
+-
+Two-
+Way</pre>
 ## Strukturierte Spielerstatus-Daten
 
 [Spielerstatus-Bericht](players_latest.md) | [Datensaetze](players_latest.json)

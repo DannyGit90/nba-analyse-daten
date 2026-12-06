@@ -1,11 +1,11 @@
 # Spieler-ID-Zuordnungen
 
-Verarbeitungszeit UTC: 2026-12-05T23:54:25.840529+00:00
+Verarbeitungszeit UTC: 2026-12-06T01:27:21.894858+00:00
 Ausfuehrung erfolgreich: True
 Datenbankabgleich, keine sportliche Bewertung und keine Wettfreigabe.
 
-Datensaetze: 71; zugeordnet: 61; offen: 10
-Ungeklaerte Quellabschnitte: 1; nicht eingereicht: 2
+Datensaetze: 82; zugeordnet: 72; offen: 10
+Ungeklaerte Quellabschnitte: 1; nicht eingereicht: 0
 [Quellen und Abgleichdetails](identities_latest.json) | [Spielerstatus](players_latest.md)
 
 | Spieltag ET / Partie / Team | Namenskandidat | Datenbankname | Spieler-ID (DB) | Abgleichstatus | Kaderdatum |
@@ -38,6 +38,13 @@ Ungeklaerte Quellabschnitte: 1; nicht eingereicht: 2
 | 2026-12-06 MIL UTA MIL | Markovic, Bogoljub | Bogoljub Marković | 1642881 | unique_explicit_alias_and_prior_team_reference | 2026-12-04 |
 | 2026-12-06 MIL UTA MIL | Ryan, Cormac | Cormac Ryan | 1642504 | unique_exact_name_and_prior_team_reference | 2026-12-04 |
 | 2026-12-06 MIL UTA MIL | Turner, Myles | Myles Turner | 1626167 | unique_exact_name_and_prior_team_reference | 2026-12-04 |
+| 2026-12-06 MIL UTA UTA | Aidoo, Jonas | Jonas Aidoo | 1643265 | unique_exact_name_and_prior_team_reference | 2026-12-04 |
+| 2026-12-06 MIL UTA UTA | Bufkin, Kobe | Kobe Bufkin | 1641723 | unique_exact_name_and_prior_team_reference | 2026-12-04 |
+| 2026-12-06 MIL UTA UTA | Green, Josh | Josh Green | 1630182 | unique_exact_name_and_prior_team_reference | 2026-12-04 |
+| 2026-12-06 MIL UTA UTA | Ingram, Harrison | Harrison Ingram | 1631127 | unique_exact_name_and_prior_team_reference | 2026-12-04 |
+| 2026-12-06 MIL UTA UTA | Jackson Jr., Jaren | Jaren Jackson Jr. | 1628991 | unique_exact_name_and_prior_team_reference | 2026-12-04 |
+| 2026-12-06 MIL UTA UTA | Markkanen, Lauri | Lauri Markkanen | 1628374 | unique_exact_name_and_prior_team_reference | 2026-12-04 |
+| 2026-12-06 MIL UTA UTA | Mykhailiuk, Svi | Svi Mykhailiuk | 1629004 | unique_exact_name_and_prior_team_reference | 2026-12-04 |
 | 2026-12-06 ORL CLE ORL | Banchero, Paolo | Paolo Banchero | 1631094 | unique_exact_name_and_prior_team_reference | 2026-12-04 |
 | 2026-12-06 ORL CLE ORL | Castleton, Colin | Colin Castleton | 1630658 | unique_exact_name_and_prior_team_reference | 2026-12-04 |
 | 2026-12-06 ORL CLE ORL | Isaac, Jonathan | Jonathan Isaac | 1628371 | unique_exact_name_and_prior_team_reference | 2026-12-04 |
@@ -81,6 +88,10 @@ Ungeklaerte Quellabschnitte: 1; nicht eingereicht: 2
 | 2026-12-06 SAC DEN SAC | Mogbo, Jonathan | Jonathan Mogbo | 1642367 | unique_exact_name_and_prior_team_reference | 2026-12-04 |
 | 2026-12-06 SAC DEN SAC | Pedulla, Sean | Sean Pedulla | 1642951 | unique_exact_name_and_prior_team_reference | 2026-12-04 |
 | 2026-12-06 SAC DEN SAC | Simmons, Ben | Ben Simmons | 1627732 | unique_exact_name_and_prior_team_reference | 2026-12-04 |
+| 2026-12-06 SAC DEN DEN | Holmes II, DaRon | DaRon Holmes II | 1641747 | unique_exact_name_and_prior_team_reference | 2026-12-04 |
+| 2026-12-06 SAC DEN DEN | Hopkins, Bryce | Bryce Hopkins | 1643624 | unique_exact_name_and_prior_team_reference | 2026-12-04 |
+| 2026-12-06 SAC DEN DEN | Jones, Spencer | Spencer Jones | 1642461 | unique_exact_name_and_prior_team_reference | 2026-12-04 |
+| 2026-12-06 SAC DEN DEN | Whitmore, Cam | Cam Whitmore | 1641715 | unique_exact_name_and_prior_team_reference | 2026-12-04 |
 
 Only named source records are matched, not all roster players. Missing source entries do not mean healthy.
 Database matches use the exact policy from 5a and earlier dated team references; not independent identity-registry or historical publication verification.
