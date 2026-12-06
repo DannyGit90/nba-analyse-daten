@@ -4,7 +4,7 @@
   "archive_root": "paper_log",
   "status": "complete",
   "execution_ok": true,
-  "files_read": 133,
+  "files_read": 135,
   "unreadable_files": [],
   "games": [
     {
@@ -3489,7 +3489,7 @@
     },
     {
       "game_id": "0022601201",
-      "valid_candidate_count": 4,
+      "valid_candidate_count": 5,
       "status": "selected",
       "source_path": "paper_log/20261205T024312025813Z.json",
       "generated_at_utc": "2026-12-05T02:43:12.025813+00:00",
@@ -3576,7 +3576,7 @@
     },
     {
       "game_id": "0022601204",
-      "valid_candidate_count": 3,
+      "valid_candidate_count": 5,
       "status": "selected",
       "source_path": "paper_log/20261205T102945737892Z.json",
       "generated_at_utc": "2026-12-05T10:29:45.737892+00:00",
@@ -3602,9 +3602,212 @@
         "baseline_home_probability": 0.5461741424802111,
         "betting_release": false
       }
+    },
+    {
+      "game_id": "0022601205",
+      "valid_candidate_count": 2,
+      "status": "selected",
+      "source_path": "paper_log/20261205T221908692854Z.json",
+      "generated_at_utc": "2026-12-05T22:19:08.692854+00:00",
+      "forecast": {
+        "game_id": "0022601205",
+        "start_time_utc": "2026-12-06T20:30:00+00:00",
+        "home_team_id": "1610612745",
+        "away_team_id": "1610612756",
+        "home": "HOU",
+        "away": "PHX",
+        "p_home_experimental": 0.7465986394557823,
+        "p_away_experimental": 0.2534013605442177,
+        "home_margin_point": 9.695345093198585,
+        "total_point": 222.59808985123428,
+        "margin_interval80": [
+          -9.420907592945527,
+          28.378692491559384
+        ],
+        "total_interval80": [
+          197.12846237369058,
+          245.3422009790362
+        ],
+        "baseline_home_probability": 0.5461741424802111,
+        "betting_release": false
+      }
+    },
+    {
+      "game_id": "0022601206",
+      "valid_candidate_count": 2,
+      "status": "selected",
+      "source_path": "paper_log/20261205T221908692854Z.json",
+      "generated_at_utc": "2026-12-05T22:19:08.692854+00:00",
+      "forecast": {
+        "game_id": "0022601206",
+        "start_time_utc": "2026-12-06T22:00:00+00:00",
+        "home_team_id": "1610612762",
+        "away_team_id": "1610612749",
+        "home": "UTA",
+        "away": "MIL",
+        "p_home_experimental": 0.5450680272108843,
+        "p_away_experimental": 0.4549319727891157,
+        "home_margin_point": 1.7969049403233348,
+        "total_point": 229.87586820126342,
+        "margin_interval80": [
+          -17.319347745820778,
+          20.480252338684135
+        ],
+        "total_interval80": [
+          204.40624072371975,
+          252.61997932906533
+        ],
+        "baseline_home_probability": 0.5461741424802111,
+        "betting_release": false
+      }
+    },
+    {
+      "game_id": "0022601207",
+      "valid_candidate_count": 1,
+      "status": "selected",
+      "source_path": "paper_log/20261206T023339159424Z.json",
+      "generated_at_utc": "2026-12-06T02:33:39.159424+00:00",
+      "forecast": {
+        "game_id": "0022601207",
+        "start_time_utc": "2026-12-06T23:00:00+00:00",
+        "home_team_id": "1610612739",
+        "away_team_id": "1610612753",
+        "home": "CLE",
+        "away": "ORL",
+        "p_home_experimental": 0.4991408934707904,
+        "p_away_experimental": 0.5008591065292096,
+        "home_margin_point": 0.2751039042025789,
+        "total_point": 224.66481622480632,
+        "margin_interval80": [
+          -18.750238954291092,
+          18.969058756831988
+        ],
+        "total_interval80": [
+          199.24711096573014,
+          247.4232649143136
+        ],
+        "baseline_home_probability": 0.5461741424802111,
+        "betting_release": false
+      }
+    },
+    {
+      "game_id": "0022601208",
+      "valid_candidate_count": 1,
+      "status": "selected",
+      "source_path": "paper_log/20261206T023339159424Z.json",
+      "generated_at_utc": "2026-12-06T02:33:39.159424+00:00",
+      "forecast": {
+        "game_id": "0022601208",
+        "start_time_utc": "2026-12-06T23:00:00+00:00",
+        "home_team_id": "1610612752",
+        "away_team_id": "1610612764",
+        "home": "NYK",
+        "away": "WAS",
+        "p_home_experimental": 0.7920962199312714,
+        "p_away_experimental": 0.20790378006872856,
+        "home_margin_point": 12.464035795541045,
+        "total_point": 216.23939400481558,
+        "margin_interval80": [
+          -6.561307062952624,
+          31.157990648170454
+        ],
+        "total_interval80": [
+          190.8216887457394,
+          238.99784269432286
+        ],
+        "baseline_home_probability": 0.5461741424802111,
+        "betting_release": false
+      }
+    },
+    {
+      "game_id": "0022601209",
+      "valid_candidate_count": 1,
+      "status": "selected",
+      "source_path": "paper_log/20261206T023339159424Z.json",
+      "generated_at_utc": "2026-12-06T02:33:39.159424+00:00",
+      "forecast": {
+        "game_id": "0022601209",
+        "start_time_utc": "2026-12-07T00:00:00+00:00",
+        "home_team_id": "1610612750",
+        "away_team_id": "1610612746",
+        "home": "MIN",
+        "away": "LAC",
+        "p_home_experimental": 0.7972508591065293,
+        "p_away_experimental": 0.20274914089347074,
+        "home_margin_point": 12.628573839738037,
+        "total_point": 221.26772422273203,
+        "margin_interval80": [
+          -6.3967690187556325,
+          31.32252869236745
+        ],
+        "total_interval80": [
+          195.85001896365586,
+          244.0261729122393
+        ],
+        "baseline_home_probability": 0.5461741424802111,
+        "betting_release": false
+      }
+    },
+    {
+      "game_id": "0022601210",
+      "valid_candidate_count": 1,
+      "status": "selected",
+      "source_path": "paper_log/20261206T023339159424Z.json",
+      "generated_at_utc": "2026-12-06T02:33:39.159424+00:00",
+      "forecast": {
+        "game_id": "0022601210",
+        "start_time_utc": "2026-12-07T00:00:00+00:00",
+        "home_team_id": "1610612760",
+        "away_team_id": "1610612747",
+        "home": "OKC",
+        "away": "LAL",
+        "p_home_experimental": 0.5171821305841925,
+        "p_away_experimental": 0.4828178694158075,
+        "home_margin_point": 0.881768745323916,
+        "total_point": 224.12842562386757,
+        "margin_interval80": [
+          -18.143574113169752,
+          19.575723597953328
+        ],
+        "total_interval80": [
+          198.7107203647914,
+          246.88687431337485
+        ],
+        "baseline_home_probability": 0.5461741424802111,
+        "betting_release": false
+      }
+    },
+    {
+      "game_id": "0022601211",
+      "valid_candidate_count": 1,
+      "status": "selected",
+      "source_path": "paper_log/20261206T023339159424Z.json",
+      "generated_at_utc": "2026-12-06T02:33:39.159424+00:00",
+      "forecast": {
+        "game_id": "0022601211",
+        "start_time_utc": "2026-12-07T02:00:00+00:00",
+        "home_team_id": "1610612743",
+        "away_team_id": "1610612758",
+        "home": "DEN",
+        "away": "SAC",
+        "p_home_experimental": 0.7740549828178694,
+        "p_away_experimental": 0.22594501718213056,
+        "home_margin_point": 11.419580898340662,
+        "total_point": 225.36984104735126,
+        "margin_interval80": [
+          -7.605761960153007,
+          30.113535750970073
+        ],
+        "total_interval80": [
+          199.9521357882751,
+          248.12828973685853
+        ],
+        "baseline_home_probability": 0.5461741424802111,
+        "betting_release": false
+      }
     }
   ],
-  "selected_count": 124,
+  "selected_count": 131,
   "conflict_count": 0,
   "no_valid_forecast_count": 0,
   "forecasts_without_game_id": 0,
@@ -3612,12 +3815,12 @@
   "outcomes_used": false,
   "forecast_validation": "not_assessed",
   "betting_release": false,
-  "source_commit": "7c6b0dfdec9324f2c3ff95c95456d2d321b4b4d0",
-  "workflow_run_id": "47553050157",
+  "source_commit": "c751ff3bde32e6c8ad224f11a7250e34374cbaf6",
+  "workflow_run_id": "47598887738",
   "trigger_event": "workflow_run",
   "tests_status": "success",
   "earliest_by_filename_comparison": {
-    "games_with_legacy_first_forecast": 124,
+    "games_with_legacy_first_forecast": 131,
     "selected_with_different_source": [],
     "legacy_first_without_selection": []
   },
