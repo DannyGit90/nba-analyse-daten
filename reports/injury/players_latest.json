@@ -1,12 +1,12 @@
 {
   "schema": "personnel-records-v1",
-  "generated_at_utc": "2026-12-06T18:20:05.421518+00:00",
+  "generated_at_utc": "2026-12-06T19:06:07.969300+00:00",
   "execution_ok": true,
-  "source": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-06_01_15PM.pdf",
-  "source_checked_at_utc": "2026-12-06T18:20:04.513640+00:00",
-  "source_published_at_utc": "2026-12-06T18:15:00+00:00",
-  "source_retrieved_at_utc": "2026-12-06T18:20:04.513640+00:00",
-  "source_pdf_sha256": "ef8ed98a1e81801ed8d43aaada0ef900ca3d696590c2836548f3ff294693c665",
+  "source": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-06_02_00PM.pdf",
+  "source_checked_at_utc": "2026-12-06T19:06:06.726043+00:00",
+  "source_published_at_utc": "2026-12-06T19:00:00+00:00",
+  "source_retrieved_at_utc": "2026-12-06T19:06:06.726043+00:00",
+  "source_pdf_sha256": "69c9726358dd0cf0127b5ea384132931b64757a2b529b9d844b89dccbaf3bbd5",
   "sections": [
     {
       "game_date_et": "2026-12-06",
@@ -1207,9 +1207,66 @@
       "away": "BKN",
       "home": "CHI",
       "team": "CHI",
-      "status": "not_submitted",
-      "raw_text": "NOT YET SUBMITTED",
-      "players": [],
+      "status": "reported_raw",
+      "raw_text": "Awaka,\nTobe\nOut\nG\nLeague\n-\nTwo-\nWay\nPowell,\nNorman\nDoubtful\nInjury/Illness\n-\nRight\nHamstring\nStrain\nSellers,\nJaylin\nOut\nG\nLeague\n-\nTwo-\nWay\nWilson,\nCaleb\nOut\nInjury/Illness\n-\nRight\nMetacarpal\nFracture",
+      "players": [
+        {
+          "name_candidate": "Awaka, Tobe",
+          "status": "Out",
+          "status_raw": "Out",
+          "reason_text": "G League -Two-Way",
+          "source_line_start": 1,
+          "source_status_line": 3,
+          "source_line_end": 8,
+          "raw_name_text": "Awaka,\nTobe",
+          "raw_reason_text": "G\nLeague\n-\nTwo-\nWay",
+          "player_id": null,
+          "identity_verified": false,
+          "usable_for_identity_lookup": true
+        },
+        {
+          "name_candidate": "Powell, Norman",
+          "status": "Doubtful",
+          "status_raw": "Doubtful",
+          "reason_text": "Injury/Illness -Right Hamstring Strain",
+          "source_line_start": 9,
+          "source_status_line": 11,
+          "source_line_end": 16,
+          "raw_name_text": "Powell,\nNorman",
+          "raw_reason_text": "Injury/Illness\n-\nRight\nHamstring\nStrain",
+          "player_id": null,
+          "identity_verified": false,
+          "usable_for_identity_lookup": true
+        },
+        {
+          "name_candidate": "Sellers, Jaylin",
+          "status": "Out",
+          "status_raw": "Out",
+          "reason_text": "G League -Two-Way",
+          "source_line_start": 17,
+          "source_status_line": 19,
+          "source_line_end": 24,
+          "raw_name_text": "Sellers,\nJaylin",
+          "raw_reason_text": "G\nLeague\n-\nTwo-\nWay",
+          "player_id": null,
+          "identity_verified": false,
+          "usable_for_identity_lookup": true
+        },
+        {
+          "name_candidate": "Wilson, Caleb",
+          "status": "Out",
+          "status_raw": "Out",
+          "reason_text": "Injury/Illness -Right Metacarpal Fracture",
+          "source_line_start": 25,
+          "source_status_line": 27,
+          "source_line_end": 32,
+          "raw_name_text": "Wilson,\nCaleb",
+          "raw_reason_text": "Injury/Illness\n-\nRight\nMetacarpal\nFracture",
+          "player_id": null,
+          "identity_verified": false,
+          "usable_for_identity_lookup": true
+        }
+      ],
       "errors": [],
       "parsing_complete": true,
       "player_level_assessment_complete": false
@@ -1240,9 +1297,9 @@
     }
   ],
   "section_count": 22,
-  "player_record_count": 68,
+  "player_record_count": 72,
   "unresolved_section_count": 0,
-  "not_submitted_section_count": 8,
+  "not_submitted_section_count": 7,
   "parsing_complete": true,
   "identity_resolution_complete": false,
   "player_level_assessment_complete": false,
@@ -1252,6 +1309,6 @@
     "Parsing completeness is not roster coverage, verified identity, personal impact assessment or recommendation.",
     "Only statuses explicitly present in the official source are represented. An omitted player is not inferred healthy."
   ],
-  "source_snapshot_sha256": "6b39563675c07ecda20f9d97f034315c93e506543ec093d5f2f0178f4f4ffbd6",
+  "source_snapshot_sha256": "343df71bfe38c6e07f5d2dfabc3ec865830c283071ffb9ee75bfec7bd78a8698",
   "raw_report_linked": true
 }

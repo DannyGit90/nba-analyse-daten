@@ -1,11 +1,11 @@
 # Strukturierte Spielerstatus-Daten
 
-Verarbeitungszeit UTC: 2026-12-06T18:20:05.421518+00:00
+Verarbeitungszeit UTC: 2026-12-06T19:06:07.969300+00:00
 Ausfuehrung erfolgreich: True
 Namenskandidaten ohne verifizierte Spieler-ID. Keine Rollenbewertung oder Wettfreigabe.
 
-Quellenzeit UTC: 2026-12-06T18:15:00+00:00
-Datensaetze: 68; ungeklaerte Abschnitte: 0
+Quellenzeit UTC: 2026-12-06T19:00:00+00:00
+Datensaetze: 72; ungeklaerte Abschnitte: 0
 [Vollstaendige Datensaetze und Originaltext](players_latest.json) | [Quellbericht](latest.json)
 
 ## 2026-12-06 PHX HOU PHX
@@ -210,11 +210,15 @@ Offene Parserbefunde: keine
 |---|---|---|
 
 ## 2026-12-07 BKN CHI CHI
-Quellenstatus: not_submitted; Parser vollstaendig: True
+Quellenstatus: reported_raw; Parser vollstaendig: True
 Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Awaka, Tobe | Out | G League -Two-Way |
+| Powell, Norman | Doubtful | Injury/Illness -Right Hamstring Strain |
+| Sellers, Jaylin | Out | G League -Two-Way |
+| Wilson, Caleb | Out | Injury/Illness -Right Metacarpal Fracture |
 
 ## 2026-12-07 GSW NOP GSW
 Quellenstatus: not_submitted; Parser vollstaendig: True
