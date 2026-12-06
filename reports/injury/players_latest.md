@@ -1,11 +1,11 @@
 # Strukturierte Spielerstatus-Daten
 
-Verarbeitungszeit UTC: 2026-12-06T19:06:07.969300+00:00
+Verarbeitungszeit UTC: 2026-12-06T20:05:23.748989+00:00
 Ausfuehrung erfolgreich: True
 Namenskandidaten ohne verifizierte Spieler-ID. Keine Rollenbewertung oder Wettfreigabe.
 
-Quellenzeit UTC: 2026-12-06T19:00:00+00:00
-Datensaetze: 72; ungeklaerte Abschnitte: 0
+Quellenzeit UTC: 2026-12-06T20:00:00+00:00
+Datensaetze: 74; ungeklaerte Abschnitte: 0
 [Vollstaendige Datensaetze und Originaltext](players_latest.json) | [Quellbericht](latest.json)
 
 ## 2026-12-06 PHX HOU PHX
@@ -14,7 +14,9 @@ Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
-| Murray, Dejounte | Questionable | Return to Competition Reconditioning |
+| Murray, Dejounte | Out | Return to Competition Reconditioning |
+| Spencer, Pat | Out | G League -Two-Way |
+| Timme, Drew | Out | G League -Two-Way |
 | Williams, Mark | Out | Injury/Illness -Left Shoulder Surgery |
 
 ## 2026-12-06 PHX HOU HOU
@@ -24,8 +26,8 @@ Offene Parserbefunde: keine
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
 | Copeland, Quadir | Out | G League -Two-Way |
-| Crawford, Isaiah | Questionable | Injury/Illness -Left Knee Hyperextension |
-| Eason, Tari | Questionable | Injury/Illness -Illness |
+| Crawford, Isaiah | Available | Injury/Illness -Left Knee Hyperextension |
+| Eason, Tari | Available | Injury/Illness -Illness |
 | Phillips, Julian | Out | G League -Two-Way |
 
 ## 2026-12-06 MIL UTA MIL

@@ -1,6 +1,6 @@
 # Automatischer offizieller Personalstand
 
-Pruefzeit UTC: 2026-12-06T19:06:06.726043+00:00
+Pruefzeit UTC: 2026-12-06T20:05:22.494687+00:00
 Erfassung: captured_raw
 Keine Personalkorrektur, Empfehlung oder Wettfreigabe.
 
@@ -8,19 +8,35 @@ Tagesbericht ergaenzt: True
 
 [Letzter gesicherter Stand, nicht als neuer Abruf zu verstehen](last_good.json)
 
-Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-06_02_00PM.pdf
-Berichtszeit UTC: 2026-12-06T19:00:00+00:00
+Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-06_03_00PM.pdf
+Berichtszeit UTC: 2026-12-06T20:00:00+00:00
 
 ## 2026-12-06 PHX@HOU PHX
 Quellenstatus: reported_raw
 
 <pre>Murray,
 Dejounte
-Questionable
+Out
 Return
 to
 Competition
 Reconditioning
+Spencer,
+Pat
+Out
+G
+League
+-
+Two-
+Way
+Timme,
+Drew
+Out
+G
+League
+-
+Two-
+Way
 Williams,
 Mark
 Out
@@ -43,7 +59,7 @@ Two-
 Way
 Crawford,
 Isaiah
-Questionable
+Available
 Injury/Illness
 -
 Left
@@ -51,7 +67,7 @@ Knee
 Hyperextension
 Eason,
 Tari
-Questionable
+Available
 Injury/Illness
 -
 Illness
@@ -135,6 +151,9 @@ Injury/Illness
 Right
 Ankle
 Sprain
+
+
+
 Ingram,
 Harrison
 Out
@@ -152,9 +171,6 @@ Injury/Illness
 Right
 MCL
 Tear
-
-
-
 Markkanen,
 Lauri
 Out
@@ -289,6 +305,9 @@ League
 -
 Two-
 Way
+
+
+
 Champagnie,
 Justin
 Out
@@ -305,9 +324,6 @@ League
 -
 Two-
 Way
-
-
-
 Vukcevic,
 Tristan
 Out
@@ -433,6 +449,9 @@ Injury/Illness
 Right
 Knee
 Arthroscopy
+
+
+
 McDaniels,
 Jaden
 Questionable
@@ -451,9 +470,6 @@ League
 -
 On
 Assignment
-
-
-
 Grimes,
 Quentin
 Available
@@ -616,9 +632,6 @@ League
 -
 Two-
 Way
-
-
-
 Jones,
 Spencer
 Out

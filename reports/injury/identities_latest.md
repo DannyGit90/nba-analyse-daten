@@ -1,16 +1,18 @@
 # Spieler-ID-Zuordnungen
 
-Verarbeitungszeit UTC: 2026-12-06T19:06:10.675968+00:00
+Verarbeitungszeit UTC: 2026-12-06T20:05:25.852070+00:00
 Ausfuehrung erfolgreich: True
 Datenbankabgleich, keine sportliche Bewertung und keine Wettfreigabe.
 
-Datensaetze: 72; zugeordnet: 69; offen: 3
+Datensaetze: 74; zugeordnet: 71; offen: 3
 Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 7
 [Quellen und Abgleichdetails](identities_latest.json) | [Spielerstatus](players_latest.md)
 
 | Spieltag ET / Partie / Team | Namenskandidat | Datenbankname | Spieler-ID (DB) | Abgleichstatus | Kaderdatum |
 |---|---|---|---|---|---|
 | 2026-12-06 PHX HOU PHX | Murray, Dejounte | Dejounte Murray | 1627749 | unique_exact_name_and_prior_team_reference | 2026-12-05 |
+| 2026-12-06 PHX HOU PHX | Spencer, Pat | Pat Spencer | 1630311 | unique_exact_name_and_prior_team_reference | 2026-12-05 |
+| 2026-12-06 PHX HOU PHX | Timme, Drew | Drew Timme | 1631166 | unique_exact_name_and_prior_team_reference | 2026-12-05 |
 | 2026-12-06 PHX HOU PHX | Williams, Mark | Mark Williams | 1631109 | unique_exact_name_and_prior_team_reference | 2026-12-05 |
 | 2026-12-06 PHX HOU HOU | Copeland, Quadir | Quadir Copeland | 1643595 | unique_exact_name_and_prior_team_reference | 2026-12-05 |
 | 2026-12-06 PHX HOU HOU | Crawford, Isaiah | Isaiah Crawford | 1642384 | unique_exact_name_and_prior_team_reference | 2026-12-05 |
