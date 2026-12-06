@@ -1,27 +1,21 @@
 # NBA-Tagesbericht 2026-12-06
 
-Bericht erstellt: 2026-12-06T07:26:23+01:00 (Europe/Berlin).
-Laufbeginn UTC: 2026-12-06T06:25:43+00:00.
+Bericht erstellt: 2026-12-06T11:28:36+01:00 (Europe/Berlin).
+Laufbeginn UTC: 2026-12-06T10:28:01+00:00.
 
 ## Betriebsstand
 
-Workflow vor Veroeffentlichung: failure.
-Quellstand UTC: 2026-12-06T06:26:03.897811+00:00.
-Health-Status: blocked_freshness.
+Workflow vor Veroeffentlichung: success.
+Quellstand UTC: 2026-12-06T10:28:18.815178+00:00.
+Health-Status: ready_paper_only.
 
 Keine Echtgeldfreigabe. Papierberechnung ist keine abgeschlossene fachliche Bewertung.
-
-## Fehler / eingeschraenkter Lauf
-
-- Workflow vor Veroeffentlichung nicht erfolgreich: failure
-
-Fehlerstatus bleibt sichtbar; nur zeitlich und strukturell passende Teilberichte erscheinen unten.
 
 ## Erfassung und Berechnung
 
 Anstehende Spiele laut Quelle: 7.
-Prognosen: 0; uebersprungen: 7.
-Referenzangebote: 0; experimentell berechnet: 0.
+Prognosen: 7; uebersprungen: 0.
+Referenzangebote: 42; experimentell berechnet: 42.
 
 Der Umfang folgt dem gespeicherten Lauf; der Bericht erfindet keine vollstaendige Alternativmarktabdeckung.
 
@@ -29,6 +23,13 @@ Der Umfang folgt dem gespeicherten Lauf; der Bericht erfindet keine vollstaendig
 
 | Beginn Berlin | Begegnung | Angebote | Sieger | Handicap | Gesamtpunkte |
 |---|---|---:|---|---|---|
+| 06.12. 21:30 | PHX bei HOU | 6 | 2/2 Papierberechnungen; Bewertung: nicht dokumentiert | 2/2 Papierberechnungen; Bewertung: nicht dokumentiert | 2/2 Papierberechnungen; Bewertung: nicht dokumentiert |
+| 06.12. 23:00 | MIL bei UTA | 6 | 2/2 Papierberechnungen; Bewertung: nicht dokumentiert | 2/2 Papierberechnungen; Bewertung: nicht dokumentiert | 2/2 Papierberechnungen; Bewertung: nicht dokumentiert |
+| 07.12. 00:00 | ORL bei CLE | 6 | 2/2 Papierberechnungen; Bewertung: nicht dokumentiert | 2/2 Papierberechnungen; Bewertung: nicht dokumentiert | 2/2 Papierberechnungen; Bewertung: nicht dokumentiert |
+| 07.12. 00:00 | WAS bei NYK | 6 | 2/2 Papierberechnungen; Bewertung: nicht dokumentiert | 2/2 Papierberechnungen; Bewertung: nicht dokumentiert | 2/2 Papierberechnungen; Bewertung: nicht dokumentiert |
+| 07.12. 01:00 | LAC bei MIN | 6 | 2/2 Papierberechnungen; Bewertung: nicht dokumentiert | 2/2 Papierberechnungen; Bewertung: nicht dokumentiert | 2/2 Papierberechnungen; Bewertung: nicht dokumentiert |
+| 07.12. 01:00 | LAL bei OKC | 6 | 2/2 Papierberechnungen; Bewertung: nicht dokumentiert | 2/2 Papierberechnungen; Bewertung: nicht dokumentiert | 2/2 Papierberechnungen; Bewertung: nicht dokumentiert |
+| 07.12. 03:00 | SAC bei DEN | 6 | 2/2 Papierberechnungen; Bewertung: nicht dokumentiert | 2/2 Papierberechnungen; Bewertung: nicht dokumentiert | 2/2 Papierberechnungen; Bewertung: nicht dokumentiert |
 
 ## Fachlicher Abschluss
 

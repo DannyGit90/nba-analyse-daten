@@ -1,6 +1,6 @@
 {
   "protocol": "season-prior10-paper-v1",
-  "checked_at_utc": "2026-12-06T06:26:23.135610+00:00",
+  "checked_at_utc": "2026-12-06T10:28:36.278410+00:00",
   "execution_ok": true,
   "status": "prospective_paper_only",
   "betting_release": false,
@@ -16,17 +16,17 @@
   "results_source_files": [
     "data/nba/team_game_logs/season=2027.jsonl"
   ],
-  "results_rows_read": 656,
-  "games_scored": 123,
-  "games_waiting_for_results": 8,
+  "results_rows_read": 658,
+  "games_scored": 124,
+  "games_waiting_for_results": 7,
   "invalid_result_pairs": [],
   "metrics": {
-    "model_brier": 0.23677140285639317,
-    "baseline_brier": 0.251119099935092,
-    "margin_abs_error": 10.063069304798166,
-    "total_abs_error": 15.517231244584217,
-    "margin_coverage80": 0.8536585365853658,
-    "total_coverage80": 0.8048780487804879
+    "model_brier": 0.237325670588206,
+    "baseline_brier": 0.25149964101556704,
+    "margin_abs_error": 10.111426259955715,
+    "total_abs_error": 15.648240963262307,
+    "margin_coverage80": 0.8548387096774194,
+    "total_coverage80": 0.7983870967741935
   },
   "calibration_home": [
     {
@@ -56,15 +56,15 @@
       "hi": 0.4
     },
     {
-      "n": 29,
-      "mean_probability": 0.5015109714135355,
-      "observed_win_rate": 0.3793103448275862,
-      "mean_probability_minus_observed": 0.12220062658594932,
+      "n": 30,
+      "mean_probability": 0.5032179753142635,
+      "observed_win_rate": 0.36666666666666664,
+      "mean_probability_minus_observed": 0.13655130864759685,
       "observed_rate_wilson95": [
-        0.2268802210080984,
-        0.5599745579401147
+        0.21873920806100708,
+        0.5448643634520511
       ],
-      "brier": 0.2619712835343529,
+      "brier": 0.26342226080324727,
       "lo": 0.4,
       "hi": 0.6
     },
@@ -126,8 +126,8 @@
       0.7,
       0.75
     ],
-    "games_scored": 123,
-    "games_below_profile": 50,
+    "games_scored": 124,
+    "games_below_profile": 51,
     "selected": {
       "n": 73,
       "mean_probability": 0.748651546767986,
