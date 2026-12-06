@@ -1,11 +1,11 @@
 # Spieler-ID-Zuordnungen
 
-Verarbeitungszeit UTC: 2026-12-06T21:00:33.979341+00:00
+Verarbeitungszeit UTC: 2026-12-06T21:59:15.182519+00:00
 Ausfuehrung erfolgreich: True
 Datenbankabgleich, keine sportliche Bewertung und keine Wettfreigabe.
 
-Datensaetze: 85; zugeordnet: 79; offen: 6
-Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 5
+Datensaetze: 94; zugeordnet: 87; offen: 7
+Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 3
 [Quellen und Abgleichdetails](identities_latest.json) | [Spielerstatus](players_latest.md)
 
 | Spieltag ET / Partie / Team | Namenskandidat | Datenbankname | Spieler-ID (DB) | Abgleichstatus | Kaderdatum |
@@ -84,6 +84,9 @@ Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 5
 | 2026-12-07 MIA IND MIA | Donaldson, Tre | Tre Donaldson | 1643621 | unique_exact_name_and_prior_team_reference | 2026-12-05 |
 | 2026-12-07 MIA IND MIA | Johnson, Keshad | Keshad Johnson | 1642352 | unique_exact_name_and_prior_team_reference | 2026-12-05 |
 | 2026-12-07 MIA IND MIA | Larsson, Pelle | Pelle Larsson | 1641796 | unique_exact_name_and_prior_team_reference | 2026-12-05 |
+| 2026-12-07 CHA TOR TOR | Barrett, RJ | RJ Barrett | 1629628 | unique_exact_name_and_prior_team_reference | 2026-12-05 |
+| 2026-12-07 CHA TOR TOR | Jackson-Davis, Trayce | Trayce Jackson-Davis | 1631218 | unique_exact_name_and_prior_team_reference | 2026-12-05 |
+| 2026-12-07 CHA TOR TOR | Leonard, Kawhi | Kawhi Leonard | 202695 | unique_exact_name_and_prior_team_reference | 2026-12-05 |
 | 2026-12-07 BKN CHI BKN | Demin, Egor | - | - | name_not_found | - |
 | 2026-12-07 BKN CHI BKN | Jefferson, Joshua | Joshua Jefferson | 1643538 | unique_exact_name_and_prior_team_reference | 2026-12-05 |
 | 2026-12-07 BKN CHI BKN | Johnson, Chaney | Chaney Johnson | 1643052 | unique_exact_name_and_prior_team_reference | 2026-12-05 |
@@ -95,6 +98,12 @@ Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 5
 | 2026-12-07 BKN CHI CHI | Powell, Norman | Norman Powell | 1626181 | unique_exact_name_and_prior_team_reference | 2026-12-05 |
 | 2026-12-07 BKN CHI CHI | Sellers, Jaylin | Jaylin Sellers | 1643637 | unique_exact_name_and_prior_team_reference | 2026-12-05 |
 | 2026-12-07 BKN CHI CHI | Wilson, Caleb | Caleb Wilson | 1643410 | unique_exact_name_and_prior_team_reference | 2026-12-05 |
+| 2026-12-07 GSW NOP NOP | Dia, Malik | Malik Dia | 1643738 | unique_exact_name_and_prior_team_reference | 2026-12-05 |
+| 2026-12-07 GSW NOP NOP | Johnson, AJ | AJ Johnson | 1642358 | unique_exact_name_and_prior_team_reference | 2026-12-05 |
+| 2026-12-07 GSW NOP NOP | Mathurin, Bennedict | Bennedict Mathurin | 1631097 | unique_exact_name_and_prior_team_reference | 2026-12-05 |
+| 2026-12-07 GSW NOP NOP | Matkovic, Karlo | - | - | name_not_found | - |
+| 2026-12-07 GSW NOP NOP | Pierre Jr., Jaron | Jaron Pierre Jr. | 1643555 | unique_exact_name_and_prior_team_reference | 2026-12-05 |
+| 2026-12-07 GSW NOP NOP | Reese, Julian | Julian Reese | 1642882 | unique_exact_name_and_prior_team_reference | 2026-12-05 |
 
 Only named source records are matched, not all roster players. Missing source entries do not mean healthy.
 Database matches use the exact policy from 5a and earlier dated team references; not independent identity-registry or historical publication verification.

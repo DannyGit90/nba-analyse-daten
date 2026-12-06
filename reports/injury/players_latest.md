@@ -1,11 +1,11 @@
 # Strukturierte Spielerstatus-Daten
 
-Verarbeitungszeit UTC: 2026-12-06T21:00:31.426556+00:00
+Verarbeitungszeit UTC: 2026-12-06T21:59:12.924834+00:00
 Ausfuehrung erfolgreich: True
 Namenskandidaten ohne verifizierte Spieler-ID. Keine Rollenbewertung oder Wettfreigabe.
 
-Quellenzeit UTC: 2026-12-06T21:00:00+00:00
-Datensaetze: 85; ungeklaerte Abschnitte: 0
+Quellenzeit UTC: 2026-12-06T21:45:00+00:00
+Datensaetze: 94; ungeklaerte Abschnitte: 0
 [Vollstaendige Datensaetze und Originaltext](players_latest.json) | [Quellbericht](latest.json)
 
 ## 2026-12-06 PHX HOU PHX
@@ -100,7 +100,7 @@ Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
-| Anunoby, OG | Questionable | Injury/Illness -Right Hamstring Tightness |
+| Anunoby, OG | Out | Injury/Illness -Right Hamstring Tightness |
 | Clarkson, Jordan | Out | Injury/Illness -Right Plantar Fasciitis |
 
 ## 2026-12-06 LAC MIN LAC
@@ -202,11 +202,14 @@ Offene Parserbefunde: keine
 |---|---|---|
 
 ## 2026-12-07 CHA TOR TOR
-Quellenstatus: not_submitted; Parser vollstaendig: True
+Quellenstatus: reported_raw; Parser vollstaendig: True
 Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Barrett, RJ | Questionable | Return to Competition Reconditioning |
+| Jackson-Davis, Trayce | Out | Injury/Illness -Left Ankle Sprain |
+| Leonard, Kawhi | Out | Injury/Illness -Left Knee Injury Management |
 
 ## 2026-12-07 BKN CHI BKN
 Quellenstatus: reported_raw; Parser vollstaendig: True
@@ -241,11 +244,17 @@ Offene Parserbefunde: keine
 |---|---|---|
 
 ## 2026-12-07 GSW NOP NOP
-Quellenstatus: not_submitted; Parser vollstaendig: True
+Quellenstatus: reported_raw; Parser vollstaendig: True
 Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Dia, Malik | Out | G League -Two-Way |
+| Johnson, AJ | Out | G League -On Assignment |
+| Mathurin, Bennedict | Questionable | Injury/Illness -Left Plantar Fasciitis |
+| Matkovic, Karlo | Probable | Injury/Illness -Left Achilles Soreness |
+| Pierre Jr., Jaron | Out | G League -Two-Way |
+| Reese, Julian | Out | G League -Two-Way |
 ## Spieler-ID-Abgleich
 
 [Zuordnungsbericht](identities_latest.md) | [Abgleichdaten](identities_latest.json)

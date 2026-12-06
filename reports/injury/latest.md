@@ -1,6 +1,6 @@
 # Automatischer offizieller Personalstand
 
-Pruefzeit UTC: 2026-12-06T21:00:30.628828+00:00
+Pruefzeit UTC: 2026-12-06T21:59:12.089534+00:00
 Erfassung: captured_raw
 Keine Personalkorrektur, Empfehlung oder Wettfreigabe.
 
@@ -8,8 +8,8 @@ Tagesbericht ergaenzt: True
 
 [Letzter gesicherter Stand, nicht als neuer Abruf zu verstehen](last_good.json)
 
-Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-06_04_00PM.pdf
-Berichtszeit UTC: 2026-12-06T21:00:00+00:00
+Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-06_04_45PM.pdf
+Berichtszeit UTC: 2026-12-06T21:45:00+00:00
 
 ## 2026-12-06 PHX@HOU PHX
 Quellenstatus: reported_raw
@@ -348,7 +348,7 @@ Quellenstatus: reported_raw
 
 <pre>Anunoby,
 OG
-Questionable
+Out
 Injury/Illness
 -
 Right
@@ -696,9 +696,33 @@ Quellenstatus: not_submitted
 <pre>NOT YET SUBMITTED</pre>
 
 ## 2026-12-07 CHA@TOR TOR
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Barrett,
+RJ
+Questionable
+Return
+to
+Competition
+Reconditioning
+Jackson-
+Davis,
+Trayce
+Out
+Injury/Illness
+-
+Left
+Ankle
+Sprain
+Leonard,
+Kawhi
+Out
+Injury/Illness
+-
+Left
+Knee
+Injury
+Management</pre>
 
 ## 2026-12-07 BKN@CHI BKN
 Quellenstatus: reported_raw
@@ -742,6 +766,9 @@ League
 -
 On
 Assignment
+
+
+
 Traore,
 Nolan
 Out
@@ -771,9 +798,6 @@ League
 -
 Two-
 Way
-
-
-
 Powell,
 Norman
 Doubtful
@@ -805,9 +829,57 @@ Quellenstatus: not_submitted
 <pre>NOT YET SUBMITTED</pre>
 
 ## 2026-12-07 GSW@NOP NOP
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Dia,
+Malik
+Out
+G
+League
+-
+Two-
+Way
+Johnson,
+AJ
+Out
+G
+League
+-
+On
+Assignment
+Mathurin,
+Bennedict
+Questionable
+Injury/Illness
+-
+Left
+Plantar
+Fasciitis
+Matkovic,
+Karlo
+Probable
+Injury/Illness
+-
+Left
+Achilles
+Soreness
+Pierre
+Jr.,
+Jaron
+Out
+G
+League
+-
+Two-
+Way
+Reese,
+Julian
+Out
+G
+League
+-
+Two-
+Way</pre>
 ## Strukturierte Spielerstatus-Daten
 
 [Spielerstatus-Bericht](players_latest.md) | [Datensaetze](players_latest.json)
