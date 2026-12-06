@@ -1,10 +1,10 @@
 # Spieler-ID-Zuordnungen
 
-Verarbeitungszeit UTC: 2026-12-06T14:25:53.912718+00:00
+Verarbeitungszeit UTC: 2026-12-06T16:59:31.561819+00:00
 Ausfuehrung erfolgreich: True
 Datenbankabgleich, keine sportliche Bewertung und keine Wettfreigabe.
 
-Datensaetze: 65; zugeordnet: 62; offen: 3
+Datensaetze: 66; zugeordnet: 63; offen: 3
 Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 8
 [Quellen und Abgleichdetails](identities_latest.json) | [Spielerstatus](players_latest.md)
 
@@ -63,6 +63,7 @@ Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 8
 | 2026-12-06 LAL OKC OKC | Dix, Josh | Josh Dix | 1643717 | unique_exact_name_and_prior_team_reference | 2026-12-05 |
 | 2026-12-06 LAL OKC OKC | Holmgren, Chet | Chet Holmgren | 1631096 | unique_exact_name_and_prior_team_reference | 2026-12-05 |
 | 2026-12-06 LAL OKC OKC | Sorber, Thomas | Thomas Sorber | 1642850 | unique_exact_name_and_prior_team_reference | 2026-12-05 |
+| 2026-12-06 LAL OKC OKC | Topic, Nikola | Nikola Topić | 1642260 | unique_explicit_alias_and_prior_team_reference | 2026-12-05 |
 | 2026-12-06 LAL OKC OKC | Wallace, Cason | Cason Wallace | 1641717 | unique_exact_name_and_prior_team_reference | 2026-12-05 |
 | 2026-12-06 LAL OKC OKC | Williams, Jalen | Jalen Williams | 1631114 | unique_exact_name_and_prior_team_reference | 2026-12-05 |
 | 2026-12-06 LAL OKC OKC | Williams, Jaylin | Jaylin Williams | 1631119 | unique_exact_name_and_prior_team_reference | 2026-12-05 |

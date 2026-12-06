@@ -1,6 +1,6 @@
 # Automatischer offizieller Personalstand
 
-Pruefzeit UTC: 2026-12-06T14:25:51.014878+00:00
+Pruefzeit UTC: 2026-12-06T16:59:28.935964+00:00
 Erfassung: captured_raw
 Keine Personalkorrektur, Empfehlung oder Wettfreigabe.
 
@@ -8,8 +8,8 @@ Tagesbericht ergaenzt: True
 
 [Letzter gesicherter Stand, nicht als neuer Abruf zu verstehen](last_good.json)
 
-Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-06_09_15AM.pdf
-Berichtszeit UTC: 2026-12-06T14:15:00+00:00
+Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-06_11_45AM.pdf
+Berichtszeit UTC: 2026-12-06T16:45:00+00:00
 
 ## 2026-12-06 PHX@HOU PHX
 Quellenstatus: reported_raw
@@ -469,7 +469,7 @@ Two-
 Way
 Clifford,
 Nique
-Probable
+Available
 G
 League
 -
@@ -500,6 +500,14 @@ Injury/Illness
 Right
 Knee
 Surgery
+Topic,
+Nikola
+Out
+G
+League
+-
+On
+Assignment
 Wallace,
 Cason
 Out

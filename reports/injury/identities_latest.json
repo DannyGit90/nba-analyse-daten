@@ -1,6 +1,6 @@
 {
   "schema": "personnel-identities-v1",
-  "generated_at_utc": "2026-12-06T14:25:53.912718+00:00",
+  "generated_at_utc": "2026-12-06T16:59:31.561819+00:00",
   "execution_ok": true,
   "database_source": "https://basketball-data.billmill.org/nba/nba.duckdb",
   "database_read_only": true,
@@ -10,9 +10,9 @@
     {
       "season": 2027,
       "cutoff_exclusive": "2026-12-06",
-      "player_ids_requested": 62,
-      "rows_read": 62,
-      "rows_sha256": "648de6dff30ef4855165b42ffd8eaeaefff6c4a897e4cd2a73694a5b137cb383"
+      "player_ids_requested": 63,
+      "rows_read": 63,
+      "rows_sha256": "d93273337b4ded9571e735ef64f57ee02a9e6f62e7f306acc1e8b690d002fd63"
     }
   ],
   "records": [
@@ -1588,7 +1588,7 @@
       "section_index": 11,
       "source_record_index": 1,
       "name_candidate": "Clifford, Nique",
-      "status": "Probable",
+      "status": "Available",
       "match": {
         "player_id": "1642363",
         "match_verified": true,
@@ -1715,6 +1715,40 @@
       "team": "OKC",
       "section_index": 11,
       "source_record_index": 5,
+      "name_candidate": "Topic, Nikola",
+      "status": "Out",
+      "match": {
+        "player_id": "1642260",
+        "match_verified": true,
+        "match_status": "unique_explicit_alias_and_prior_team_reference",
+        "lookup_name": "nikola topic",
+        "database_name": "Nikola Topić",
+        "name_match_count": 1,
+        "candidate_player_ids": [
+          "1642260"
+        ],
+        "roster_as_of_date": "2026-12-05",
+        "roster_team_id": "1610612760",
+        "roster_cutoff_date_exclusive": "2026-12-06",
+        "normalization_policy": "NFKC; casefold; whitespace; typographic apostrophe/hyphen equivalents; periods removed. No accents, suffixes or name components removed; no fuzzy or nickname matching.",
+        "match_scope": "Supplied complete database catalog and supplied dated team references only.",
+        "reference_provenance_verified": false,
+        "historical_publication_verified": false,
+        "model_input_approved": false,
+        "betting_release": false,
+        "alias_policy": "explicit_identity_diagnosis_alias_v1",
+        "alias_target_name": "Nikola Topić"
+      },
+      "team_mapping_status": "unique",
+      "expected_team_id": "1610612760"
+    },
+    {
+      "game_date_et": "2026-12-06",
+      "away": "LAL",
+      "home": "OKC",
+      "team": "OKC",
+      "section_index": 11,
+      "source_record_index": 6,
       "name_candidate": "Wallace, Cason",
       "status": "Out",
       "match": {
@@ -1746,7 +1780,7 @@
       "home": "OKC",
       "team": "OKC",
       "section_index": 11,
-      "source_record_index": 6,
+      "source_record_index": 7,
       "name_candidate": "Williams, Jalen",
       "status": "Out",
       "match": {
@@ -1778,7 +1812,7 @@
       "home": "OKC",
       "team": "OKC",
       "section_index": 11,
-      "source_record_index": 7,
+      "source_record_index": 8,
       "name_candidate": "Williams, Jaylin",
       "status": "Out",
       "match": {
@@ -2093,19 +2127,19 @@
       "expected_team_id": "1610612743"
     }
   ],
-  "record_count": 65,
-  "matched_records": 62,
+  "record_count": 66,
+  "matched_records": 63,
   "unmatched_records": 3,
   "all_reported_records_matched": false,
   "match_status_counts": {
     "unique_exact_name_and_prior_team_reference": 61,
     "name_not_found": 3,
-    "unique_explicit_alias_and_prior_team_reference": 1
+    "unique_explicit_alias_and_prior_team_reference": 2
   },
   "unresolved_source_sections": 0,
   "not_submitted_source_sections": 8,
-  "source_published_at_utc": "2026-12-06T14:15:00+00:00",
-  "parser_generated_at_utc": "2026-12-06T14:25:52.028831+00:00",
+  "source_published_at_utc": "2026-12-06T16:45:00+00:00",
+  "parser_generated_at_utc": "2026-12-06T16:59:29.483580+00:00",
   "historical_publication_verified": false,
   "player_level_assessment_complete": false,
   "model_input_approved": false,
@@ -2115,10 +2149,10 @@
     "Database matches use the exact policy from 5a and earlier dated team references; not independent identity-registry or historical publication verification.",
     "Resource limits reject the lookup instead of silently omitting records. No probabilities, injury weights or recommendations."
   ],
-  "source": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-06_09_15AM.pdf",
-  "source_pdf_sha256": "01bce6936bc10ea326748d283bcda83dca305d72599f7b82421dcd8d4881b459",
-  "source_checked_at_utc": "2026-12-06T14:25:51.014878+00:00",
-  "raw_snapshot_sha256": "4c665c9790540483a4821a38b2b92c036445bdc95118e684fe2c87eadf5aa9e6",
-  "player_snapshot_sha256": "a387c7bc11e88d4b9af3a6c5eb65b1d1da7050f26f3a1ddc835b38f3f67c6290",
+  "source": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-06_11_45AM.pdf",
+  "source_pdf_sha256": "6ddd0896cfaf300459d66224c4b574d438a1fc0fd5ca5f1e695112414cd1d0db",
+  "source_checked_at_utc": "2026-12-06T16:59:28.935964+00:00",
+  "raw_snapshot_sha256": "bbee8da3e42fa87e884c5837ec3a9331648c0144fc4c74e752570a8cf5b30c5e",
+  "player_snapshot_sha256": "845715c548e6930f52695fa3850b999b80123aab41a963a305b630157169fd8f",
   "player_report_linked": true
 }
