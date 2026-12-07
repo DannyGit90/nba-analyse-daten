@@ -1132,18 +1132,26 @@
       "generated_at_utc": "2026-12-07T02:39:40.358719+00:00",
       "forecast_count": 0,
       "errors": []
+    },
+    {
+      "path": "paper_log/20261207T065302656068Z.json",
+      "status": "metadata_ok",
+      "protocol": "season-prior10-paper-v1",
+      "generated_at_utc": "2026-12-07T06:53:02.656068+00:00",
+      "forecast_count": 4,
+      "errors": []
     }
   ],
-  "file_count": 141,
-  "metadata_ok_count": 141,
+  "file_count": 142,
+  "metadata_ok_count": 142,
   "invalid_file_count": 0,
   "errors": [],
   "forecast_validation": "not_assessed",
   "betting_release": false,
-  "source_commit": "fc063a570ba3cef6b135eb121eab078328bbd9e6",
-  "workflow_run_id": "47737140276",
+  "source_commit": "11cdb3bc18e282b6dbf3bee6419bf431d20e62df",
+  "workflow_run_id": "47767388087",
   "trigger_event": "workflow_run",
   "tests_status": "success",
-  "independent_json_file_count": 141,
+  "independent_json_file_count": 142,
   "acceptance_passed": true
 }
