@@ -1,10 +1,10 @@
 # Strukturierte Spielerstatus-Daten
 
-Verarbeitungszeit UTC: 2026-12-07T14:46:34.339197+00:00
+Verarbeitungszeit UTC: 2026-12-07T17:15:53.658330+00:00
 Ausfuehrung erfolgreich: True
 Namenskandidaten ohne verifizierte Spieler-ID. Keine Rollenbewertung oder Wettfreigabe.
 
-Quellenzeit UTC: 2026-12-07T14:45:00+00:00
+Quellenzeit UTC: 2026-12-07T17:15:00+00:00
 Datensaetze: 39; ungeklaerte Abschnitte: 0
 [Vollstaendige Datensaetze und Originaltext](players_latest.json) | [Quellbericht](latest.json)
 
@@ -17,7 +17,7 @@ Offene Parserbefunde: keine
 | Antetokounmpo, Giannis | Questionable | Injury/Illness -Left Toe Soreness |
 | Donaldson, Tre | Out | G League -Two-Way |
 | Johnson, Keshad | Out | G League -Two-Way |
-| Larsson, Pelle | Questionable | Injury/Illness -Right Ankle Sprain |
+| Larsson, Pelle | Probable | Injury/Illness -Right Ankle Sprain |
 
 ## 2026-12-07 MIA IND IND
 Quellenstatus: reported_raw; Parser vollstaendig: True

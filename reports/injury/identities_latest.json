@@ -1,6 +1,6 @@
 {
   "schema": "personnel-identities-v1",
-  "generated_at_utc": "2026-12-07T14:46:36.368113+00:00",
+  "generated_at_utc": "2026-12-07T17:15:55.567994+00:00",
   "execution_ok": true,
   "database_source": "https://basketball-data.billmill.org/nba/nba.duckdb",
   "database_read_only": true,
@@ -120,7 +120,7 @@
       "section_index": 0,
       "source_record_index": 3,
       "name_candidate": "Larsson, Pelle",
-      "status": "Questionable",
+      "status": "Probable",
       "match": {
         "player_id": "1641796",
         "match_verified": true,
@@ -1272,8 +1272,8 @@
   },
   "unresolved_source_sections": 0,
   "not_submitted_source_sections": 4,
-  "source_published_at_utc": "2026-12-07T14:45:00+00:00",
-  "parser_generated_at_utc": "2026-12-07T14:46:34.339197+00:00",
+  "source_published_at_utc": "2026-12-07T17:15:00+00:00",
+  "parser_generated_at_utc": "2026-12-07T17:15:53.658330+00:00",
   "historical_publication_verified": false,
   "player_level_assessment_complete": false,
   "model_input_approved": false,
@@ -1283,10 +1283,10 @@
     "Database matches use the exact policy from 5a and earlier dated team references; not independent identity-registry or historical publication verification.",
     "Resource limits reject the lookup instead of silently omitting records. No probabilities, injury weights or recommendations."
   ],
-  "source": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-07_09_45AM.pdf",
-  "source_pdf_sha256": "c6e5a4c3111961d6935a57043186d6d59c4d3aad6404d7eaa936f9c25481bca5",
-  "source_checked_at_utc": "2026-12-07T14:46:33.726190+00:00",
-  "raw_snapshot_sha256": "50a18d68d1a0f2378131df368a0e98947d5ab3c3c0784a644fbdd17fbfd5b2f0",
-  "player_snapshot_sha256": "9141db74077392b82e9380d16a90c021f490f4ef69ecbc3ecb2a1ae3110a5f94",
+  "source": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-07_12_15PM.pdf",
+  "source_pdf_sha256": "d2c56a879edb4e3b17af4f50fb50597287ddb516dbfbac229b96131578ac25dd",
+  "source_checked_at_utc": "2026-12-07T17:15:52.904165+00:00",
+  "raw_snapshot_sha256": "11d7fd0337110283dd68756c9ee6d899675689d640a2a79c1da0ad696ef3a82b",
+  "player_snapshot_sha256": "218ecaf979e0f3e3dd66b3e858b15410e1d8c1a17a52e743928198ed1eefc4f0",
   "player_report_linked": true
 }

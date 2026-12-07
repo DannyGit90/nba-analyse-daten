@@ -1,12 +1,12 @@
 {
   "schema": "personnel-records-v1",
-  "generated_at_utc": "2026-12-07T14:46:34.339197+00:00",
+  "generated_at_utc": "2026-12-07T17:15:53.658330+00:00",
   "execution_ok": true,
-  "source": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-07_09_45AM.pdf",
-  "source_checked_at_utc": "2026-12-07T14:46:33.726190+00:00",
-  "source_published_at_utc": "2026-12-07T14:45:00+00:00",
-  "source_retrieved_at_utc": "2026-12-07T14:46:33.726190+00:00",
-  "source_pdf_sha256": "c6e5a4c3111961d6935a57043186d6d59c4d3aad6404d7eaa936f9c25481bca5",
+  "source": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-07_12_15PM.pdf",
+  "source_checked_at_utc": "2026-12-07T17:15:52.904165+00:00",
+  "source_published_at_utc": "2026-12-07T17:15:00+00:00",
+  "source_retrieved_at_utc": "2026-12-07T17:15:52.904165+00:00",
+  "source_pdf_sha256": "d2c56a879edb4e3b17af4f50fb50597287ddb516dbfbac229b96131578ac25dd",
   "sections": [
     {
       "game_date_et": "2026-12-07",
@@ -14,7 +14,7 @@
       "home": "IND",
       "team": "MIA",
       "status": "reported_raw",
-      "raw_text": "Antetokounmpo,\nGiannis\nQuestionable\nInjury/Illness\n-\nLeft\nToe\nSoreness\nDonaldson,\nTre\nOut\nG\nLeague\n-\nTwo-\nWay\nJohnson,\nKeshad\nOut\nG\nLeague\n-\nTwo-\nWay\nLarsson,\nPelle\nQuestionable\nInjury/Illness\n-\nRight\nAnkle\nSprain",
+      "raw_text": "Antetokounmpo,\nGiannis\nQuestionable\nInjury/Illness\n-\nLeft\nToe\nSoreness\nDonaldson,\nTre\nOut\nG\nLeague\n-\nTwo-\nWay\nJohnson,\nKeshad\nOut\nG\nLeague\n-\nTwo-\nWay\nLarsson,\nPelle\nProbable\nInjury/Illness\n-\nRight\nAnkle\nSprain",
       "players": [
         {
           "name_candidate": "Antetokounmpo, Giannis",
@@ -60,8 +60,8 @@
         },
         {
           "name_candidate": "Larsson, Pelle",
-          "status": "Questionable",
-          "status_raw": "Questionable",
+          "status": "Probable",
+          "status_raw": "Probable",
           "reason_text": "Injury/Illness -Right Ankle Sprain",
           "source_line_start": 25,
           "source_status_line": 27,
@@ -720,6 +720,6 @@
     "Parsing completeness is not roster coverage, verified identity, personal impact assessment or recommendation.",
     "Only statuses explicitly present in the official source are represented. An omitted player is not inferred healthy."
   ],
-  "source_snapshot_sha256": "50a18d68d1a0f2378131df368a0e98947d5ab3c3c0784a644fbdd17fbfd5b2f0",
+  "source_snapshot_sha256": "11d7fd0337110283dd68756c9ee6d899675689d640a2a79c1da0ad696ef3a82b",
   "raw_report_linked": true
 }
