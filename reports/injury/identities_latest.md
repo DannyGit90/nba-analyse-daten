@@ -1,11 +1,11 @@
 # Spieler-ID-Zuordnungen
 
-Verarbeitungszeit UTC: 2026-12-07T21:39:57.415276+00:00
+Verarbeitungszeit UTC: 2026-12-07T22:36:50.164220+00:00
 Ausfuehrung erfolgreich: True
 Datenbankabgleich, keine sportliche Bewertung und keine Wettfreigabe.
 
-Datensaetze: 40; zugeordnet: 35; offen: 5
-Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 4
+Datensaetze: 45; zugeordnet: 40; offen: 5
+Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 2
 [Quellen und Abgleichdetails](identities_latest.json) | [Spielerstatus](players_latest.md)
 
 | Spieltag ET / Partie / Team | Namenskandidat | Datenbankname | Spieler-ID (DB) | Abgleichstatus | Kaderdatum |
@@ -50,6 +50,11 @@ Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 4
 | 2026-12-07 GSW NOP NOP | Matkovic, Karlo | - | - | name_not_found | - |
 | 2026-12-07 GSW NOP NOP | Pierre Jr., Jaron | Jaron Pierre Jr. | 1643555 | unique_exact_name_and_prior_team_reference | 2026-12-06 |
 | 2026-12-07 GSW NOP NOP | Reese, Julian | Julian Reese | 1642882 | unique_exact_name_and_prior_team_reference | 2026-12-06 |
+| 2026-12-08 BOS ATL ATL | Dort, Luguentz | Luguentz Dort | 1629652 | unique_exact_name_and_prior_team_reference | 2026-12-06 |
+| 2026-12-08 BOS ATL ATL | Gueye, Mouhamed | Mouhamed Gueye | 1631243 | unique_exact_name_and_prior_team_reference | 2026-12-06 |
+| 2026-12-08 BOS ATL ATL | McCollum, CJ | CJ McCollum | 203468 | unique_exact_name_and_prior_team_reference | 2026-12-06 |
+| 2026-12-08 BOS ATL ATL | Newell, Asa | Asa Newell | 1642854 | unique_exact_name_and_prior_team_reference | 2026-12-06 |
+| 2026-12-08 BOS ATL ATL | Veesaar, Henri | Henri Veesaar | 1643539 | unique_exact_name_and_prior_team_reference | 2026-12-06 |
 
 Only named source records are matched, not all roster players. Missing source entries do not mean healthy.
 Database matches use the exact policy from 5a and earlier dated team references; not independent identity-registry or historical publication verification.

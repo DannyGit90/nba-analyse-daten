@@ -1,6 +1,6 @@
 {
   "schema": "personnel-identities-v1",
-  "generated_at_utc": "2026-12-07T21:39:57.415276+00:00",
+  "generated_at_utc": "2026-12-07T22:36:50.164220+00:00",
   "execution_ok": true,
   "database_source": "https://basketball-data.billmill.org/nba/nba.duckdb",
   "database_read_only": true,
@@ -10,9 +10,9 @@
     {
       "season": 2027,
       "cutoff_exclusive": "2026-12-07",
-      "player_ids_requested": 35,
-      "rows_read": 35,
-      "rows_sha256": "a0b72542117d4b108eab21767b7a808b733d8acc86a8c720c22abad1e6108452"
+      "player_ids_requested": 40,
+      "rows_read": 40,
+      "rows_sha256": "bf12fb38e22a876aad81533d61b3e56118093724344868cbf85f1ef65e0e42af"
     }
   ],
   "records": [
@@ -24,7 +24,7 @@
       "section_index": 0,
       "source_record_index": 0,
       "name_candidate": "Antetokounmpo, Giannis",
-      "status": "Questionable",
+      "status": "Doubtful",
       "match": {
         "player_id": "203507",
         "match_verified": true,
@@ -120,7 +120,7 @@
       "section_index": 0,
       "source_record_index": 3,
       "name_candidate": "Larsson, Pelle",
-      "status": "Probable",
+      "status": "Available",
       "match": {
         "player_id": "1641796",
         "match_verified": true,
@@ -472,7 +472,7 @@
       "section_index": 3,
       "source_record_index": 0,
       "name_candidate": "Barrett, RJ",
-      "status": "Questionable",
+      "status": "Doubtful",
       "match": {
         "player_id": "1629628",
         "match_verified": true,
@@ -1291,21 +1291,181 @@
       },
       "team_mapping_status": "unique",
       "expected_team_id": "1610612740"
+    },
+    {
+      "game_date_et": "2026-12-08",
+      "away": "BOS",
+      "home": "ATL",
+      "team": "ATL",
+      "section_index": 8,
+      "source_record_index": 0,
+      "name_candidate": "Dort, Luguentz",
+      "status": "Out",
+      "match": {
+        "player_id": "1629652",
+        "match_verified": true,
+        "match_status": "unique_exact_name_and_prior_team_reference",
+        "lookup_name": "luguentz dort",
+        "database_name": "Luguentz Dort",
+        "name_match_count": 1,
+        "candidate_player_ids": [
+          "1629652"
+        ],
+        "roster_as_of_date": "2026-12-06",
+        "roster_team_id": "1610612737",
+        "roster_cutoff_date_exclusive": "2026-12-07",
+        "normalization_policy": "NFKC; casefold; whitespace; typographic apostrophe/hyphen equivalents; periods removed. No accents, suffixes or name components removed; no fuzzy or nickname matching.",
+        "match_scope": "Supplied complete database catalog and supplied dated team references only.",
+        "reference_provenance_verified": false,
+        "historical_publication_verified": false,
+        "model_input_approved": false,
+        "betting_release": false
+      },
+      "team_mapping_status": "unique",
+      "expected_team_id": "1610612737"
+    },
+    {
+      "game_date_et": "2026-12-08",
+      "away": "BOS",
+      "home": "ATL",
+      "team": "ATL",
+      "section_index": 8,
+      "source_record_index": 1,
+      "name_candidate": "Gueye, Mouhamed",
+      "status": "Out",
+      "match": {
+        "player_id": "1631243",
+        "match_verified": true,
+        "match_status": "unique_exact_name_and_prior_team_reference",
+        "lookup_name": "mouhamed gueye",
+        "database_name": "Mouhamed Gueye",
+        "name_match_count": 1,
+        "candidate_player_ids": [
+          "1631243"
+        ],
+        "roster_as_of_date": "2026-12-06",
+        "roster_team_id": "1610612737",
+        "roster_cutoff_date_exclusive": "2026-12-07",
+        "normalization_policy": "NFKC; casefold; whitespace; typographic apostrophe/hyphen equivalents; periods removed. No accents, suffixes or name components removed; no fuzzy or nickname matching.",
+        "match_scope": "Supplied complete database catalog and supplied dated team references only.",
+        "reference_provenance_verified": false,
+        "historical_publication_verified": false,
+        "model_input_approved": false,
+        "betting_release": false
+      },
+      "team_mapping_status": "unique",
+      "expected_team_id": "1610612737"
+    },
+    {
+      "game_date_et": "2026-12-08",
+      "away": "BOS",
+      "home": "ATL",
+      "team": "ATL",
+      "section_index": 8,
+      "source_record_index": 2,
+      "name_candidate": "McCollum, CJ",
+      "status": "Out",
+      "match": {
+        "player_id": "203468",
+        "match_verified": true,
+        "match_status": "unique_exact_name_and_prior_team_reference",
+        "lookup_name": "cj mccollum",
+        "database_name": "CJ McCollum",
+        "name_match_count": 1,
+        "candidate_player_ids": [
+          "203468"
+        ],
+        "roster_as_of_date": "2026-12-06",
+        "roster_team_id": "1610612737",
+        "roster_cutoff_date_exclusive": "2026-12-07",
+        "normalization_policy": "NFKC; casefold; whitespace; typographic apostrophe/hyphen equivalents; periods removed. No accents, suffixes or name components removed; no fuzzy or nickname matching.",
+        "match_scope": "Supplied complete database catalog and supplied dated team references only.",
+        "reference_provenance_verified": false,
+        "historical_publication_verified": false,
+        "model_input_approved": false,
+        "betting_release": false
+      },
+      "team_mapping_status": "unique",
+      "expected_team_id": "1610612737"
+    },
+    {
+      "game_date_et": "2026-12-08",
+      "away": "BOS",
+      "home": "ATL",
+      "team": "ATL",
+      "section_index": 8,
+      "source_record_index": 3,
+      "name_candidate": "Newell, Asa",
+      "status": "Out",
+      "match": {
+        "player_id": "1642854",
+        "match_verified": true,
+        "match_status": "unique_exact_name_and_prior_team_reference",
+        "lookup_name": "asa newell",
+        "database_name": "Asa Newell",
+        "name_match_count": 1,
+        "candidate_player_ids": [
+          "1642854"
+        ],
+        "roster_as_of_date": "2026-12-06",
+        "roster_team_id": "1610612737",
+        "roster_cutoff_date_exclusive": "2026-12-07",
+        "normalization_policy": "NFKC; casefold; whitespace; typographic apostrophe/hyphen equivalents; periods removed. No accents, suffixes or name components removed; no fuzzy or nickname matching.",
+        "match_scope": "Supplied complete database catalog and supplied dated team references only.",
+        "reference_provenance_verified": false,
+        "historical_publication_verified": false,
+        "model_input_approved": false,
+        "betting_release": false
+      },
+      "team_mapping_status": "unique",
+      "expected_team_id": "1610612737"
+    },
+    {
+      "game_date_et": "2026-12-08",
+      "away": "BOS",
+      "home": "ATL",
+      "team": "ATL",
+      "section_index": 8,
+      "source_record_index": 4,
+      "name_candidate": "Veesaar, Henri",
+      "status": "Out",
+      "match": {
+        "player_id": "1643539",
+        "match_verified": true,
+        "match_status": "unique_exact_name_and_prior_team_reference",
+        "lookup_name": "henri veesaar",
+        "database_name": "Henri Veesaar",
+        "name_match_count": 1,
+        "candidate_player_ids": [
+          "1643539"
+        ],
+        "roster_as_of_date": "2026-12-06",
+        "roster_team_id": "1610612737",
+        "roster_cutoff_date_exclusive": "2026-12-07",
+        "normalization_policy": "NFKC; casefold; whitespace; typographic apostrophe/hyphen equivalents; periods removed. No accents, suffixes or name components removed; no fuzzy or nickname matching.",
+        "match_scope": "Supplied complete database catalog and supplied dated team references only.",
+        "reference_provenance_verified": false,
+        "historical_publication_verified": false,
+        "model_input_approved": false,
+        "betting_release": false
+      },
+      "team_mapping_status": "unique",
+      "expected_team_id": "1610612737"
     }
   ],
-  "record_count": 40,
-  "matched_records": 35,
+  "record_count": 45,
+  "matched_records": 40,
   "unmatched_records": 5,
   "all_reported_records_matched": false,
   "match_status_counts": {
-    "unique_exact_name_and_prior_team_reference": 35,
+    "unique_exact_name_and_prior_team_reference": 40,
     "name_not_found": 3,
     "ambiguous_name": 2
   },
   "unresolved_source_sections": 0,
-  "not_submitted_source_sections": 4,
-  "source_published_at_utc": "2026-12-07T21:30:00+00:00",
-  "parser_generated_at_utc": "2026-12-07T21:39:55.777062+00:00",
+  "not_submitted_source_sections": 2,
+  "source_published_at_utc": "2026-12-07T22:30:00+00:00",
+  "parser_generated_at_utc": "2026-12-07T22:36:48.446394+00:00",
   "historical_publication_verified": false,
   "player_level_assessment_complete": false,
   "model_input_approved": false,
@@ -1315,10 +1475,10 @@
     "Database matches use the exact policy from 5a and earlier dated team references; not independent identity-registry or historical publication verification.",
     "Resource limits reject the lookup instead of silently omitting records. No probabilities, injury weights or recommendations."
   ],
-  "source": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-07_04_30PM.pdf",
-  "source_pdf_sha256": "663ce52ea4fc0b0527c19c4fd0ccf94acac60035f173cfe8158206c02c6c2e83",
-  "source_checked_at_utc": "2026-12-07T21:39:54.939267+00:00",
-  "raw_snapshot_sha256": "27ba2c4fb6656f1584fa0000841c86a2c382ff89a929fb4564335f7a9311b2d1",
-  "player_snapshot_sha256": "88be1a92e3e63b26e4eab331547bc15828b37cad69abcd1a036dd4f6eb97980a",
+  "source": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-07_05_30PM.pdf",
+  "source_pdf_sha256": "fc6850889423e1fd8f71093389b01f1647d73bfb6b56a722cb984df0832ea2a9",
+  "source_checked_at_utc": "2026-12-07T22:36:47.419427+00:00",
+  "raw_snapshot_sha256": "acea2e73ed6c1bab11f0464b381d79a026012c245377384bf94991581a4aed0e",
+  "player_snapshot_sha256": "6f26d774023bd00c1d21ea0ca64260caa7c6edb19e1da4fc9cd0108f72bf9848",
   "player_report_linked": true
 }

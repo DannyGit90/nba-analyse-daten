@@ -1,6 +1,6 @@
 # Automatischer offizieller Personalstand
 
-Pruefzeit UTC: 2026-12-07T21:39:54.939267+00:00
+Pruefzeit UTC: 2026-12-07T22:36:47.419427+00:00
 Erfassung: captured_raw
 Keine Personalkorrektur, Empfehlung oder Wettfreigabe.
 
@@ -8,15 +8,15 @@ Tagesbericht ergaenzt: True
 
 [Letzter gesicherter Stand, nicht als neuer Abruf zu verstehen](last_good.json)
 
-Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-07_04_30PM.pdf
-Berichtszeit UTC: 2026-12-07T21:30:00+00:00
+Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-07_05_30PM.pdf
+Berichtszeit UTC: 2026-12-07T22:30:00+00:00
 
 ## 2026-12-07 MIA@IND MIA
 Quellenstatus: reported_raw
 
 <pre>Antetokounmpo,
 Giannis
-Questionable
+Doubtful
 Injury/Illness
 -
 Left
@@ -40,7 +40,7 @@ Two-
 Way
 Larsson,
 Pelle
-Probable
+Available
 Injury/Illness
 -
 Right
@@ -142,7 +142,7 @@ Quellenstatus: reported_raw
 
 <pre>Barrett,
 RJ
-Questionable
+Doubtful
 Return
 to
 Competition
@@ -381,15 +381,54 @@ League
 Two-
 Way</pre>
 
-## 2026-12-08 BOS@ATL BOS
-Quellenstatus: not_submitted
-
-<pre>NOT YET SUBMITTED</pre>
-
 ## 2026-12-08 BOS@ATL ATL
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Dort,
+Luguentz
+Out
+Injury/Illness
+-
+Left
+Shoulder
+AC
+Joint
+Sprain
+Gueye,
+Mouhamed
+Out
+Injury/Illness
+-
+Left
+Foot
+Fracture
+McCollum,
+CJ
+Out
+Injury/Illness
+-
+Left
+Calf
+Strain
+Newell,
+Asa
+Out
+Injury/Illness
+-
+Left
+Great
+Toe
+Surgery
+Veesaar,
+Henri
+Out
+Injury/Illness
+-
+Right
+ACL
+Repair
+/
+Surgery</pre>
 
 ## 2026-12-08 SAS@MEM SAS
 Quellenstatus: not_submitted

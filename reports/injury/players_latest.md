@@ -1,11 +1,11 @@
 # Strukturierte Spielerstatus-Daten
 
-Verarbeitungszeit UTC: 2026-12-07T21:39:55.777062+00:00
+Verarbeitungszeit UTC: 2026-12-07T22:36:48.446394+00:00
 Ausfuehrung erfolgreich: True
 Namenskandidaten ohne verifizierte Spieler-ID. Keine Rollenbewertung oder Wettfreigabe.
 
-Quellenzeit UTC: 2026-12-07T21:30:00+00:00
-Datensaetze: 40; ungeklaerte Abschnitte: 0
+Quellenzeit UTC: 2026-12-07T22:30:00+00:00
+Datensaetze: 45; ungeklaerte Abschnitte: 0
 [Vollstaendige Datensaetze und Originaltext](players_latest.json) | [Quellbericht](latest.json)
 
 ## 2026-12-07 MIA IND MIA
@@ -14,10 +14,10 @@ Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
-| Antetokounmpo, Giannis | Questionable | Injury/Illness -Left Toe Soreness |
+| Antetokounmpo, Giannis | Doubtful | Injury/Illness -Left Toe Soreness |
 | Donaldson, Tre | Out | G League -Two-Way |
 | Johnson, Keshad | Out | G League -Two-Way |
-| Larsson, Pelle | Probable | Injury/Illness -Right Ankle Sprain |
+| Larsson, Pelle | Available | Injury/Illness -Right Ankle Sprain |
 
 ## 2026-12-07 MIA IND IND
 Quellenstatus: reported_raw; Parser vollstaendig: True
@@ -49,7 +49,7 @@ Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
-| Barrett, RJ | Questionable | Return to Competition Reconditioning |
+| Barrett, RJ | Doubtful | Return to Competition Reconditioning |
 | Jackson-Davis, Trayce | Out | Injury/Illness -Left Ankle Sprain |
 | Leonard, Kawhi | Out | Injury/Illness -Left Knee Injury Management |
 | McCullar Jr., Kevin | Out | G League -Two-Way |
@@ -104,19 +104,17 @@ Offene Parserbefunde: keine
 | Pierre Jr., Jaron | Out | G League -Two-Way |
 | Reese, Julian | Out | G League -Two-Way |
 
-## 2026-12-08 BOS ATL BOS
-Quellenstatus: not_submitted; Parser vollstaendig: True
-Offene Parserbefunde: keine
-
-| Namenskandidat | Gemeldeter Status | Quellgrund |
-|---|---|---|
-
 ## 2026-12-08 BOS ATL ATL
-Quellenstatus: not_submitted; Parser vollstaendig: True
+Quellenstatus: reported_raw; Parser vollstaendig: True
 Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Dort, Luguentz | Out | Injury/Illness -Left Shoulder AC Joint Sprain |
+| Gueye, Mouhamed | Out | Injury/Illness -Left Foot Fracture |
+| McCollum, CJ | Out | Injury/Illness -Left Calf Strain |
+| Newell, Asa | Out | Injury/Illness -Left Great Toe Surgery |
+| Veesaar, Henri | Out | Injury/Illness -Right ACL Repair / Surgery |
 
 ## 2026-12-08 SAS MEM SAS
 Quellenstatus: not_submitted; Parser vollstaendig: True
