@@ -1,10 +1,10 @@
 # Strukturierte Spielerstatus-Daten
 
-Verarbeitungszeit UTC: 2026-12-07T18:14:26.938471+00:00
+Verarbeitungszeit UTC: 2026-12-07T18:29:36.594006+00:00
 Ausfuehrung erfolgreich: True
 Namenskandidaten ohne verifizierte Spieler-ID. Keine Rollenbewertung oder Wettfreigabe.
 
-Quellenzeit UTC: 2026-12-07T18:00:00+00:00
+Quellenzeit UTC: 2026-12-07T18:15:00+00:00
 Datensaetze: 40; ungeklaerte Abschnitte: 0
 [Vollstaendige Datensaetze und Originaltext](players_latest.json) | [Quellbericht](latest.json)
 
@@ -60,7 +60,7 @@ Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
-| Demin, Egor | Probable | Injury/Illness -Back Stiffness |
+| Demin, Egor | Available | Injury/Illness -Back Stiffness |
 | Jefferson, Joshua | Out | G League -On Assignment |
 | Johnson, Chaney | Out | G League -Two-Way |
 | Powell, Drake | Out | G League -On Assignment |

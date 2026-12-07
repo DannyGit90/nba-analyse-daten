@@ -1,6 +1,6 @@
 {
   "schema": "personnel-identities-v1",
-  "generated_at_utc": "2026-12-07T18:14:29.074906+00:00",
+  "generated_at_utc": "2026-12-07T18:29:38.944861+00:00",
   "execution_ok": true,
   "database_source": "https://basketball-data.billmill.org/nba/nba.duckdb",
   "database_read_only": true,
@@ -600,7 +600,7 @@
       "section_index": 4,
       "source_record_index": 0,
       "name_candidate": "Demin, Egor",
-      "status": "Probable",
+      "status": "Available",
       "match": {
         "player_id": null,
         "match_verified": false,
@@ -1304,8 +1304,8 @@
   },
   "unresolved_source_sections": 0,
   "not_submitted_source_sections": 4,
-  "source_published_at_utc": "2026-12-07T18:00:00+00:00",
-  "parser_generated_at_utc": "2026-12-07T18:14:26.938471+00:00",
+  "source_published_at_utc": "2026-12-07T18:15:00+00:00",
+  "parser_generated_at_utc": "2026-12-07T18:29:36.594006+00:00",
   "historical_publication_verified": false,
   "player_level_assessment_complete": false,
   "model_input_approved": false,
@@ -1315,10 +1315,10 @@
     "Database matches use the exact policy from 5a and earlier dated team references; not independent identity-registry or historical publication verification.",
     "Resource limits reject the lookup instead of silently omitting records. No probabilities, injury weights or recommendations."
   ],
-  "source": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-07_01_00PM.pdf",
-  "source_pdf_sha256": "80441f65aa630f986eb068d20af8d0908c17e027a58e9106bbc2c49351d25eb0",
-  "source_checked_at_utc": "2026-12-07T18:14:25.894186+00:00",
-  "raw_snapshot_sha256": "3bc57aaa715414028b760ba6c0e53a34cdf17f9196de4a496d11b0a7a98fd583",
-  "player_snapshot_sha256": "1f019fc89352710a0046f94cbecb5f8d175c7f5c0859b887ea613c37f8d8cd55",
+  "source": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-07_01_15PM.pdf",
+  "source_pdf_sha256": "abb9b66229d8772fd1f2d056187a900f7766fbc0db04a6340accb2709f39e9f5",
+  "source_checked_at_utc": "2026-12-07T18:29:35.430331+00:00",
+  "raw_snapshot_sha256": "9e22fa73cef04b9e91dd3244ac551e31fd133a6695aaccae318cf209e90f0885",
+  "player_snapshot_sha256": "79468387e8200690d9a644290e449658c0a368174c1831bf742009c84aa88dd4",
   "player_report_linked": true
 }

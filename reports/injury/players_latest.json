@@ -1,12 +1,12 @@
 {
   "schema": "personnel-records-v1",
-  "generated_at_utc": "2026-12-07T18:14:26.938471+00:00",
+  "generated_at_utc": "2026-12-07T18:29:36.594006+00:00",
   "execution_ok": true,
-  "source": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-07_01_00PM.pdf",
-  "source_checked_at_utc": "2026-12-07T18:14:25.894186+00:00",
-  "source_published_at_utc": "2026-12-07T18:00:00+00:00",
-  "source_retrieved_at_utc": "2026-12-07T18:14:25.894186+00:00",
-  "source_pdf_sha256": "80441f65aa630f986eb068d20af8d0908c17e027a58e9106bbc2c49351d25eb0",
+  "source": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-07_01_15PM.pdf",
+  "source_checked_at_utc": "2026-12-07T18:29:35.430331+00:00",
+  "source_published_at_utc": "2026-12-07T18:15:00+00:00",
+  "source_retrieved_at_utc": "2026-12-07T18:29:35.430331+00:00",
+  "source_pdf_sha256": "abb9b66229d8772fd1f2d056187a900f7766fbc0db04a6340accb2709f39e9f5",
   "sections": [
     {
       "game_date_et": "2026-12-07",
@@ -318,12 +318,12 @@
       "home": "CHI",
       "team": "BKN",
       "status": "reported_raw",
-      "raw_text": "Demin,\nEgor\nProbable\nInjury/Illness\n-\nBack\nStiffness\nJefferson,\nJoshua\nOut\nG\nLeague\n-\nOn\nAssignment\nJohnson,\nChaney\nOut\nG\nLeague\n-\nTwo-\nWay\nPowell,\nDrake\nOut\nG\nLeague\n-\nOn\nAssignment\nSaraf,\nBen\nOut\nG\nLeague\n-\nOn\nAssignment\nTraore,\nNolan\nOut\nInjury/Illness\n-\nRight\nHamstring\nStrain\nWagner,\nMoritz\nOut\nInjury/Illness\n-\nLeft\nKnee\nInjury\nManagement",
+      "raw_text": "Demin,\nEgor\nAvailable\nInjury/Illness\n-\nBack\nStiffness\nJefferson,\nJoshua\nOut\nG\nLeague\n-\nOn\nAssignment\nJohnson,\nChaney\nOut\nG\nLeague\n-\nTwo-\nWay\nPowell,\nDrake\nOut\nG\nLeague\n-\nOn\nAssignment\nSaraf,\nBen\nOut\nG\nLeague\n-\nOn\nAssignment\nTraore,\nNolan\nOut\nInjury/Illness\n-\nRight\nHamstring\nStrain\nWagner,\nMoritz\nOut\nInjury/Illness\n-\nLeft\nKnee\nInjury\nManagement",
       "players": [
         {
           "name_candidate": "Demin, Egor",
-          "status": "Probable",
-          "status_raw": "Probable",
+          "status": "Available",
+          "status_raw": "Available",
           "reason_text": "Injury/Illness -Back Stiffness",
           "source_line_start": 1,
           "source_status_line": 3,
@@ -734,6 +734,6 @@
     "Parsing completeness is not roster coverage, verified identity, personal impact assessment or recommendation.",
     "Only statuses explicitly present in the official source are represented. An omitted player is not inferred healthy."
   ],
-  "source_snapshot_sha256": "3bc57aaa715414028b760ba6c0e53a34cdf17f9196de4a496d11b0a7a98fd583",
+  "source_snapshot_sha256": "9e22fa73cef04b9e91dd3244ac551e31fd133a6695aaccae318cf209e90f0885",
   "raw_report_linked": true
 }
