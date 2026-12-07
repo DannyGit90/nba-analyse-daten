@@ -1,27 +1,21 @@
 # NBA-Tagesbericht 2026-12-07
 
-Bericht erstellt: 2026-12-07T03:39:57+01:00 (Europe/Berlin).
-Laufbeginn UTC: 2026-12-07T02:39:20+00:00.
+Bericht erstellt: 2026-12-07T07:53:25+01:00 (Europe/Berlin).
+Laufbeginn UTC: 2026-12-07T06:52:42+00:00.
 
 ## Betriebsstand
 
-Workflow vor Veroeffentlichung: failure.
-Quellstand UTC: 2026-12-07T02:39:40.358719+00:00.
-Health-Status: blocked_freshness.
+Workflow vor Veroeffentlichung: success.
+Quellstand UTC: 2026-12-07T06:53:02.656068+00:00.
+Health-Status: ready_paper_only.
 
 Keine Echtgeldfreigabe. Papierberechnung ist keine abgeschlossene fachliche Bewertung.
-
-## Fehler / eingeschraenkter Lauf
-
-- Workflow vor Veroeffentlichung nicht erfolgreich: failure
-
-Fehlerstatus bleibt sichtbar; nur zeitlich und strukturell passende Teilberichte erscheinen unten.
 
 ## Erfassung und Berechnung
 
 Anstehende Spiele laut Quelle: 4.
-Prognosen: 0; uebersprungen: 4.
-Referenzangebote: 0; experimentell berechnet: 0.
+Prognosen: 4; uebersprungen: 0.
+Referenzangebote: 204; experimentell berechnet: 200.
 
 Der Umfang folgt dem gespeicherten Lauf; der Bericht erfindet keine vollstaendige Alternativmarktabdeckung.
 
@@ -29,6 +23,10 @@ Der Umfang folgt dem gespeicherten Lauf; der Bericht erfindet keine vollstaendig
 
 | Beginn Berlin | Begegnung | Angebote | Sieger | Handicap | Gesamtpunkte |
 |---|---|---:|---|---|---|
+| 08.12. 01:00 | MIA bei IND | 48 | 16/16 Papierberechnungen; Bewertung: nicht dokumentiert | 16/16 Papierberechnungen; Bewertung: nicht dokumentiert | 14/16 Papierberechnungen; Bewertung: nicht dokumentiert |
+| 08.12. 01:30 | CHA bei TOR | 54 | 18/18 Papierberechnungen; Bewertung: nicht dokumentiert | 16/18 Papierberechnungen; Bewertung: nicht dokumentiert | 18/18 Papierberechnungen; Bewertung: nicht dokumentiert |
+| 08.12. 02:00 | BKN bei CHI | 48 | 16/16 Papierberechnungen; Bewertung: nicht dokumentiert | 16/16 Papierberechnungen; Bewertung: nicht dokumentiert | 16/16 Papierberechnungen; Bewertung: nicht dokumentiert |
+| 08.12. 02:00 | GSW bei NOP | 54 | 18/18 Papierberechnungen; Bewertung: nicht dokumentiert | 18/18 Papierberechnungen; Bewertung: nicht dokumentiert | 18/18 Papierberechnungen; Bewertung: nicht dokumentiert |
 
 ## Fachlicher Abschluss
 
@@ -40,17 +38,3 @@ Detaildaten: [Marktindex](../chat_index.json), [Pruefstand](../pipeline_readines
 
 Der Tagesbericht dokumentiert den gespeicherten Lauf, nicht die erfolgreiche Ausfuehrung noch fehlender Analyseschritte.
 Ein fehlerhafter Lauf bleibt fehlerhaft; die Veroeffentlichung setzt seinen Status nicht auf erfolgreich.
-
-## Automatischer Personalstand
-
-Separater Abruf UTC: 2026-12-07T04:53:44.106075+00:00; Quellenstatus: captured_raw.
-Berichtszeit UTC: 2026-12-07T04:45:00+00:00.
-Ergaenzt den bestehenden Berichtsstand; keine neue Prognose- oder Preispruefung.
-Berichtsabschnitte eingelesen; Teamzuordnung siehe Tabelle. Spielerbezogene Bewertung offen.
-[Personalbelege und Quellzeit](../injury/latest.md) | [Maschinenlesbare Belege](../injury/latest.json)
-
-| Begegnung | Auswaertsteam | Heimteam |
-|---|---|---|
-
-not_submitted bedeutet nicht eingereicht, nicht gesund. reported_raw bedeutet nur Quelltext zugeordnet.
-Fehlende, alte oder nicht eindeutig zuordenbare Personalbelege sperren keine unabhaengige Quotenfassung.
