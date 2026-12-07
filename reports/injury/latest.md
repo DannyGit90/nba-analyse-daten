@@ -1,6 +1,6 @@
 # Automatischer offizieller Personalstand
 
-Pruefzeit UTC: 2026-12-07T17:15:52.904165+00:00
+Pruefzeit UTC: 2026-12-07T18:14:25.894186+00:00
 Erfassung: captured_raw
 Keine Personalkorrektur, Empfehlung oder Wettfreigabe.
 
@@ -8,8 +8,8 @@ Tagesbericht ergaenzt: True
 
 [Letzter gesicherter Stand, nicht als neuer Abruf zu verstehen](last_good.json)
 
-Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-07_12_15PM.pdf
-Berichtszeit UTC: 2026-12-07T17:15:00+00:00
+Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-07_01_00PM.pdf
+Berichtszeit UTC: 2026-12-07T18:00:00+00:00
 
 ## 2026-12-07 MIA@IND MIA
 Quellenstatus: reported_raw
@@ -167,7 +167,16 @@ Injury/Illness
 Left
 Knee
 Injury
-Management</pre>
+Management
+McCullar
+Jr.,
+Kevin
+Out
+G
+League
+-
+Two-
+Way</pre>
 
 ## 2026-12-07 BKN@CHI BKN
 Quellenstatus: reported_raw
@@ -242,7 +251,7 @@ Two-
 Way
 Powell,
 Norman
-Doubtful
+Out
 Injury/Illness
 -
 Right
@@ -298,6 +307,9 @@ Tendon
 Repair
 /
 Surgery
+
+
+
 Payton
 II,
 Gary
@@ -309,9 +321,6 @@ Knee
 Effusion
 /
 Swelling
-
-
-
 Porzingis,
 Kristaps
 Out
@@ -340,7 +349,7 @@ On
 Assignment
 Mathurin,
 Bennedict
-Questionable
+Out
 Injury/Illness
 -
 Left
@@ -348,7 +357,7 @@ Plantar
 Fasciitis
 Matkovic,
 Karlo
-Probable
+Out
 Injury/Illness
 -
 Left

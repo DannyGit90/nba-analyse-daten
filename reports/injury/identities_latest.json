@@ -1,6 +1,6 @@
 {
   "schema": "personnel-identities-v1",
-  "generated_at_utc": "2026-12-07T17:15:55.567994+00:00",
+  "generated_at_utc": "2026-12-07T18:14:29.074906+00:00",
   "execution_ok": true,
   "database_source": "https://basketball-data.billmill.org/nba/nba.duckdb",
   "database_read_only": true,
@@ -10,9 +10,9 @@
     {
       "season": 2027,
       "cutoff_exclusive": "2026-12-07",
-      "player_ids_requested": 34,
-      "rows_read": 34,
-      "rows_sha256": "f5abc79a82eaaa7e2d096f39a51e8dbcf6f54b30d72023dac1805729f6f41716"
+      "player_ids_requested": 35,
+      "rows_read": 35,
+      "rows_sha256": "a0b72542117d4b108eab21767b7a808b733d8acc86a8c720c22abad1e6108452"
     }
   ],
   "records": [
@@ -562,6 +562,38 @@
     },
     {
       "game_date_et": "2026-12-07",
+      "away": "CHA",
+      "home": "TOR",
+      "team": "TOR",
+      "section_index": 3,
+      "source_record_index": 3,
+      "name_candidate": "McCullar Jr., Kevin",
+      "status": "Out",
+      "match": {
+        "player_id": "1641755",
+        "match_verified": true,
+        "match_status": "unique_exact_name_and_prior_team_reference",
+        "lookup_name": "kevin mccullar jr",
+        "database_name": "Kevin McCullar Jr.",
+        "name_match_count": 1,
+        "candidate_player_ids": [
+          "1641755"
+        ],
+        "roster_as_of_date": "2026-12-06",
+        "roster_team_id": "1610612761",
+        "roster_cutoff_date_exclusive": "2026-12-07",
+        "normalization_policy": "NFKC; casefold; whitespace; typographic apostrophe/hyphen equivalents; periods removed. No accents, suffixes or name components removed; no fuzzy or nickname matching.",
+        "match_scope": "Supplied complete database catalog and supplied dated team references only.",
+        "reference_provenance_verified": false,
+        "historical_publication_verified": false,
+        "model_input_approved": false,
+        "betting_release": false
+      },
+      "team_mapping_status": "unique",
+      "expected_team_id": "1610612761"
+    },
+    {
+      "game_date_et": "2026-12-07",
       "away": "BKN",
       "home": "CHI",
       "team": "BKN",
@@ -824,7 +856,7 @@
       "section_index": 5,
       "source_record_index": 1,
       "name_candidate": "Powell, Norman",
-      "status": "Doubtful",
+      "status": "Out",
       "match": {
         "player_id": "1626181",
         "match_verified": true,
@@ -1142,7 +1174,7 @@
       "section_index": 7,
       "source_record_index": 2,
       "name_candidate": "Mathurin, Bennedict",
-      "status": "Questionable",
+      "status": "Out",
       "match": {
         "player_id": "1631097",
         "match_verified": true,
@@ -1174,7 +1206,7 @@
       "section_index": 7,
       "source_record_index": 3,
       "name_candidate": "Matkovic, Karlo",
-      "status": "Probable",
+      "status": "Out",
       "match": {
         "player_id": null,
         "match_verified": false,
@@ -1261,19 +1293,19 @@
       "expected_team_id": "1610612740"
     }
   ],
-  "record_count": 39,
-  "matched_records": 34,
+  "record_count": 40,
+  "matched_records": 35,
   "unmatched_records": 5,
   "all_reported_records_matched": false,
   "match_status_counts": {
-    "unique_exact_name_and_prior_team_reference": 34,
+    "unique_exact_name_and_prior_team_reference": 35,
     "name_not_found": 3,
     "ambiguous_name": 2
   },
   "unresolved_source_sections": 0,
   "not_submitted_source_sections": 4,
-  "source_published_at_utc": "2026-12-07T17:15:00+00:00",
-  "parser_generated_at_utc": "2026-12-07T17:15:53.658330+00:00",
+  "source_published_at_utc": "2026-12-07T18:00:00+00:00",
+  "parser_generated_at_utc": "2026-12-07T18:14:26.938471+00:00",
   "historical_publication_verified": false,
   "player_level_assessment_complete": false,
   "model_input_approved": false,
@@ -1283,10 +1315,10 @@
     "Database matches use the exact policy from 5a and earlier dated team references; not independent identity-registry or historical publication verification.",
     "Resource limits reject the lookup instead of silently omitting records. No probabilities, injury weights or recommendations."
   ],
-  "source": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-07_12_15PM.pdf",
-  "source_pdf_sha256": "d2c56a879edb4e3b17af4f50fb50597287ddb516dbfbac229b96131578ac25dd",
-  "source_checked_at_utc": "2026-12-07T17:15:52.904165+00:00",
-  "raw_snapshot_sha256": "11d7fd0337110283dd68756c9ee6d899675689d640a2a79c1da0ad696ef3a82b",
-  "player_snapshot_sha256": "218ecaf979e0f3e3dd66b3e858b15410e1d8c1a17a52e743928198ed1eefc4f0",
+  "source": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-07_01_00PM.pdf",
+  "source_pdf_sha256": "80441f65aa630f986eb068d20af8d0908c17e027a58e9106bbc2c49351d25eb0",
+  "source_checked_at_utc": "2026-12-07T18:14:25.894186+00:00",
+  "raw_snapshot_sha256": "3bc57aaa715414028b760ba6c0e53a34cdf17f9196de4a496d11b0a7a98fd583",
+  "player_snapshot_sha256": "1f019fc89352710a0046f94cbecb5f8d175c7f5c0859b887ea613c37f8d8cd55",
   "player_report_linked": true
 }

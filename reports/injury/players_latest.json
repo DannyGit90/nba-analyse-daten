@@ -1,12 +1,12 @@
 {
   "schema": "personnel-records-v1",
-  "generated_at_utc": "2026-12-07T17:15:53.658330+00:00",
+  "generated_at_utc": "2026-12-07T18:14:26.938471+00:00",
   "execution_ok": true,
-  "source": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-07_12_15PM.pdf",
-  "source_checked_at_utc": "2026-12-07T17:15:52.904165+00:00",
-  "source_published_at_utc": "2026-12-07T17:15:00+00:00",
-  "source_retrieved_at_utc": "2026-12-07T17:15:52.904165+00:00",
-  "source_pdf_sha256": "d2c56a879edb4e3b17af4f50fb50597287ddb516dbfbac229b96131578ac25dd",
+  "source": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-07_01_00PM.pdf",
+  "source_checked_at_utc": "2026-12-07T18:14:25.894186+00:00",
+  "source_published_at_utc": "2026-12-07T18:00:00+00:00",
+  "source_retrieved_at_utc": "2026-12-07T18:14:25.894186+00:00",
+  "source_pdf_sha256": "80441f65aa630f986eb068d20af8d0908c17e027a58e9106bbc2c49351d25eb0",
   "sections": [
     {
       "game_date_et": "2026-12-07",
@@ -249,7 +249,7 @@
       "home": "TOR",
       "team": "TOR",
       "status": "reported_raw",
-      "raw_text": "Barrett,\nRJ\nQuestionable\nReturn\nto\nCompetition\nReconditioning\nJackson-\nDavis,\nTrayce\nOut\nInjury/Illness\n-\nLeft\nAnkle\nSprain\n\n\n\nLeonard,\nKawhi\nOut\nInjury/Illness\n-\nLeft\nKnee\nInjury\nManagement",
+      "raw_text": "Barrett,\nRJ\nQuestionable\nReturn\nto\nCompetition\nReconditioning\nJackson-\nDavis,\nTrayce\nOut\nInjury/Illness\n-\nLeft\nAnkle\nSprain\n\n\n\nLeonard,\nKawhi\nOut\nInjury/Illness\n-\nLeft\nKnee\nInjury\nManagement\nMcCullar\nJr.,\nKevin\nOut\nG\nLeague\n-\nTwo-\nWay",
       "players": [
         {
           "name_candidate": "Barrett, RJ",
@@ -289,6 +289,20 @@
           "source_line_end": 28,
           "raw_name_text": "Leonard,\nKawhi",
           "raw_reason_text": "Injury/Illness\n-\nLeft\nKnee\nInjury\nManagement",
+          "player_id": null,
+          "identity_verified": false,
+          "usable_for_identity_lookup": true
+        },
+        {
+          "name_candidate": "McCullar Jr., Kevin",
+          "status": "Out",
+          "status_raw": "Out",
+          "reason_text": "G League -Two-Way",
+          "source_line_start": 29,
+          "source_status_line": 32,
+          "source_line_end": 37,
+          "raw_name_text": "McCullar\nJr.,\nKevin",
+          "raw_reason_text": "G\nLeague\n-\nTwo-\nWay",
           "player_id": null,
           "identity_verified": false,
           "usable_for_identity_lookup": true
@@ -415,7 +429,7 @@
       "home": "CHI",
       "team": "CHI",
       "status": "reported_raw",
-      "raw_text": "Awaka,\nTobe\nOut\nG\nLeague\n-\nTwo-\nWay\nPowell,\nNorman\nDoubtful\nInjury/Illness\n-\nRight\nHamstring\nStrain\nSellers,\nJaylin\nOut\nG\nLeague\n-\nTwo-\nWay\nWilson,\nCaleb\nOut\nInjury/Illness\n-\nRight\nMetacarpal\nFracture",
+      "raw_text": "Awaka,\nTobe\nOut\nG\nLeague\n-\nTwo-\nWay\nPowell,\nNorman\nOut\nInjury/Illness\n-\nRight\nHamstring\nStrain\nSellers,\nJaylin\nOut\nG\nLeague\n-\nTwo-\nWay\nWilson,\nCaleb\nOut\nInjury/Illness\n-\nRight\nMetacarpal\nFracture",
       "players": [
         {
           "name_candidate": "Awaka, Tobe",
@@ -433,8 +447,8 @@
         },
         {
           "name_candidate": "Powell, Norman",
-          "status": "Doubtful",
-          "status_raw": "Doubtful",
+          "status": "Out",
+          "status_raw": "Out",
           "reason_text": "Injury/Illness -Right Hamstring Strain",
           "source_line_start": 9,
           "source_status_line": 11,
@@ -484,7 +498,7 @@
       "home": "NOP",
       "team": "GSW",
       "status": "reported_raw",
-      "raw_text": "Butler\nIII,\nJimmy\nOut\nInjury/Illness\n-\nRight\nACL\nRepair\n/\nSurgery\nCurry,\nStephen\nQuestionable\nInjury/Illness\n-\nRight\nOblique\nTear\nMoody,\nMoses\nOut\nInjury/Illness\n-\nLeft\nPatellar\nTendon\nRepair\n/\nSurgery\nPayton\nII,\nGary\nOut\nInjury/Illness\n-\nLeft\nKnee\nEffusion\n/\nSwelling\n\n\n\nPorzingis,\nKristaps\nOut\nNot\nWith\nTeam",
+      "raw_text": "Butler\nIII,\nJimmy\nOut\nInjury/Illness\n-\nRight\nACL\nRepair\n/\nSurgery\nCurry,\nStephen\nQuestionable\nInjury/Illness\n-\nRight\nOblique\nTear\nMoody,\nMoses\nOut\nInjury/Illness\n-\nLeft\nPatellar\nTendon\nRepair\n/\nSurgery\n\n\n\nPayton\nII,\nGary\nOut\nInjury/Illness\n-\nLeft\nKnee\nEffusion\n/\nSwelling\nPorzingis,\nKristaps\nOut\nNot\nWith\nTeam",
       "players": [
         {
           "name_candidate": "Butler III, Jimmy",
@@ -533,9 +547,9 @@
           "status": "Out",
           "status_raw": "Out",
           "reason_text": "Injury/Illness -Left Knee Effusion / Swelling",
-          "source_line_start": 31,
-          "source_status_line": 34,
-          "source_line_end": 41,
+          "source_line_start": 34,
+          "source_status_line": 37,
+          "source_line_end": 44,
           "raw_name_text": "Payton\nII,\nGary",
           "raw_reason_text": "Injury/Illness\n-\nLeft\nKnee\nEffusion\n/\nSwelling",
           "player_id": null,
@@ -567,7 +581,7 @@
       "home": "NOP",
       "team": "NOP",
       "status": "reported_raw",
-      "raw_text": "Dia,\nMalik\nOut\nG\nLeague\n-\nTwo-\nWay\nJohnson,\nAJ\nOut\nG\nLeague\n-\nOn\nAssignment\nMathurin,\nBennedict\nQuestionable\nInjury/Illness\n-\nLeft\nPlantar\nFasciitis\nMatkovic,\nKarlo\nProbable\nInjury/Illness\n-\nLeft\nAchilles\nSoreness\nPierre\nJr.,\nJaron\nOut\nG\nLeague\n-\nTwo-\nWay\nReese,\nJulian\nOut\nG\nLeague\n-\nTwo-\nWay",
+      "raw_text": "Dia,\nMalik\nOut\nG\nLeague\n-\nTwo-\nWay\nJohnson,\nAJ\nOut\nG\nLeague\n-\nOn\nAssignment\nMathurin,\nBennedict\nOut\nInjury/Illness\n-\nLeft\nPlantar\nFasciitis\nMatkovic,\nKarlo\nOut\nInjury/Illness\n-\nLeft\nAchilles\nSoreness\nPierre\nJr.,\nJaron\nOut\nG\nLeague\n-\nTwo-\nWay\nReese,\nJulian\nOut\nG\nLeague\n-\nTwo-\nWay",
       "players": [
         {
           "name_candidate": "Dia, Malik",
@@ -599,8 +613,8 @@
         },
         {
           "name_candidate": "Mathurin, Bennedict",
-          "status": "Questionable",
-          "status_raw": "Questionable",
+          "status": "Out",
+          "status_raw": "Out",
           "reason_text": "Injury/Illness -Left Plantar Fasciitis",
           "source_line_start": 17,
           "source_status_line": 19,
@@ -613,8 +627,8 @@
         },
         {
           "name_candidate": "Matkovic, Karlo",
-          "status": "Probable",
-          "status_raw": "Probable",
+          "status": "Out",
+          "status_raw": "Out",
           "reason_text": "Injury/Illness -Left Achilles Soreness",
           "source_line_start": 25,
           "source_status_line": 27,
@@ -708,7 +722,7 @@
     }
   ],
   "section_count": 12,
-  "player_record_count": 39,
+  "player_record_count": 40,
   "unresolved_section_count": 0,
   "not_submitted_section_count": 4,
   "parsing_complete": true,
@@ -720,6 +734,6 @@
     "Parsing completeness is not roster coverage, verified identity, personal impact assessment or recommendation.",
     "Only statuses explicitly present in the official source are represented. An omitted player is not inferred healthy."
   ],
-  "source_snapshot_sha256": "11d7fd0337110283dd68756c9ee6d899675689d640a2a79c1da0ad696ef3a82b",
+  "source_snapshot_sha256": "3bc57aaa715414028b760ba6c0e53a34cdf17f9196de4a496d11b0a7a98fd583",
   "raw_report_linked": true
 }

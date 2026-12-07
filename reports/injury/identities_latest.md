@@ -1,10 +1,10 @@
 # Spieler-ID-Zuordnungen
 
-Verarbeitungszeit UTC: 2026-12-07T17:15:55.567994+00:00
+Verarbeitungszeit UTC: 2026-12-07T18:14:29.074906+00:00
 Ausfuehrung erfolgreich: True
 Datenbankabgleich, keine sportliche Bewertung und keine Wettfreigabe.
 
-Datensaetze: 39; zugeordnet: 34; offen: 5
+Datensaetze: 40; zugeordnet: 35; offen: 5
 Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 4
 [Quellen und Abgleichdetails](identities_latest.json) | [Spielerstatus](players_latest.md)
 
@@ -27,6 +27,7 @@ Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 4
 | 2026-12-07 CHA TOR TOR | Barrett, RJ | RJ Barrett | 1629628 | unique_exact_name_and_prior_team_reference | 2026-12-06 |
 | 2026-12-07 CHA TOR TOR | Jackson-Davis, Trayce | Trayce Jackson-Davis | 1631218 | unique_exact_name_and_prior_team_reference | 2026-12-06 |
 | 2026-12-07 CHA TOR TOR | Leonard, Kawhi | Kawhi Leonard | 202695 | unique_exact_name_and_prior_team_reference | 2026-12-06 |
+| 2026-12-07 CHA TOR TOR | McCullar Jr., Kevin | Kevin McCullar Jr. | 1641755 | unique_exact_name_and_prior_team_reference | 2026-12-06 |
 | 2026-12-07 BKN CHI BKN | Demin, Egor | - | - | name_not_found | - |
 | 2026-12-07 BKN CHI BKN | Jefferson, Joshua | Joshua Jefferson | 1643538 | unique_exact_name_and_prior_team_reference | 2026-12-06 |
 | 2026-12-07 BKN CHI BKN | Johnson, Chaney | Chaney Johnson | 1643052 | unique_exact_name_and_prior_team_reference | 2026-12-06 |

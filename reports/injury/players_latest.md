@@ -1,11 +1,11 @@
 # Strukturierte Spielerstatus-Daten
 
-Verarbeitungszeit UTC: 2026-12-07T17:15:53.658330+00:00
+Verarbeitungszeit UTC: 2026-12-07T18:14:26.938471+00:00
 Ausfuehrung erfolgreich: True
 Namenskandidaten ohne verifizierte Spieler-ID. Keine Rollenbewertung oder Wettfreigabe.
 
-Quellenzeit UTC: 2026-12-07T17:15:00+00:00
-Datensaetze: 39; ungeklaerte Abschnitte: 0
+Quellenzeit UTC: 2026-12-07T18:00:00+00:00
+Datensaetze: 40; ungeklaerte Abschnitte: 0
 [Vollstaendige Datensaetze und Originaltext](players_latest.json) | [Quellbericht](latest.json)
 
 ## 2026-12-07 MIA IND MIA
@@ -52,6 +52,7 @@ Offene Parserbefunde: keine
 | Barrett, RJ | Questionable | Return to Competition Reconditioning |
 | Jackson-Davis, Trayce | Out | Injury/Illness -Left Ankle Sprain |
 | Leonard, Kawhi | Out | Injury/Illness -Left Knee Injury Management |
+| McCullar Jr., Kevin | Out | G League -Two-Way |
 
 ## 2026-12-07 BKN CHI BKN
 Quellenstatus: reported_raw; Parser vollstaendig: True
@@ -74,7 +75,7 @@ Offene Parserbefunde: keine
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
 | Awaka, Tobe | Out | G League -Two-Way |
-| Powell, Norman | Doubtful | Injury/Illness -Right Hamstring Strain |
+| Powell, Norman | Out | Injury/Illness -Right Hamstring Strain |
 | Sellers, Jaylin | Out | G League -Two-Way |
 | Wilson, Caleb | Out | Injury/Illness -Right Metacarpal Fracture |
 
@@ -98,8 +99,8 @@ Offene Parserbefunde: keine
 |---|---|---|
 | Dia, Malik | Out | G League -Two-Way |
 | Johnson, AJ | Out | G League -On Assignment |
-| Mathurin, Bennedict | Questionable | Injury/Illness -Left Plantar Fasciitis |
-| Matkovic, Karlo | Probable | Injury/Illness -Left Achilles Soreness |
+| Mathurin, Bennedict | Out | Injury/Illness -Left Plantar Fasciitis |
+| Matkovic, Karlo | Out | Injury/Illness -Left Achilles Soreness |
 | Pierre Jr., Jaron | Out | G League -Two-Way |
 | Reese, Julian | Out | G League -Two-Way |
 
