@@ -1,0 +1,336 @@
+{
+  "schema": "team-analysis-summary-v1",
+  "generated_at_utc": "2026-12-07T14:47:13.542147+00:00",
+  "source_commit_sha": "dff1e517549a30b3e82e6ebca34d774c6e651bad",
+  "team_execution_ok": true,
+  "personnel_status": "bound_snapshot_only",
+  "role_profiles": {
+    "status": "observed_contributions_only",
+    "source": "https://basketball-data.billmill.org/nba/nba.duckdb",
+    "read_only": true,
+    "source_read_attempted": true,
+    "role_assessment_complete": false,
+    "limitations": [
+      "Last ten source-known completed regular-season team games; no independent completion or publication verification.",
+      "Means use returned player records, not assumed appearances. Missing rows are not zero-filled or labelled injured.",
+      "Attempts, assists and rebounds describe recorded contributions, not causal impact or complete basketball roles.",
+      "Recent teammates are not verified current roster members, available replacements or lineup-compatible substitutes.",
+      "No minutes conversion, scenario weights, point adjustments or probability changes."
+    ],
+    "team_profiles": 8,
+    "errors": []
+  },
+  "analysis_complete": false,
+  "betting_release": false,
+  "fixtures": [
+    {
+      "game_id": "0022601212",
+      "status": "descriptive_team_analysis_only",
+      "profiles": {
+        "home": {
+          "status": "observed_contributions_only",
+          "team_game_count": 10,
+          "error": null
+        },
+        "away": {
+          "status": "observed_contributions_only",
+          "team_game_count": 10,
+          "error": null
+        }
+      },
+      "replacement_review": {
+        "home": {
+          "status": "evidence_screen_only",
+          "candidate_count": 0,
+          "available_full_participation_count": 0,
+          "candidates": [],
+          "available_full_participants": [],
+          "error": null
+        },
+        "away": {
+          "status": "evidence_screen_only",
+          "candidate_count": 0,
+          "available_full_participation_count": 0,
+          "candidates": [],
+          "available_full_participants": [],
+          "error": null
+        }
+      },
+      "offer_bridge": {
+        "status": "offers_bound_unassessed",
+        "selection_count": 6,
+        "error": null,
+        "team_context": {
+          "home": {
+            "personnel_status": "reported_statuses_only",
+            "reported_status_counts": {
+              "Out": 3
+            },
+            "unresolved_identity_names": [],
+            "rest_days": 4,
+            "reported_out_recorded_fga_share": 0.0696629213483146,
+            "reported_out_without_profile": 2,
+            "conditional_recorded_fga_share": 0.0,
+            "conditional_without_profile": 0,
+            "candidate_names": [],
+            "share_note": "Shares are recorded attempt shares of named players in the selected recent window; they are not expected loss or impact."
+          },
+          "away": {
+            "personnel_status": "reported_statuses_only",
+            "reported_status_counts": {
+              "Questionable": 2,
+              "Out": 2
+            },
+            "unresolved_identity_names": [],
+            "rest_days": 3,
+            "reported_out_recorded_fga_share": 0.00580046403712297,
+            "reported_out_without_profile": 0,
+            "conditional_recorded_fga_share": 0.2366589327146172,
+            "conditional_without_profile": 0,
+            "candidate_names": [],
+            "share_note": "Shares are recorded attempt shares of named players in the selected recent window; they are not expected loss or impact."
+          }
+        }
+      }
+    },
+    {
+      "game_id": "0022601213",
+      "status": "descriptive_team_analysis_only",
+      "profiles": {
+        "home": {
+          "status": "observed_contributions_only",
+          "team_game_count": 10,
+          "error": null
+        },
+        "away": {
+          "status": "observed_contributions_only",
+          "team_game_count": 10,
+          "error": null
+        }
+      },
+      "replacement_review": {
+        "home": {
+          "status": "evidence_screen_only",
+          "candidate_count": 0,
+          "available_full_participation_count": 0,
+          "candidates": [],
+          "available_full_participants": [],
+          "error": null
+        },
+        "away": {
+          "status": "evidence_screen_only",
+          "candidate_count": 0,
+          "available_full_participation_count": 0,
+          "candidates": [],
+          "available_full_participants": [],
+          "error": null
+        }
+      },
+      "offer_bridge": {
+        "status": "offers_bound_unassessed",
+        "selection_count": 6,
+        "error": null,
+        "team_context": {
+          "home": {
+            "personnel_status": "reported_statuses_only",
+            "reported_status_counts": {
+              "Questionable": 1,
+              "Out": 2
+            },
+            "unresolved_identity_names": [],
+            "rest_days": 4,
+            "reported_out_recorded_fga_share": 0.01730103806228374,
+            "reported_out_without_profile": 1,
+            "conditional_recorded_fga_share": 0.05536332179930796,
+            "conditional_without_profile": 0,
+            "candidate_names": [],
+            "share_note": "Shares are recorded attempt shares of named players in the selected recent window; they are not expected loss or impact."
+          },
+          "away": {
+            "personnel_status": "reported_statuses_only",
+            "reported_status_counts": {
+              "Out": 6,
+              "Questionable": 1
+            },
+            "unresolved_identity_names": [],
+            "rest_days": 4,
+            "reported_out_recorded_fga_share": 0.025988700564971753,
+            "reported_out_without_profile": 4,
+            "conditional_recorded_fga_share": 0.17740112994350282,
+            "conditional_without_profile": 0,
+            "candidate_names": [],
+            "share_note": "Shares are recorded attempt shares of named players in the selected recent window; they are not expected loss or impact."
+          }
+        }
+      }
+    },
+    {
+      "game_id": "0022601214",
+      "status": "descriptive_team_analysis_only",
+      "profiles": {
+        "home": {
+          "status": "observed_contributions_only",
+          "team_game_count": 10,
+          "error": null
+        },
+        "away": {
+          "status": "observed_contributions_only",
+          "team_game_count": 10,
+          "error": null
+        }
+      },
+      "replacement_review": {
+        "home": {
+          "status": "evidence_screen_only",
+          "candidate_count": 0,
+          "available_full_participation_count": 0,
+          "candidates": [],
+          "available_full_participants": [],
+          "error": null
+        },
+        "away": {
+          "status": "evidence_screen_only",
+          "candidate_count": 0,
+          "available_full_participation_count": 0,
+          "candidates": [],
+          "available_full_participants": [],
+          "error": null
+        }
+      },
+      "offer_bridge": {
+        "status": "offers_bound_unassessed",
+        "selection_count": 6,
+        "error": null,
+        "team_context": {
+          "home": {
+            "personnel_status": "reported_statuses_only",
+            "reported_status_counts": {
+              "Out": 3,
+              "Doubtful": 1
+            },
+            "unresolved_identity_names": [],
+            "rest_days": 3,
+            "reported_out_recorded_fga_share": 0.006659267480577136,
+            "reported_out_without_profile": 2,
+            "conditional_recorded_fga_share": 0.07880133185349611,
+            "conditional_without_profile": 0,
+            "candidate_names": [],
+            "share_note": "Shares are recorded attempt shares of named players in the selected recent window; they are not expected loss or impact."
+          },
+          "away": {
+            "personnel_status": "reported_statuses_only",
+            "reported_status_counts": {
+              "Probable": 1,
+              "Out": 6
+            },
+            "unresolved_identity_names": [
+              "Demin, Egor",
+              "Saraf, Ben",
+              "Wagner, Moritz"
+            ],
+            "rest_days": 4,
+            "reported_out_recorded_fga_share": 0.059453032104637336,
+            "reported_out_without_profile": 1,
+            "conditional_recorded_fga_share": 0.0,
+            "conditional_without_profile": 0,
+            "candidate_names": [],
+            "share_note": "Shares are recorded attempt shares of named players in the selected recent window; they are not expected loss or impact."
+          }
+        }
+      }
+    },
+    {
+      "game_id": "0022601215",
+      "status": "descriptive_team_analysis_only",
+      "profiles": {
+        "home": {
+          "status": "observed_contributions_only",
+          "team_game_count": 10,
+          "error": null
+        },
+        "away": {
+          "status": "observed_contributions_only",
+          "team_game_count": 10,
+          "error": null
+        }
+      },
+      "replacement_review": {
+        "home": {
+          "status": "evidence_screen_only",
+          "candidate_count": 0,
+          "available_full_participation_count": 0,
+          "candidates": [],
+          "available_full_participants": [],
+          "error": null
+        },
+        "away": {
+          "status": "evidence_screen_only",
+          "candidate_count": 0,
+          "available_full_participation_count": 0,
+          "candidates": [],
+          "available_full_participants": [],
+          "error": null
+        }
+      },
+      "offer_bridge": {
+        "status": "offers_bound_unassessed",
+        "selection_count": 6,
+        "error": null,
+        "team_context": {
+          "home": {
+            "personnel_status": "reported_statuses_only",
+            "reported_status_counts": {
+              "Out": 4,
+              "Questionable": 1,
+              "Probable": 1
+            },
+            "unresolved_identity_names": [
+              "Matkovic, Karlo"
+            ],
+            "rest_days": 4,
+            "reported_out_recorded_fga_share": 0.05170517051705171,
+            "reported_out_without_profile": 0,
+            "conditional_recorded_fga_share": 0.0011001100110011,
+            "conditional_without_profile": 0,
+            "candidate_names": [],
+            "share_note": "Shares are recorded attempt shares of named players in the selected recent window; they are not expected loss or impact."
+          },
+          "away": {
+            "personnel_status": "reported_statuses_only",
+            "reported_status_counts": {
+              "Out": 4,
+              "Questionable": 1
+            },
+            "unresolved_identity_names": [
+              "Porzingis, Kristaps"
+            ],
+            "rest_days": 5,
+            "reported_out_recorded_fga_share": 0.041189931350114416,
+            "reported_out_without_profile": 2,
+            "conditional_recorded_fga_share": 0.003432494279176201,
+            "conditional_without_profile": 0,
+            "candidate_names": [],
+            "share_note": "Shares are recorded attempt shares of named players in the selected recent window; they are not expected loss or impact."
+          }
+        }
+      }
+    }
+  ],
+  "replacement_review": {
+    "status": "evidence_screen_only",
+    "source": "https://basketball-data.billmill.org/nba/nba.duckdb",
+    "read_only": true,
+    "source_read_attempted": true,
+    "role_assessment_complete": false,
+    "historical_publication_verified": false,
+    "team_reviews": 8,
+    "errors": []
+  },
+  "offer_bridge": {
+    "status": "offers_bound_unassessed",
+    "errors": [],
+    "games_bound": 4,
+    "selection_count": 24,
+    "analysis_complete": false
+  }
+}
