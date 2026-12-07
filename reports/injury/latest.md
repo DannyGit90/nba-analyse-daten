@@ -1,6 +1,6 @@
 # Automatischer offizieller Personalstand
 
-Pruefzeit UTC: 2026-12-06T23:55:59.433444+00:00
+Pruefzeit UTC: 2026-12-07T01:29:25.422557+00:00
 Erfassung: captured_raw
 Keine Personalkorrektur, Empfehlung oder Wettfreigabe.
 
@@ -8,8 +8,8 @@ Tagesbericht ergaenzt: True
 
 [Letzter gesicherter Stand, nicht als neuer Abruf zu verstehen](last_good.json)
 
-Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-06_06_45PM.pdf
-Berichtszeit UTC: 2026-12-06T23:45:00+00:00
+Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-06_08_15PM.pdf
+Berichtszeit UTC: 2026-12-07T01:15:00+00:00
 
 ## 2026-12-06 PHX@HOU PHX
 Quellenstatus: reported_raw
