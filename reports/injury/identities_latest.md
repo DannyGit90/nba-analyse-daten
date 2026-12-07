@@ -1,11 +1,11 @@
 # Spieler-ID-Zuordnungen
 
-Verarbeitungszeit UTC: 2026-12-07T22:36:50.164220+00:00
+Verarbeitungszeit UTC: 2026-12-07T23:39:02.566922+00:00
 Ausfuehrung erfolgreich: True
 Datenbankabgleich, keine sportliche Bewertung und keine Wettfreigabe.
 
-Datensaetze: 45; zugeordnet: 40; offen: 5
-Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 2
+Datensaetze: 56; zugeordnet: 50; offen: 6
+Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 0
 [Quellen und Abgleichdetails](identities_latest.json) | [Spielerstatus](players_latest.md)
 
 | Spieltag ET / Partie / Team | Namenskandidat | Datenbankname | Spieler-ID (DB) | Abgleichstatus | Kaderdatum |
@@ -36,6 +36,7 @@ Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 2
 | 2026-12-07 BKN CHI BKN | Traore, Nolan | Nolan Traore | 1642849 | unique_exact_name_and_prior_team_reference | 2026-12-06 |
 | 2026-12-07 BKN CHI BKN | Wagner, Moritz | - | - | ambiguous_name | - |
 | 2026-12-07 BKN CHI CHI | Awaka, Tobe | Tobe Awaka | 1643591 | unique_exact_name_and_prior_team_reference | 2026-12-06 |
+| 2026-12-07 BKN CHI CHI | Giddey, Josh | Josh Giddey | 1630581 | unique_exact_name_and_prior_team_reference | 2026-12-06 |
 | 2026-12-07 BKN CHI CHI | Powell, Norman | Norman Powell | 1626181 | unique_exact_name_and_prior_team_reference | 2026-12-06 |
 | 2026-12-07 BKN CHI CHI | Sellers, Jaylin | Jaylin Sellers | 1643637 | unique_exact_name_and_prior_team_reference | 2026-12-06 |
 | 2026-12-07 BKN CHI CHI | Wilson, Caleb | Caleb Wilson | 1643410 | unique_exact_name_and_prior_team_reference | 2026-12-06 |
@@ -55,6 +56,16 @@ Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 2
 | 2026-12-08 BOS ATL ATL | McCollum, CJ | CJ McCollum | 203468 | unique_exact_name_and_prior_team_reference | 2026-12-06 |
 | 2026-12-08 BOS ATL ATL | Newell, Asa | Asa Newell | 1642854 | unique_exact_name_and_prior_team_reference | 2026-12-06 |
 | 2026-12-08 BOS ATL ATL | Veesaar, Henri | Henri Veesaar | 1643539 | unique_exact_name_and_prior_team_reference | 2026-12-06 |
+| 2026-12-08 SAS MEM SAS | Harris, Tobias | Tobias Harris | 202699 | unique_exact_name_and_prior_team_reference | 2026-12-06 |
+| 2026-12-08 SAS MEM SAS | Quaintance, Jayden | Jayden Quaintance | 1643519 | unique_exact_name_and_prior_team_reference | 2026-12-06 |
+| 2026-12-08 SAS MEM MEM | Boozer, Cameron | Cameron Boozer | 1643409 | unique_exact_name_and_prior_team_reference | 2026-12-06 |
+| 2026-12-08 SAS MEM MEM | Coward, Cedric | Cedric Coward | 1642907 | unique_exact_name_and_prior_team_reference | 2026-12-06 |
+| 2026-12-08 SAS MEM MEM | Grant, Jerami | Jerami Grant | 203924 | unique_exact_name_and_prior_team_reference | 2026-12-06 |
+| 2026-12-08 SAS MEM MEM | Jackson, GG | GG Jackson | 1641713 | unique_exact_name_and_prior_team_reference | 2026-12-06 |
+| 2026-12-08 SAS MEM MEM | Jerome, Ty | Ty Jerome | 1629660 | unique_exact_name_and_prior_team_reference | 2026-12-06 |
+| 2026-12-08 SAS MEM MEM | Lopez, Karim | Karim Lopez | - | prior_roster_missing | - |
+| 2026-12-08 SAS MEM MEM | Pippen Jr., Scotty | Scotty Pippen Jr. | 1630590 | unique_exact_name_and_prior_team_reference | 2026-12-06 |
+| 2026-12-08 SAS MEM MEM | Saunders, Richie | Richie Saunders | 1643563 | unique_exact_name_and_prior_team_reference | 2026-12-06 |
 
 Only named source records are matched, not all roster players. Missing source entries do not mean healthy.
 Database matches use the exact policy from 5a and earlier dated team references; not independent identity-registry or historical publication verification.

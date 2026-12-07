@@ -1,11 +1,11 @@
 # Strukturierte Spielerstatus-Daten
 
-Verarbeitungszeit UTC: 2026-12-07T22:36:48.446394+00:00
+Verarbeitungszeit UTC: 2026-12-07T23:39:00.478474+00:00
 Ausfuehrung erfolgreich: True
 Namenskandidaten ohne verifizierte Spieler-ID. Keine Rollenbewertung oder Wettfreigabe.
 
-Quellenzeit UTC: 2026-12-07T22:30:00+00:00
-Datensaetze: 45; ungeklaerte Abschnitte: 0
+Quellenzeit UTC: 2026-12-07T23:30:00+00:00
+Datensaetze: 56; ungeklaerte Abschnitte: 0
 [Vollstaendige Datensaetze und Originaltext](players_latest.json) | [Quellbericht](latest.json)
 
 ## 2026-12-07 MIA IND MIA
@@ -14,7 +14,7 @@ Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
-| Antetokounmpo, Giannis | Doubtful | Injury/Illness -Left Toe Soreness |
+| Antetokounmpo, Giannis | Out | Injury/Illness -Left Toe Soreness |
 | Donaldson, Tre | Out | G League -Two-Way |
 | Johnson, Keshad | Out | G League -Two-Way |
 | Larsson, Pelle | Available | Injury/Illness -Right Ankle Sprain |
@@ -49,7 +49,7 @@ Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
-| Barrett, RJ | Doubtful | Return to Competition Reconditioning |
+| Barrett, RJ | Out | Return to Competition Reconditioning |
 | Jackson-Davis, Trayce | Out | Injury/Illness -Left Ankle Sprain |
 | Leonard, Kawhi | Out | Injury/Illness -Left Knee Injury Management |
 | McCullar Jr., Kevin | Out | G League -Two-Way |
@@ -75,6 +75,7 @@ Offene Parserbefunde: keine
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
 | Awaka, Tobe | Out | G League -Two-Way |
+| Giddey, Josh | Questionable | Injury/Illness -Right Hamstring Tightness / Soreness |
 | Powell, Norman | Out | Injury/Illness -Right Hamstring Strain |
 | Sellers, Jaylin | Out | G League -Two-Way |
 | Wilson, Caleb | Out | Injury/Illness -Right Metacarpal Fracture |
@@ -117,18 +118,28 @@ Offene Parserbefunde: keine
 | Veesaar, Henri | Out | Injury/Illness -Right ACL Repair / Surgery |
 
 ## 2026-12-08 SAS MEM SAS
-Quellenstatus: not_submitted; Parser vollstaendig: True
+Quellenstatus: reported_raw; Parser vollstaendig: True
 Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Harris, Tobias | Out | Injury/Illness -Left Calf Strain |
+| Quaintance, Jayden | Out | Injury/Illness -Right Knee Surgery |
 
 ## 2026-12-08 SAS MEM MEM
-Quellenstatus: not_submitted; Parser vollstaendig: True
+Quellenstatus: reported_raw; Parser vollstaendig: True
 Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Boozer, Cameron | Out | Injury/Illness -Right Medial Ankle Sprain |
+| Coward, Cedric | Questionable | Injury/Illness -Right Calf Soreness |
+| Grant, Jerami | Questionable | Injury/Illness -Left Calf Strain |
+| Jackson, GG | Out | Injury/Illness -Left 5th Metatarsal Fracture |
+| Jerome, Ty | Questionable | Injury/Illness -Right Hamstring Soreness |
+| Lopez, Karim | Out | G League -On Assignment |
+| Pippen Jr., Scotty | Questionable | Injury/Illness -Lumbar Disc Herniation |
+| Saunders, Richie | Out | Injury/Illness -Right Knee Surgery |
 ## Spieler-ID-Abgleich
 
 [Zuordnungsbericht](identities_latest.md) | [Abgleichdaten](identities_latest.json)

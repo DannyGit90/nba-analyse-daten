@@ -1,6 +1,6 @@
 # Automatischer offizieller Personalstand
 
-Pruefzeit UTC: 2026-12-07T22:36:47.419427+00:00
+Pruefzeit UTC: 2026-12-07T23:38:59.708754+00:00
 Erfassung: captured_raw
 Keine Personalkorrektur, Empfehlung oder Wettfreigabe.
 
@@ -8,15 +8,15 @@ Tagesbericht ergaenzt: True
 
 [Letzter gesicherter Stand, nicht als neuer Abruf zu verstehen](last_good.json)
 
-Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-07_05_30PM.pdf
-Berichtszeit UTC: 2026-12-07T22:30:00+00:00
+Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-07_06_30PM.pdf
+Berichtszeit UTC: 2026-12-07T23:30:00+00:00
 
 ## 2026-12-07 MIA@IND MIA
 Quellenstatus: reported_raw
 
 <pre>Antetokounmpo,
 Giannis
-Doubtful
+Out
 Injury/Illness
 -
 Left
@@ -142,7 +142,7 @@ Quellenstatus: reported_raw
 
 <pre>Barrett,
 RJ
-Doubtful
+Out
 Return
 to
 Competition
@@ -249,6 +249,16 @@ League
 -
 Two-
 Way
+Giddey,
+Josh
+Questionable
+Injury/Illness
+-
+Right
+Hamstring
+Tightness
+/
+Soreness
 Powell,
 Norman
 Out
@@ -296,6 +306,9 @@ Injury/Illness
 Right
 Oblique
 Tear
+
+
+
 Moody,
 Moses
 Out
@@ -307,9 +320,6 @@ Tendon
 Repair
 /
 Surgery
-
-
-
 Payton
 II,
 Gary
@@ -431,14 +441,98 @@ Repair
 Surgery</pre>
 
 ## 2026-12-08 SAS@MEM SAS
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Harris,
+Tobias
+Out
+Injury/Illness
+-
+Left
+Calf
+Strain
+Quaintance,
+Jayden
+Out
+Injury/Illness
+-
+Right
+Knee
+Surgery</pre>
 
 ## 2026-12-08 SAS@MEM MEM
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Boozer,
+Cameron
+Out
+Injury/Illness
+-
+Right
+Medial
+Ankle
+
+
+
+Sprain
+Coward,
+Cedric
+Questionable
+Injury/Illness
+-
+Right
+Calf
+Soreness
+Grant,
+Jerami
+Questionable
+Injury/Illness
+-
+Left
+Calf
+Strain
+Jackson,
+GG
+Out
+Injury/Illness
+-
+Left
+5th
+Metatarsal
+Fracture
+Jerome,
+Ty
+Questionable
+Injury/Illness
+-
+Right
+Hamstring
+Soreness
+Lopez,
+Karim
+Out
+G
+League
+-
+On
+Assignment
+Pippen
+Jr.,
+Scotty
+Questionable
+Injury/Illness
+-
+Lumbar
+Disc
+Herniation
+Saunders,
+Richie
+Out
+Injury/Illness
+-
+Right
+Knee
+Surgery</pre>
 ## Strukturierte Spielerstatus-Daten
 
 [Spielerstatus-Bericht](players_latest.md) | [Datensaetze](players_latest.json)
