@@ -1,15 +1,16 @@
 # Spieler-ID-Zuordnungen
 
-Verarbeitungszeit UTC: 2026-12-08T21:35:24.492456+00:00
+Verarbeitungszeit UTC: 2026-12-08T22:30:48.083773+00:00
 Ausfuehrung erfolgreich: True
 Datenbankabgleich, keine sportliche Bewertung und keine Wettfreigabe.
 
-Datensaetze: 16; zugeordnet: 15; offen: 1
+Datensaetze: 17; zugeordnet: 16; offen: 1
 Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 0
 [Quellen und Abgleichdetails](identities_latest.json) | [Spielerstatus](players_latest.md)
 
 | Spieltag ET / Partie / Team | Namenskandidat | Datenbankname | Spieler-ID (DB) | Abgleichstatus | Kaderdatum |
 |---|---|---|---|---|---|
+| 2026-12-08 BOS ATL ATL | Castro, Rafael | Rafael Castro | 1643572 | unique_exact_name_and_prior_team_reference | 2026-12-07 |
 | 2026-12-08 BOS ATL ATL | Dort, Luguentz | Luguentz Dort | 1629652 | unique_exact_name_and_prior_team_reference | 2026-12-07 |
 | 2026-12-08 BOS ATL ATL | Gueye, Mouhamed | Mouhamed Gueye | 1631243 | unique_exact_name_and_prior_team_reference | 2026-12-07 |
 | 2026-12-08 BOS ATL ATL | McCollum, CJ | CJ McCollum | 203468 | unique_exact_name_and_prior_team_reference | 2026-12-07 |

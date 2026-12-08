@@ -1,6 +1,6 @@
 # Automatischer offizieller Personalstand
 
-Pruefzeit UTC: 2026-12-08T21:35:21.265026+00:00
+Pruefzeit UTC: 2026-12-08T22:30:44.332122+00:00
 Erfassung: captured_raw
 Keine Personalkorrektur, Empfehlung oder Wettfreigabe.
 
@@ -8,13 +8,21 @@ Tagesbericht ergaenzt: True
 
 [Letzter gesicherter Stand, nicht als neuer Abruf zu verstehen](last_good.json)
 
-Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-08_04_30PM.pdf
-Berichtszeit UTC: 2026-12-08T21:30:00+00:00
+Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-08_05_30PM.pdf
+Berichtszeit UTC: 2026-12-08T22:30:00+00:00
 
 ## 2026-12-08 BOS@ATL ATL
 Quellenstatus: reported_raw
 
-<pre>Dort,
+<pre>Castro,
+Rafael
+Questionable
+G
+League
+-
+Two-
+Way
+Dort,
 Luguentz
 Out
 Injury/Illness
@@ -138,6 +146,9 @@ League
 -
 On
 Assignment
+
+
+
 Pippen
 Jr.,
 Scotty
@@ -146,9 +157,6 @@ Injury/Illness
 -
 Lumbar
 Disc
-
-
-
 Herniation
 Saunders,
 Richie

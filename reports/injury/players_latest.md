@@ -1,11 +1,11 @@
 # Strukturierte Spielerstatus-Daten
 
-Verarbeitungszeit UTC: 2026-12-08T21:35:22.263561+00:00
+Verarbeitungszeit UTC: 2026-12-08T22:30:45.391177+00:00
 Ausfuehrung erfolgreich: True
 Namenskandidaten ohne verifizierte Spieler-ID. Keine Rollenbewertung oder Wettfreigabe.
 
-Quellenzeit UTC: 2026-12-08T21:30:00+00:00
-Datensaetze: 16; ungeklaerte Abschnitte: 0
+Quellenzeit UTC: 2026-12-08T22:30:00+00:00
+Datensaetze: 17; ungeklaerte Abschnitte: 0
 [Vollstaendige Datensaetze und Originaltext](players_latest.json) | [Quellbericht](latest.json)
 
 ## 2026-12-08 BOS ATL ATL
@@ -14,6 +14,7 @@ Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Castro, Rafael | Questionable | G League -Two-Way |
 | Dort, Luguentz | Out | Injury/Illness -Left Shoulder AC Joint Sprain |
 | Gueye, Mouhamed | Out | Injury/Illness -Left Foot Fracture |
 | McCollum, CJ | Out | Injury/Illness -Left Calf Strain |
