@@ -1,17 +1,17 @@
 {
-  "generated_at_utc": "2026-12-08T14:44:09.625216+00:00",
+  "generated_at_utc": "2026-12-08T18:21:50.985540+00:00",
   "protocol": "season-prior10-paper-v1",
   "schema": "p65-table-v1",
-  "created_at_utc": "2026-12-08T14:44:36.115754+00:00",
+  "created_at_utc": "2026-12-08T18:22:25.505008+00:00",
   "betting_release": false,
   "recommendation": null,
   "threshold": 0.65,
   "target_ev": 0.03,
   "summary": {
     "offers_total": 108,
-    "offers_computed": 104,
-    "offers_not_computed": 4,
-    "selections_at_or_above_threshold": 1,
+    "offers_computed": 106,
+    "offers_not_computed": 2,
+    "selections_at_or_above_threshold": 2,
     "highest_computed_p": {
       "p": 0.6680997420464316,
       "game": "BOS@ATL",
@@ -20,6 +20,30 @@
     }
   },
   "rows": [
+    {
+      "game_id": "0022601230",
+      "start_berlin": "09.12. 03:30",
+      "started": false,
+      "game": "SAS bei MEM",
+      "market": "spread",
+      "selection": "MEM +9.5",
+      "line": 9.5,
+      "p_paper": 0.6680997420464316,
+      "p_consistent": true,
+      "best_odds": 1.925925925925926,
+      "best_bookmakers": [
+        "BetMGM"
+      ],
+      "providers": 8,
+      "odds_needed_ev_above_zero": 1.4967824967824968,
+      "odds_needed_ev_target": 1.5416859716859717,
+      "odds_minus_needed": 0.4291434291434293,
+      "ev_at_best_odds": 0.28671061431164624,
+      "price_age_minutes_max": 0.27281326666666667,
+      "price_time_known": false,
+      "rules_verified": false,
+      "integer_line": false
+    },
     {
       "game_id": "0022601229",
       "start_berlin": "09.12. 01:00",
@@ -30,16 +54,16 @@
       "line": 5.5,
       "p_paper": 0.6680997420464316,
       "p_consistent": true,
-      "best_odds": 1.9174311926605505,
+      "best_odds": 1.8771929824561404,
       "best_bookmakers": [
-        "BetRivers"
+        "bet365"
       ],
-      "providers": 7,
+      "providers": 6,
       "odds_needed_ev_above_zero": 1.4967824967824968,
       "odds_needed_ev_target": 1.5416859716859717,
-      "odds_minus_needed": 0.42064869587805376,
-      "ev_at_best_odds": 0.28103528520829557,
-      "price_age_minutes_max": 0.28359093333333335,
+      "odds_minus_needed": 0.38041048567364366,
+      "ev_at_best_odds": 0.254152147350319,
+      "price_age_minutes_max": 0.27281326666666667,
       "price_time_known": false,
       "rules_verified": false,
       "integer_line": false
