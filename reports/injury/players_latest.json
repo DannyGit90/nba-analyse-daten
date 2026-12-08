@@ -1,12 +1,12 @@
 {
   "schema": "personnel-records-v1",
-  "generated_at_utc": "2026-12-08T17:21:30.201439+00:00",
+  "generated_at_utc": "2026-12-08T18:22:42.699027+00:00",
   "execution_ok": true,
-  "source": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-08_12_15PM.pdf",
-  "source_checked_at_utc": "2026-12-08T17:21:29.406478+00:00",
-  "source_published_at_utc": "2026-12-08T17:15:00+00:00",
-  "source_retrieved_at_utc": "2026-12-08T17:21:29.406478+00:00",
-  "source_pdf_sha256": "a3a8d3e9d2bf1acb890aa1ce003f0b7e8205105c388b8ebaeafa001036074ab1",
+  "source": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-08_01_15PM.pdf",
+  "source_checked_at_utc": "2026-12-08T18:22:42.107658+00:00",
+  "source_published_at_utc": "2026-12-08T18:15:00+00:00",
+  "source_retrieved_at_utc": "2026-12-08T18:22:42.107658+00:00",
+  "source_pdf_sha256": "bf05d8032ab511a3391d92d9cddbfdde9f48b64d526aebd0bc6a215f6e77aacd",
   "sections": [
     {
       "game_date_et": "2026-12-08",
@@ -97,7 +97,7 @@
       "home": "MEM",
       "team": "SAS",
       "status": "reported_raw",
-      "raw_text": "Harris,\nTobias\nOut\nInjury/Illness\n-\nLeft\nCalf\nStrain\nQuaintance,\nJayden\nOut\nInjury/Illness\n-\nRight\nKnee\nSurgery",
+      "raw_text": "Harris,\nTobias\nOut\nInjury/Illness\n-\nLeft\nCalf\nStrain\nKornet,\nLuke\nOut\nPersonal\nReasons\nQuaintance,\nJayden\nOut\nInjury/Illness\n-\nRight\nKnee\nSurgery",
       "players": [
         {
           "name_candidate": "Harris, Tobias",
@@ -114,13 +114,27 @@
           "usable_for_identity_lookup": true
         },
         {
+          "name_candidate": "Kornet, Luke",
+          "status": "Out",
+          "status_raw": "Out",
+          "reason_text": "Personal Reasons",
+          "source_line_start": 9,
+          "source_status_line": 11,
+          "source_line_end": 13,
+          "raw_name_text": "Kornet,\nLuke",
+          "raw_reason_text": "Personal\nReasons",
+          "player_id": null,
+          "identity_verified": false,
+          "usable_for_identity_lookup": true
+        },
+        {
           "name_candidate": "Quaintance, Jayden",
           "status": "Out",
           "status_raw": "Out",
           "reason_text": "Injury/Illness -Right Knee Surgery",
-          "source_line_start": 9,
-          "source_status_line": 11,
-          "source_line_end": 16,
+          "source_line_start": 14,
+          "source_status_line": 16,
+          "source_line_end": 21,
           "raw_name_text": "Quaintance,\nJayden",
           "raw_reason_text": "Injury/Illness\n-\nRight\nKnee\nSurgery",
           "player_id": null,
@@ -138,7 +152,7 @@
       "home": "MEM",
       "team": "MEM",
       "status": "reported_raw",
-      "raw_text": "Boozer,\nCameron\nOut\nInjury/Illness\n-\nRight\nMedial\nAnkle\nSprain\nCoward,\nCedric\nQuestionable\nInjury/Illness\n-\nRight\nCalf\nSoreness\nGrant,\nJerami\nQuestionable\nInjury/Illness\n-\nLeft\nCalf\nStrain\nJackson,\nGG\nOut\nInjury/Illness\n-\nLeft\n5th\nMetatarsal\nFracture\nJerome,\nTy\nQuestionable\nInjury/Illness\n-\nRight\nHamstring\nSoreness\nLopez,\nKarim\nOut\nG\nLeague\n-\nOn\nAssignment\nPippen\nJr.,\nScotty\nQuestionable\nInjury/Illness\n-\nLumbar\nDisc\nHerniation\n\n\n\nSaunders,\nRichie\nOut\nInjury/Illness\n-\nRight\nKnee\nSurgery",
+      "raw_text": "Boozer,\nCameron\nOut\nInjury/Illness\n-\nRight\nMedial\nAnkle\nSprain\nCoward,\nCedric\nQuestionable\nInjury/Illness\n-\nRight\nCalf\nSoreness\nGrant,\nJerami\nQuestionable\nInjury/Illness\n-\nLeft\nCalf\nStrain\nJackson,\nGG\nOut\nInjury/Illness\n-\nLeft\n5th\nMetatarsal\nFracture\nJerome,\nTy\nOut\nInjury/Illness\n-\nRight\nHamstring\nStrain\nLopez,\nKarim\nOut\nG\nLeague\n-\nOn\nAssignment\nPippen\nJr.,\nScotty\nQuestionable\nInjury/Illness\n-\nLumbar\nDisc\n\n\n\nHerniation\nSaunders,\nRichie\nOut\nInjury/Illness\n-\nRight\nKnee\nSurgery",
       "players": [
         {
           "name_candidate": "Boozer, Cameron",
@@ -198,14 +212,14 @@
         },
         {
           "name_candidate": "Jerome, Ty",
-          "status": "Questionable",
-          "status_raw": "Questionable",
-          "reason_text": "Injury/Illness -Right Hamstring Soreness",
+          "status": "Out",
+          "status_raw": "Out",
+          "reason_text": "Injury/Illness -Right Hamstring Strain",
           "source_line_start": 35,
           "source_status_line": 37,
           "source_line_end": 42,
           "raw_name_text": "Jerome,\nTy",
-          "raw_reason_text": "Injury/Illness\n-\nRight\nHamstring\nSoreness",
+          "raw_reason_text": "Injury/Illness\n-\nRight\nHamstring\nStrain",
           "player_id": null,
           "identity_verified": false,
           "usable_for_identity_lookup": true
@@ -231,9 +245,9 @@
           "reason_text": "Injury/Illness -Lumbar Disc Herniation",
           "source_line_start": 51,
           "source_status_line": 54,
-          "source_line_end": 59,
+          "source_line_end": 62,
           "raw_name_text": "Pippen\nJr.,\nScotty",
-          "raw_reason_text": "Injury/Illness\n-\nLumbar\nDisc\nHerniation",
+          "raw_reason_text": "Injury/Illness\n-\nLumbar\nDisc\n\n\n\nHerniation",
           "player_id": null,
           "identity_verified": false,
           "usable_for_identity_lookup": true
@@ -259,7 +273,7 @@
     }
   ],
   "section_count": 3,
-  "player_record_count": 15,
+  "player_record_count": 16,
   "unresolved_section_count": 0,
   "not_submitted_section_count": 0,
   "parsing_complete": true,
@@ -271,6 +285,6 @@
     "Parsing completeness is not roster coverage, verified identity, personal impact assessment or recommendation.",
     "Only statuses explicitly present in the official source are represented. An omitted player is not inferred healthy."
   ],
-  "source_snapshot_sha256": "3ee29bae597b5e5a147c57a617fab67644b213782636ab16889ee631399c0e82",
+  "source_snapshot_sha256": "04bb00c53b4f01cf3ff5c14936bcd8df6a970cc7aa9bae3539ee1a5f1a9daff2",
   "raw_report_linked": true
 }

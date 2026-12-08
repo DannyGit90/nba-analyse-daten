@@ -1,6 +1,6 @@
 {
   "schema": "personnel-identities-v1",
-  "generated_at_utc": "2026-12-08T17:21:32.686611+00:00",
+  "generated_at_utc": "2026-12-08T18:22:44.795445+00:00",
   "execution_ok": true,
   "database_source": "https://basketball-data.billmill.org/nba/nba.duckdb",
   "database_read_only": true,
@@ -10,9 +10,9 @@
     {
       "season": 2027,
       "cutoff_exclusive": "2026-12-08",
-      "player_ids_requested": 15,
-      "rows_read": 14,
-      "rows_sha256": "0e49967d1f27523ca0ed8fa65d0f214eb819f4cba7794141e25c0f3f3bf104f9"
+      "player_ids_requested": 16,
+      "rows_read": 15,
+      "rows_sha256": "b7c99b3e77f068dad54497d899f372df798be5e8ed2e4c5ab164926606c7352b"
     }
   ],
   "records": [
@@ -215,6 +215,38 @@
       "team": "SAS",
       "section_index": 1,
       "source_record_index": 1,
+      "name_candidate": "Kornet, Luke",
+      "status": "Out",
+      "match": {
+        "player_id": "1628436",
+        "match_verified": true,
+        "match_status": "unique_exact_name_and_prior_team_reference",
+        "lookup_name": "luke kornet",
+        "database_name": "Luke Kornet",
+        "name_match_count": 1,
+        "candidate_player_ids": [
+          "1628436"
+        ],
+        "roster_as_of_date": "2026-12-07",
+        "roster_team_id": "1610612759",
+        "roster_cutoff_date_exclusive": "2026-12-08",
+        "normalization_policy": "NFKC; casefold; whitespace; typographic apostrophe/hyphen equivalents; periods removed. No accents, suffixes or name components removed; no fuzzy or nickname matching.",
+        "match_scope": "Supplied complete database catalog and supplied dated team references only.",
+        "reference_provenance_verified": false,
+        "historical_publication_verified": false,
+        "model_input_approved": false,
+        "betting_release": false
+      },
+      "team_mapping_status": "unique",
+      "expected_team_id": "1610612759"
+    },
+    {
+      "game_date_et": "2026-12-08",
+      "away": "SAS",
+      "home": "MEM",
+      "team": "SAS",
+      "section_index": 1,
+      "source_record_index": 2,
       "name_candidate": "Quaintance, Jayden",
       "status": "Out",
       "match": {
@@ -376,7 +408,7 @@
       "section_index": 2,
       "source_record_index": 4,
       "name_candidate": "Jerome, Ty",
-      "status": "Questionable",
+      "status": "Out",
       "match": {
         "player_id": "1629660",
         "match_verified": true,
@@ -497,18 +529,18 @@
       "expected_team_id": "1610612763"
     }
   ],
-  "record_count": 15,
-  "matched_records": 14,
+  "record_count": 16,
+  "matched_records": 15,
   "unmatched_records": 1,
   "all_reported_records_matched": false,
   "match_status_counts": {
-    "unique_exact_name_and_prior_team_reference": 14,
+    "unique_exact_name_and_prior_team_reference": 15,
     "prior_roster_missing": 1
   },
   "unresolved_source_sections": 0,
   "not_submitted_source_sections": 0,
-  "source_published_at_utc": "2026-12-08T17:15:00+00:00",
-  "parser_generated_at_utc": "2026-12-08T17:21:30.201439+00:00",
+  "source_published_at_utc": "2026-12-08T18:15:00+00:00",
+  "parser_generated_at_utc": "2026-12-08T18:22:42.699027+00:00",
   "historical_publication_verified": false,
   "player_level_assessment_complete": false,
   "model_input_approved": false,
@@ -518,10 +550,10 @@
     "Database matches use the exact policy from 5a and earlier dated team references; not independent identity-registry or historical publication verification.",
     "Resource limits reject the lookup instead of silently omitting records. No probabilities, injury weights or recommendations."
   ],
-  "source": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-08_12_15PM.pdf",
-  "source_pdf_sha256": "a3a8d3e9d2bf1acb890aa1ce003f0b7e8205105c388b8ebaeafa001036074ab1",
-  "source_checked_at_utc": "2026-12-08T17:21:29.406478+00:00",
-  "raw_snapshot_sha256": "3ee29bae597b5e5a147c57a617fab67644b213782636ab16889ee631399c0e82",
-  "player_snapshot_sha256": "5573fa4677356a205b49523642cc14d9fa4c72608541f30980a71eaa6e4a2639",
+  "source": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-08_01_15PM.pdf",
+  "source_pdf_sha256": "bf05d8032ab511a3391d92d9cddbfdde9f48b64d526aebd0bc6a215f6e77aacd",
+  "source_checked_at_utc": "2026-12-08T18:22:42.107658+00:00",
+  "raw_snapshot_sha256": "04bb00c53b4f01cf3ff5c14936bcd8df6a970cc7aa9bae3539ee1a5f1a9daff2",
+  "player_snapshot_sha256": "022c8100179abca788b5477cb2223e1ed5887e277b1bad7002f87c42ad02631c",
   "player_report_linked": true
 }
