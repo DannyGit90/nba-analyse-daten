@@ -1,16 +1,16 @@
 {
   "schema": "nba-store-status-v1",
   "execution_ok": true,
-  "run_id": "48040925516-1",
-  "observed_at_utc": "2026-12-08T10:33:44.173445+00:00",
-  "code_sha": "0bdb213f9decb7abd6527548938d710f6869aa0b",
-  "previous_manifest_sha256": "e04ec97113385a019ba502171acb34c8504b6a4b2ce9b3674684fa61cacf249c",
+  "run_id": "48084719347-1",
+  "observed_at_utc": "2026-12-08T14:43:26.564863+00:00",
+  "code_sha": "580cf92529036f83d00537c1e2cfae894aca0125",
+  "previous_manifest_sha256": "9d406e9f2b972b1b92f1b286600ec23027682cd49a0f1108564f803db091d460",
   "table_count": 24,
   "table_rows": {
     "player_game_logs/season=2026.jsonl": 26651,
     "player_game_logs/season=2027.jsonl": 7516,
     "players.jsonl": 4483,
-    "rosters_daily/season=2027.jsonl": 17326,
+    "rosters_daily/season=2027.jsonl": 17851,
     "schedule/season=2027.jsonl": 1298,
     "team_game_logs/season=2010.jsonl": 2460,
     "team_game_logs/season=2011.jsonl": 2460,
@@ -52,38 +52,38 @@
     2026,
     2027
   ],
-  "roster_date": "2026-12-07",
+  "roster_date": "2026-12-08",
   "roster_team_count": 30,
-  "roster_player_count": 526,
+  "roster_player_count": 525,
   "catalog_rows": 4483,
   "unusable_name_rows": 516,
   "new_source_player_count": 0,
-  "observed_roster_change_count": 0,
+  "observed_roster_change_count": 1,
   "source_metadata": [
     {
       "dataset": "player_game_logs",
       "source": "stats",
-      "updated": "2026-12-08T04:37:12.234000+00:00"
+      "updated": "2026-12-08T12:45:49.640000+00:00"
     },
     {
       "dataset": "rosters_daily",
       "source": "stats",
-      "updated": "2026-12-08T04:37:12.247000+00:00"
+      "updated": "2026-12-08T12:45:49.649000+00:00"
     },
     {
       "dataset": "schedule",
       "source": "stats",
-      "updated": "2026-12-08T04:37:12.253000+00:00"
+      "updated": "2026-12-08T12:45:49.653000+00:00"
     },
     {
       "dataset": "team_game_logs",
       "source": "stats",
-      "updated": "2026-12-08T04:37:12.308000+00:00"
+      "updated": "2026-12-08T12:45:49.656000+00:00"
     },
     {
       "dataset": "team_seasons",
       "source": "stats",
-      "updated": "2026-12-08T04:37:12.308000+00:00"
+      "updated": "2026-12-08T12:45:49.668000+00:00"
     }
   ],
   "error": null,
