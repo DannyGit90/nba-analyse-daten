@@ -1,0 +1,86 @@
+{
+  "schema": "team-analysis-v1",
+  "generated_at_utc": "2026-12-08T02:05:26.458475+00:00",
+  "source_generated_at_utc": "2026-12-07T22:36:13.526505+00:00",
+  "protocol": "season-prior10-paper-v1",
+  "execution_ok": true,
+  "method": "Unweighted per-game source means; not possession-weighted, opponent-adjusted or independent validation. Last10 is a subset of season, not independent confirmation.",
+  "fixtures": [
+    {
+      "game_id": "0022601212",
+      "status": "started_not_assessed",
+      "betting_release": false,
+      "context_path": "reports/chat/0022601212.json",
+      "context_sha256": "58f53908df6832ab6f99f677046e2c5ed04294090d96fa7e49c82fc53ba4933a"
+    },
+    {
+      "game_id": "0022601213",
+      "status": "started_not_assessed",
+      "betting_release": false,
+      "context_path": "reports/chat/0022601213.json",
+      "context_sha256": "390d945d1ffd5e0888e47904ecf0e5566ed4a52b3c2560e45f001c88bc60501d"
+    },
+    {
+      "game_id": "0022601214",
+      "status": "started_not_assessed",
+      "betting_release": false,
+      "context_path": "reports/chat/0022601214.json",
+      "context_sha256": "d028d427e09e7cf1920f7ff407a2a49f86714ed2a6a0f41dac760f84e60210c9"
+    },
+    {
+      "game_id": "0022601215",
+      "status": "started_not_assessed",
+      "betting_release": false,
+      "context_path": "reports/chat/0022601215.json",
+      "context_sha256": "6cff9d429a3c84fada1e516c9e48bce346991d61bcc15727ab2e9552eca8dd34"
+    }
+  ],
+  "analysis_complete": false,
+  "betting_release": false,
+  "run_id": "47967913714",
+  "source_commit_sha": "16e29216681fcf3988c5f1e255d9cfd9f17ad575",
+  "personnel_evidence": {
+    "status": "bound_snapshot_only",
+    "published_at_utc": "2026-12-08T02:00:00+00:00",
+    "source": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-07_09_00PM.pdf",
+    "raw_sha256": "2e90ba2674b58301e6cdcf756cdcf8a424fd55e680ddcb68c63101642589b745",
+    "players_sha256": "569134cd10416a6dcdea95628cb9df5fb87b675b716cb3553a15cb10b4e56bb0",
+    "identities_sha256": "02bdc20248d590dd9ea34a454ff760f0ecfbdcb6a2e6018ea86617f676d9b53b",
+    "latest_available_verified": false,
+    "role_assessment_complete": false,
+    "historical_publication_verified": false
+  },
+  "role_profiles": {
+    "status": "no_pregame_teams",
+    "source": "https://basketball-data.billmill.org/nba/nba.duckdb",
+    "read_only": true,
+    "source_read_attempted": false,
+    "role_assessment_complete": false,
+    "limitations": [
+      "Last ten source-known completed regular-season team games; no independent completion or publication verification.",
+      "Means use returned player records, not assumed appearances. Missing rows are not zero-filled or labelled injured.",
+      "Attempts, assists and rebounds describe recorded contributions, not causal impact or complete basketball roles.",
+      "Recent teammates are not verified current roster members, available replacements or lineup-compatible substitutes.",
+      "No minutes conversion, scenario weights, point adjustments or probability changes."
+    ],
+    "team_profiles": 0,
+    "errors": []
+  },
+  "replacement_review": {
+    "status": "no_pregame_teams",
+    "source": "https://basketball-data.billmill.org/nba/nba.duckdb",
+    "read_only": true,
+    "source_read_attempted": false,
+    "role_assessment_complete": false,
+    "historical_publication_verified": false,
+    "team_reviews": 0,
+    "errors": []
+  },
+  "offer_bridge": {
+    "status": "no_pregame_games",
+    "errors": [],
+    "games_bound": 0,
+    "selection_count": 0,
+    "analysis_complete": false
+  }
+}
