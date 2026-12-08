@@ -1,6 +1,6 @@
 {
   "schema": "personnel-identities-v1",
-  "generated_at_utc": "2026-12-08T22:30:48.083773+00:00",
+  "generated_at_utc": "2026-12-08T23:41:19.747985+00:00",
   "execution_ok": true,
   "database_source": "https://basketball-data.billmill.org/nba/nba.duckdb",
   "database_read_only": true,
@@ -24,7 +24,7 @@
       "section_index": 0,
       "source_record_index": 0,
       "name_candidate": "Castro, Rafael",
-      "status": "Questionable",
+      "status": "Out",
       "match": {
         "player_id": "1643572",
         "match_verified": true,
@@ -571,8 +571,8 @@
   },
   "unresolved_source_sections": 0,
   "not_submitted_source_sections": 0,
-  "source_published_at_utc": "2026-12-08T22:30:00+00:00",
-  "parser_generated_at_utc": "2026-12-08T22:30:45.391177+00:00",
+  "source_published_at_utc": "2026-12-08T23:30:00+00:00",
+  "parser_generated_at_utc": "2026-12-08T23:41:17.528550+00:00",
   "historical_publication_verified": false,
   "player_level_assessment_complete": false,
   "model_input_approved": false,
@@ -582,10 +582,10 @@
     "Database matches use the exact policy from 5a and earlier dated team references; not independent identity-registry or historical publication verification.",
     "Resource limits reject the lookup instead of silently omitting records. No probabilities, injury weights or recommendations."
   ],
-  "source": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-08_05_30PM.pdf",
-  "source_pdf_sha256": "0a241d2ad427be97a3b90ae12dcbf1eb210404fdd58da3288dfa701c0644aca7",
-  "source_checked_at_utc": "2026-12-08T22:30:44.332122+00:00",
-  "raw_snapshot_sha256": "feff4a7832551a4acfc355b4afe7f9fc066dfbe8babfdb1c89660134fb96b90c",
-  "player_snapshot_sha256": "b974d257c4d2a78c486e35a449b98f8e0fadf5bcd00a7a43ab135eaef1d5004e",
+  "source": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-08_06_30PM.pdf",
+  "source_pdf_sha256": "dc4a7a150c2a5b7a60120adc1d998931042de81c62932228676e9c402dae3c71",
+  "source_checked_at_utc": "2026-12-08T23:41:16.752111+00:00",
+  "raw_snapshot_sha256": "45611507c5e311b75f2d40be91e99ce0c821b4797c22f5b1be988da8eaa2b8ff",
+  "player_snapshot_sha256": "39bc901d4f4f17b61a6d9b4f61dcd9753529bac8d6db51f9caa9df2ee3858095",
   "player_report_linked": true
 }

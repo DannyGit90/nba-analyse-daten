@@ -1,6 +1,6 @@
 # Automatischer offizieller Personalstand
 
-Pruefzeit UTC: 2026-12-08T22:30:44.332122+00:00
+Pruefzeit UTC: 2026-12-08T23:41:16.752111+00:00
 Erfassung: captured_raw
 Keine Personalkorrektur, Empfehlung oder Wettfreigabe.
 
@@ -8,20 +8,17 @@ Tagesbericht ergaenzt: True
 
 [Letzter gesicherter Stand, nicht als neuer Abruf zu verstehen](last_good.json)
 
-Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-08_05_30PM.pdf
-Berichtszeit UTC: 2026-12-08T22:30:00+00:00
+Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-08_06_30PM.pdf
+Berichtszeit UTC: 2026-12-08T23:30:00+00:00
 
 ## 2026-12-08 BOS@ATL ATL
 Quellenstatus: reported_raw
 
 <pre>Castro,
 Rafael
-Questionable
-G
-League
--
-Two-
-Way
+Out
+Coach&#x27;s
+Decision
 Dort,
 Luguentz
 Out

@@ -1,10 +1,10 @@
 # Strukturierte Spielerstatus-Daten
 
-Verarbeitungszeit UTC: 2026-12-08T22:30:45.391177+00:00
+Verarbeitungszeit UTC: 2026-12-08T23:41:17.528550+00:00
 Ausfuehrung erfolgreich: True
 Namenskandidaten ohne verifizierte Spieler-ID. Keine Rollenbewertung oder Wettfreigabe.
 
-Quellenzeit UTC: 2026-12-08T22:30:00+00:00
+Quellenzeit UTC: 2026-12-08T23:30:00+00:00
 Datensaetze: 17; ungeklaerte Abschnitte: 0
 [Vollstaendige Datensaetze und Originaltext](players_latest.json) | [Quellbericht](latest.json)
 
@@ -14,7 +14,7 @@ Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
-| Castro, Rafael | Questionable | G League -Two-Way |
+| Castro, Rafael | Out | Coach&#x27;s Decision |
 | Dort, Luguentz | Out | Injury/Illness -Left Shoulder AC Joint Sprain |
 | Gueye, Mouhamed | Out | Injury/Illness -Left Foot Fracture |
 | McCollum, CJ | Out | Injury/Illness -Left Calf Strain |
