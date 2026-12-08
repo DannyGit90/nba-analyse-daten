@@ -1,6 +1,6 @@
 # Automatischer offizieller Personalstand
 
-Pruefzeit UTC: 2026-12-08T02:04:53.061756+00:00
+Pruefzeit UTC: 2026-12-08T02:41:41.275444+00:00
 Erfassung: captured_raw
 Keine Personalkorrektur, Empfehlung oder Wettfreigabe.
 
@@ -8,8 +8,8 @@ Tagesbericht ergaenzt: True
 
 [Letzter gesicherter Stand, nicht als neuer Abruf zu verstehen](last_good.json)
 
-Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-07_09_00PM.pdf
-Berichtszeit UTC: 2026-12-08T02:00:00+00:00
+Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-07_09_30PM.pdf
+Berichtszeit UTC: 2026-12-08T02:30:00+00:00
 
 ## 2026-12-07 MIA@IND MIA
 Quellenstatus: reported_raw
