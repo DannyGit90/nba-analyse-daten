@@ -1,6 +1,6 @@
 # Automatischer offizieller Personalstand
 
-Pruefzeit UTC: 2026-12-08T18:35:58.897867+00:00
+Pruefzeit UTC: 2026-12-08T19:49:35.214625+00:00
 Erfassung: captured_raw
 Keine Personalkorrektur, Empfehlung oder Wettfreigabe.
 
@@ -8,8 +8,8 @@ Tagesbericht ergaenzt: True
 
 [Letzter gesicherter Stand, nicht als neuer Abruf zu verstehen](last_good.json)
 
-Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-08_01_30PM.pdf
-Berichtszeit UTC: 2026-12-08T18:30:00+00:00
+Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-08_02_45PM.pdf
+Berichtszeit UTC: 2026-12-08T19:45:00+00:00
 
 ## 2026-12-08 BOS@ATL ATL
 Quellenstatus: reported_raw
