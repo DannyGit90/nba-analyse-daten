@@ -1,6 +1,6 @@
 {
   "protocol": "season-prior10-paper-v1",
-  "checked_at_utc": "2026-12-07T22:36:27.872483+00:00",
+  "checked_at_utc": "2026-12-08T02:40:58.189633+00:00",
   "execution_ok": true,
   "status": "prospective_paper_only",
   "betting_release": false,
@@ -11,14 +11,14 @@
     "Results must have two internally consistent completed team-log rows.",
     "Archived scheduled tip-off is the timestamp check; historical actual tip-off changes are not independently reconstructed."
   ],
-  "unique_games_archived": 135,
+  "unique_games_archived": 137,
   "results_source": "local:nba-source-store",
   "results_source_files": [
     "data/nba/team_game_logs/season=2027.jsonl"
   ],
   "results_rows_read": 672,
   "games_scored": 131,
-  "games_waiting_for_results": 4,
+  "games_waiting_for_results": 6,
   "invalid_result_pairs": [],
   "metrics": {
     "model_brier": 0.23615078073749096,
