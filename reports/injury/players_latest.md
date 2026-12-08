@@ -1,10 +1,10 @@
 # Strukturierte Spielerstatus-Daten
 
-Verarbeitungszeit UTC: 2026-12-07T23:39:00.478474+00:00
+Verarbeitungszeit UTC: 2026-12-08T00:36:41.396380+00:00
 Ausfuehrung erfolgreich: True
 Namenskandidaten ohne verifizierte Spieler-ID. Keine Rollenbewertung oder Wettfreigabe.
 
-Quellenzeit UTC: 2026-12-07T23:30:00+00:00
+Quellenzeit UTC: 2026-12-08T00:30:00+00:00
 Datensaetze: 56; ungeklaerte Abschnitte: 0
 [Vollstaendige Datensaetze und Originaltext](players_latest.json) | [Quellbericht](latest.json)
 
@@ -41,7 +41,7 @@ Offene Parserbefunde: keine
 | Knueppel, Kon | Out | Injury/Illness -Left Hamstring Strain |
 | McNeeley, Liam | Out | G League -On Assignment |
 | Steinbach, Hannes | Out | G League -On Assignment |
-| White, Coby | Questionable | Injury/Illness -Low Back Soreness |
+| White, Coby | Available | Injury/Illness -Low Back Soreness |
 
 ## 2026-12-07 CHA TOR TOR
 Quellenstatus: reported_raw; Parser vollstaendig: True
@@ -75,9 +75,9 @@ Offene Parserbefunde: keine
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
 | Awaka, Tobe | Out | G League -Two-Way |
-| Giddey, Josh | Questionable | Injury/Illness -Right Hamstring Tightness / Soreness |
+| Giddey, Josh | Out | Injury/Illness -Right Hamstring Tightness / Soreness |
 | Powell, Norman | Out | Injury/Illness -Right Hamstring Strain |
-| Sellers, Jaylin | Out | G League -Two-Way |
+| Sellers, Jaylin | Available | - |
 | Wilson, Caleb | Out | Injury/Illness -Right Metacarpal Fracture |
 
 ## 2026-12-07 GSW NOP GSW
@@ -87,7 +87,7 @@ Offene Parserbefunde: keine
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
 | Butler III, Jimmy | Out | Injury/Illness -Right ACL Repair / Surgery |
-| Curry, Stephen | Questionable | Injury/Illness -Right Oblique Tear |
+| Curry, Stephen | Available | Injury/Illness -Right Oblique Tear |
 | Moody, Moses | Out | Injury/Illness -Left Patellar Tendon Repair / Surgery |
 | Payton II, Gary | Out | Injury/Illness -Left Knee Effusion / Swelling |
 | Porzingis, Kristaps | Out | Not With Team |

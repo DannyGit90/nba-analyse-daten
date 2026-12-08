@@ -1,6 +1,6 @@
 {
   "schema": "personnel-identities-v1",
-  "generated_at_utc": "2026-12-07T23:39:02.566922+00:00",
+  "generated_at_utc": "2026-12-08T00:36:43.139248+00:00",
   "execution_ok": true,
   "database_source": "https://basketball-data.billmill.org/nba/nba.duckdb",
   "database_read_only": true,
@@ -440,7 +440,7 @@
       "section_index": 2,
       "source_record_index": 6,
       "name_candidate": "White, Coby",
-      "status": "Questionable",
+      "status": "Available",
       "match": {
         "player_id": "1629632",
         "match_verified": true,
@@ -856,7 +856,7 @@
       "section_index": 5,
       "source_record_index": 1,
       "name_candidate": "Giddey, Josh",
-      "status": "Questionable",
+      "status": "Out",
       "match": {
         "player_id": "1630581",
         "match_verified": true,
@@ -920,7 +920,7 @@
       "section_index": 5,
       "source_record_index": 3,
       "name_candidate": "Sellers, Jaylin",
-      "status": "Out",
+      "status": "Available",
       "match": {
         "player_id": "1643637",
         "match_verified": true,
@@ -1016,7 +1016,7 @@
       "section_index": 6,
       "source_record_index": 1,
       "name_candidate": "Curry, Stephen",
-      "status": "Questionable",
+      "status": "Available",
       "match": {
         "player_id": "201939",
         "match_verified": true,
@@ -1817,8 +1817,8 @@
   },
   "unresolved_source_sections": 0,
   "not_submitted_source_sections": 0,
-  "source_published_at_utc": "2026-12-07T23:30:00+00:00",
-  "parser_generated_at_utc": "2026-12-07T23:39:00.478474+00:00",
+  "source_published_at_utc": "2026-12-08T00:30:00+00:00",
+  "parser_generated_at_utc": "2026-12-08T00:36:41.396380+00:00",
   "historical_publication_verified": false,
   "player_level_assessment_complete": false,
   "model_input_approved": false,
@@ -1828,10 +1828,10 @@
     "Database matches use the exact policy from 5a and earlier dated team references; not independent identity-registry or historical publication verification.",
     "Resource limits reject the lookup instead of silently omitting records. No probabilities, injury weights or recommendations."
   ],
-  "source": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-07_06_30PM.pdf",
-  "source_pdf_sha256": "82c3d25f07d32778d27870daa512fa50cc4c3fb39aeb8e166bfda1eaa3d59cf1",
-  "source_checked_at_utc": "2026-12-07T23:38:59.708754+00:00",
-  "raw_snapshot_sha256": "2ba1b93d56ab354f0208da23b0f5f80227a8dc7625a101dab22a91079a79b6dc",
-  "player_snapshot_sha256": "ad9e64e626b85a09f0e6a66497cc5128e68e0411c89c4b0d9314c53ab429e0e1",
+  "source": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-07_07_30PM.pdf",
+  "source_pdf_sha256": "29f74e05d780fc9349ff9ee92dbc6f377b7225818d1cd386c78dfbd6847fa203",
+  "source_checked_at_utc": "2026-12-08T00:36:40.425579+00:00",
+  "raw_snapshot_sha256": "5f64d5b526e8b670c1ee92e6ef864707a7bb4dc191b7b725ab9ffdc5cd8f6f13",
+  "player_snapshot_sha256": "a84281b4ec816e15a5bdd17a568e4406fbd5dc409cb70f1ab0588fbe3b894d7c",
   "player_report_linked": true
 }

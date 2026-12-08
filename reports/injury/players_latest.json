@@ -1,12 +1,12 @@
 {
   "schema": "personnel-records-v1",
-  "generated_at_utc": "2026-12-07T23:39:00.478474+00:00",
+  "generated_at_utc": "2026-12-08T00:36:41.396380+00:00",
   "execution_ok": true,
-  "source": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-07_06_30PM.pdf",
-  "source_checked_at_utc": "2026-12-07T23:38:59.708754+00:00",
-  "source_published_at_utc": "2026-12-07T23:30:00+00:00",
-  "source_retrieved_at_utc": "2026-12-07T23:38:59.708754+00:00",
-  "source_pdf_sha256": "82c3d25f07d32778d27870daa512fa50cc4c3fb39aeb8e166bfda1eaa3d59cf1",
+  "source": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-07_07_30PM.pdf",
+  "source_checked_at_utc": "2026-12-08T00:36:40.425579+00:00",
+  "source_published_at_utc": "2026-12-08T00:30:00+00:00",
+  "source_retrieved_at_utc": "2026-12-08T00:36:40.425579+00:00",
+  "source_pdf_sha256": "29f74e05d780fc9349ff9ee92dbc6f377b7225818d1cd386c78dfbd6847fa203",
   "sections": [
     {
       "game_date_et": "2026-12-07",
@@ -138,7 +138,7 @@
       "home": "TOR",
       "team": "CHA",
       "status": "reported_raw",
-      "raw_text": "Ajayi,\nMichael\nOut\nG\nLeague\n-\nTwo-\nWay\nBoswell,\nKylan\nOut\nG\nLeague\n-\nTwo-\nWay\nHall,\nPJ\nOut\nG\nLeague\n-\nTwo-\nWay\nKnueppel,\nKon\nOut\nInjury/Illness\n-\nLeft\nHamstring\nStrain\nMcNeeley,\nLiam\nOut\nG\nLeague\n-\nOn\nAssignment\nSteinbach,\nHannes\nOut\nG\nLeague\n-\nOn\nAssignment\nWhite,\nCoby\nQuestionable\nInjury/Illness\n-\nLow\nBack\nSoreness",
+      "raw_text": "Ajayi,\nMichael\nOut\nG\nLeague\n-\nTwo-\nWay\nBoswell,\nKylan\nOut\nG\nLeague\n-\nTwo-\nWay\nHall,\nPJ\nOut\nG\nLeague\n-\nTwo-\nWay\nKnueppel,\nKon\nOut\nInjury/Illness\n-\nLeft\nHamstring\nStrain\nMcNeeley,\nLiam\nOut\nG\nLeague\n-\nOn\nAssignment\nSteinbach,\nHannes\nOut\nG\nLeague\n-\nOn\nAssignment\nWhite,\nCoby\nAvailable\nInjury/Illness\n-\nLow\nBack\nSoreness",
       "players": [
         {
           "name_candidate": "Ajayi, Michael",
@@ -226,8 +226,8 @@
         },
         {
           "name_candidate": "White, Coby",
-          "status": "Questionable",
-          "status_raw": "Questionable",
+          "status": "Available",
+          "status_raw": "Available",
           "reason_text": "Injury/Illness -Low Back Soreness",
           "source_line_start": 49,
           "source_status_line": 51,
@@ -429,7 +429,7 @@
       "home": "CHI",
       "team": "CHI",
       "status": "reported_raw",
-      "raw_text": "Awaka,\nTobe\nOut\nG\nLeague\n-\nTwo-\nWay\nGiddey,\nJosh\nQuestionable\nInjury/Illness\n-\nRight\nHamstring\nTightness\n/\nSoreness\nPowell,\nNorman\nOut\nInjury/Illness\n-\nRight\nHamstring\nStrain\nSellers,\nJaylin\nOut\nG\nLeague\n-\nTwo-\nWay\nWilson,\nCaleb\nOut\nInjury/Illness\n-\nRight\nMetacarpal\nFracture",
+      "raw_text": "Awaka,\nTobe\nOut\nG\nLeague\n-\nTwo-\nWay\nGiddey,\nJosh\nOut\nInjury/Illness\n-\nRight\nHamstring\nTightness\n/\nSoreness\nPowell,\nNorman\nOut\nInjury/Illness\n-\nRight\nHamstring\nStrain\nSellers,\nJaylin\nAvailable\n-\nWilson,\nCaleb\nOut\nInjury/Illness\n-\nRight\nMetacarpal\nFracture",
       "players": [
         {
           "name_candidate": "Awaka, Tobe",
@@ -447,8 +447,8 @@
         },
         {
           "name_candidate": "Giddey, Josh",
-          "status": "Questionable",
-          "status_raw": "Questionable",
+          "status": "Out",
+          "status_raw": "Out",
           "reason_text": "Injury/Illness -Right Hamstring Tightness / Soreness",
           "source_line_start": 9,
           "source_status_line": 11,
@@ -475,14 +475,14 @@
         },
         {
           "name_candidate": "Sellers, Jaylin",
-          "status": "Out",
-          "status_raw": "Out",
-          "reason_text": "G League -Two-Way",
+          "status": "Available",
+          "status_raw": "Available",
+          "reason_text": "-",
           "source_line_start": 27,
           "source_status_line": 29,
-          "source_line_end": 34,
+          "source_line_end": 30,
           "raw_name_text": "Sellers,\nJaylin",
-          "raw_reason_text": "G\nLeague\n-\nTwo-\nWay",
+          "raw_reason_text": "-",
           "player_id": null,
           "identity_verified": false,
           "usable_for_identity_lookup": true
@@ -492,9 +492,9 @@
           "status": "Out",
           "status_raw": "Out",
           "reason_text": "Injury/Illness -Right Metacarpal Fracture",
-          "source_line_start": 35,
-          "source_status_line": 37,
-          "source_line_end": 42,
+          "source_line_start": 31,
+          "source_status_line": 33,
+          "source_line_end": 38,
           "raw_name_text": "Wilson,\nCaleb",
           "raw_reason_text": "Injury/Illness\n-\nRight\nMetacarpal\nFracture",
           "player_id": null,
@@ -512,7 +512,7 @@
       "home": "NOP",
       "team": "GSW",
       "status": "reported_raw",
-      "raw_text": "Butler\nIII,\nJimmy\nOut\nInjury/Illness\n-\nRight\nACL\nRepair\n/\nSurgery\nCurry,\nStephen\nQuestionable\nInjury/Illness\n-\nRight\nOblique\nTear\n\n\n\nMoody,\nMoses\nOut\nInjury/Illness\n-\nLeft\nPatellar\nTendon\nRepair\n/\nSurgery\nPayton\nII,\nGary\nOut\nInjury/Illness\n-\nLeft\nKnee\nEffusion\n/\nSwelling\nPorzingis,\nKristaps\nOut\nNot\nWith\nTeam",
+      "raw_text": "Butler\nIII,\nJimmy\nOut\nInjury/Illness\n-\nRight\nACL\nRepair\n/\nSurgery\nCurry,\nStephen\nAvailable\nInjury/Illness\n-\nRight\nOblique\nTear\n\n\n\nMoody,\nMoses\nOut\nInjury/Illness\n-\nLeft\nPatellar\nTendon\nRepair\n/\nSurgery\nPayton\nII,\nGary\nOut\nInjury/Illness\n-\nLeft\nKnee\nEffusion\n/\nSwelling\nPorzingis,\nKristaps\nOut\nNot\nWith\nTeam",
       "players": [
         {
           "name_candidate": "Butler III, Jimmy",
@@ -530,8 +530,8 @@
         },
         {
           "name_candidate": "Curry, Stephen",
-          "status": "Questionable",
-          "status_raw": "Questionable",
+          "status": "Available",
+          "status_raw": "Available",
           "reason_text": "Injury/Illness -Right Oblique Tear",
           "source_line_start": 12,
           "source_status_line": 14,
@@ -949,6 +949,6 @@
     "Parsing completeness is not roster coverage, verified identity, personal impact assessment or recommendation.",
     "Only statuses explicitly present in the official source are represented. An omitted player is not inferred healthy."
   ],
-  "source_snapshot_sha256": "2ba1b93d56ab354f0208da23b0f5f80227a8dc7625a101dab22a91079a79b6dc",
+  "source_snapshot_sha256": "5f64d5b526e8b670c1ee92e6ef864707a7bb4dc191b7b725ab9ffdc5cd8f6f13",
   "raw_report_linked": true
 }

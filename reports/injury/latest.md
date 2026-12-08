@@ -1,6 +1,6 @@
 # Automatischer offizieller Personalstand
 
-Pruefzeit UTC: 2026-12-07T23:38:59.708754+00:00
+Pruefzeit UTC: 2026-12-08T00:36:40.425579+00:00
 Erfassung: captured_raw
 Keine Personalkorrektur, Empfehlung oder Wettfreigabe.
 
@@ -8,8 +8,8 @@ Tagesbericht ergaenzt: True
 
 [Letzter gesicherter Stand, nicht als neuer Abruf zu verstehen](last_good.json)
 
-Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-07_06_30PM.pdf
-Berichtszeit UTC: 2026-12-07T23:30:00+00:00
+Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-07_07_30PM.pdf
+Berichtszeit UTC: 2026-12-08T00:30:00+00:00
 
 ## 2026-12-07 MIA@IND MIA
 Quellenstatus: reported_raw
@@ -130,7 +130,7 @@ On
 Assignment
 White,
 Coby
-Questionable
+Available
 Injury/Illness
 -
 Low
@@ -251,7 +251,7 @@ Two-
 Way
 Giddey,
 Josh
-Questionable
+Out
 Injury/Illness
 -
 Right
@@ -269,12 +269,8 @@ Hamstring
 Strain
 Sellers,
 Jaylin
-Out
-G
-League
+Available
 -
-Two-
-Way
 Wilson,
 Caleb
 Out
@@ -300,7 +296,7 @@ Repair
 Surgery
 Curry,
 Stephen
-Questionable
+Available
 Injury/Illness
 -
 Right
