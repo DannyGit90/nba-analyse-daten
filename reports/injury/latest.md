@@ -1,6 +1,6 @@
 # Automatischer offizieller Personalstand
 
-Pruefzeit UTC: 2026-12-09T18:41:27.141244+00:00
+Pruefzeit UTC: 2026-12-09T19:52:54.628573+00:00
 Erfassung: captured_raw
 Keine Personalkorrektur, Empfehlung oder Wettfreigabe.
 
@@ -8,18 +8,109 @@ Tagesbericht ergaenzt: True
 
 [Letzter gesicherter Stand, nicht als neuer Abruf zu verstehen](last_good.json)
 
-Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-09_01_30PM.pdf
-Berichtszeit UTC: 2026-12-09T18:30:00+00:00
+Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-09_02_45PM.pdf
+Berichtszeit UTC: 2026-12-09T19:45:00+00:00
 
 ## 2026-12-10 CHI@ORL CHI
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Awaka,
+Tobe
+Out
+G
+League
+-
+Two-
+Way
+Giddey,
+Josh
+Probable
+Injury/Illness
+-
+Right
+Hamstring
+Tightness
+/
+Soreness
+Sellers,
+Jaylin
+Out
+G
+League
+-
+Two-
+Way
+Swain,
+Dailyn
+Out
+G
+League
+-
+On
+Assignment
+Wilson,
+Caleb
+Out
+Injury/Illness
+-
+Right
+Metacarpal
+Fracture</pre>
 
 ## 2026-12-10 CHI@ORL ORL
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Banchero,
+Paolo
+Out
+Injury/Illness
+-
+Right
+High
+Ankle
+Sprain
+Bitadze,
+Goga
+Available
+Injury/Illness
+-
+Face
+mask
+Castleton,
+Colin
+Out
+G
+League
+-
+Two-
+Way
+Isaac,
+Jonathan
+Out
+Injury/Illness
+-
+Left
+Knee
+Injury
+Management
+Nelson,
+Izaiyah
+Out
+Injury/Illness
+-
+Left
+Ankle
+injury
+recovery
+Penda,
+Noah
+Out
+Injury/Illness
+-
+Right
+Partially
+torn
+hamstring</pre>
 
 ## 2026-12-10 DET@PHI DET
 Quellenstatus: not_submitted

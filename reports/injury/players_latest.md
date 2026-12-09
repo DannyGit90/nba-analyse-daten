@@ -1,26 +1,37 @@
 # Strukturierte Spielerstatus-Daten
 
-Verarbeitungszeit UTC: 2026-12-09T18:41:27.663279+00:00
+Verarbeitungszeit UTC: 2026-12-09T19:52:55.539716+00:00
 Ausfuehrung erfolgreich: True
 Namenskandidaten ohne verifizierte Spieler-ID. Keine Rollenbewertung oder Wettfreigabe.
 
-Quellenzeit UTC: 2026-12-09T18:30:00+00:00
-Datensaetze: 0; ungeklaerte Abschnitte: 0
+Quellenzeit UTC: 2026-12-09T19:45:00+00:00
+Datensaetze: 11; ungeklaerte Abschnitte: 0
 [Vollstaendige Datensaetze und Originaltext](players_latest.json) | [Quellbericht](latest.json)
 
 ## 2026-12-10 CHI ORL CHI
-Quellenstatus: not_submitted; Parser vollstaendig: True
+Quellenstatus: reported_raw; Parser vollstaendig: True
 Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Awaka, Tobe | Out | G League -Two-Way |
+| Giddey, Josh | Probable | Injury/Illness -Right Hamstring Tightness / Soreness |
+| Sellers, Jaylin | Out | G League -Two-Way |
+| Swain, Dailyn | Out | G League -On Assignment |
+| Wilson, Caleb | Out | Injury/Illness -Right Metacarpal Fracture |
 
 ## 2026-12-10 CHI ORL ORL
-Quellenstatus: not_submitted; Parser vollstaendig: True
+Quellenstatus: reported_raw; Parser vollstaendig: True
 Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Banchero, Paolo | Out | Injury/Illness -Right High Ankle Sprain |
+| Bitadze, Goga | Available | Injury/Illness -Face mask |
+| Castleton, Colin | Out | G League -Two-Way |
+| Isaac, Jonathan | Out | Injury/Illness -Left Knee Injury Management |
+| Nelson, Izaiyah | Out | Injury/Illness -Left Ankle injury recovery |
+| Penda, Noah | Out | Injury/Illness -Right Partially torn hamstring |
 
 ## 2026-12-10 DET PHI DET
 Quellenstatus: not_submitted; Parser vollstaendig: True
