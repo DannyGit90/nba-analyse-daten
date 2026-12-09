@@ -1,10 +1,10 @@
 # Strukturierte Spielerstatus-Daten
 
-Verarbeitungszeit UTC: 2026-12-09T00:42:16.808235+00:00
+Verarbeitungszeit UTC: 2026-12-09T02:05:28.703508+00:00
 Ausfuehrung erfolgreich: True
 Namenskandidaten ohne verifizierte Spieler-ID. Keine Rollenbewertung oder Wettfreigabe.
 
-Quellenzeit UTC: 2026-12-09T00:30:00+00:00
+Quellenzeit UTC: 2026-12-09T02:00:00+00:00
 Datensaetze: 17; ungeklaerte Abschnitte: 0
 [Vollstaendige Datensaetze und Originaltext](players_latest.json) | [Quellbericht](latest.json)
 
@@ -38,12 +38,12 @@ Offene Parserbefunde: keine
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
 | Boozer, Cameron | Out | Injury/Illness -Right Medial Ankle Sprain |
-| Coward, Cedric | Questionable | Injury/Illness -Right Calf Soreness |
-| Grant, Jerami | Questionable | Injury/Illness -Left Calf Strain |
+| Coward, Cedric | Available | Injury/Illness -Right Calf Soreness |
+| Grant, Jerami | Out | Injury/Illness -Left Calf Strain |
 | Jackson, GG | Out | Injury/Illness -Left 5th Metatarsal Fracture |
 | Jerome, Ty | Out | Injury/Illness -Right Hamstring Strain |
 | Lopez, Karim | Out | G League -On Assignment |
-| Pippen Jr., Scotty | Questionable | Injury/Illness -Lumbar Disc Herniation |
+| Pippen Jr., Scotty | Available | Injury/Illness -Lumbar Disc Herniation |
 | Saunders, Richie | Out | Injury/Illness -Right Knee Surgery |
 ## Spieler-ID-Abgleich
 

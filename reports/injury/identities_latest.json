@@ -1,6 +1,6 @@
 {
   "schema": "personnel-identities-v1",
-  "generated_at_utc": "2026-12-09T00:42:19.480114+00:00",
+  "generated_at_utc": "2026-12-09T02:05:32.081566+00:00",
   "execution_ok": true,
   "database_source": "https://basketball-data.billmill.org/nba/nba.duckdb",
   "database_read_only": true,
@@ -344,7 +344,7 @@
       "section_index": 2,
       "source_record_index": 1,
       "name_candidate": "Coward, Cedric",
-      "status": "Questionable",
+      "status": "Available",
       "match": {
         "player_id": "1642907",
         "match_verified": true,
@@ -376,7 +376,7 @@
       "section_index": 2,
       "source_record_index": 2,
       "name_candidate": "Grant, Jerami",
-      "status": "Questionable",
+      "status": "Out",
       "match": {
         "player_id": "203924",
         "match_verified": true,
@@ -504,7 +504,7 @@
       "section_index": 2,
       "source_record_index": 6,
       "name_candidate": "Pippen Jr., Scotty",
-      "status": "Questionable",
+      "status": "Available",
       "match": {
         "player_id": "1630590",
         "match_verified": true,
@@ -571,8 +571,8 @@
   },
   "unresolved_source_sections": 0,
   "not_submitted_source_sections": 0,
-  "source_published_at_utc": "2026-12-09T00:30:00+00:00",
-  "parser_generated_at_utc": "2026-12-09T00:42:16.808235+00:00",
+  "source_published_at_utc": "2026-12-09T02:00:00+00:00",
+  "parser_generated_at_utc": "2026-12-09T02:05:28.703508+00:00",
   "historical_publication_verified": false,
   "player_level_assessment_complete": false,
   "model_input_approved": false,
@@ -582,10 +582,10 @@
     "Database matches use the exact policy from 5a and earlier dated team references; not independent identity-registry or historical publication verification.",
     "Resource limits reject the lookup instead of silently omitting records. No probabilities, injury weights or recommendations."
   ],
-  "source": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-08_07_30PM.pdf",
-  "source_pdf_sha256": "889acd6c46f4031261914e5a232f792422c543c59386b63d607e297b964415ee",
-  "source_checked_at_utc": "2026-12-09T00:42:16.299015+00:00",
-  "raw_snapshot_sha256": "5bfde523f7fa82f7a79c574cf8c9fc5df1b925b82bd497f911ae155937b3dec3",
-  "player_snapshot_sha256": "fa9669f87590172c129b9cce577a5c8d99b98f39fb535bfbab43b2209fc8f68c",
+  "source": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-08_09_00PM.pdf",
+  "source_pdf_sha256": "47d845af10f1d5fdb810813dd98e02093de220350123377cc31b89b5002ec050",
+  "source_checked_at_utc": "2026-12-09T02:05:28.146035+00:00",
+  "raw_snapshot_sha256": "aae560c9d89201aec9f6cded7d0aa9abc6bc8897b06ba053973af0ea20688314",
+  "player_snapshot_sha256": "a7980e0749b4e1f643fbfa1fb5ebb6968c38079d40d90a8765cafd8ae5cf0202",
   "player_report_linked": true
 }

@@ -1,6 +1,6 @@
 # Automatischer offizieller Personalstand
 
-Pruefzeit UTC: 2026-12-09T00:42:16.299015+00:00
+Pruefzeit UTC: 2026-12-09T02:05:28.146035+00:00
 Erfassung: captured_raw
 Keine Personalkorrektur, Empfehlung oder Wettfreigabe.
 
@@ -8,8 +8,8 @@ Tagesbericht ergaenzt: True
 
 [Letzter gesicherter Stand, nicht als neuer Abruf zu verstehen](last_good.json)
 
-Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-08_07_30PM.pdf
-Berichtszeit UTC: 2026-12-09T00:30:00+00:00
+Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-08_09_00PM.pdf
+Berichtszeit UTC: 2026-12-09T02:00:00+00:00
 
 ## 2026-12-08 BOS@ATL ATL
 Quellenstatus: reported_raw
@@ -104,7 +104,7 @@ Ankle
 Sprain
 Coward,
 Cedric
-Questionable
+Available
 Injury/Illness
 -
 Right
@@ -112,7 +112,7 @@ Calf
 Soreness
 Grant,
 Jerami
-Questionable
+Out
 Injury/Illness
 -
 Left
@@ -149,7 +149,7 @@ Assignment
 Pippen
 Jr.,
 Scotty
-Questionable
+Available
 Injury/Illness
 -
 Lumbar
