@@ -1,11 +1,11 @@
 # Strukturierte Spielerstatus-Daten
 
-Verarbeitungszeit UTC: 2026-12-09T19:52:55.539716+00:00
+Verarbeitungszeit UTC: 2026-12-09T21:20:04.903840+00:00
 Ausfuehrung erfolgreich: True
 Namenskandidaten ohne verifizierte Spieler-ID. Keine Rollenbewertung oder Wettfreigabe.
 
-Quellenzeit UTC: 2026-12-09T19:45:00+00:00
-Datensaetze: 11; ungeklaerte Abschnitte: 0
+Quellenzeit UTC: 2026-12-09T21:15:00+00:00
+Datensaetze: 15; ungeklaerte Abschnitte: 0
 [Vollstaendige Datensaetze und Originaltext](players_latest.json) | [Quellbericht](latest.json)
 
 ## 2026-12-10 CHI ORL CHI
@@ -83,11 +83,15 @@ Offene Parserbefunde: keine
 |---|---|---|
 
 ## 2026-12-10 CLE MIA MIA
-Quellenstatus: not_submitted; Parser vollstaendig: True
+Quellenstatus: reported_raw; Parser vollstaendig: True
 Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Antetokounmpo, Giannis | Questionable | Injury/Illness -Left Toe Soreness |
+| Donaldson, Tre | Out | G League -Two-Way |
+| Goldin, Vladislav | Out | G League -Two-Way |
+| Thompson, Klay | Questionable | Injury/Illness -Left Ankle Sprain |
 
 ## 2026-12-10 NOP BKN NOP
 Quellenstatus: not_submitted; Parser vollstaendig: True

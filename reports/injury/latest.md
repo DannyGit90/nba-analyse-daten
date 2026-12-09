@@ -1,6 +1,6 @@
 # Automatischer offizieller Personalstand
 
-Pruefzeit UTC: 2026-12-09T19:52:54.628573+00:00
+Pruefzeit UTC: 2026-12-09T21:20:03.831705+00:00
 Erfassung: captured_raw
 Keine Personalkorrektur, Empfehlung oder Wettfreigabe.
 
@@ -8,8 +8,8 @@ Tagesbericht ergaenzt: True
 
 [Letzter gesicherter Stand, nicht als neuer Abruf zu verstehen](last_good.json)
 
-Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-09_02_45PM.pdf
-Berichtszeit UTC: 2026-12-09T19:45:00+00:00
+Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-09_04_15PM.pdf
+Berichtszeit UTC: 2026-12-09T21:15:00+00:00
 
 ## 2026-12-10 CHI@ORL CHI
 Quellenstatus: reported_raw
@@ -148,9 +148,40 @@ Quellenstatus: not_submitted
 <pre>NOT YET SUBMITTED</pre>
 
 ## 2026-12-10 CLE@MIA MIA
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Antetokounmpo,
+Giannis
+Questionable
+Injury/Illness
+-
+Left
+Toe
+Soreness
+Donaldson,
+Tre
+Out
+G
+League
+-
+Two-
+Way
+Goldin,
+Vladislav
+Out
+G
+League
+-
+Two-
+Way
+Thompson,
+Klay
+Questionable
+Injury/Illness
+-
+Left
+Ankle
+Sprain</pre>
 
 ## 2026-12-10 NOP@BKN NOP
 Quellenstatus: not_submitted

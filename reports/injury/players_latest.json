@@ -1,12 +1,12 @@
 {
   "schema": "personnel-records-v1",
-  "generated_at_utc": "2026-12-09T19:52:55.539716+00:00",
+  "generated_at_utc": "2026-12-09T21:20:04.903840+00:00",
   "execution_ok": true,
-  "source": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-09_02_45PM.pdf",
-  "source_checked_at_utc": "2026-12-09T19:52:54.628573+00:00",
-  "source_published_at_utc": "2026-12-09T19:45:00+00:00",
-  "source_retrieved_at_utc": "2026-12-09T19:52:54.628573+00:00",
-  "source_pdf_sha256": "41d40796c6225521ac40138f8039353e6a7ba5dd46dd5e20cc0dba7e0d992630",
+  "source": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-09_04_15PM.pdf",
+  "source_checked_at_utc": "2026-12-09T21:20:03.831705+00:00",
+  "source_published_at_utc": "2026-12-09T21:15:00+00:00",
+  "source_retrieved_at_utc": "2026-12-09T21:20:03.831705+00:00",
+  "source_pdf_sha256": "77ca761a292e474a875522871eb525e296b570217d61fa06e901ea111a5b5e8c",
   "sections": [
     {
       "game_date_et": "2026-12-10",
@@ -277,9 +277,66 @@
       "away": "CLE",
       "home": "MIA",
       "team": "MIA",
-      "status": "not_submitted",
-      "raw_text": "NOT YET SUBMITTED",
-      "players": [],
+      "status": "reported_raw",
+      "raw_text": "Antetokounmpo,\nGiannis\nQuestionable\nInjury/Illness\n-\nLeft\nToe\nSoreness\nDonaldson,\nTre\nOut\nG\nLeague\n-\nTwo-\nWay\nGoldin,\nVladislav\nOut\nG\nLeague\n-\nTwo-\nWay\nThompson,\nKlay\nQuestionable\nInjury/Illness\n-\nLeft\nAnkle\nSprain",
+      "players": [
+        {
+          "name_candidate": "Antetokounmpo, Giannis",
+          "status": "Questionable",
+          "status_raw": "Questionable",
+          "reason_text": "Injury/Illness -Left Toe Soreness",
+          "source_line_start": 1,
+          "source_status_line": 3,
+          "source_line_end": 8,
+          "raw_name_text": "Antetokounmpo,\nGiannis",
+          "raw_reason_text": "Injury/Illness\n-\nLeft\nToe\nSoreness",
+          "player_id": null,
+          "identity_verified": false,
+          "usable_for_identity_lookup": true
+        },
+        {
+          "name_candidate": "Donaldson, Tre",
+          "status": "Out",
+          "status_raw": "Out",
+          "reason_text": "G League -Two-Way",
+          "source_line_start": 9,
+          "source_status_line": 11,
+          "source_line_end": 16,
+          "raw_name_text": "Donaldson,\nTre",
+          "raw_reason_text": "G\nLeague\n-\nTwo-\nWay",
+          "player_id": null,
+          "identity_verified": false,
+          "usable_for_identity_lookup": true
+        },
+        {
+          "name_candidate": "Goldin, Vladislav",
+          "status": "Out",
+          "status_raw": "Out",
+          "reason_text": "G League -Two-Way",
+          "source_line_start": 17,
+          "source_status_line": 19,
+          "source_line_end": 24,
+          "raw_name_text": "Goldin,\nVladislav",
+          "raw_reason_text": "G\nLeague\n-\nTwo-\nWay",
+          "player_id": null,
+          "identity_verified": false,
+          "usable_for_identity_lookup": true
+        },
+        {
+          "name_candidate": "Thompson, Klay",
+          "status": "Questionable",
+          "status_raw": "Questionable",
+          "reason_text": "Injury/Illness -Left Ankle Sprain",
+          "source_line_start": 25,
+          "source_status_line": 27,
+          "source_line_end": 32,
+          "raw_name_text": "Thompson,\nKlay",
+          "raw_reason_text": "Injury/Illness\n-\nLeft\nAnkle\nSprain",
+          "player_id": null,
+          "identity_verified": false,
+          "usable_for_identity_lookup": true
+        }
+      ],
       "errors": [],
       "parsing_complete": true,
       "player_level_assessment_complete": false
@@ -478,9 +535,9 @@
     }
   ],
   "section_count": 26,
-  "player_record_count": 11,
+  "player_record_count": 15,
   "unresolved_section_count": 0,
-  "not_submitted_section_count": 24,
+  "not_submitted_section_count": 23,
   "parsing_complete": true,
   "identity_resolution_complete": false,
   "player_level_assessment_complete": false,
@@ -490,6 +547,6 @@
     "Parsing completeness is not roster coverage, verified identity, personal impact assessment or recommendation.",
     "Only statuses explicitly present in the official source are represented. An omitted player is not inferred healthy."
   ],
-  "source_snapshot_sha256": "f4ecc01d66fb54e5ca4fc9a223b854c5c5f1b0ae63a7dc15605e04cd2fc1e3e6",
+  "source_snapshot_sha256": "4a26a7484d7121d14f4d41fc477e18c3d17c6f8f1bdb0ad9c78a59c52765d614",
   "raw_report_linked": true
 }
