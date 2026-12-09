@@ -1,6 +1,6 @@
 # Automatischer offizieller Personalstand
 
-Pruefzeit UTC: 2026-12-09T03:30:42.177063+00:00
+Pruefzeit UTC: 2026-12-09T05:08:59.665260+00:00
 Erfassung: captured_raw
 Keine Personalkorrektur, Empfehlung oder Wettfreigabe.
 
@@ -8,161 +8,138 @@ Tagesbericht ergaenzt: True
 
 [Letzter gesicherter Stand, nicht als neuer Abruf zu verstehen](last_good.json)
 
-Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-08_10_30PM.pdf
-Berichtszeit UTC: 2026-12-09T03:30:00+00:00
+Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-09_12_00AM.pdf
+Berichtszeit UTC: 2026-12-09T05:00:00+00:00
 
-## 2026-12-08 BOS@ATL ATL
-Quellenstatus: reported_raw
+## 2026-12-10 CHI@ORL CHI
+Quellenstatus: not_submitted
 
-<pre>Castro,
-Rafael
-Out
-Coach&#x27;s
-Decision
-Dort,
-Luguentz
-Out
-Injury/Illness
--
-Left
-Shoulder
-AC
-Joint
-Sprain
-Gueye,
-Mouhamed
-Out
-Injury/Illness
--
-Left
-Foot
-Fracture
-McCollum,
-CJ
-Out
-Injury/Illness
--
-Left
-Calf
-Strain
-Newell,
-Asa
-Out
-Injury/Illness
--
-Left
-Great
-Toe
-Surgery
-Veesaar,
-Henri
-Out
-Injury/Illness
--
-Right
-ACL
-Repair
-/
-Surgery</pre>
+<pre>NOT YET SUBMITTED</pre>
 
-## 2026-12-08 SAS@MEM SAS
-Quellenstatus: reported_raw
+## 2026-12-10 CHI@ORL ORL
+Quellenstatus: not_submitted
 
-<pre>Harris,
-Tobias
-Out
-Injury/Illness
--
-Left
-Calf
-Strain
-Kornet,
-Luke
-Out
-Personal
-Reasons
-Quaintance,
-Jayden
-Out
-Injury/Illness
--
-Right
-Knee
-Surgery</pre>
+<pre>NOT YET SUBMITTED</pre>
 
-## 2026-12-08 SAS@MEM MEM
-Quellenstatus: reported_raw
+## 2026-12-10 DET@PHI DET
+Quellenstatus: not_submitted
 
-<pre>Boozer,
-Cameron
-Out
-Injury/Illness
--
-Right
-Medial
-Ankle
-Sprain
-Coward,
-Cedric
-Available
-Injury/Illness
--
-Right
-Calf
-Soreness
-Grant,
-Jerami
-Out
-Injury/Illness
--
-Left
-Calf
-Strain
-Jackson,
-GG
-Out
-Injury/Illness
--
-Left
-5th
-Metatarsal
-Fracture
-Jerome,
-Ty
-Out
-Injury/Illness
--
-Right
-Hamstring
-Strain
-Lopez,
-Karim
-Out
-G
-League
--
-On
-Assignment
+<pre>NOT YET SUBMITTED</pre>
 
+## 2026-12-10 DET@PHI PHI
+Quellenstatus: not_submitted
 
+<pre>NOT YET SUBMITTED</pre>
 
-Pippen
-Jr.,
-Scotty
-Available
-Injury/Illness
--
-Lumbar
-Disc
-Herniation
-Saunders,
-Richie
-Out
-Injury/Illness
--
-Right
-Knee
-Surgery</pre>
+## 2026-12-10 IND@WAS IND
+Quellenstatus: not_submitted
+
+<pre>NOT YET SUBMITTED</pre>
+
+## 2026-12-10 IND@WAS WAS
+Quellenstatus: not_submitted
+
+<pre>NOT YET SUBMITTED</pre>
+
+## 2026-12-10 NYK@CHA NYK
+Quellenstatus: not_submitted
+
+<pre>NOT YET SUBMITTED</pre>
+
+## 2026-12-10 NYK@CHA CHA
+Quellenstatus: not_submitted
+
+<pre>NOT YET SUBMITTED</pre>
+
+## 2026-12-10 CLE@MIA CLE
+Quellenstatus: not_submitted
+
+<pre>NOT YET SUBMITTED</pre>
+
+## 2026-12-10 CLE@MIA MIA
+Quellenstatus: not_submitted
+
+<pre>NOT YET SUBMITTED</pre>
+
+## 2026-12-10 NOP@BKN NOP
+Quellenstatus: not_submitted
+
+<pre>NOT YET SUBMITTED</pre>
+
+## 2026-12-10 NOP@BKN BKN
+Quellenstatus: not_submitted
+
+<pre>NOT YET SUBMITTED</pre>
+
+## 2026-12-10 POR@DAL POR
+Quellenstatus: not_submitted
+
+<pre>NOT YET SUBMITTED</pre>
+
+## 2026-12-10 POR@DAL DAL
+Quellenstatus: not_submitted
+
+<pre>NOT YET SUBMITTED</pre>
+
+## 2026-12-10 TOR@MIL TOR
+Quellenstatus: not_submitted
+
+<pre>NOT YET SUBMITTED</pre>
+
+## 2026-12-10 TOR@MIL MIL
+Quellenstatus: not_submitted
+
+<pre>NOT YET SUBMITTED</pre>
+
+## 2026-12-10 OKC@PHX OKC
+Quellenstatus: not_submitted
+
+<pre>NOT YET SUBMITTED</pre>
+
+## 2026-12-10 OKC@PHX PHX
+Quellenstatus: not_submitted
+
+<pre>NOT YET SUBMITTED</pre>
+
+## 2026-12-10 DEN@GSW DEN
+Quellenstatus: not_submitted
+
+<pre>NOT YET SUBMITTED</pre>
+
+## 2026-12-10 DEN@GSW GSW
+Quellenstatus: not_submitted
+
+<pre>NOT YET SUBMITTED</pre>
+
+## 2026-12-10 MIN@SAC MIN
+Quellenstatus: not_submitted
+
+<pre>NOT YET SUBMITTED</pre>
+
+## 2026-12-10 MIN@SAC SAC
+Quellenstatus: not_submitted
+
+<pre>NOT YET SUBMITTED</pre>
+
+## 2026-12-10 UTA@LAL UTA
+Quellenstatus: not_submitted
+
+<pre>NOT YET SUBMITTED</pre>
+
+## 2026-12-10 UTA@LAL LAL
+Quellenstatus: not_submitted
+
+<pre>NOT YET SUBMITTED</pre>
+
+## 2026-12-10 HOU@LAC HOU
+Quellenstatus: not_submitted
+
+<pre>NOT YET SUBMITTED</pre>
+
+## 2026-12-10 HOU@LAC LAC
+Quellenstatus: not_submitted
+
+<pre>NOT YET SUBMITTED</pre>
 ## Strukturierte Spielerstatus-Daten
 
 [Spielerstatus-Bericht](players_latest.md) | [Datensaetze](players_latest.json)
