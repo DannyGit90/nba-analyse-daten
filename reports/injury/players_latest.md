@@ -1,11 +1,11 @@
 # Strukturierte Spielerstatus-Daten
 
-Verarbeitungszeit UTC: 2026-12-09T22:29:59.628802+00:00
+Verarbeitungszeit UTC: 2026-12-09T23:42:59.243337+00:00
 Ausfuehrung erfolgreich: True
 Namenskandidaten ohne verifizierte Spieler-ID. Keine Rollenbewertung oder Wettfreigabe.
 
-Quellenzeit UTC: 2026-12-09T22:15:00+00:00
-Datensaetze: 68; ungeklaerte Abschnitte: 0
+Quellenzeit UTC: 2026-12-09T23:30:00+00:00
+Datensaetze: 79; ungeklaerte Abschnitte: 0
 [Vollstaendige Datensaetze und Originaltext](players_latest.json) | [Quellbericht](latest.json)
 
 ## 2026-12-10 CHI ORL CHI
@@ -150,11 +150,16 @@ Offene Parserbefunde: keine
 | Wagner, Moritz | Out | Injury/Illness -Left Knee Injury Management |
 
 ## 2026-12-10 POR DAL POR
-Quellenstatus: not_submitted; Parser vollstaendig: True
+Quellenstatus: reported_raw; Parser vollstaendig: True
 Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Holiday, Jrue | Out | Injury/Illness -Left Shoulder Inflammation / Soreness |
+| Krejci, Vit | Out | Injury/Illness -Left Ankle Fracture |
+| Lillard, Damian | Out | Injury/Illness -Right Calf Injury Management |
+| Sharpe, Shaedon | Out | Injury/Illness -Right Meniscus Surgery |
+| Yang, Hansen | Out | G League -On Assignment |
 
 ## 2026-12-10 POR DAL DAL
 Quellenstatus: reported_raw; Parser vollstaendig: True
@@ -170,11 +175,17 @@ Offene Parserbefunde: keine
 | Washington, P.J. | Questionable | Injury/Illness -Illness |
 
 ## 2026-12-10 TOR MIL TOR
-Quellenstatus: not_submitted; Parser vollstaendig: True
+Quellenstatus: reported_raw; Parser vollstaendig: True
 Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Barrett, RJ | Questionable | Return to Competition Reconditioning |
+| Bradley, Jaden | Out | G League -On Assignment |
+| Jackson-Davis, Trayce | Out | Injury/Illness -Left Ankle Sprain |
+| Leonard, Kawhi | Out | G League -On Assignment |
+| McCullar Jr., Kevin | Out | G League -Two-Way |
+| Smith, Malachi | Out | G League -Two-Way |
 
 ## 2026-12-10 TOR MIL MIL
 Quellenstatus: reported_raw; Parser vollstaendig: True

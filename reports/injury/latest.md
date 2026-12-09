@@ -1,6 +1,6 @@
 # Automatischer offizieller Personalstand
 
-Pruefzeit UTC: 2026-12-09T22:29:59.028004+00:00
+Pruefzeit UTC: 2026-12-09T23:42:58.620440+00:00
 Erfassung: captured_raw
 Keine Personalkorrektur, Empfehlung oder Wettfreigabe.
 
@@ -8,8 +8,8 @@ Tagesbericht ergaenzt: True
 
 [Letzter gesicherter Stand, nicht als neuer Abruf zu verstehen](last_good.json)
 
-Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-09_05_15PM.pdf
-Berichtszeit UTC: 2026-12-09T22:15:00+00:00
+Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-09_06_30PM.pdf
+Berichtszeit UTC: 2026-12-09T23:30:00+00:00
 
 ## 2026-12-10 CHI@ORL CHI
 Quellenstatus: reported_raw
@@ -541,9 +541,51 @@ Injury
 Management</pre>
 
 ## 2026-12-10 POR@DAL POR
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Holiday,
+Jrue
+Out
+Injury/Illness
+-
+Left
+Shoulder
+Inflammation
+/
+Soreness
+Krejci,
+Vit
+Out
+Injury/Illness
+-
+Left
+Ankle
+Fracture
+Lillard,
+Damian
+Out
+Injury/Illness
+-
+Right
+Calf
+Injury
+Management
+Sharpe,
+Shaedon
+Out
+Injury/Illness
+-
+Right
+Meniscus
+Surgery
+Yang,
+Hansen
+Out
+G
+League
+-
+On
+Assignment</pre>
 
 ## 2026-12-10 POR@DAL DAL
 Quellenstatus: reported_raw
@@ -599,9 +641,57 @@ Injury/Illness
 Illness</pre>
 
 ## 2026-12-10 TOR@MIL TOR
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Barrett,
+RJ
+Questionable
+Return
+to
+Competition
+Reconditioning
+Bradley,
+Jaden
+Out
+G
+League
+-
+On
+Assignment
+Jackson-
+Davis,
+Trayce
+Out
+Injury/Illness
+-
+Left
+Ankle
+Sprain
+Leonard,
+Kawhi
+Out
+G
+League
+-
+On
+Assignment
+McCullar
+Jr.,
+Kevin
+Out
+G
+League
+-
+Two-
+Way
+Smith,
+Malachi
+Out
+G
+League
+-
+Two-
+Way</pre>
 
 ## 2026-12-10 TOR@MIL MIL
 Quellenstatus: reported_raw
@@ -652,6 +742,9 @@ Injury/Illness
 Left
 Patellar
 Tendon
+
+
+
 Repair
 /
 Surgery

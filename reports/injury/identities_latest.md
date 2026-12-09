@@ -1,11 +1,11 @@
 # Spieler-ID-Zuordnungen
 
-Verarbeitungszeit UTC: 2026-12-09T22:30:01.900606+00:00
+Verarbeitungszeit UTC: 2026-12-09T23:43:01.337332+00:00
 Ausfuehrung erfolgreich: True
 Datenbankabgleich, keine sportliche Bewertung und keine Wettfreigabe.
 
-Datensaetze: 68; zugeordnet: 62; offen: 6
-Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 11
+Datensaetze: 79; zugeordnet: 72; offen: 7
+Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 9
 [Quellen und Abgleichdetails](identities_latest.json) | [Spielerstatus](players_latest.md)
 
 | Spieltag ET / Partie / Team | Namenskandidat | Datenbankname | Spieler-ID (DB) | Abgleichstatus | Kaderdatum |
@@ -67,12 +67,23 @@ Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 11
 | 2026-12-10 NOP BKN BKN | Saraf, Ben | - | - | ambiguous_name | - |
 | 2026-12-10 NOP BKN BKN | Traore, Nolan | Nolan Traore | 1642849 | unique_exact_name_and_prior_team_reference | 2026-12-08 |
 | 2026-12-10 NOP BKN BKN | Wagner, Moritz | - | - | ambiguous_name | - |
+| 2026-12-10 POR DAL POR | Holiday, Jrue | Jrue Holiday | 201950 | unique_exact_name_and_prior_team_reference | 2026-12-08 |
+| 2026-12-10 POR DAL POR | Krejci, Vit | Vít Krejčí | 1630249 | unique_explicit_alias_and_prior_team_reference | 2026-12-08 |
+| 2026-12-10 POR DAL POR | Lillard, Damian | Damian Lillard | 203081 | unique_exact_name_and_prior_team_reference | 2026-12-08 |
+| 2026-12-10 POR DAL POR | Sharpe, Shaedon | Shaedon Sharpe | 1631101 | unique_exact_name_and_prior_team_reference | 2026-12-08 |
+| 2026-12-10 POR DAL POR | Yang, Hansen | - | - | name_not_found | - |
 | 2026-12-10 POR DAL DAL | Biberovic, Tarik | - | - | name_not_found | - |
 | 2026-12-10 POR DAL DAL | Clayton Jr., Walter | Walter Clayton Jr. | 1642383 | unique_exact_name_and_prior_team_reference | 2026-12-08 |
 | 2026-12-10 POR DAL DAL | de Larrea, Sergio | Sergio de Larrea | 1643547 | unique_exact_name_and_prior_team_reference | 2026-12-08 |
 | 2026-12-10 POR DAL DAL | Lively II, Dereck | Dereck Lively II | 1641726 | unique_exact_name_and_prior_team_reference | 2026-12-08 |
 | 2026-12-10 POR DAL DAL | Martin, Caleb | Caleb Martin | 1628997 | unique_exact_name_and_prior_team_reference | 2026-12-08 |
 | 2026-12-10 POR DAL DAL | Washington, P.J. | P.J. Washington | 1629023 | unique_exact_name_and_prior_team_reference | 2026-12-08 |
+| 2026-12-10 TOR MIL TOR | Barrett, RJ | RJ Barrett | 1629628 | unique_exact_name_and_prior_team_reference | 2026-12-08 |
+| 2026-12-10 TOR MIL TOR | Bradley, Jaden | Jaden Bradley | 1643558 | unique_exact_name_and_prior_team_reference | 2026-12-08 |
+| 2026-12-10 TOR MIL TOR | Jackson-Davis, Trayce | Trayce Jackson-Davis | 1631218 | unique_exact_name_and_prior_team_reference | 2026-12-08 |
+| 2026-12-10 TOR MIL TOR | Leonard, Kawhi | Kawhi Leonard | 202695 | unique_exact_name_and_prior_team_reference | 2026-12-08 |
+| 2026-12-10 TOR MIL TOR | McCullar Jr., Kevin | Kevin McCullar Jr. | 1641755 | unique_exact_name_and_prior_team_reference | 2026-12-08 |
+| 2026-12-10 TOR MIL TOR | Smith, Malachi | Malachi Smith | 1641869 | unique_exact_name_and_prior_team_reference | 2026-12-08 |
 | 2026-12-10 TOR MIL MIL | Turner, Myles | Myles Turner | 1626167 | unique_exact_name_and_prior_team_reference | 2026-12-08 |
 | 2026-12-10 DEN GSW GSW | Butler III, Jimmy | Jimmy Butler III | 202710 | unique_exact_name_and_prior_team_reference | 2026-12-08 |
 | 2026-12-10 DEN GSW GSW | Moody, Moses | Moses Moody | 1630541 | unique_exact_name_and_prior_team_reference | 2026-12-08 |
