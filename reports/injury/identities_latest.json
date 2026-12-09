@@ -1,6 +1,6 @@
 {
   "schema": "personnel-identities-v1",
-  "generated_at_utc": "2026-12-09T05:09:02.687132+00:00",
+  "generated_at_utc": "2026-12-09T07:13:54.699485+00:00",
   "execution_ok": true,
   "database_source": "https://basketball-data.billmill.org/nba/nba.duckdb",
   "database_read_only": true,
@@ -15,8 +15,8 @@
   "match_status_counts": {},
   "unresolved_source_sections": 0,
   "not_submitted_source_sections": 26,
-  "source_published_at_utc": "2026-12-09T05:00:00+00:00",
-  "parser_generated_at_utc": "2026-12-09T05:09:00.604636+00:00",
+  "source_published_at_utc": "2026-12-09T07:00:00+00:00",
+  "parser_generated_at_utc": "2026-12-09T07:13:52.125892+00:00",
   "historical_publication_verified": false,
   "player_level_assessment_complete": false,
   "model_input_approved": false,
@@ -26,10 +26,10 @@
     "Database matches use the exact policy from 5a and earlier dated team references; not independent identity-registry or historical publication verification.",
     "Resource limits reject the lookup instead of silently omitting records. No probabilities, injury weights or recommendations."
   ],
-  "source": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-09_12_00AM.pdf",
-  "source_pdf_sha256": "75cea9be394daacb9c74c5677ef142486e65f2357609d9e8f2cac83a45eafecb",
-  "source_checked_at_utc": "2026-12-09T05:08:59.665260+00:00",
-  "raw_snapshot_sha256": "f70409d2e653c90b3b0294da7a78fe1e0bd2465a7daa169cd6699a739b104c59",
-  "player_snapshot_sha256": "c709a2313dd88b50bd4acf0b9a56210dcd55fd7f95f08e298f8e2b4c5553626d",
+  "source": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-09_02_00AM.pdf",
+  "source_pdf_sha256": "5e0730ad1ec09c157353518e43feb5dbfe6d8f5d34f0f3fe5c23a821002d4787",
+  "source_checked_at_utc": "2026-12-09T07:13:51.174623+00:00",
+  "raw_snapshot_sha256": "294696d7de7595da041e69766c9ff40553f315e69e25caf43f3b44160e7cb42d",
+  "player_snapshot_sha256": "0d6648ab3ce6abf7d497ccc2e999be892499404a47bf5cb503b2b8b08abd002b",
   "player_report_linked": true
 }
