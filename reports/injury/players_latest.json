@@ -1,12 +1,12 @@
 {
   "schema": "personnel-records-v1",
-  "generated_at_utc": "2026-12-10T04:25:53.827253+00:00",
+  "generated_at_utc": "2026-12-10T11:13:05.471879+00:00",
   "execution_ok": true,
-  "source": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-09_11_15PM.pdf",
-  "source_checked_at_utc": "2026-12-10T04:25:52.784488+00:00",
-  "source_published_at_utc": "2026-12-10T04:15:00+00:00",
-  "source_retrieved_at_utc": "2026-12-10T04:25:52.784488+00:00",
-  "source_pdf_sha256": "bedd5cf3738f785310b7dc104d7aa3f9427940ced81abd2cd751efc938e01481",
+  "source": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-10_06_00AM.pdf",
+  "source_checked_at_utc": "2026-12-10T11:13:04.766909+00:00",
+  "source_published_at_utc": "2026-12-10T11:00:00+00:00",
+  "source_retrieved_at_utc": "2026-12-10T11:13:04.766909+00:00",
+  "source_pdf_sha256": "af920c892b5e3e8fae3d1928d4bcd6f5ca73b04f680c1a7cf701de4102dfa301",
   "sections": [
     {
       "game_date_et": "2026-12-10",
@@ -1914,12 +1914,36 @@
       "errors": [],
       "parsing_complete": true,
       "player_level_assessment_complete": false
+    },
+    {
+      "game_date_et": "2026-12-11",
+      "away": "SAS",
+      "home": "BOS",
+      "team": "SAS",
+      "status": "not_submitted",
+      "raw_text": "NOT YET SUBMITTED",
+      "players": [],
+      "errors": [],
+      "parsing_complete": true,
+      "player_level_assessment_complete": false
+    },
+    {
+      "game_date_et": "2026-12-11",
+      "away": "SAS",
+      "home": "BOS",
+      "team": "BOS",
+      "status": "not_submitted",
+      "raw_text": "NOT YET SUBMITTED",
+      "players": [],
+      "errors": [],
+      "parsing_complete": true,
+      "player_level_assessment_complete": false
     }
   ],
-  "section_count": 25,
+  "section_count": 27,
   "player_record_count": 113,
   "unresolved_section_count": 0,
-  "not_submitted_section_count": 0,
+  "not_submitted_section_count": 2,
   "parsing_complete": true,
   "identity_resolution_complete": false,
   "player_level_assessment_complete": false,
@@ -1929,6 +1953,6 @@
     "Parsing completeness is not roster coverage, verified identity, personal impact assessment or recommendation.",
     "Only statuses explicitly present in the official source are represented. An omitted player is not inferred healthy."
   ],
-  "source_snapshot_sha256": "9b2199944ddca91bc3cf5c6b236a9e2a72db1f1883920c3c11103277d6b1abca",
+  "source_snapshot_sha256": "51750aad6892d45cbdeae96d34998c2edb32777b48bb56a5a08cd039d183a960",
   "raw_report_linked": true
 }

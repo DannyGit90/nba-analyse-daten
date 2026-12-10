@@ -1,10 +1,10 @@
 # Strukturierte Spielerstatus-Daten
 
-Verarbeitungszeit UTC: 2026-12-10T04:25:53.827253+00:00
+Verarbeitungszeit UTC: 2026-12-10T11:13:05.471879+00:00
 Ausfuehrung erfolgreich: True
 Namenskandidaten ohne verifizierte Spieler-ID. Keine Rollenbewertung oder Wettfreigabe.
 
-Quellenzeit UTC: 2026-12-10T04:15:00+00:00
+Quellenzeit UTC: 2026-12-10T11:00:00+00:00
 Datensaetze: 113; ungeklaerte Abschnitte: 0
 [Vollstaendige Datensaetze und Originaltext](players_latest.json) | [Quellbericht](latest.json)
 
@@ -295,6 +295,20 @@ Offene Parserbefunde: keine
 | Beal, Bradley | Out | Injury/Illness -Right Knee Injury Management |
 | Miller, Jordan | Out | Injury/Illness -Left Rotator Cuff Surgery |
 | Niederhauser, Yanic Konan | Questionable | Injury/Illness -Right Toe Injury Management |
+
+## 2026-12-11 SAS BOS SAS
+Quellenstatus: not_submitted; Parser vollstaendig: True
+Offene Parserbefunde: keine
+
+| Namenskandidat | Gemeldeter Status | Quellgrund |
+|---|---|---|
+
+## 2026-12-11 SAS BOS BOS
+Quellenstatus: not_submitted; Parser vollstaendig: True
+Offene Parserbefunde: keine
+
+| Namenskandidat | Gemeldeter Status | Quellgrund |
+|---|---|---|
 ## Spieler-ID-Abgleich
 
 [Zuordnungsbericht](identities_latest.md) | [Abgleichdaten](identities_latest.json)
