@@ -1,6 +1,6 @@
 # Automatischer offizieller Personalstand
 
-Pruefzeit UTC: 2026-12-10T20:37:09.954622+00:00
+Pruefzeit UTC: 2026-12-10T21:58:56.346375+00:00
 Erfassung: captured_raw
 Keine Personalkorrektur, Empfehlung oder Wettfreigabe.
 
@@ -8,8 +8,8 @@ Tagesbericht ergaenzt: True
 
 [Letzter gesicherter Stand, nicht als neuer Abruf zu verstehen](last_good.json)
 
-Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-10_03_30PM.pdf
-Berichtszeit UTC: 2026-12-10T20:30:00+00:00
+Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-10_04_45PM.pdf
+Berichtszeit UTC: 2026-12-10T21:45:00+00:00
 
 ## 2026-12-10 CHI@ORL CHI
 Quellenstatus: reported_raw
@@ -288,7 +288,7 @@ Quellenstatus: reported_raw
 
 <pre>Anunoby,
 OG
-Doubtful
+Out
 Injury/Illness
 -
 Right
@@ -705,7 +705,16 @@ Way</pre>
 ## 2026-12-10 TOR@MIL MIL
 Quellenstatus: reported_raw
 
-<pre>Turner,
+<pre>Trent
+Jr.,
+Gary
+Out
+Injury/Illness
+-
+Left
+Adductor
+soreness
+Turner,
 Myles
 Out
 Injury/Illness
@@ -742,6 +751,9 @@ Injury/Illness
 Left
 Shoulder
 Surgery
+
+
+
 Williams,
 Jalen
 Out
@@ -750,9 +762,6 @@ Injury/Illness
 Left
 Ankle
 Surgery
-
-
-
 Williams,
 Jaylin
 Out
@@ -900,6 +909,9 @@ Tendon
 Repair
 /
 Surgery
+
+
+
 Edwards,
 Anthony
 Out
@@ -908,9 +920,6 @@ Injury/Illness
 Right
 Knee
 Arthroscopy
-
-
-
 Shannon
 Jr,
 Terrence
@@ -1071,9 +1080,6 @@ Right
 Knee
 Injury
 Management
-
-
-
 Miller,
 Jordan
 Out
@@ -1142,11 +1148,6 @@ Injury/Illness
 Left
 Knee
 Contusion</pre>
-
-## 2026-12-11 SAS@BOS BOS
-Quellenstatus: not_submitted
-
-<pre>NOT YET SUBMITTED</pre>
 ## Strukturierte Spielerstatus-Daten
 
 [Spielerstatus-Bericht](players_latest.md) | [Datensaetze](players_latest.json)

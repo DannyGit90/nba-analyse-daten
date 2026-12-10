@@ -1,11 +1,11 @@
 # Strukturierte Spielerstatus-Daten
 
-Verarbeitungszeit UTC: 2026-12-10T20:37:11.578534+00:00
+Verarbeitungszeit UTC: 2026-12-10T21:58:57.654887+00:00
 Ausfuehrung erfolgreich: True
 Namenskandidaten ohne verifizierte Spieler-ID. Keine Rollenbewertung oder Wettfreigabe.
 
-Quellenzeit UTC: 2026-12-10T20:30:00+00:00
-Datensaetze: 122; ungeklaerte Abschnitte: 0
+Quellenzeit UTC: 2026-12-10T21:45:00+00:00
+Datensaetze: 123; ungeklaerte Abschnitte: 0
 [Vollstaendige Datensaetze und Originaltext](players_latest.json) | [Quellbericht](latest.json)
 
 ## 2026-12-10 CHI ORL CHI
@@ -85,7 +85,7 @@ Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
-| Anunoby, OG | Doubtful | Injury/Illness -Right Hamstring Tightness |
+| Anunoby, OG | Out | Injury/Illness -Right Hamstring Tightness |
 | Clarkson, Jordan | Out | Injury/Illness -Right Plantar Fasciitis |
 
 ## 2026-12-10 NYK CHA CHA
@@ -195,6 +195,7 @@ Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Trent Jr., Gary | Out | Injury/Illness -Left Adductor soreness |
 | Turner, Myles | Out | Injury/Illness -Right MCL Sprain |
 
 ## 2026-12-10 OKC PHX OKC
@@ -311,13 +312,6 @@ Offene Parserbefunde: keine
 | Kornet, Luke | Out | Personal Reasons |
 | Quaintance, Jayden | Out | Injury/Illness -Right Knee Surgery |
 | Wembanyama, Victor | Questionable | Injury/Illness -Left Knee Contusion |
-
-## 2026-12-11 SAS BOS BOS
-Quellenstatus: not_submitted; Parser vollstaendig: True
-Offene Parserbefunde: keine
-
-| Namenskandidat | Gemeldeter Status | Quellgrund |
-|---|---|---|
 ## Spieler-ID-Abgleich
 
 [Zuordnungsbericht](identities_latest.md) | [Abgleichdaten](identities_latest.json)

@@ -1,11 +1,11 @@
 # Spieler-ID-Zuordnungen
 
-Verarbeitungszeit UTC: 2026-12-10T20:37:13.694802+00:00
+Verarbeitungszeit UTC: 2026-12-10T21:59:00.281627+00:00
 Ausfuehrung erfolgreich: True
 Datenbankabgleich, keine sportliche Bewertung und keine Wettfreigabe.
 
-Datensaetze: 122; zugeordnet: 113; offen: 9
-Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 1
+Datensaetze: 123; zugeordnet: 114; offen: 9
+Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 0
 [Quellen und Abgleichdetails](identities_latest.json) | [Spielerstatus](players_latest.md)
 
 | Spieltag ET / Partie / Team | Namenskandidat | Datenbankname | Spieler-ID (DB) | Abgleichstatus | Kaderdatum |
@@ -86,6 +86,7 @@ Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 1
 | 2026-12-10 TOR MIL TOR | Leonard, Kawhi | Kawhi Leonard | 202695 | unique_exact_name_and_prior_team_reference | 2026-12-09 |
 | 2026-12-10 TOR MIL TOR | McCullar Jr., Kevin | Kevin McCullar Jr. | 1641755 | unique_exact_name_and_prior_team_reference | 2026-12-09 |
 | 2026-12-10 TOR MIL TOR | Smith, Malachi | Malachi Smith | 1641869 | unique_exact_name_and_prior_team_reference | 2026-12-09 |
+| 2026-12-10 TOR MIL MIL | Trent Jr., Gary | Gary Trent Jr. | 1629018 | unique_exact_name_and_prior_team_reference | 2026-12-09 |
 | 2026-12-10 TOR MIL MIL | Turner, Myles | Myles Turner | 1626167 | unique_exact_name_and_prior_team_reference | 2026-12-09 |
 | 2026-12-10 OKC PHX OKC | Holmgren, Chet | Chet Holmgren | 1631096 | unique_exact_name_and_prior_team_reference | 2026-12-09 |
 | 2026-12-10 OKC PHX OKC | Sorber, Thomas | Thomas Sorber | 1642850 | unique_exact_name_and_prior_team_reference | 2026-12-09 |
