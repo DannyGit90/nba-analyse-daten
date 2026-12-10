@@ -1,12 +1,12 @@
 {
   "schema": "personnel-records-v1",
-  "generated_at_utc": "2026-12-10T17:50:08.567142+00:00",
+  "generated_at_utc": "2026-12-10T18:54:30.547502+00:00",
   "execution_ok": true,
-  "source": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-10_12_45PM.pdf",
-  "source_checked_at_utc": "2026-12-10T17:50:08.200335+00:00",
-  "source_published_at_utc": "2026-12-10T17:45:00+00:00",
-  "source_retrieved_at_utc": "2026-12-10T17:50:08.200335+00:00",
-  "source_pdf_sha256": "2a9b75d7cdc78eae04144cb94c321c1bfc6565f5371acbd1cd986a65385ee39b",
+  "source": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-10_01_45PM.pdf",
+  "source_checked_at_utc": "2026-12-10T18:54:29.930867+00:00",
+  "source_published_at_utc": "2026-12-10T18:45:00+00:00",
+  "source_retrieved_at_utc": "2026-12-10T18:54:29.930867+00:00",
+  "source_pdf_sha256": "dea1cea370c27217a0b9225efcfe38aeaa18d3195514ae85cd8d9099e9caf9bc",
   "sections": [
     {
       "game_date_et": "2026-12-10",
@@ -636,7 +636,7 @@
       "home": "MIA",
       "team": "CLE",
       "status": "reported_raw",
-      "raw_text": "Diop,\nKhalifa\nOut\nG\nLeague\n-\nOn\nAssignment\nMobley,\nEvan\nProbable\nInjury/Illness\n-\nLeft\nGreat\nToe\nSprain\nPorter\nJr.,\nCraig\nOut\nInjury/Illness\n-\nIllness\nThomas,\nMeleek\nQuestionable\nInjury/Illness\n-\nIllness\nTomlin,\nNae'Qwan\nOut\nInjury/Illness\n-\nLow\nBack\nStress\nReaction",
+      "raw_text": "Diop,\nKhalifa\nOut\nG\nLeague\n-\nOn\nAssignment\nMobley,\nEvan\nProbable\nInjury/Illness\n-\nLeft\nGreat\nToe\nSprain\nPorter\nJr.,\nCraig\nOut\nInjury/Illness\n-\nIllness\nThomas,\nMeleek\nDoubtful\nInjury/Illness\n-\nIllness\nTomlin,\nNae'Qwan\nOut\nInjury/Illness\n-\nLow\nBack\nStress\nReaction",
       "players": [
         {
           "name_candidate": "Diop, Khalifa",
@@ -682,8 +682,8 @@
         },
         {
           "name_candidate": "Thomas, Meleek",
-          "status": "Questionable",
-          "status_raw": "Questionable",
+          "status": "Doubtful",
+          "status_raw": "Doubtful",
           "reason_text": "Injury/Illness -Illness",
           "source_line_start": 25,
           "source_status_line": 27,
@@ -719,7 +719,7 @@
       "home": "MIA",
       "team": "MIA",
       "status": "reported_raw",
-      "raw_text": "Antetokounmpo,\nGiannis\nQuestionable\nInjury/Illness\n-\nLeft\nToe\nSoreness\nDonaldson,\nTre\nOut\nG\nLeague\n-\nTwo-\nWay\nGoldin,\nVladislav\nOut\nG\nLeague\n-\nTwo-\nWay\nThompson,\nKlay\nQuestionable\nInjury/Illness\n-\nLeft\nAnkle\nSprain",
+      "raw_text": "Antetokounmpo,\nGiannis\nQuestionable\nInjury/Illness\n-\nLeft\nToe\nSoreness\nDonaldson,\nTre\nOut\nG\nLeague\n-\nTwo-\nWay\nGoldin,\nVladislav\nOut\nG\nLeague\n-\nTwo-\nWay\nThompson,\nKlay\nAvailable\nInjury/Illness\n-\nLeft\nAnkle\nSprain",
       "players": [
         {
           "name_candidate": "Antetokounmpo, Giannis",
@@ -765,8 +765,8 @@
         },
         {
           "name_candidate": "Thompson, Klay",
-          "status": "Questionable",
-          "status_raw": "Questionable",
+          "status": "Available",
+          "status_raw": "Available",
           "reason_text": "Injury/Illness -Left Ankle Sprain",
           "source_line_start": 25,
           "source_status_line": 27,
@@ -2066,6 +2066,6 @@
     "Parsing completeness is not roster coverage, verified identity, personal impact assessment or recommendation.",
     "Only statuses explicitly present in the official source are represented. An omitted player is not inferred healthy."
   ],
-  "source_snapshot_sha256": "d36e7d541c7d810e2f4b7b05692ce9914af1a0719d1e6c5bf97401cfdb6ca759",
+  "source_snapshot_sha256": "cb39ff11d3e78d5292adaf52faead961b1a717a994db4ae4412590335f59e770",
   "raw_report_linked": true
 }

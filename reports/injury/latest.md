@@ -1,6 +1,6 @@
 # Automatischer offizieller Personalstand
 
-Pruefzeit UTC: 2026-12-10T17:50:08.200335+00:00
+Pruefzeit UTC: 2026-12-10T18:54:29.930867+00:00
 Erfassung: captured_raw
 Keine Personalkorrektur, Empfehlung oder Wettfreigabe.
 
@@ -8,8 +8,8 @@ Tagesbericht ergaenzt: True
 
 [Letzter gesicherter Stand, nicht als neuer Abruf zu verstehen](last_good.json)
 
-Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-10_12_45PM.pdf
-Berichtszeit UTC: 2026-12-10T17:45:00+00:00
+Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-10_01_45PM.pdf
+Berichtszeit UTC: 2026-12-10T18:45:00+00:00
 
 ## 2026-12-10 CHI@ORL CHI
 Quellenstatus: reported_raw
@@ -384,7 +384,7 @@ Injury/Illness
 Illness
 Thomas,
 Meleek
-Questionable
+Doubtful
 Injury/Illness
 -
 Illness
@@ -427,7 +427,7 @@ Two-
 Way
 Thompson,
 Klay
-Questionable
+Available
 Injury/Illness
 -
 Left

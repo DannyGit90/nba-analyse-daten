@@ -1,10 +1,10 @@
 # Strukturierte Spielerstatus-Daten
 
-Verarbeitungszeit UTC: 2026-12-10T17:50:08.567142+00:00
+Verarbeitungszeit UTC: 2026-12-10T18:54:30.547502+00:00
 Ausfuehrung erfolgreich: True
 Namenskandidaten ohne verifizierte Spieler-ID. Keine Rollenbewertung oder Wettfreigabe.
 
-Quellenzeit UTC: 2026-12-10T17:45:00+00:00
+Quellenzeit UTC: 2026-12-10T18:45:00+00:00
 Datensaetze: 121; ungeklaerte Abschnitte: 0
 [Vollstaendige Datensaetze und Originaltext](players_latest.json) | [Quellbericht](latest.json)
 
@@ -110,7 +110,7 @@ Offene Parserbefunde: keine
 | Diop, Khalifa | Out | G League -On Assignment |
 | Mobley, Evan | Probable | Injury/Illness -Left Great Toe Sprain |
 | Porter Jr., Craig | Out | Injury/Illness -Illness |
-| Thomas, Meleek | Questionable | Injury/Illness -Illness |
+| Thomas, Meleek | Doubtful | Injury/Illness -Illness |
 | Tomlin, Nae&#x27;Qwan | Out | Injury/Illness -Low Back Stress Reaction |
 
 ## 2026-12-10 CLE MIA MIA
@@ -122,7 +122,7 @@ Offene Parserbefunde: keine
 | Antetokounmpo, Giannis | Questionable | Injury/Illness -Left Toe Soreness |
 | Donaldson, Tre | Out | G League -Two-Way |
 | Goldin, Vladislav | Out | G League -Two-Way |
-| Thompson, Klay | Questionable | Injury/Illness -Left Ankle Sprain |
+| Thompson, Klay | Available | Injury/Illness -Left Ankle Sprain |
 
 ## 2026-12-10 NOP BKN NOP
 Quellenstatus: reported_raw; Parser vollstaendig: True
