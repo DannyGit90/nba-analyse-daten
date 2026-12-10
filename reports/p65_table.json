@@ -1,17 +1,17 @@
 {
-  "generated_at_utc": "2026-12-10T03:20:10.058797+00:00",
+  "generated_at_utc": "2026-12-10T07:18:10.346229+00:00",
   "protocol": "season-prior10-paper-v1",
   "schema": "p65-table-v1",
-  "created_at_utc": "2026-12-10T03:20:58.498909+00:00",
+  "created_at_utc": "2026-12-10T07:19:18.351198+00:00",
   "betting_release": false,
   "recommendation": null,
   "threshold": 0.65,
   "target_ev": 0.03,
   "summary": {
-    "offers_total": 72,
-    "offers_computed": 72,
+    "offers_total": 78,
+    "offers_computed": 78,
     "offers_not_computed": 0,
-    "selections_at_or_above_threshold": 9,
+    "selections_at_or_above_threshold": 10,
     "highest_computed_p": {
       "p": 0.8482758620689655,
       "game": "MIN@SAC",
@@ -32,14 +32,38 @@
       "p_consistent": true,
       "best_odds": 1.2358490566037736,
       "best_bookmakers": [
-        "DraftKings"
+        "Draft Kings"
       ],
       "providers": 1,
       "odds_needed_ev_above_zero": 1.178861788617886,
       "odds_needed_ev_target": 1.2142276422764227,
       "odds_minus_needed": 0.0569872679858876,
       "ev_at_best_odds": 0.04834092387768396,
-      "price_age_minutes_max": 0.5376505666666667,
+      "price_age_minutes_max": 0.90537415,
+      "price_time_known": false,
+      "rules_verified": false,
+      "integer_line": false
+    },
+    {
+      "game_id": "0022601226",
+      "start_berlin": "11.12. 04:30",
+      "started": false,
+      "game": "HOU bei LAC",
+      "market": "moneyline",
+      "selection": "HOU",
+      "line": null,
+      "p_paper": 0.7732758620689655,
+      "p_consistent": true,
+      "best_odds": 1.2439024390243902,
+      "best_bookmakers": [
+        "Draft Kings"
+      ],
+      "providers": 1,
+      "odds_needed_ev_above_zero": 1.2931995540691192,
+      "odds_needed_ev_target": 1.331995540691193,
+      "odds_minus_needed": -0.049297115044729,
+      "ev_at_best_odds": -0.038120269133725904,
+      "price_age_minutes_max": 0.90537415,
       "price_time_known": false,
       "rules_verified": false,
       "integer_line": false
@@ -56,14 +80,14 @@
       "p_consistent": true,
       "best_odds": 1.4184100418410042,
       "best_bookmakers": [
-        "DraftKings"
+        "Draft Kings"
       ],
       "providers": 1,
       "odds_needed_ev_above_zero": 1.3615023474178403,
       "odds_needed_ev_target": 1.4023474178403756,
       "odds_minus_needed": 0.0569076944231639,
       "ev_at_best_odds": 0.041797720386668624,
-      "price_age_minutes_max": 0.5376505666666667,
+      "price_age_minutes_max": 0.90537415,
       "price_time_known": false,
       "rules_verified": false,
       "integer_line": false
@@ -74,20 +98,20 @@
       "started": false,
       "game": "DEN bei GSW",
       "market": "total",
-      "selection": "Unter 232.5",
-      "line": 232.5,
-      "p_paper": 0.7293103448275862,
+      "selection": "Unter 231.5",
+      "line": 231.5,
+      "p_paper": 0.721551724137931,
       "p_consistent": true,
-      "best_odds": 1.8695652173913042,
+      "best_odds": 1.9090909090909092,
       "best_bookmakers": [
-        "DraftKings"
+        "Draft Kings"
       ],
       "providers": 1,
-      "odds_needed_ev_above_zero": 1.3711583924349882,
-      "odds_needed_ev_target": 1.412293144208038,
-      "odds_minus_needed": 0.49840682495631605,
-      "ev_at_best_odds": 0.36349325337331306,
-      "price_age_minutes_max": 0.5376505666666667,
+      "odds_needed_ev_above_zero": 1.3859020310633214,
+      "odds_needed_ev_target": 1.4274790919952212,
+      "odds_minus_needed": 0.5231888780275877,
+      "ev_at_best_odds": 0.37750783699059554,
+      "price_age_minutes_max": 0.90537415,
       "price_time_known": false,
       "rules_verified": false,
       "integer_line": false
@@ -104,14 +128,14 @@
       "p_consistent": true,
       "best_odds": 1.8928571428571428,
       "best_bookmakers": [
-        "DraftKings"
+        "Draft Kings"
       ],
       "providers": 1,
       "odds_needed_ev_above_zero": 1.419828641370869,
       "odds_needed_ev_target": 1.462423500611995,
       "odds_minus_needed": 0.47302850148627384,
       "ev_at_best_odds": 0.333158866995074,
-      "price_age_minutes_max": 0.5376505666666667,
+      "price_age_minutes_max": 0.90537415,
       "price_time_known": false,
       "rules_verified": false,
       "integer_line": false
@@ -128,14 +152,14 @@
       "p_consistent": true,
       "best_odds": 1.2906976744186047,
       "best_bookmakers": [
-        "DraftKings"
+        "Draft Kings"
       ],
       "providers": 1,
       "odds_needed_ev_above_zero": 1.4320987654320987,
       "odds_needed_ev_target": 1.4750617283950618,
       "odds_minus_needed": -0.14140109101349396,
       "ev_at_best_odds": -0.09873696872493976,
-      "price_age_minutes_max": 0.5376505666666667,
+      "price_age_minutes_max": 0.90537415,
       "price_time_known": false,
       "rules_verified": false,
       "integer_line": false
@@ -152,14 +176,14 @@
       "p_consistent": true,
       "best_odds": 1.3610108303249098,
       "best_bookmakers": [
-        "DraftKings"
+        "Draft Kings"
       ],
       "providers": 1,
       "odds_needed_ev_above_zero": 1.4739517153748414,
       "odds_needed_ev_target": 1.5181702668360866,
       "odds_minus_needed": -0.1129408850499316,
       "ev_at_best_odds": -0.07662454873646218,
-      "price_age_minutes_max": 0.5376505666666667,
+      "price_age_minutes_max": 0.90537415,
       "price_time_known": false,
       "rules_verified": false,
       "integer_line": false
@@ -176,14 +200,14 @@
       "p_consistent": true,
       "best_odds": 1.5076142131979695,
       "best_bookmakers": [
-        "DraftKings"
+        "Draft Kings"
       ],
       "providers": 1,
       "odds_needed_ev_above_zero": 1.5006468305304008,
       "odds_needed_ev_target": 1.5456662354463129,
       "odds_minus_needed": 0.006967382667568689,
       "ev_at_best_odds": 0.0046429196569228726,
-      "price_age_minutes_max": 0.5376505666666667,
+      "price_age_minutes_max": 0.90537415,
       "price_time_known": false,
       "rules_verified": false,
       "integer_line": false
@@ -200,14 +224,14 @@
       "p_consistent": true,
       "best_odds": 1.9090909090909092,
       "best_bookmakers": [
-        "DraftKings"
+        "Draft Kings"
       ],
       "providers": 1,
       "odds_needed_ev_above_zero": 1.5323645970937911,
       "odds_needed_ev_target": 1.5783355350066048,
       "odds_minus_needed": 0.37672631199711804,
       "ev_at_best_odds": 0.24584639498432614,
-      "price_age_minutes_max": 0.5376505666666667,
+      "price_age_minutes_max": 0.90537415,
       "price_time_known": false,
       "rules_verified": false,
       "integer_line": false
@@ -224,14 +248,14 @@
       "p_consistent": true,
       "best_odds": 1.9090909090909092,
       "best_bookmakers": [
-        "DraftKings"
+        "Draft Kings"
       ],
       "providers": 1,
       "odds_needed_ev_above_zero": 1.5384615384615383,
       "odds_needed_ev_target": 1.5846153846153845,
       "odds_minus_needed": 0.37062937062937085,
       "ev_at_best_odds": 0.24090909090909096,
-      "price_age_minutes_max": 0.5376505666666667,
+      "price_age_minutes_max": 0.90537415,
       "price_time_known": false,
       "rules_verified": false,
       "integer_line": false
