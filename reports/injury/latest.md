@@ -1,6 +1,6 @@
 # Automatischer offizieller Personalstand
 
-Pruefzeit UTC: 2026-12-09T23:42:58.620440+00:00
+Pruefzeit UTC: 2026-12-10T00:48:38.581577+00:00
 Erfassung: captured_raw
 Keine Personalkorrektur, Empfehlung oder Wettfreigabe.
 
@@ -8,8 +8,8 @@ Tagesbericht ergaenzt: True
 
 [Letzter gesicherter Stand, nicht als neuer Abruf zu verstehen](last_good.json)
 
-Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-09_06_30PM.pdf
-Berichtszeit UTC: 2026-12-09T23:30:00+00:00
+Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-09_07_45PM.pdf
+Berichtszeit UTC: 2026-12-10T00:45:00+00:00
 
 ## 2026-12-10 CHI@ORL CHI
 Quellenstatus: reported_raw
@@ -706,19 +706,98 @@ MCL
 Sprain</pre>
 
 ## 2026-12-10 OKC@PHX OKC
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Holmgren,
+Chet
+Out
+Injury/Illness
+-
+Right
+Knee/
+Injury
+Recovery
+Sorber,
+Thomas
+Out
+Injury/Illness
+-
+Right
+Knee
+Surgery
+Wallace,
+Cason
+Out
+Injury/Illness
+-
+Left
+Shoulder
+Surgery
+Williams,
+Jalen
+Out
+Injury/Illness
+-
+Left
+Ankle
+Surgery
+Williams,
+Jaylin
+Out
+Injury/Illness
+-
+Low
+Back
+Spasms</pre>
 
 ## 2026-12-10 OKC@PHX PHX
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Williams,
+Mark
+Out
+Injury/Illness
+-
+Left
+Shoulder
+Surgery</pre>
 
 ## 2026-12-10 DEN@GSW DEN
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Holmes
+II,
+DaRon
+Out
+G
+League
+-
+On
+Assignment
+Hopkins,
+Bryce
+Out
+G
+League
+-
+Two-
+Way
+Jones,
+Spencer
+Out
+Injury/Illness
+-
+Left
+Thumb
+Sprain
+Whitmore,
+Cam
+Out
+G
+League
+-
+Two-
+Way</pre>
 
 ## 2026-12-10 DEN@GSW GSW
 Quellenstatus: reported_raw
@@ -742,9 +821,6 @@ Injury/Illness
 Left
 Patellar
 Tendon
-
-
-
 Repair
 /
 Surgery
@@ -782,11 +858,6 @@ Quellenstatus: not_submitted
 <pre>NOT YET SUBMITTED</pre>
 
 ## 2026-12-10 UTA@LAL LAL
-Quellenstatus: not_submitted
-
-<pre>NOT YET SUBMITTED</pre>
-
-## 2026-12-10 HOU@LAC HOU
 Quellenstatus: not_submitted
 
 <pre>NOT YET SUBMITTED</pre>

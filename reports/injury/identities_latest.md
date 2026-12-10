@@ -1,11 +1,11 @@
 # Spieler-ID-Zuordnungen
 
-Verarbeitungszeit UTC: 2026-12-09T23:43:01.337332+00:00
+Verarbeitungszeit UTC: 2026-12-10T00:48:41.890568+00:00
 Ausfuehrung erfolgreich: True
 Datenbankabgleich, keine sportliche Bewertung und keine Wettfreigabe.
 
-Datensaetze: 79; zugeordnet: 72; offen: 7
-Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 9
+Datensaetze: 89; zugeordnet: 82; offen: 7
+Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 5
 [Quellen und Abgleichdetails](identities_latest.json) | [Spielerstatus](players_latest.md)
 
 | Spieltag ET / Partie / Team | Namenskandidat | Datenbankname | Spieler-ID (DB) | Abgleichstatus | Kaderdatum |
@@ -85,6 +85,16 @@ Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 9
 | 2026-12-10 TOR MIL TOR | McCullar Jr., Kevin | Kevin McCullar Jr. | 1641755 | unique_exact_name_and_prior_team_reference | 2026-12-08 |
 | 2026-12-10 TOR MIL TOR | Smith, Malachi | Malachi Smith | 1641869 | unique_exact_name_and_prior_team_reference | 2026-12-08 |
 | 2026-12-10 TOR MIL MIL | Turner, Myles | Myles Turner | 1626167 | unique_exact_name_and_prior_team_reference | 2026-12-08 |
+| 2026-12-10 OKC PHX OKC | Holmgren, Chet | Chet Holmgren | 1631096 | unique_exact_name_and_prior_team_reference | 2026-12-08 |
+| 2026-12-10 OKC PHX OKC | Sorber, Thomas | Thomas Sorber | 1642850 | unique_exact_name_and_prior_team_reference | 2026-12-08 |
+| 2026-12-10 OKC PHX OKC | Wallace, Cason | Cason Wallace | 1641717 | unique_exact_name_and_prior_team_reference | 2026-12-08 |
+| 2026-12-10 OKC PHX OKC | Williams, Jalen | Jalen Williams | 1631114 | unique_exact_name_and_prior_team_reference | 2026-12-08 |
+| 2026-12-10 OKC PHX OKC | Williams, Jaylin | Jaylin Williams | 1631119 | unique_exact_name_and_prior_team_reference | 2026-12-08 |
+| 2026-12-10 OKC PHX PHX | Williams, Mark | Mark Williams | 1631109 | unique_exact_name_and_prior_team_reference | 2026-12-08 |
+| 2026-12-10 DEN GSW DEN | Holmes II, DaRon | DaRon Holmes II | 1641747 | unique_exact_name_and_prior_team_reference | 2026-12-08 |
+| 2026-12-10 DEN GSW DEN | Hopkins, Bryce | Bryce Hopkins | 1643624 | unique_exact_name_and_prior_team_reference | 2026-12-08 |
+| 2026-12-10 DEN GSW DEN | Jones, Spencer | Spencer Jones | 1642461 | unique_exact_name_and_prior_team_reference | 2026-12-08 |
+| 2026-12-10 DEN GSW DEN | Whitmore, Cam | Cam Whitmore | 1641715 | unique_exact_name_and_prior_team_reference | 2026-12-08 |
 | 2026-12-10 DEN GSW GSW | Butler III, Jimmy | Jimmy Butler III | 202710 | unique_exact_name_and_prior_team_reference | 2026-12-08 |
 | 2026-12-10 DEN GSW GSW | Moody, Moses | Moses Moody | 1630541 | unique_exact_name_and_prior_team_reference | 2026-12-08 |
 | 2026-12-10 DEN GSW GSW | Payton II, Gary | Gary Payton II | 1627780 | unique_exact_name_and_prior_team_reference | 2026-12-08 |
