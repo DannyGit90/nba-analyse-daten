@@ -1,21 +1,21 @@
 # NBA-Tagesbericht 2026-12-10
 
-Bericht erstellt: 2026-12-10T04:20:42+01:00 (Europe/Berlin).
-Laufbeginn UTC: 2026-12-10T03:19:46+00:00.
+Bericht erstellt: 2026-12-10T08:18:41+01:00 (Europe/Berlin).
+Laufbeginn UTC: 2026-12-10T07:17:50+00:00.
 
 ## Betriebsstand
 
 Workflow vor Veroeffentlichung: success.
-Quellstand UTC: 2026-12-10T03:20:10.058797+00:00.
+Quellstand UTC: 2026-12-10T07:18:10.346229+00:00.
 Health-Status: ready_paper_only.
 
 Keine Echtgeldfreigabe. Papierberechnung ist keine abgeschlossene fachliche Bewertung.
 
 ## Erfassung und Berechnung
 
-Anstehende Spiele laut Quelle: 12.
-Prognosen: 12; uebersprungen: 0.
-Referenzangebote: 72; experimentell berechnet: 72.
+Anstehende Spiele laut Quelle: 13.
+Prognosen: 13; uebersprungen: 0.
+Referenzangebote: 78; experimentell berechnet: 78.
 
 Der Umfang folgt dem gespeicherten Lauf; der Bericht erfindet keine vollstaendige Alternativmarktabdeckung.
 
@@ -35,6 +35,7 @@ Der Umfang folgt dem gespeicherten Lauf; der Bericht erfindet keine vollstaendig
 | 11.12. 04:00 | DEN bei GSW | 6 | 2/2 Papierberechnungen; Bewertung: nicht dokumentiert | 2/2 Papierberechnungen; Bewertung: nicht dokumentiert | 2/2 Papierberechnungen; Bewertung: nicht dokumentiert |
 | 11.12. 04:00 | UTA bei LAL | 6 | 2/2 Papierberechnungen; Bewertung: nicht dokumentiert | 2/2 Papierberechnungen; Bewertung: nicht dokumentiert | 2/2 Papierberechnungen; Bewertung: nicht dokumentiert |
 | 11.12. 04:00 | MIN bei SAC | 6 | 2/2 Papierberechnungen; Bewertung: nicht dokumentiert | 2/2 Papierberechnungen; Bewertung: nicht dokumentiert | 2/2 Papierberechnungen; Bewertung: nicht dokumentiert |
+| 11.12. 04:30 | HOU bei LAC | 6 | 2/2 Papierberechnungen; Bewertung: nicht dokumentiert | 2/2 Papierberechnungen; Bewertung: nicht dokumentiert | 2/2 Papierberechnungen; Bewertung: nicht dokumentiert |
 
 ## Fachlicher Abschluss
 
@@ -46,29 +47,3 @@ Detaildaten: [Marktindex](../chat_index.json), [Pruefstand](../pipeline_readines
 
 Der Tagesbericht dokumentiert den gespeicherten Lauf, nicht die erfolgreiche Ausfuehrung noch fehlender Analyseschritte.
 Ein fehlerhafter Lauf bleibt fehlerhaft; die Veroeffentlichung setzt seinen Status nicht auf erfolgreich.
-
-## Automatischer Personalstand
-
-Separater Abruf UTC: 2026-12-10T04:25:52.784488+00:00; Quellenstatus: captured_raw.
-Berichtszeit UTC: 2026-12-10T04:15:00+00:00.
-Ergaenzt den bestehenden Berichtsstand; keine neue Prognose- oder Preispruefung.
-Berichtsabschnitte eingelesen; Teamzuordnung siehe Tabelle. Spielerbezogene Bewertung offen.
-[Personalbelege und Quellzeit](../injury/latest.md) | [Maschinenlesbare Belege](../injury/latest.json)
-
-| Begegnung | Auswaertsteam | Heimteam |
-|---|---|---|
-| NYK bei CHA | reported_raw | reported_raw |
-| CHI bei ORL | reported_raw | reported_raw |
-| IND bei WAS | reported_raw | reported_raw |
-| DET bei PHI | reported_raw | reported_raw |
-| NOP bei BKN | reported_raw | reported_raw |
-| CLE bei MIA | reported_raw | reported_raw |
-| TOR bei MIL | reported_raw | reported_raw |
-| POR bei DAL | reported_raw | reported_raw |
-| OKC bei PHX | reported_raw | reported_raw |
-| DEN bei GSW | reported_raw | reported_raw |
-| UTA bei LAL | reported_raw | reported_raw |
-| MIN bei SAC | reported_raw | reported_raw |
-
-not_submitted bedeutet nicht eingereicht, nicht gesund. reported_raw bedeutet nur Quelltext zugeordnet.
-Fehlende, alte oder nicht eindeutig zuordenbare Personalbelege sperren keine unabhaengige Quotenfassung.
