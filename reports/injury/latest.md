@@ -1,6 +1,6 @@
 # Automatischer offizieller Personalstand
 
-Pruefzeit UTC: 2026-12-10T00:48:38.581577+00:00
+Pruefzeit UTC: 2026-12-10T02:38:03.156734+00:00
 Erfassung: captured_raw
 Keine Personalkorrektur, Empfehlung oder Wettfreigabe.
 
@@ -8,8 +8,8 @@ Tagesbericht ergaenzt: True
 
 [Letzter gesicherter Stand, nicht als neuer Abruf zu verstehen](last_good.json)
 
-Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-09_07_45PM.pdf
-Berichtszeit UTC: 2026-12-10T00:45:00+00:00
+Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-09_09_30PM.pdf
+Berichtszeit UTC: 2026-12-10T02:30:00+00:00
 
 ## 2026-12-10 CHI@ORL CHI
 Quellenstatus: reported_raw
@@ -843,29 +843,233 @@ With
 Team</pre>
 
 ## 2026-12-10 MIN@SAC MIN
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Ball,
+LaMelo
+Out
+Injury/Illness
+-
+Left
+Ankle
+Sprain
+Beringer,
+Joan
+Questionable
+Injury/Illness
+-
+Left
+Knee
+Soreness
+Clark,
+Jaylen
+Out
+Injury/Illness
+-
+Right
+Hamstring
+Strain
+DiVincenzo,
+Donte
+Out
+Injury/Illness
+-
+Right
+Achilles
+Tendon
+Repair
+/
+Surgery
+Edwards,
+Anthony
+Out
+Injury/Illness
+-
+Right
+Knee
+Arthroscopy
+Shannon
+Jr,
+Terrence
+Questionable
+Injury/Illness
+-
+Left
+Knee
+Contusion
+/
+Bone
+Bruise
+Zikarsky,
+Rocco
+Out
+G
+League
+-
+Two-
+Way</pre>
 
 ## 2026-12-10 MIN@SAC SAC
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>LaVine,
+Zach
+Out
+Injury/Illness
+-
+Right
+Patellofemoral
+Pain
+Syndrome
+Mogbo,
+Jonathan
+Out
+G
+League
+-
+Two-
+Way
+Pedulla,
+Sean
+Out
+G
+League
+-
+Two-
+Way
+Simmons,
+Ben
+Out
+Injury/Illness
+-
+Right
+Achilles
+Tendon
+Repair
+/
+Surgery</pre>
 
 ## 2026-12-10 UTA@LAL UTA
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Aidoo,
+Jonas
+Out
+G
+League
+-
+Two-
+Way
+Bufkin,
+Kobe
+Out
+G
+League
+-
+Two-
+Way
+Green,
+Josh
+Out
+Injury/Illness
+-
+Right
+Ankle
+Sprain
+Ingram,
+Harrison
+Out
+G
+League
+-
+Two-
+Way
+Jackson
+Jr.,
+Jaren
+Out
+Injury/Illness
+-
+Right
+MCL
+Tear
+Markkanen,
+Lauri
+Questionable
+Injury/Illness
+-
+Right
+Hand
+Fracture
+Mykhailiuk,
+Svi
+Out
+Injury/Illness
+-
+Left
+Calf
+Strain</pre>
 
 ## 2026-12-10 UTA@LAL LAL
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Doncic,
+Luka
+Out
+Injury/Illness
+-
+Right
+Calf
+Contusion
+Grimes,
+Quentin
+Available
+Injury/Illness
+-
+Right
+Finger
+Splint
+Thiero,
+Adou
+Questionable
+Injury/Illness
+-
+Illness</pre>
 
 ## 2026-12-10 HOU@LAC LAC
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Beal,
+Bradley
+Out
+Injury/Illness
+-
+Right
+Knee
+Injury
+Management
+Miller,
+Jordan
+Out
+Injury/Illness
+-
+Left
+Rotator
+Cuff
+Surgery
+Niederhauser,
+Yanic
+Konan
+Questionable
+Injury/Illness
+-
+Right
+Toe
+Injury
+
+
+
+Management</pre>
 ## Strukturierte Spielerstatus-Daten
 
 [Spielerstatus-Bericht](players_latest.md) | [Datensaetze](players_latest.json)

@@ -1,11 +1,11 @@
 # Spieler-ID-Zuordnungen
 
-Verarbeitungszeit UTC: 2026-12-10T00:48:41.890568+00:00
+Verarbeitungszeit UTC: 2026-12-10T02:38:07.014996+00:00
 Ausfuehrung erfolgreich: True
 Datenbankabgleich, keine sportliche Bewertung und keine Wettfreigabe.
 
-Datensaetze: 89; zugeordnet: 82; offen: 7
-Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 5
+Datensaetze: 113; zugeordnet: 104; offen: 9
+Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 0
 [Quellen und Abgleichdetails](identities_latest.json) | [Spielerstatus](players_latest.md)
 
 | Spieltag ET / Partie / Team | Namenskandidat | Datenbankname | Spieler-ID (DB) | Abgleichstatus | Kaderdatum |
@@ -99,6 +99,30 @@ Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 5
 | 2026-12-10 DEN GSW GSW | Moody, Moses | Moses Moody | 1630541 | unique_exact_name_and_prior_team_reference | 2026-12-08 |
 | 2026-12-10 DEN GSW GSW | Payton II, Gary | Gary Payton II | 1627780 | unique_exact_name_and_prior_team_reference | 2026-12-08 |
 | 2026-12-10 DEN GSW GSW | Porzingis, Kristaps | - | - | name_not_found | - |
+| 2026-12-10 MIN SAC MIN | Ball, LaMelo | LaMelo Ball | 1630163 | unique_exact_name_and_prior_team_reference | 2026-12-08 |
+| 2026-12-10 MIN SAC MIN | Beringer, Joan | Joan Beringer | 1642866 | unique_exact_name_and_prior_team_reference | 2026-12-08 |
+| 2026-12-10 MIN SAC MIN | Clark, Jaylen | Jaylen Clark | 1641740 | unique_exact_name_and_prior_team_reference | 2026-12-08 |
+| 2026-12-10 MIN SAC MIN | DiVincenzo, Donte | Donte DiVincenzo | 1628978 | unique_exact_name_and_prior_team_reference | 2026-12-08 |
+| 2026-12-10 MIN SAC MIN | Edwards, Anthony | Anthony Edwards | 1630162 | unique_exact_name_and_prior_team_reference | 2026-12-08 |
+| 2026-12-10 MIN SAC MIN | Shannon Jr, Terrence | Terrence Shannon Jr | 1630545 | unique_exact_name_and_prior_team_reference | 2026-12-08 |
+| 2026-12-10 MIN SAC MIN | Zikarsky, Rocco | Rocco Zikarsky | 1642911 | unique_exact_name_and_prior_team_reference | 2026-12-08 |
+| 2026-12-10 MIN SAC SAC | LaVine, Zach | Zach LaVine | 203897 | unique_exact_name_and_prior_team_reference | 2026-12-08 |
+| 2026-12-10 MIN SAC SAC | Mogbo, Jonathan | Jonathan Mogbo | 1642367 | unique_exact_name_and_prior_team_reference | 2026-12-08 |
+| 2026-12-10 MIN SAC SAC | Pedulla, Sean | Sean Pedulla | 1642951 | unique_exact_name_and_prior_team_reference | 2026-12-08 |
+| 2026-12-10 MIN SAC SAC | Simmons, Ben | Ben Simmons | 1627732 | unique_exact_name_and_prior_team_reference | 2026-12-08 |
+| 2026-12-10 UTA LAL UTA | Aidoo, Jonas | Jonas Aidoo | 1643265 | unique_exact_name_and_prior_team_reference | 2026-12-08 |
+| 2026-12-10 UTA LAL UTA | Bufkin, Kobe | Kobe Bufkin | 1641723 | unique_exact_name_and_prior_team_reference | 2026-12-08 |
+| 2026-12-10 UTA LAL UTA | Green, Josh | Josh Green | 1630182 | unique_exact_name_and_prior_team_reference | 2026-12-08 |
+| 2026-12-10 UTA LAL UTA | Ingram, Harrison | Harrison Ingram | 1631127 | unique_exact_name_and_prior_team_reference | 2026-12-08 |
+| 2026-12-10 UTA LAL UTA | Jackson Jr., Jaren | Jaren Jackson Jr. | 1628991 | unique_exact_name_and_prior_team_reference | 2026-12-08 |
+| 2026-12-10 UTA LAL UTA | Markkanen, Lauri | Lauri Markkanen | 1628374 | unique_exact_name_and_prior_team_reference | 2026-12-08 |
+| 2026-12-10 UTA LAL UTA | Mykhailiuk, Svi | Svi Mykhailiuk | 1629004 | unique_exact_name_and_prior_team_reference | 2026-12-08 |
+| 2026-12-10 UTA LAL LAL | Doncic, Luka | - | - | ambiguous_name | - |
+| 2026-12-10 UTA LAL LAL | Grimes, Quentin | Quentin Grimes | 1629656 | unique_exact_name_and_prior_team_reference | 2026-12-08 |
+| 2026-12-10 UTA LAL LAL | Thiero, Adou | Adou Thiero | 1642876 | unique_exact_name_and_prior_team_reference | 2026-12-08 |
+| 2026-12-10 HOU LAC LAC | Beal, Bradley | Bradley Beal | 203078 | unique_exact_name_and_prior_team_reference | 2026-12-08 |
+| 2026-12-10 HOU LAC LAC | Miller, Jordan | Jordan Miller | 1641757 | unique_exact_name_and_prior_team_reference | 2026-12-08 |
+| 2026-12-10 HOU LAC LAC | Niederhauser, Yanic Konan | - | - | name_not_found | - |
 
 Only named source records are matched, not all roster players. Missing source entries do not mean healthy.
 Database matches use the exact policy from 5a and earlier dated team references; not independent identity-registry or historical publication verification.
