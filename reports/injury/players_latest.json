@@ -1,12 +1,12 @@
 {
   "schema": "personnel-records-v1",
-  "generated_at_utc": "2026-12-10T21:58:57.654887+00:00",
+  "generated_at_utc": "2026-12-10T22:51:32.480930+00:00",
   "execution_ok": true,
-  "source": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-10_04_45PM.pdf",
-  "source_checked_at_utc": "2026-12-10T21:58:56.346375+00:00",
-  "source_published_at_utc": "2026-12-10T21:45:00+00:00",
-  "source_retrieved_at_utc": "2026-12-10T21:58:56.346375+00:00",
-  "source_pdf_sha256": "09b84e6024c54d7cc7c5175cf16511da3e9c04f45deab5cac6db030b69112649",
+  "source": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-10_05_45PM.pdf",
+  "source_checked_at_utc": "2026-12-10T22:51:31.390225+00:00",
+  "source_published_at_utc": "2026-12-10T22:45:00+00:00",
+  "source_retrieved_at_utc": "2026-12-10T22:51:31.390225+00:00",
+  "source_pdf_sha256": "aed58bd9169e7d57be0b3c52356ccac762bacdee9fb4b48779ef7ae7dea233af",
   "sections": [
     {
       "game_date_et": "2026-12-10",
@@ -291,12 +291,12 @@
       "home": "PHI",
       "team": "PHI",
       "status": "reported_raw",
-      "raw_text": "Bona,\nAdem\nProbable\nInjury/Illness\n-\nCervical\nSpine\nSoreness\nBrown,\nJaylen\nOut\nInjury/Illness\n-\nLeft\nHamstring\nInjury\nManagement\nHukporti,\nAriel\nOut\nInjury/Illness\n-\nRight\nAchilles\nTendon\nRupture\n/\nTear\nWade,\nDean\nOut\nInjury/Illness\n-\nLeft\nHamstring\nInjury\nManagement;\nIllness",
+      "raw_text": "Bona,\nAdem\nAvailable\nInjury/Illness\n-\nCervical\nSpine\nSoreness\nBrown,\nJaylen\nOut\nInjury/Illness\n-\nLeft\nHamstring\nInjury\nManagement\nHukporti,\nAriel\nOut\nInjury/Illness\n-\nRight\nAchilles\nTendon\nRupture\n/\nTear\nWade,\nDean\nOut\nInjury/Illness\n-\nLeft\nHamstring\nInjury\nManagement;\nIllness",
       "players": [
         {
           "name_candidate": "Bona, Adem",
-          "status": "Probable",
-          "status_raw": "Probable",
+          "status": "Available",
+          "status_raw": "Available",
           "reason_text": "Injury/Illness -Cervical Spine Soreness",
           "source_line_start": 1,
           "source_status_line": 3,
@@ -2082,6 +2082,6 @@
     "Parsing completeness is not roster coverage, verified identity, personal impact assessment or recommendation.",
     "Only statuses explicitly present in the official source are represented. An omitted player is not inferred healthy."
   ],
-  "source_snapshot_sha256": "97816e12130a98d5f2baf3e265ddbf801e630d58ade3120a98f5fa3914eff709",
+  "source_snapshot_sha256": "bfe0b9949a335a0e01b9d29d5c8381b8440788f7df67765962c1f72c396b878e",
   "raw_report_linked": true
 }

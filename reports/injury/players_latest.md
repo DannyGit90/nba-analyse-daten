@@ -1,10 +1,10 @@
 # Strukturierte Spielerstatus-Daten
 
-Verarbeitungszeit UTC: 2026-12-10T21:58:57.654887+00:00
+Verarbeitungszeit UTC: 2026-12-10T22:51:32.480930+00:00
 Ausfuehrung erfolgreich: True
 Namenskandidaten ohne verifizierte Spieler-ID. Keine Rollenbewertung oder Wettfreigabe.
 
-Quellenzeit UTC: 2026-12-10T21:45:00+00:00
+Quellenzeit UTC: 2026-12-10T22:45:00+00:00
 Datensaetze: 123; ungeklaerte Abschnitte: 0
 [Vollstaendige Datensaetze und Originaltext](players_latest.json) | [Quellbericht](latest.json)
 
@@ -52,7 +52,7 @@ Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
-| Bona, Adem | Probable | Injury/Illness -Cervical Spine Soreness |
+| Bona, Adem | Available | Injury/Illness -Cervical Spine Soreness |
 | Brown, Jaylen | Out | Injury/Illness -Left Hamstring Injury Management |
 | Hukporti, Ariel | Out | Injury/Illness -Right Achilles Tendon Rupture / Tear |
 | Wade, Dean | Out | Injury/Illness -Left Hamstring Injury Management; Illness |

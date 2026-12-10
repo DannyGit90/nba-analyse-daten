@@ -1,6 +1,6 @@
 # Automatischer offizieller Personalstand
 
-Pruefzeit UTC: 2026-12-10T21:58:56.346375+00:00
+Pruefzeit UTC: 2026-12-10T22:51:31.390225+00:00
 Erfassung: captured_raw
 Keine Personalkorrektur, Empfehlung oder Wettfreigabe.
 
@@ -8,8 +8,8 @@ Tagesbericht ergaenzt: True
 
 [Letzter gesicherter Stand, nicht als neuer Abruf zu verstehen](last_good.json)
 
-Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-10_04_45PM.pdf
-Berichtszeit UTC: 2026-12-10T21:45:00+00:00
+Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-10_05_45PM.pdf
+Berichtszeit UTC: 2026-12-10T22:45:00+00:00
 
 ## 2026-12-10 CHI@ORL CHI
 Quellenstatus: reported_raw
@@ -169,7 +169,7 @@ Quellenstatus: reported_raw
 
 <pre>Bona,
 Adem
-Probable
+Available
 Injury/Illness
 -
 Cervical
