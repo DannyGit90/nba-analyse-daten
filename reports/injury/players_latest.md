@@ -1,11 +1,11 @@
 # Strukturierte Spielerstatus-Daten
 
-Verarbeitungszeit UTC: 2026-12-10T15:24:28.727412+00:00
+Verarbeitungszeit UTC: 2026-12-10T17:50:08.567142+00:00
 Ausfuehrung erfolgreich: True
 Namenskandidaten ohne verifizierte Spieler-ID. Keine Rollenbewertung oder Wettfreigabe.
 
-Quellenzeit UTC: 2026-12-10T15:15:00+00:00
-Datensaetze: 113; ungeklaerte Abschnitte: 0
+Quellenzeit UTC: 2026-12-10T17:45:00+00:00
+Datensaetze: 121; ungeklaerte Abschnitte: 0
 [Vollstaendige Datensaetze und Originaltext](players_latest.json) | [Quellbericht](latest.json)
 
 ## 2026-12-10 CHI ORL CHI
@@ -15,7 +15,7 @@ Offene Parserbefunde: keine
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
 | Awaka, Tobe | Out | G League -Two-Way |
-| Giddey, Josh | Probable | Injury/Illness -Right Hamstring Tightness / Soreness |
+| Giddey, Josh | Available | - |
 | Sellers, Jaylin | Out | G League -Two-Way |
 | Swain, Dailyn | Out | G League -On Assignment |
 | Wilson, Caleb | Out | Injury/Illness -Right Metacarpal Fracture |
@@ -74,6 +74,7 @@ Offene Parserbefunde: keine
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
 | Champagnie, Justin | Out | Injury/Illness -Right Foot Surgery |
+| Dybantsa, AJ | Questionable | Injury/Illness -Illness |
 | Okpara, Felix | Out | G League -Two-Way |
 | Vukcevic, Tristan | Out | Injury/Illness -Left Hip Impingement |
 | Watkins, Jamir | Out | Injury/Illness -Left ACL Repair / Surgery |
@@ -131,8 +132,9 @@ Offene Parserbefunde: keine
 |---|---|---|
 | Dia, Malik | Out | G League -Two-Way |
 | Johnson, AJ | Out | G League -On Assignment |
+| Jordan, DeAndre | Questionable | Injury/Illness -Illness |
 | Mathurin, Bennedict | Questionable | Injury/Illness -Left Plantar Fasciitis |
-| Matkovic, Karlo | Probable | Injury/Illness -Left Achilles Soreness |
+| Matkovic, Karlo | Questionable | Injury/Illness -Left Achilles Soreness |
 | Pierre Jr., Jaron | Out | G League -Two-Way |
 | Reese, Julian | Out | G League -Two-Way |
 
@@ -297,11 +299,17 @@ Offene Parserbefunde: keine
 | Niederhauser, Yanic Konan | Questionable | Injury/Illness -Right Toe Injury Management |
 
 ## 2026-12-11 SAS BOS SAS
-Quellenstatus: not_submitted; Parser vollstaendig: True
+Quellenstatus: reported_raw; Parser vollstaendig: True
 Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Harper, Dylan | Questionable | Injury/Illness -Right Ankle Sprain |
+| Harris, Tobias | Out | Injury/Illness -Left Calf Strain |
+| Johnson, Keldon | Out | Injury/Illness -Right Hamstring Strain |
+| Kornet, Luke | Out | Personal Reasons |
+| Quaintance, Jayden | Out | Injury/Illness -Right Knee Surgery |
+| Wembanyama, Victor | Questionable | Injury/Illness -Left Knee Contusion |
 
 ## 2026-12-11 SAS BOS BOS
 Quellenstatus: not_submitted; Parser vollstaendig: True

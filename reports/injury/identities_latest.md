@@ -1,11 +1,11 @@
 # Spieler-ID-Zuordnungen
 
-Verarbeitungszeit UTC: 2026-12-10T15:24:30.786106+00:00
+Verarbeitungszeit UTC: 2026-12-10T17:50:10.696991+00:00
 Ausfuehrung erfolgreich: True
 Datenbankabgleich, keine sportliche Bewertung und keine Wettfreigabe.
 
-Datensaetze: 113; zugeordnet: 104; offen: 9
-Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 2
+Datensaetze: 121; zugeordnet: 112; offen: 9
+Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 1
 [Quellen und Abgleichdetails](identities_latest.json) | [Spielerstatus](players_latest.md)
 
 | Spieltag ET / Partie / Team | Namenskandidat | Datenbankname | Spieler-ID (DB) | Abgleichstatus | Kaderdatum |
@@ -35,6 +35,7 @@ Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 2
 | 2026-12-10 IND WAS IND | Jackson, Quenton | Quenton Jackson | 1631245 | unique_exact_name_and_prior_team_reference | 2026-12-09 |
 | 2026-12-10 IND WAS IND | Sheppard, Ben | Ben Sheppard | 1641767 | unique_exact_name_and_prior_team_reference | 2026-12-09 |
 | 2026-12-10 IND WAS WAS | Champagnie, Justin | Justin Champagnie | 1630551 | unique_exact_name_and_prior_team_reference | 2026-12-09 |
+| 2026-12-10 IND WAS WAS | Dybantsa, AJ | AJ Dybantsa | 1643407 | unique_exact_name_and_prior_team_reference | 2026-12-09 |
 | 2026-12-10 IND WAS WAS | Okpara, Felix | Felix Okpara | 1643590 | unique_exact_name_and_prior_team_reference | 2026-12-09 |
 | 2026-12-10 IND WAS WAS | Vukcevic, Tristan | - | - | name_not_found | - |
 | 2026-12-10 IND WAS WAS | Watkins, Jamir | Jamir Watkins | 1642364 | unique_exact_name_and_prior_team_reference | 2026-12-09 |
@@ -57,6 +58,7 @@ Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 2
 | 2026-12-10 CLE MIA MIA | Thompson, Klay | Klay Thompson | 202691 | unique_exact_name_and_prior_team_reference | 2026-12-09 |
 | 2026-12-10 NOP BKN NOP | Dia, Malik | Malik Dia | 1643738 | unique_exact_name_and_prior_team_reference | 2026-12-09 |
 | 2026-12-10 NOP BKN NOP | Johnson, AJ | AJ Johnson | 1642358 | unique_exact_name_and_prior_team_reference | 2026-12-09 |
+| 2026-12-10 NOP BKN NOP | Jordan, DeAndre | DeAndre Jordan | 201599 | unique_exact_name_and_prior_team_reference | 2026-12-09 |
 | 2026-12-10 NOP BKN NOP | Mathurin, Bennedict | Bennedict Mathurin | 1631097 | unique_exact_name_and_prior_team_reference | 2026-12-09 |
 | 2026-12-10 NOP BKN NOP | Matkovic, Karlo | - | - | name_not_found | - |
 | 2026-12-10 NOP BKN NOP | Pierre Jr., Jaron | Jaron Pierre Jr. | 1643555 | unique_exact_name_and_prior_team_reference | 2026-12-09 |
@@ -123,6 +125,12 @@ Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 2
 | 2026-12-10 HOU LAC LAC | Beal, Bradley | Bradley Beal | 203078 | unique_exact_name_and_prior_team_reference | 2026-12-09 |
 | 2026-12-10 HOU LAC LAC | Miller, Jordan | Jordan Miller | 1641757 | unique_exact_name_and_prior_team_reference | 2026-12-09 |
 | 2026-12-10 HOU LAC LAC | Niederhauser, Yanic Konan | - | - | name_not_found | - |
+| 2026-12-11 SAS BOS SAS | Harper, Dylan | Dylan Harper | 1642844 | unique_exact_name_and_prior_team_reference | 2026-12-09 |
+| 2026-12-11 SAS BOS SAS | Harris, Tobias | Tobias Harris | 202699 | unique_exact_name_and_prior_team_reference | 2026-12-09 |
+| 2026-12-11 SAS BOS SAS | Johnson, Keldon | Keldon Johnson | 1629640 | unique_exact_name_and_prior_team_reference | 2026-12-09 |
+| 2026-12-11 SAS BOS SAS | Kornet, Luke | Luke Kornet | 1628436 | unique_exact_name_and_prior_team_reference | 2026-12-09 |
+| 2026-12-11 SAS BOS SAS | Quaintance, Jayden | Jayden Quaintance | 1643519 | unique_exact_name_and_prior_team_reference | 2026-12-09 |
+| 2026-12-11 SAS BOS SAS | Wembanyama, Victor | Victor Wembanyama | 1641705 | unique_exact_name_and_prior_team_reference | 2026-12-09 |
 
 Only named source records are matched, not all roster players. Missing source entries do not mean healthy.
 Database matches use the exact policy from 5a and earlier dated team references; not independent identity-registry or historical publication verification.

@@ -1,6 +1,6 @@
 # Automatischer offizieller Personalstand
 
-Pruefzeit UTC: 2026-12-10T15:24:27.984034+00:00
+Pruefzeit UTC: 2026-12-10T17:50:08.200335+00:00
 Erfassung: captured_raw
 Keine Personalkorrektur, Empfehlung oder Wettfreigabe.
 
@@ -8,8 +8,8 @@ Tagesbericht ergaenzt: True
 
 [Letzter gesicherter Stand, nicht als neuer Abruf zu verstehen](last_good.json)
 
-Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-10_10_15AM.pdf
-Berichtszeit UTC: 2026-12-10T15:15:00+00:00
+Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-10_12_45PM.pdf
+Berichtszeit UTC: 2026-12-10T17:45:00+00:00
 
 ## 2026-12-10 CHI@ORL CHI
 Quellenstatus: reported_raw
@@ -24,14 +24,8 @@ Two-
 Way
 Giddey,
 Josh
-Probable
-Injury/Illness
+Available
 -
-Right
-Hamstring
-Tightness
-/
-Soreness
 Sellers,
 Jaylin
 Out
@@ -130,13 +124,13 @@ Injury/Illness
 -
 Right
 Hamstring
-
-
-
 Strain;
 Left
 Ankle
 Sprain
+
+
+
 Green,
 Javonte
 Out
@@ -253,6 +247,12 @@ Injury/Illness
 Right
 Foot
 Surgery
+Dybantsa,
+AJ
+Questionable
+Injury/Illness
+-
+Illness
 Okpara,
 Felix
 Out
@@ -453,6 +453,12 @@ League
 -
 On
 Assignment
+Jordan,
+DeAndre
+Questionable
+Injury/Illness
+-
+Illness
 Mathurin,
 Bennedict
 Questionable
@@ -463,7 +469,7 @@ Plantar
 Fasciitis
 Matkovic,
 Karlo
-Probable
+Questionable
 Injury/Illness
 -
 Left
@@ -578,6 +584,9 @@ Injury/Illness
 Right
 Meniscus
 Surgery
+
+
+
 Yang,
 Hansen
 Out
@@ -741,6 +750,9 @@ Injury/Illness
 Left
 Ankle
 Surgery
+
+
+
 Williams,
 Jaylin
 Out
@@ -900,6 +912,9 @@ Contusion
 /
 Bone
 Bruise
+
+
+
 Zikarsky,
 Rocco
 Out
@@ -1057,6 +1072,9 @@ Left
 Rotator
 Cuff
 Surgery
+
+
+
 Niederhauser,
 Yanic
 Konan
@@ -1066,15 +1084,56 @@ Injury/Illness
 Right
 Toe
 Injury
-
-
-
 Management</pre>
 
 ## 2026-12-11 SAS@BOS SAS
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Harper,
+Dylan
+Questionable
+Injury/Illness
+-
+Right
+Ankle
+Sprain
+Harris,
+Tobias
+Out
+Injury/Illness
+-
+Left
+Calf
+Strain
+Johnson,
+Keldon
+Out
+Injury/Illness
+-
+Right
+Hamstring
+Strain
+Kornet,
+Luke
+Out
+Personal
+Reasons
+Quaintance,
+Jayden
+Out
+Injury/Illness
+-
+Right
+Knee
+Surgery
+Wembanyama,
+Victor
+Questionable
+Injury/Illness
+-
+Left
+Knee
+Contusion</pre>
 
 ## 2026-12-11 SAS@BOS BOS
 Quellenstatus: not_submitted
