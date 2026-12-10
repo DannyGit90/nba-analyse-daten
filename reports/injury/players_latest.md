@@ -1,11 +1,11 @@
 # Strukturierte Spielerstatus-Daten
 
-Verarbeitungszeit UTC: 2026-12-10T22:51:32.480930+00:00
+Verarbeitungszeit UTC: 2026-12-10T23:37:14.815053+00:00
 Ausfuehrung erfolgreich: True
 Namenskandidaten ohne verifizierte Spieler-ID. Keine Rollenbewertung oder Wettfreigabe.
 
-Quellenzeit UTC: 2026-12-10T22:45:00+00:00
-Datensaetze: 123; ungeklaerte Abschnitte: 0
+Quellenzeit UTC: 2026-12-10T23:30:00+00:00
+Datensaetze: 124; ungeklaerte Abschnitte: 0
 [Vollstaendige Datensaetze und Originaltext](players_latest.json) | [Quellbericht](latest.json)
 
 ## 2026-12-10 CHI ORL CHI
@@ -63,6 +63,7 @@ Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Brown, Kobe | Out | G League -Two-Way |
 | Furphy, Johnny | Out | Return to Competition Reconditioning |
 | Jackson, Quenton | Out | Injury/Illness -Left 5th Metatarsal Fracture (Jones Fracture) |
 | Sheppard, Ben | Out | Injury/Illness -Left Meniscus Surgery |
@@ -74,7 +75,7 @@ Offene Parserbefunde: keine
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
 | Champagnie, Justin | Out | Injury/Illness -Right Foot Surgery |
-| Dybantsa, AJ | Questionable | Injury/Illness -Illness |
+| Dybantsa, AJ | Available | Injury/Illness -Illness |
 | Okpara, Felix | Out | G League -Two-Way |
 | Vukcevic, Tristan | Out | Injury/Illness -Left Hip Impingement |
 | Watkins, Jamir | Out | Injury/Illness -Left ACL Repair / Surgery |
@@ -119,7 +120,7 @@ Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
-| Antetokounmpo, Giannis | Questionable | Injury/Illness -Left Toe Soreness |
+| Antetokounmpo, Giannis | Probable | Injury/Illness -Left Toe Soreness |
 | Donaldson, Tre | Out | G League -Two-Way |
 | Goldin, Vladislav | Out | G League -Two-Way |
 | Thompson, Klay | Available | Injury/Illness -Left Ankle Sprain |
@@ -132,9 +133,9 @@ Offene Parserbefunde: keine
 |---|---|---|
 | Dia, Malik | Out | G League -Two-Way |
 | Johnson, AJ | Out | G League -On Assignment |
-| Jordan, DeAndre | Questionable | Injury/Illness -Illness |
-| Mathurin, Bennedict | Questionable | Injury/Illness -Left Plantar Fasciitis |
-| Matkovic, Karlo | Questionable | Injury/Illness -Left Achilles Soreness |
+| Jordan, DeAndre | Available | Injury/Illness -Illness |
+| Mathurin, Bennedict | Out | Injury/Illness -Left Plantar Fasciitis |
+| Matkovic, Karlo | Out | Injury/Illness -Left Achilles Soreness |
 | Pierre Jr., Jaron | Out | G League -Two-Way |
 | Reese, Julian | Out | G League -Two-Way |
 

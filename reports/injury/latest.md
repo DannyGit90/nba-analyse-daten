@@ -1,6 +1,6 @@
 # Automatischer offizieller Personalstand
 
-Pruefzeit UTC: 2026-12-10T22:51:31.390225+00:00
+Pruefzeit UTC: 2026-12-10T23:37:13.647402+00:00
 Erfassung: captured_raw
 Keine Personalkorrektur, Empfehlung oder Wettfreigabe.
 
@@ -8,8 +8,8 @@ Tagesbericht ergaenzt: True
 
 [Letzter gesicherter Stand, nicht als neuer Abruf zu verstehen](last_good.json)
 
-Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-10_05_45PM.pdf
-Berichtszeit UTC: 2026-12-10T22:45:00+00:00
+Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-10_06_30PM.pdf
+Berichtszeit UTC: 2026-12-10T23:30:00+00:00
 
 ## 2026-12-10 CHI@ORL CHI
 Quellenstatus: reported_raw
@@ -209,7 +209,15 @@ Illness</pre>
 ## 2026-12-10 IND@WAS IND
 Quellenstatus: reported_raw
 
-<pre>Furphy,
+<pre>Brown,
+Kobe
+Out
+G
+League
+-
+Two-
+Way
+Furphy,
 Johnny
 Out
 Return
@@ -249,7 +257,7 @@ Foot
 Surgery
 Dybantsa,
 AJ
-Questionable
+Available
 Injury/Illness
 -
 Illness
@@ -261,6 +269,9 @@ League
 -
 Two-
 Way
+
+
+
 Vukcevic,
 Tristan
 Out
@@ -269,9 +280,6 @@ Injury/Illness
 Left
 Hip
 Impingement
-
-
-
 Watkins,
 Jamir
 Out
@@ -403,7 +411,7 @@ Quellenstatus: reported_raw
 
 <pre>Antetokounmpo,
 Giannis
-Questionable
+Probable
 Injury/Illness
 -
 Left
@@ -425,6 +433,9 @@ League
 -
 Two-
 Way
+
+
+
 Thompson,
 Klay
 Available
@@ -455,13 +466,13 @@ On
 Assignment
 Jordan,
 DeAndre
-Questionable
+Available
 Injury/Illness
 -
 Illness
 Mathurin,
 Bennedict
-Questionable
+Out
 Injury/Illness
 -
 Left
@@ -469,7 +480,7 @@ Plantar
 Fasciitis
 Matkovic,
 Karlo
-Questionable
+Out
 Injury/Illness
 -
 Left
@@ -583,10 +594,10 @@ Injury/Illness
 -
 Right
 Meniscus
+
+
+
 Surgery
-
-
-
 Yang,
 Hansen
 Out
@@ -743,6 +754,9 @@ Injury/Illness
 Right
 Knee
 Surgery
+
+
+
 Wallace,
 Cason
 Out
@@ -751,9 +765,6 @@ Injury/Illness
 Left
 Shoulder
 Surgery
-
-
-
 Williams,
 Jalen
 Out
@@ -906,12 +917,12 @@ Injury/Illness
 Right
 Achilles
 Tendon
+
+
+
 Repair
 /
 Surgery
-
-
-
 Edwards,
 Anthony
 Out
@@ -1061,6 +1072,9 @@ Injury/Illness
 Right
 Finger
 Splint
+
+
+
 Thiero,
 Adou
 Available

@@ -1,6 +1,6 @@
 {
   "schema": "personnel-identities-v1",
-  "generated_at_utc": "2026-12-10T22:51:34.531312+00:00",
+  "generated_at_utc": "2026-12-10T23:37:16.807442+00:00",
   "execution_ok": true,
   "database_source": "https://basketball-data.billmill.org/nba/nba.duckdb",
   "database_read_only": true,
@@ -10,9 +10,9 @@
     {
       "season": 2027,
       "cutoff_exclusive": "2026-12-10",
-      "player_ids_requested": 114,
-      "rows_read": 114,
-      "rows_sha256": "1fae513a3ceff78e8fb83251d5c045f25b00279680836296fd968b2695582e42"
+      "player_ids_requested": 115,
+      "rows_read": 115,
+      "rows_sha256": "d19f337ae549cb8d3b3cd7d1336aa2d2290532a1884b91d09ba5f0a05be9902e"
     }
   ],
   "records": [
@@ -695,6 +695,38 @@
       "team": "IND",
       "section_index": 4,
       "source_record_index": 0,
+      "name_candidate": "Brown, Kobe",
+      "status": "Out",
+      "match": {
+        "player_id": "1641738",
+        "match_verified": true,
+        "match_status": "unique_exact_name_and_prior_team_reference",
+        "lookup_name": "kobe brown",
+        "database_name": "Kobe Brown",
+        "name_match_count": 1,
+        "candidate_player_ids": [
+          "1641738"
+        ],
+        "roster_as_of_date": "2026-12-09",
+        "roster_team_id": "1610612754",
+        "roster_cutoff_date_exclusive": "2026-12-10",
+        "normalization_policy": "NFKC; casefold; whitespace; typographic apostrophe/hyphen equivalents; periods removed. No accents, suffixes or name components removed; no fuzzy or nickname matching.",
+        "match_scope": "Supplied complete database catalog and supplied dated team references only.",
+        "reference_provenance_verified": false,
+        "historical_publication_verified": false,
+        "model_input_approved": false,
+        "betting_release": false
+      },
+      "team_mapping_status": "unique",
+      "expected_team_id": "1610612754"
+    },
+    {
+      "game_date_et": "2026-12-10",
+      "away": "IND",
+      "home": "WAS",
+      "team": "IND",
+      "section_index": 4,
+      "source_record_index": 1,
       "name_candidate": "Furphy, Johnny",
       "status": "Out",
       "match": {
@@ -726,7 +758,7 @@
       "home": "WAS",
       "team": "IND",
       "section_index": 4,
-      "source_record_index": 1,
+      "source_record_index": 2,
       "name_candidate": "Jackson, Quenton",
       "status": "Out",
       "match": {
@@ -758,7 +790,7 @@
       "home": "WAS",
       "team": "IND",
       "section_index": 4,
-      "source_record_index": 2,
+      "source_record_index": 3,
       "name_candidate": "Sheppard, Ben",
       "status": "Out",
       "match": {
@@ -824,7 +856,7 @@
       "section_index": 5,
       "source_record_index": 1,
       "name_candidate": "Dybantsa, AJ",
-      "status": "Questionable",
+      "status": "Available",
       "match": {
         "player_id": "1643407",
         "match_verified": true,
@@ -1366,7 +1398,7 @@
       "section_index": 9,
       "source_record_index": 0,
       "name_candidate": "Antetokounmpo, Giannis",
-      "status": "Questionable",
+      "status": "Probable",
       "match": {
         "player_id": "203507",
         "match_verified": true,
@@ -1558,7 +1590,7 @@
       "section_index": 10,
       "source_record_index": 2,
       "name_candidate": "Jordan, DeAndre",
-      "status": "Questionable",
+      "status": "Available",
       "match": {
         "player_id": "201599",
         "match_verified": true,
@@ -1590,7 +1622,7 @@
       "section_index": 10,
       "source_record_index": 3,
       "name_candidate": "Mathurin, Bennedict",
-      "status": "Questionable",
+      "status": "Out",
       "match": {
         "player_id": "1631097",
         "match_verified": true,
@@ -1622,7 +1654,7 @@
       "section_index": 10,
       "source_record_index": 4,
       "name_candidate": "Matkovic, Karlo",
-      "status": "Questionable",
+      "status": "Out",
       "match": {
         "player_id": null,
         "match_verified": false,
@@ -3946,20 +3978,20 @@
       "expected_team_id": "1610612759"
     }
   ],
-  "record_count": 123,
-  "matched_records": 114,
+  "record_count": 124,
+  "matched_records": 115,
   "unmatched_records": 9,
   "all_reported_records_matched": false,
   "match_status_counts": {
-    "unique_exact_name_and_prior_team_reference": 113,
+    "unique_exact_name_and_prior_team_reference": 114,
     "name_not_found": 6,
     "ambiguous_name": 3,
     "unique_explicit_alias_and_prior_team_reference": 1
   },
   "unresolved_source_sections": 0,
   "not_submitted_source_sections": 0,
-  "source_published_at_utc": "2026-12-10T22:45:00+00:00",
-  "parser_generated_at_utc": "2026-12-10T22:51:32.480930+00:00",
+  "source_published_at_utc": "2026-12-10T23:30:00+00:00",
+  "parser_generated_at_utc": "2026-12-10T23:37:14.815053+00:00",
   "historical_publication_verified": false,
   "player_level_assessment_complete": false,
   "model_input_approved": false,
@@ -3969,10 +4001,10 @@
     "Database matches use the exact policy from 5a and earlier dated team references; not independent identity-registry or historical publication verification.",
     "Resource limits reject the lookup instead of silently omitting records. No probabilities, injury weights or recommendations."
   ],
-  "source": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-10_05_45PM.pdf",
-  "source_pdf_sha256": "aed58bd9169e7d57be0b3c52356ccac762bacdee9fb4b48779ef7ae7dea233af",
-  "source_checked_at_utc": "2026-12-10T22:51:31.390225+00:00",
-  "raw_snapshot_sha256": "bfe0b9949a335a0e01b9d29d5c8381b8440788f7df67765962c1f72c396b878e",
-  "player_snapshot_sha256": "e0b074355b6a6f410acded7ad4ed6d4cee9f7ba10e6dd9f487d9c540bcdb5fdb",
+  "source": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-10_06_30PM.pdf",
+  "source_pdf_sha256": "b146c24a97eb225004f05124dacec249a4344507a0c2e79f316e0f340bb9d49d",
+  "source_checked_at_utc": "2026-12-10T23:37:13.647402+00:00",
+  "raw_snapshot_sha256": "a6b581c075e8a706cd19b8befb914e858ab82f1ab2430e4a7dcfd37fc02e93b8",
+  "player_snapshot_sha256": "15279de409170c90fd8ef9a9850d6ace54993157154571a383288d484efe0cc2",
   "player_report_linked": true
 }

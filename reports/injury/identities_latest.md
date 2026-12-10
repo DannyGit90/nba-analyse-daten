@@ -1,10 +1,10 @@
 # Spieler-ID-Zuordnungen
 
-Verarbeitungszeit UTC: 2026-12-10T22:51:34.531312+00:00
+Verarbeitungszeit UTC: 2026-12-10T23:37:16.807442+00:00
 Ausfuehrung erfolgreich: True
 Datenbankabgleich, keine sportliche Bewertung und keine Wettfreigabe.
 
-Datensaetze: 123; zugeordnet: 114; offen: 9
+Datensaetze: 124; zugeordnet: 115; offen: 9
 Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 0
 [Quellen und Abgleichdetails](identities_latest.json) | [Spielerstatus](players_latest.md)
 
@@ -31,6 +31,7 @@ Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 0
 | 2026-12-10 DET PHI PHI | Brown, Jaylen | Jaylen Brown | 1627759 | unique_exact_name_and_prior_team_reference | 2026-12-09 |
 | 2026-12-10 DET PHI PHI | Hukporti, Ariel | Ariel Hukporti | 1630574 | unique_exact_name_and_prior_team_reference | 2026-12-09 |
 | 2026-12-10 DET PHI PHI | Wade, Dean | Dean Wade | 1629731 | unique_exact_name_and_prior_team_reference | 2026-12-09 |
+| 2026-12-10 IND WAS IND | Brown, Kobe | Kobe Brown | 1641738 | unique_exact_name_and_prior_team_reference | 2026-12-09 |
 | 2026-12-10 IND WAS IND | Furphy, Johnny | Johnny Furphy | 1642277 | unique_exact_name_and_prior_team_reference | 2026-12-09 |
 | 2026-12-10 IND WAS IND | Jackson, Quenton | Quenton Jackson | 1631245 | unique_exact_name_and_prior_team_reference | 2026-12-09 |
 | 2026-12-10 IND WAS IND | Sheppard, Ben | Ben Sheppard | 1641767 | unique_exact_name_and_prior_team_reference | 2026-12-09 |
