@@ -1,11 +1,11 @@
 # Strukturierte Spielerstatus-Daten
 
-Verarbeitungszeit UTC: 2026-12-10T18:54:30.547502+00:00
+Verarbeitungszeit UTC: 2026-12-10T20:37:11.578534+00:00
 Ausfuehrung erfolgreich: True
 Namenskandidaten ohne verifizierte Spieler-ID. Keine Rollenbewertung oder Wettfreigabe.
 
-Quellenzeit UTC: 2026-12-10T18:45:00+00:00
-Datensaetze: 121; ungeklaerte Abschnitte: 0
+Quellenzeit UTC: 2026-12-10T20:30:00+00:00
+Datensaetze: 122; ungeklaerte Abschnitte: 0
 [Vollstaendige Datensaetze und Originaltext](players_latest.json) | [Quellbericht](latest.json)
 
 ## 2026-12-10 CHI ORL CHI
@@ -161,7 +161,7 @@ Offene Parserbefunde: keine
 | Krejci, Vit | Out | Injury/Illness -Left Ankle Fracture |
 | Lillard, Damian | Out | Injury/Illness -Right Calf Injury Management |
 | Sharpe, Shaedon | Out | Injury/Illness -Right Meniscus Surgery |
-| Yang, Hansen | Out | G League -On Assignment |
+| Yang, Hansen | Out | Injury/Illness -Left Ankle Sprain |
 
 ## 2026-12-10 POR DAL DAL
 Quellenstatus: reported_raw; Parser vollstaendig: True
@@ -215,6 +215,7 @@ Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Kennard, Luke | Questionable | Injury/Illness -Cervical Thoracic Soreness |
 | Williams, Mark | Out | Injury/Illness -Left Shoulder Surgery |
 
 ## 2026-12-10 DEN GSW DEN
@@ -246,11 +247,11 @@ Offene Parserbefunde: keine
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
 | Ball, LaMelo | Out | Injury/Illness -Left Ankle Sprain |
-| Beringer, Joan | Questionable | Injury/Illness -Left Knee Soreness |
+| Beringer, Joan | Out | Injury/Illness -Left Knee Soreness |
 | Clark, Jaylen | Out | Injury/Illness -Right Hamstring Strain |
 | DiVincenzo, Donte | Out | Injury/Illness -Right Achilles Tendon Repair / Surgery |
 | Edwards, Anthony | Out | Injury/Illness -Right Knee Arthroscopy |
-| Shannon Jr, Terrence | Questionable | Injury/Illness -Left Knee Contusion / Bone Bruise |
+| Shannon Jr, Terrence | Available | Injury/Illness -Left Knee Contusion / Bone Bruise |
 | Zikarsky, Rocco | Out | G League -Two-Way |
 
 ## 2026-12-10 MIN SAC SAC
@@ -286,7 +287,7 @@ Offene Parserbefunde: keine
 |---|---|---|
 | Doncic, Luka | Out | Injury/Illness -Right Calf Contusion |
 | Grimes, Quentin | Available | Injury/Illness -Right Finger Splint |
-| Thiero, Adou | Questionable | Injury/Illness -Illness |
+| Thiero, Adou | Available | Injury/Illness -Illness |
 
 ## 2026-12-10 HOU LAC LAC
 Quellenstatus: reported_raw; Parser vollstaendig: True

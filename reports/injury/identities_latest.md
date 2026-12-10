@@ -1,10 +1,10 @@
 # Spieler-ID-Zuordnungen
 
-Verarbeitungszeit UTC: 2026-12-10T18:54:33.116344+00:00
+Verarbeitungszeit UTC: 2026-12-10T20:37:13.694802+00:00
 Ausfuehrung erfolgreich: True
 Datenbankabgleich, keine sportliche Bewertung und keine Wettfreigabe.
 
-Datensaetze: 121; zugeordnet: 112; offen: 9
+Datensaetze: 122; zugeordnet: 113; offen: 9
 Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 1
 [Quellen und Abgleichdetails](identities_latest.json) | [Spielerstatus](players_latest.md)
 
@@ -92,6 +92,7 @@ Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 1
 | 2026-12-10 OKC PHX OKC | Wallace, Cason | Cason Wallace | 1641717 | unique_exact_name_and_prior_team_reference | 2026-12-09 |
 | 2026-12-10 OKC PHX OKC | Williams, Jalen | Jalen Williams | 1631114 | unique_exact_name_and_prior_team_reference | 2026-12-09 |
 | 2026-12-10 OKC PHX OKC | Williams, Jaylin | Jaylin Williams | 1631119 | unique_exact_name_and_prior_team_reference | 2026-12-09 |
+| 2026-12-10 OKC PHX PHX | Kennard, Luke | Luke Kennard | 1628379 | unique_exact_name_and_prior_team_reference | 2026-12-09 |
 | 2026-12-10 OKC PHX PHX | Williams, Mark | Mark Williams | 1631109 | unique_exact_name_and_prior_team_reference | 2026-12-09 |
 | 2026-12-10 DEN GSW DEN | Holmes II, DaRon | DaRon Holmes II | 1641747 | unique_exact_name_and_prior_team_reference | 2026-12-09 |
 | 2026-12-10 DEN GSW DEN | Hopkins, Bryce | Bryce Hopkins | 1643624 | unique_exact_name_and_prior_team_reference | 2026-12-09 |

@@ -1,6 +1,6 @@
 # Automatischer offizieller Personalstand
 
-Pruefzeit UTC: 2026-12-10T18:54:29.930867+00:00
+Pruefzeit UTC: 2026-12-10T20:37:09.954622+00:00
 Erfassung: captured_raw
 Keine Personalkorrektur, Empfehlung oder Wettfreigabe.
 
@@ -8,8 +8,8 @@ Tagesbericht ergaenzt: True
 
 [Letzter gesicherter Stand, nicht als neuer Abruf zu verstehen](last_good.json)
 
-Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-10_01_45PM.pdf
-Berichtszeit UTC: 2026-12-10T18:45:00+00:00
+Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-10_03_30PM.pdf
+Berichtszeit UTC: 2026-12-10T20:30:00+00:00
 
 ## 2026-12-10 CHI@ORL CHI
 Quellenstatus: reported_raw
@@ -590,11 +590,11 @@ Surgery
 Yang,
 Hansen
 Out
-G
-League
+Injury/Illness
 -
-On
-Assignment</pre>
+Left
+Ankle
+Sprain</pre>
 
 ## 2026-12-10 POR@DAL DAL
 Quellenstatus: reported_raw
@@ -765,7 +765,15 @@ Spasms</pre>
 ## 2026-12-10 OKC@PHX PHX
 Quellenstatus: reported_raw
 
-<pre>Williams,
+<pre>Kennard,
+Luke
+Questionable
+Injury/Illness
+-
+Cervical
+Thoracic
+Soreness
+Williams,
 Mark
 Out
 Injury/Illness
@@ -867,7 +875,7 @@ Ankle
 Sprain
 Beringer,
 Joan
-Questionable
+Out
 Injury/Illness
 -
 Left
@@ -900,10 +908,13 @@ Injury/Illness
 Right
 Knee
 Arthroscopy
+
+
+
 Shannon
 Jr,
 Terrence
-Questionable
+Available
 Injury/Illness
 -
 Left
@@ -912,9 +923,6 @@ Contusion
 /
 Bone
 Bruise
-
-
-
 Zikarsky,
 Rocco
 Out
@@ -1046,7 +1054,7 @@ Finger
 Splint
 Thiero,
 Adou
-Questionable
+Available
 Injury/Illness
 -
 Illness</pre>
@@ -1063,6 +1071,9 @@ Right
 Knee
 Injury
 Management
+
+
+
 Miller,
 Jordan
 Out
@@ -1072,9 +1083,6 @@ Left
 Rotator
 Cuff
 Surgery
-
-
-
 Niederhauser,
 Yanic
 Konan
