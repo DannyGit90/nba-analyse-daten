@@ -1,12 +1,12 @@
 # NBA-Tagesbericht 2026-12-10
 
-Bericht erstellt: 2026-12-10T19:54:04+01:00 (Europe/Berlin).
-Laufbeginn UTC: 2026-12-10T18:52:58+00:00.
+Bericht erstellt: 2026-12-10T23:51:14+01:00 (Europe/Berlin).
+Laufbeginn UTC: 2026-12-10T22:50:17+00:00.
 
 ## Betriebsstand
 
 Workflow vor Veroeffentlichung: success.
-Quellstand UTC: 2026-12-10T18:53:22.228681+00:00.
+Quellstand UTC: 2026-12-10T22:50:37.818902+00:00.
 Health-Status: ready_paper_only.
 
 Keine Echtgeldfreigabe. Papierberechnung ist keine abgeschlossene fachliche Bewertung.
@@ -15,7 +15,7 @@ Keine Echtgeldfreigabe. Papierberechnung ist keine abgeschlossene fachliche Bewe
 
 Anstehende Spiele laut Quelle: 13.
 Prognosen: 13; uebersprungen: 0.
-Referenzangebote: 78; experimentell berechnet: 78.
+Referenzangebote: 72; experimentell berechnet: 72.
 
 Der Umfang folgt dem gespeicherten Lauf; der Bericht erfindet keine vollstaendige Alternativmarktabdeckung.
 
@@ -28,7 +28,7 @@ Der Umfang folgt dem gespeicherten Lauf; der Bericht erfindet keine vollstaendig
 | 11.12. 01:00 | IND bei WAS | 6 | 2/2 Papierberechnungen; Bewertung: nicht dokumentiert | 2/2 Papierberechnungen; Bewertung: nicht dokumentiert | 2/2 Papierberechnungen; Bewertung: nicht dokumentiert |
 | 11.12. 01:00 | DET bei PHI | 6 | 2/2 Papierberechnungen; Bewertung: nicht dokumentiert | 2/2 Papierberechnungen; Bewertung: nicht dokumentiert | 2/2 Papierberechnungen; Bewertung: nicht dokumentiert |
 | 11.12. 01:30 | NOP bei BKN | 6 | 2/2 Papierberechnungen; Bewertung: nicht dokumentiert | 2/2 Papierberechnungen; Bewertung: nicht dokumentiert | 2/2 Papierberechnungen; Bewertung: nicht dokumentiert |
-| 11.12. 01:30 | CLE bei MIA | 6 | 2/2 Papierberechnungen; Bewertung: nicht dokumentiert | 2/2 Papierberechnungen; Bewertung: nicht dokumentiert | 2/2 Papierberechnungen; Bewertung: nicht dokumentiert |
+| 11.12. 01:30 | CLE bei MIA | 0 | 0/0 Papierberechnungen; Bewertung: nicht dokumentiert | 0/0 Papierberechnungen; Bewertung: nicht dokumentiert | 0/0 Papierberechnungen; Bewertung: nicht dokumentiert |
 | 11.12. 02:00 | TOR bei MIL | 6 | 2/2 Papierberechnungen; Bewertung: nicht dokumentiert | 2/2 Papierberechnungen; Bewertung: nicht dokumentiert | 2/2 Papierberechnungen; Bewertung: nicht dokumentiert |
 | 11.12. 02:00 | POR bei DAL | 6 | 2/2 Papierberechnungen; Bewertung: nicht dokumentiert | 2/2 Papierberechnungen; Bewertung: nicht dokumentiert | 2/2 Papierberechnungen; Bewertung: nicht dokumentiert |
 | 11.12. 03:00 | OKC bei PHX | 6 | 2/2 Papierberechnungen; Bewertung: nicht dokumentiert | 2/2 Papierberechnungen; Bewertung: nicht dokumentiert | 2/2 Papierberechnungen; Bewertung: nicht dokumentiert |
@@ -47,30 +47,3 @@ Detaildaten: [Marktindex](../chat_index.json), [Pruefstand](../pipeline_readines
 
 Der Tagesbericht dokumentiert den gespeicherten Lauf, nicht die erfolgreiche Ausfuehrung noch fehlender Analyseschritte.
 Ein fehlerhafter Lauf bleibt fehlerhaft; die Veroeffentlichung setzt seinen Status nicht auf erfolgreich.
-
-## Automatischer Personalstand
-
-Separater Abruf UTC: 2026-12-10T21:58:56.346375+00:00; Quellenstatus: captured_raw.
-Berichtszeit UTC: 2026-12-10T21:45:00+00:00.
-Ergaenzt den bestehenden Berichtsstand; keine neue Prognose- oder Preispruefung.
-Berichtsabschnitte eingelesen; Teamzuordnung siehe Tabelle. Spielerbezogene Bewertung offen.
-[Personalbelege und Quellzeit](../injury/latest.md) | [Maschinenlesbare Belege](../injury/latest.json)
-
-| Begegnung | Auswaertsteam | Heimteam |
-|---|---|---|
-| NYK bei CHA | reported_raw | reported_raw |
-| CHI bei ORL | reported_raw | reported_raw |
-| IND bei WAS | reported_raw | reported_raw |
-| DET bei PHI | reported_raw | reported_raw |
-| NOP bei BKN | reported_raw | reported_raw |
-| CLE bei MIA | reported_raw | reported_raw |
-| TOR bei MIL | reported_raw | reported_raw |
-| POR bei DAL | reported_raw | reported_raw |
-| OKC bei PHX | reported_raw | reported_raw |
-| DEN bei GSW | reported_raw | reported_raw |
-| UTA bei LAL | reported_raw | reported_raw |
-| MIN bei SAC | reported_raw | reported_raw |
-| HOU bei LAC | not_in_report | reported_raw |
-
-not_submitted bedeutet nicht eingereicht, nicht gesund. reported_raw bedeutet nur Quelltext zugeordnet.
-Fehlende, alte oder nicht eindeutig zuordenbare Personalbelege sperren keine unabhaengige Quotenfassung.
