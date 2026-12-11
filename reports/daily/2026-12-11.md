@@ -38,15 +38,15 @@ Ein fehlerhafter Lauf bleibt fehlerhaft; die Veroeffentlichung setzt seinen Stat
 
 ## Automatischer Personalstand
 
-Separater Abruf UTC: 2026-12-11T22:40:52.942806+00:00; Quellenstatus: captured_raw.
-Berichtszeit UTC: 2026-12-11T22:30:00+00:00.
+Separater Abruf UTC: 2026-12-11T23:43:42.335587+00:00; Quellenstatus: captured_raw.
+Berichtszeit UTC: 2026-12-11T23:30:00+00:00.
 Ergaenzt den bestehenden Berichtsstand; keine neue Prognose- oder Preispruefung.
 Berichtsabschnitte eingelesen; Teamzuordnung siehe Tabelle. Spielerbezogene Bewertung offen.
 [Personalbelege und Quellzeit](../injury/latest.md) | [Maschinenlesbare Belege](../injury/latest.json)
 
 | Begegnung | Auswaertsteam | Heimteam |
 |---|---|---|
-| MIL bei MEM | reported_raw | not_submitted |
+| MIL bei MEM | reported_raw | reported_raw |
 
 not_submitted bedeutet nicht eingereicht, nicht gesund. reported_raw bedeutet nur Quelltext zugeordnet.
 Fehlende, alte oder nicht eindeutig zuordenbare Personalbelege sperren keine unabhaengige Quotenfassung.

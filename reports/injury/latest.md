@@ -1,6 +1,6 @@
 # Automatischer offizieller Personalstand
 
-Pruefzeit UTC: 2026-12-11T22:40:52.942806+00:00
+Pruefzeit UTC: 2026-12-11T23:43:42.335587+00:00
 Erfassung: captured_raw
 Keine Personalkorrektur, Empfehlung oder Wettfreigabe.
 
@@ -8,8 +8,8 @@ Tagesbericht ergaenzt: True
 
 [Letzter gesicherter Stand, nicht als neuer Abruf zu verstehen](last_good.json)
 
-Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-11_05_30PM.pdf
-Berichtszeit UTC: 2026-12-11T22:30:00+00:00
+Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-11_06_30PM.pdf
+Berichtszeit UTC: 2026-12-11T23:30:00+00:00
 
 ## 2026-12-11 SAS@BOS SAS
 Quellenstatus: reported_raw
@@ -114,9 +114,53 @@ MCL
 Sprain</pre>
 
 ## 2026-12-12 MIL@MEM MEM
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Boozer,
+Cameron
+Out
+Injury/Illness
+-
+Right
+Medial
+Ankle
+Sprain
+Jackson,
+GG
+Out
+Injury/Illness
+-
+Left
+5th
+Metatarsal
+Fracture
+Jerome,
+Ty
+Out
+Injury/Illness
+-
+Right
+Hamstring
+Strain
+
+
+
+Lopez,
+Karim
+Out
+Injury/Illness
+-
+Right
+Hamstring
+Strain
+Saunders,
+Richie
+Out
+Injury/Illness
+-
+Right
+Knee
+Surgery</pre>
 
 ## 2026-12-12 CHA@WAS CHA
 Quellenstatus: reported_raw
@@ -145,9 +189,6 @@ League
 -
 Two-
 Way
-
-
-
 Knueppel,
 Kon
 Out
@@ -257,6 +298,9 @@ Injury/Illness
 Right
 Partially
 torn
+
+
+
 hamstring</pre>
 
 ## 2026-12-12 ORL@PHI PHI
@@ -290,9 +334,6 @@ Tendon
 Rupture
 /
 Tear
-
-
-
 Wade,
 Dean
 Out
@@ -395,6 +436,9 @@ Injury/Illness
 Low
 Back
 Stress
+
+
+
 Reaction
 Udeh
 Jr.,

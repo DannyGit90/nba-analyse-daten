@@ -1,11 +1,11 @@
 # Strukturierte Spielerstatus-Daten
 
-Verarbeitungszeit UTC: 2026-12-11T22:40:53.619208+00:00
+Verarbeitungszeit UTC: 2026-12-11T23:43:42.943658+00:00
 Ausfuehrung erfolgreich: True
 Namenskandidaten ohne verifizierte Spieler-ID. Keine Rollenbewertung oder Wettfreigabe.
 
-Quellenzeit UTC: 2026-12-11T22:30:00+00:00
-Datensaetze: 48; ungeklaerte Abschnitte: 0
+Quellenzeit UTC: 2026-12-11T23:30:00+00:00
+Datensaetze: 53; ungeklaerte Abschnitte: 0
 [Vollstaendige Datensaetze und Originaltext](players_latest.json) | [Quellbericht](latest.json)
 
 ## 2026-12-11 SAS BOS SAS
@@ -35,11 +35,16 @@ Offene Parserbefunde: keine
 | Turner, Myles | Out | Injury/Illness -Right MCL Sprain |
 
 ## 2026-12-12 MIL MEM MEM
-Quellenstatus: not_submitted; Parser vollstaendig: True
+Quellenstatus: reported_raw; Parser vollstaendig: True
 Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Boozer, Cameron | Out | Injury/Illness -Right Medial Ankle Sprain |
+| Jackson, GG | Out | Injury/Illness -Left 5th Metatarsal Fracture |
+| Jerome, Ty | Out | Injury/Illness -Right Hamstring Strain |
+| Lopez, Karim | Out | Injury/Illness -Right Hamstring Strain |
+| Saunders, Richie | Out | Injury/Illness -Right Knee Surgery |
 
 ## 2026-12-12 CHA WAS CHA
 Quellenstatus: reported_raw; Parser vollstaendig: True

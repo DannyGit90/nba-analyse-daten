@@ -1,11 +1,11 @@
 # Spieler-ID-Zuordnungen
 
-Verarbeitungszeit UTC: 2026-12-11T22:40:56.331267+00:00
+Verarbeitungszeit UTC: 2026-12-11T23:43:44.799878+00:00
 Ausfuehrung erfolgreich: True
 Datenbankabgleich, keine sportliche Bewertung und keine Wettfreigabe.
 
-Datensaetze: 48; zugeordnet: 45; offen: 3
-Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 7
+Datensaetze: 53; zugeordnet: 49; offen: 4
+Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 6
 [Quellen und Abgleichdetails](identities_latest.json) | [Spielerstatus](players_latest.md)
 
 | Spieltag ET / Partie / Team | Namenskandidat | Datenbankname | Spieler-ID (DB) | Abgleichstatus | Kaderdatum |
@@ -22,6 +22,11 @@ Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 7
 | 2026-12-12 MIL MEM MIL | Markovic, Bogoljub | Bogoljub Marković | 1642881 | unique_explicit_alias_and_prior_team_reference | 2026-12-10 |
 | 2026-12-12 MIL MEM MIL | Trent Jr., Gary | Gary Trent Jr. | 1629018 | unique_exact_name_and_prior_team_reference | 2026-12-10 |
 | 2026-12-12 MIL MEM MIL | Turner, Myles | Myles Turner | 1626167 | unique_exact_name_and_prior_team_reference | 2026-12-10 |
+| 2026-12-12 MIL MEM MEM | Boozer, Cameron | Cameron Boozer | 1643409 | unique_exact_name_and_prior_team_reference | 2026-12-10 |
+| 2026-12-12 MIL MEM MEM | Jackson, GG | GG Jackson | 1641713 | unique_exact_name_and_prior_team_reference | 2026-12-10 |
+| 2026-12-12 MIL MEM MEM | Jerome, Ty | Ty Jerome | 1629660 | unique_exact_name_and_prior_team_reference | 2026-12-10 |
+| 2026-12-12 MIL MEM MEM | Lopez, Karim | Karim Lopez | - | prior_roster_missing | - |
+| 2026-12-12 MIL MEM MEM | Saunders, Richie | Richie Saunders | 1643563 | unique_exact_name_and_prior_team_reference | 2026-12-10 |
 | 2026-12-12 CHA WAS CHA | Ajayi, Michael | Michael Ajayi | 1642369 | unique_exact_name_and_prior_team_reference | 2026-12-10 |
 | 2026-12-12 CHA WAS CHA | Boswell, Kylan | Kylan Boswell | 1643573 | unique_exact_name_and_prior_team_reference | 2026-12-10 |
 | 2026-12-12 CHA WAS CHA | Hall, PJ | PJ Hall | 1641790 | unique_exact_name_and_prior_team_reference | 2026-12-10 |
