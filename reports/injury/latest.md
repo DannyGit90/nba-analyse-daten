@@ -1,6 +1,6 @@
 # Automatischer offizieller Personalstand
 
-Pruefzeit UTC: 2026-12-11T02:30:47.167800+00:00
+Pruefzeit UTC: 2026-12-11T03:16:52.108848+00:00
 Erfassung: captured_raw
 Keine Personalkorrektur, Empfehlung oder Wettfreigabe.
 
@@ -8,8 +8,8 @@ Tagesbericht ergaenzt: True
 
 [Letzter gesicherter Stand, nicht als neuer Abruf zu verstehen](last_good.json)
 
-Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-10_09_30PM.pdf
-Berichtszeit UTC: 2026-12-11T02:30:00+00:00
+Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-10_10_15PM.pdf
+Berichtszeit UTC: 2026-12-11T03:15:00+00:00
 
 ## 2026-12-10 CHI@ORL CHI
 Quellenstatus: reported_raw
@@ -891,6 +891,16 @@ ACL
 Repair
 /
 Surgery
+Green,
+Draymond
+Out
+Injury/Illness
+-
+Right
+Neck
+Stiffness
+/
+Soreness
 Melton,
 De&#x27;Anthony
 Out
@@ -900,6 +910,9 @@ Right
 Low
 Back
 Spasms
+
+
+
 Moody,
 Moses
 Out
@@ -911,9 +924,6 @@ Tendon
 Repair
 /
 Surgery
-
-
-
 Payton
 II,
 Gary
@@ -1050,6 +1060,9 @@ League
 -
 Two-
 Way
+
+
+
 Bufkin,
 Kobe
 Out
@@ -1066,9 +1079,6 @@ Injury/Illness
 Right
 Ankle
 Sprain
-
-
-
 Ingram,
 Harrison
 Out
@@ -1209,6 +1219,9 @@ Luke
 Out
 Personal
 Reasons
+
+
+
 Quaintance,
 Jayden
 Out

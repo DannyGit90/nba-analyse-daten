@@ -1,10 +1,10 @@
 # Spieler-ID-Zuordnungen
 
-Verarbeitungszeit UTC: 2026-12-11T02:30:50.310219+00:00
+Verarbeitungszeit UTC: 2026-12-11T03:16:54.744829+00:00
 Ausfuehrung erfolgreich: True
 Datenbankabgleich, keine sportliche Bewertung und keine Wettfreigabe.
 
-Datensaetze: 132; zugeordnet: 123; offen: 9
+Datensaetze: 133; zugeordnet: 124; offen: 9
 Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 0
 [Quellen und Abgleichdetails](identities_latest.json) | [Spielerstatus](players_latest.md)
 
@@ -106,6 +106,7 @@ Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 0
 | 2026-12-10 DEN GSW DEN | Jones, Spencer | Spencer Jones | 1642461 | unique_exact_name_and_prior_team_reference | 2026-12-09 |
 | 2026-12-10 DEN GSW DEN | Whitmore, Cam | Cam Whitmore | 1641715 | unique_exact_name_and_prior_team_reference | 2026-12-09 |
 | 2026-12-10 DEN GSW GSW | Butler III, Jimmy | Jimmy Butler III | 202710 | unique_exact_name_and_prior_team_reference | 2026-12-09 |
+| 2026-12-10 DEN GSW GSW | Green, Draymond | Draymond Green | 203110 | unique_exact_name_and_prior_team_reference | 2026-12-09 |
 | 2026-12-10 DEN GSW GSW | Melton, De&#x27;Anthony | De&#x27;Anthony Melton | 1629001 | unique_exact_name_and_prior_team_reference | 2026-12-09 |
 | 2026-12-10 DEN GSW GSW | Moody, Moses | Moses Moody | 1630541 | unique_exact_name_and_prior_team_reference | 2026-12-09 |
 | 2026-12-10 DEN GSW GSW | Payton II, Gary | Gary Payton II | 1627780 | unique_exact_name_and_prior_team_reference | 2026-12-09 |

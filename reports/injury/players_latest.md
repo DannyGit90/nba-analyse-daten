@@ -1,11 +1,11 @@
 # Strukturierte Spielerstatus-Daten
 
-Verarbeitungszeit UTC: 2026-12-11T02:30:47.747303+00:00
+Verarbeitungszeit UTC: 2026-12-11T03:16:52.842379+00:00
 Ausfuehrung erfolgreich: True
 Namenskandidaten ohne verifizierte Spieler-ID. Keine Rollenbewertung oder Wettfreigabe.
 
-Quellenzeit UTC: 2026-12-11T02:30:00+00:00
-Datensaetze: 132; ungeklaerte Abschnitte: 0
+Quellenzeit UTC: 2026-12-11T03:15:00+00:00
+Datensaetze: 133; ungeklaerte Abschnitte: 0
 [Vollstaendige Datensaetze und Originaltext](players_latest.json) | [Quellbericht](latest.json)
 
 ## 2026-12-10 CHI ORL CHI
@@ -243,6 +243,7 @@ Offene Parserbefunde: keine
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
 | Butler III, Jimmy | Out | Injury/Illness -Right ACL Repair / Surgery |
+| Green, Draymond | Out | Injury/Illness -Right Neck Stiffness / Soreness |
 | Melton, De&#x27;Anthony | Out | Injury/Illness -Right Low Back Spasms |
 | Moody, Moses | Out | Injury/Illness -Left Patellar Tendon Repair / Surgery |
 | Payton II, Gary | Available | Injury/Illness -Left Knee Effusion / Swelling |

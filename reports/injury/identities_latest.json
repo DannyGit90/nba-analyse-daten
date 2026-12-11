@@ -1,6 +1,6 @@
 {
   "schema": "personnel-identities-v1",
-  "generated_at_utc": "2026-12-11T02:30:50.310219+00:00",
+  "generated_at_utc": "2026-12-11T03:16:54.744829+00:00",
   "execution_ok": true,
   "database_source": "https://basketball-data.billmill.org/nba/nba.duckdb",
   "database_read_only": true,
@@ -10,9 +10,9 @@
     {
       "season": 2027,
       "cutoff_exclusive": "2026-12-10",
-      "player_ids_requested": 123,
-      "rows_read": 123,
-      "rows_sha256": "5bec8718978d061a919cdcf0d977220eb1cc2a411b5b09789da0c94a458b87e3"
+      "player_ids_requested": 124,
+      "rows_read": 124,
+      "rows_sha256": "4f9d1c14840171b7d866eb6496572750af346b3e186367d9ba96667a5824ecd9"
     }
   ],
   "records": [
@@ -3091,6 +3091,38 @@
       "team": "GSW",
       "section_index": 19,
       "source_record_index": 1,
+      "name_candidate": "Green, Draymond",
+      "status": "Out",
+      "match": {
+        "player_id": "203110",
+        "match_verified": true,
+        "match_status": "unique_exact_name_and_prior_team_reference",
+        "lookup_name": "draymond green",
+        "database_name": "Draymond Green",
+        "name_match_count": 1,
+        "candidate_player_ids": [
+          "203110"
+        ],
+        "roster_as_of_date": "2026-12-09",
+        "roster_team_id": "1610612744",
+        "roster_cutoff_date_exclusive": "2026-12-10",
+        "normalization_policy": "NFKC; casefold; whitespace; typographic apostrophe/hyphen equivalents; periods removed. No accents, suffixes or name components removed; no fuzzy or nickname matching.",
+        "match_scope": "Supplied complete database catalog and supplied dated team references only.",
+        "reference_provenance_verified": false,
+        "historical_publication_verified": false,
+        "model_input_approved": false,
+        "betting_release": false
+      },
+      "team_mapping_status": "unique",
+      "expected_team_id": "1610612744"
+    },
+    {
+      "game_date_et": "2026-12-10",
+      "away": "DEN",
+      "home": "GSW",
+      "team": "GSW",
+      "section_index": 19,
+      "source_record_index": 2,
       "name_candidate": "Melton, De'Anthony",
       "status": "Out",
       "match": {
@@ -3122,7 +3154,7 @@
       "home": "GSW",
       "team": "GSW",
       "section_index": 19,
-      "source_record_index": 2,
+      "source_record_index": 3,
       "name_candidate": "Moody, Moses",
       "status": "Out",
       "match": {
@@ -3154,7 +3186,7 @@
       "home": "GSW",
       "team": "GSW",
       "section_index": 19,
-      "source_record_index": 3,
+      "source_record_index": 4,
       "name_candidate": "Payton II, Gary",
       "status": "Available",
       "match": {
@@ -3186,7 +3218,7 @@
       "home": "GSW",
       "team": "GSW",
       "section_index": 19,
-      "source_record_index": 4,
+      "source_record_index": 5,
       "name_candidate": "Porzingis, Kristaps",
       "status": "Out",
       "match": {
@@ -4234,20 +4266,20 @@
       "expected_team_id": "1610612759"
     }
   ],
-  "record_count": 132,
-  "matched_records": 123,
+  "record_count": 133,
+  "matched_records": 124,
   "unmatched_records": 9,
   "all_reported_records_matched": false,
   "match_status_counts": {
-    "unique_exact_name_and_prior_team_reference": 122,
+    "unique_exact_name_and_prior_team_reference": 123,
     "name_not_found": 6,
     "ambiguous_name": 3,
     "unique_explicit_alias_and_prior_team_reference": 1
   },
   "unresolved_source_sections": 0,
   "not_submitted_source_sections": 0,
-  "source_published_at_utc": "2026-12-11T02:30:00+00:00",
-  "parser_generated_at_utc": "2026-12-11T02:30:47.747303+00:00",
+  "source_published_at_utc": "2026-12-11T03:15:00+00:00",
+  "parser_generated_at_utc": "2026-12-11T03:16:52.842379+00:00",
   "historical_publication_verified": false,
   "player_level_assessment_complete": false,
   "model_input_approved": false,
@@ -4257,10 +4289,10 @@
     "Database matches use the exact policy from 5a and earlier dated team references; not independent identity-registry or historical publication verification.",
     "Resource limits reject the lookup instead of silently omitting records. No probabilities, injury weights or recommendations."
   ],
-  "source": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-10_09_30PM.pdf",
-  "source_pdf_sha256": "a933056b04a01da8a3c55fc5044b3e47e572916e3bb26c7defcbfa62e0411aa2",
-  "source_checked_at_utc": "2026-12-11T02:30:47.167800+00:00",
-  "raw_snapshot_sha256": "a102151fd51e1f466c019a31d678a268bfd98bf1c43250722e15a02239790231",
-  "player_snapshot_sha256": "74b1e55fb38c1a1edaf1dad0eb9007167e90d6f2027a5bcd30e4d3a91053cb2c",
+  "source": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-10_10_15PM.pdf",
+  "source_pdf_sha256": "cbe07f3f9622e63cc7cb051290ab6fab6c0396dfa1438dd21e0b86e67bff2ea2",
+  "source_checked_at_utc": "2026-12-11T03:16:52.108848+00:00",
+  "raw_snapshot_sha256": "39b420ea2d38e6a2e220fe4da45167f0a1590abddb286ddb1adb13d3d43107df",
+  "player_snapshot_sha256": "1cb30c36780479f0025f5f2f11ac43eabcfeeb164c5a77fb76b6e4a215a9e435",
   "player_report_linked": true
 }
