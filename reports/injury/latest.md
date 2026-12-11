@@ -1,6 +1,6 @@
 # Automatischer offizieller Personalstand
 
-Pruefzeit UTC: 2026-12-11T17:45:33.132646+00:00
+Pruefzeit UTC: 2026-12-11T18:48:33.365928+00:00
 Erfassung: captured_raw
 Keine Personalkorrektur, Empfehlung oder Wettfreigabe.
 
@@ -8,8 +8,8 @@ Tagesbericht ergaenzt: True
 
 [Letzter gesicherter Stand, nicht als neuer Abruf zu verstehen](last_good.json)
 
-Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-11_12_45PM.pdf
-Berichtszeit UTC: 2026-12-11T17:45:00+00:00
+Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-11_01_45PM.pdf
+Berichtszeit UTC: 2026-12-11T18:45:00+00:00
 
 ## 2026-12-11 SAS@BOS SAS
 Quellenstatus: reported_raw
@@ -91,9 +91,66 @@ Quellenstatus: not_submitted
 <pre>NOT YET SUBMITTED</pre>
 
 ## 2026-12-12 GSW@CLE GSW
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Bassey,
+Charles
+Questionable
+Injury/Illness
+-
+Left
+Quadriceps
+Soreness
+Butler
+III,
+Jimmy
+Out
+Injury/Illness
+-
+Right
+ACL
+Repair
+/
+Surgery
+Green,
+Draymond
+Questionable
+Injury/Illness
+-
+Right
+Neck
+Stiffness
+/
+Soreness
+
+
+
+Melton,
+De&#x27;Anthony
+Questionable
+Injury/Illness
+-
+Right
+Low
+Back
+Tightness
+Moody,
+Moses
+Out
+Injury/Illness
+-
+Left
+Patellar
+Tendon
+Repair
+/
+Surgery
+Porzingis,
+Kristaps
+Out
+Not
+With
+Team</pre>
 
 ## 2026-12-12 GSW@CLE CLE
 Quellenstatus: not_submitted

@@ -1,11 +1,11 @@
 # Strukturierte Spielerstatus-Daten
 
-Verarbeitungszeit UTC: 2026-12-11T17:45:34.003567+00:00
+Verarbeitungszeit UTC: 2026-12-11T18:48:34.561431+00:00
 Ausfuehrung erfolgreich: True
 Namenskandidaten ohne verifizierte Spieler-ID. Keine Rollenbewertung oder Wettfreigabe.
 
-Quellenzeit UTC: 2026-12-11T17:45:00+00:00
-Datensaetze: 6; ungeklaerte Abschnitte: 0
+Quellenzeit UTC: 2026-12-11T18:45:00+00:00
+Datensaetze: 12; ungeklaerte Abschnitte: 0
 [Vollstaendige Datensaetze und Originaltext](players_latest.json) | [Quellbericht](latest.json)
 
 ## 2026-12-11 SAS BOS SAS
@@ -64,11 +64,17 @@ Offene Parserbefunde: keine
 |---|---|---|
 
 ## 2026-12-12 GSW CLE GSW
-Quellenstatus: not_submitted; Parser vollstaendig: True
+Quellenstatus: reported_raw; Parser vollstaendig: True
 Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Bassey, Charles | Questionable | Injury/Illness -Left Quadriceps Soreness |
+| Butler III, Jimmy | Out | Injury/Illness -Right ACL Repair / Surgery |
+| Green, Draymond | Questionable | Injury/Illness -Right Neck Stiffness / Soreness |
+| Melton, De&#x27;Anthony | Questionable | Injury/Illness -Right Low Back Tightness |
+| Moody, Moses | Out | Injury/Illness -Left Patellar Tendon Repair / Surgery |
+| Porzingis, Kristaps | Out | Not With Team |
 
 ## 2026-12-12 GSW CLE CLE
 Quellenstatus: not_submitted; Parser vollstaendig: True
