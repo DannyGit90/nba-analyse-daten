@@ -1,20 +1,74 @@
 {
-  "generated_at_utc": "2026-12-11T18:47:51.615563+00:00",
+  "generated_at_utc": "2026-12-11T22:40:05.227392+00:00",
   "protocol": "season-prior10-paper-v1",
   "schema": "p65-table-v1",
-  "created_at_utc": "2026-12-11T18:48:18.356281+00:00",
+  "created_at_utc": "2026-12-11T22:40:36.927689+00:00",
   "betting_release": false,
   "recommendation": null,
   "threshold": 0.65,
   "target_ev": 0.03,
   "summary": {
-    "offers_total": 0,
-    "offers_computed": 0,
-    "offers_not_computed": 0,
-    "selections_at_or_above_threshold": 0,
-    "highest_computed_p": null
+    "offers_total": 48,
+    "offers_computed": 46,
+    "offers_not_computed": 2,
+    "selections_at_or_above_threshold": 2,
+    "highest_computed_p": {
+      "p": 0.8087105038428694,
+      "game": "MIL@MEM",
+      "market": "moneyline",
+      "selection": "MEM"
+    }
   },
-  "rows": [],
+  "rows": [
+    {
+      "game_id": "0022600341",
+      "start_berlin": "12.12. 23:00",
+      "started": false,
+      "game": "MIL bei MEM",
+      "market": "moneyline",
+      "selection": "MEM",
+      "line": null,
+      "p_paper": 0.8087105038428694,
+      "p_consistent": true,
+      "best_odds": 1.2857142857142856,
+      "best_bookmakers": [
+        "Hard Rock Bet"
+      ],
+      "providers": 8,
+      "odds_needed_ev_above_zero": 1.2365364308342133,
+      "odds_needed_ev_target": 1.2736325237592396,
+      "odds_minus_needed": 0.049177854880072314,
+      "ev_at_best_odds": 0.03977064779797468,
+      "price_age_minutes_max": 0.30560350000000003,
+      "price_time_known": false,
+      "rules_verified": false,
+      "integer_line": false
+    },
+    {
+      "game_id": "0022600341",
+      "start_berlin": "12.12. 23:00",
+      "started": false,
+      "game": "MIL bei MEM",
+      "market": "total",
+      "selection": "Unter 227.5",
+      "line": 227.5,
+      "p_paper": 0.6695132365499573,
+      "p_consistent": true,
+      "best_odds": 1.8928571428571428,
+      "best_bookmakers": [
+        "BetRivers"
+      ],
+      "providers": 1,
+      "odds_needed_ev_above_zero": 1.4936224489795917,
+      "odds_needed_ev_target": 1.5384311224489795,
+      "odds_minus_needed": 0.39923469387755106,
+      "ev_at_best_odds": 0.2672929120409906,
+      "price_age_minutes_max": 0.30560350000000003,
+      "price_time_known": false,
+      "rules_verified": false,
+      "integer_line": false
+    }
+  ],
   "notes": [
     "Paper probabilities are uncalibrated experimental values; no recommendation, no release.",
     "Odds needed for EV above zero = 1/p; odds needed for the +3 percent target = 1.03/p.",
