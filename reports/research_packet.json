@@ -1,16 +1,205 @@
 {
   "schema": "research-packet-v1",
-  "generated_at_utc": "2026-12-11T18:47:51.615563+00:00",
+  "generated_at_utc": "2026-12-11T22:40:05.227392+00:00",
   "protocol": "season-prior10-paper-v1",
   "execution_ok": true,
   "betting_release": false,
   "source": "https://basketball-data.billmill.org/nba/nba.duckdb",
   "markets_linked": false,
-  "fixtures": [],
+  "fixtures": [
+    {
+      "game_id": "0022600341",
+      "start_time_utc": "2026-12-12T22:00:00+00:00",
+      "home": "MEM",
+      "away": "MIL",
+      "home_margin_point": 13.33699983337167,
+      "total_point": 221.86637915020714,
+      "home_context": {
+        "team_id": "1610612763",
+        "season_games": 25,
+        "last10_games": 10,
+        "latest_game_date": "2026-12-08",
+        "rest_days_uncapped": 3,
+        "rest_days_model_capped7": 3,
+        "season_mean_per_game": {
+          "off_rating": 115.96400000000001,
+          "def_rating": 109.83599999999998,
+          "pace": 98.4304
+        },
+        "last10_mean_per_game": {
+          "off_rating": 108.88000000000002,
+          "def_rating": 106.47,
+          "pace": 95.65
+        },
+        "recent_games": [
+          {
+            "game_id": "0022600270",
+            "date": "2026-11-19",
+            "opponent_id": "1610612744",
+            "points": 126.0
+          },
+          {
+            "game_id": "0022600277",
+            "date": "2026-11-21",
+            "opponent_id": "1610612750",
+            "points": 95.0
+          },
+          {
+            "game_id": "0022600287",
+            "date": "2026-11-23",
+            "opponent_id": "1610612766",
+            "points": 117.0
+          },
+          {
+            "game_id": "0022600059",
+            "date": "2026-11-25",
+            "opponent_id": "1610612746",
+            "points": 115.0
+          },
+          {
+            "game_id": "0022600069",
+            "date": "2026-11-27",
+            "opponent_id": "1610612750",
+            "points": 114.0
+          },
+          {
+            "game_id": "0022600302",
+            "date": "2026-11-29",
+            "opponent_id": "1610612747",
+            "points": 95.0
+          },
+          {
+            "game_id": "0022600320",
+            "date": "2026-12-01",
+            "opponent_id": "1610612755",
+            "points": 97.0
+          },
+          {
+            "game_id": "0022600327",
+            "date": "2026-12-02",
+            "opponent_id": "1610612765",
+            "points": 89.0
+          },
+          {
+            "game_id": "0022601204",
+            "date": "2026-12-05",
+            "opponent_id": "1610612757",
+            "points": 102.0
+          },
+          {
+            "game_id": "0022601230",
+            "date": "2026-12-08",
+            "opponent_id": "1610612759",
+            "points": 91.0
+          }
+        ],
+        "model_features": {
+          "rest": 3.0,
+          "prior_n": 25.0,
+          "off_rating_season": 114.98299651567945,
+          "off_rating_last10": 108.88,
+          "def_rating_season": 112.31038327526132,
+          "def_rating_last10": 106.47,
+          "pace_season": 99.36352613240419,
+          "pace_last10": 95.65
+        }
+      },
+      "away_context": {
+        "team_id": "1610612749",
+        "season_games": 25,
+        "last10_games": 10,
+        "latest_game_date": "2026-12-10",
+        "rest_days_uncapped": 1,
+        "rest_days_model_capped7": 1,
+        "season_mean_per_game": {
+          "off_rating": 109.852,
+          "def_rating": 119.64400000000002,
+          "pace": 100.48
+        },
+        "last10_mean_per_game": {
+          "off_rating": 114.86000000000001,
+          "def_rating": 119.39999999999998,
+          "pace": 99.7
+        },
+        "recent_games": [
+          {
+            "game_id": "0022600271",
+            "date": "2026-11-19",
+            "opponent_id": "1610612757",
+            "points": 114.0
+          },
+          {
+            "game_id": "0022600274",
+            "date": "2026-11-21",
+            "opponent_id": "1610612755",
+            "points": 129.0
+          },
+          {
+            "game_id": "0022600290",
+            "date": "2026-11-23",
+            "opponent_id": "1610612761",
+            "points": 116.0
+          },
+          {
+            "game_id": "0022600060",
+            "date": "2026-11-25",
+            "opponent_id": "1610612751",
+            "points": 97.0
+          },
+          {
+            "game_id": "0022600065",
+            "date": "2026-11-27",
+            "opponent_id": "1610612765",
+            "points": 98.0
+          },
+          {
+            "game_id": "0022600300",
+            "date": "2026-11-28",
+            "opponent_id": "1610612760",
+            "points": 119.0
+          },
+          {
+            "game_id": "0022600317",
+            "date": "2026-11-30",
+            "opponent_id": "1610612759",
+            "points": 132.0
+          },
+          {
+            "game_id": "0022600331",
+            "date": "2026-12-02",
+            "opponent_id": "1610612752",
+            "points": 114.0
+          },
+          {
+            "game_id": "0022601206",
+            "date": "2026-12-06",
+            "opponent_id": "1610612762",
+            "points": 109.0
+          },
+          {
+            "game_id": "0022601221",
+            "date": "2026-12-10",
+            "opponent_id": "1610612761",
+            "points": 119.0
+          }
+        ],
+        "model_features": {
+          "rest": 1.0,
+          "prior_n": 25.0,
+          "off_rating_season": 110.50752613240418,
+          "off_rating_last10": 114.86000000000001,
+          "def_rating_season": 119.28229965156794,
+          "def_rating_last10": 119.4,
+          "pace_season": 99.86686411149826,
+          "pace_last10": 99.7
+        }
+      }
+    }
+  ],
   "limitations": [
     "Means of per-game ratings, not possession-weighted aggregates.",
     "No opponent adjustment or quantified injury correction.",
     "No bookmaker feed or offer validation; no recommendations."
   ],
-  "status": "no_available_forecasts"
+  "status": "statistics_ready_markets_unlinked"
 }
