@@ -1,6 +1,6 @@
 # Automatischer offizieller Personalstand
 
-Pruefzeit UTC: 2026-12-10T23:37:13.647402+00:00
+Pruefzeit UTC: 2026-12-11T00:47:30.366298+00:00
 Erfassung: captured_raw
 Keine Personalkorrektur, Empfehlung oder Wettfreigabe.
 
@@ -8,8 +8,8 @@ Tagesbericht ergaenzt: True
 
 [Letzter gesicherter Stand, nicht als neuer Abruf zu verstehen](last_good.json)
 
-Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-10_06_30PM.pdf
-Berichtszeit UTC: 2026-12-10T23:30:00+00:00
+Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-10_07_45PM.pdf
+Berichtszeit UTC: 2026-12-11T00:45:00+00:00
 
 ## 2026-12-10 CHI@ORL CHI
 Quellenstatus: reported_raw
@@ -376,7 +376,7 @@ On
 Assignment
 Mobley,
 Evan
-Probable
+Available
 Injury/Illness
 -
 Left
@@ -392,7 +392,7 @@ Injury/Illness
 Illness
 Thomas,
 Meleek
-Doubtful
+Out
 Injury/Illness
 -
 Illness
@@ -404,14 +404,23 @@ Injury/Illness
 Low
 Back
 Stress
-Reaction</pre>
+Reaction
+Udeh
+Jr.,
+Ernest
+Out
+G
+League
+-
+Two-
+Way</pre>
 
 ## 2026-12-10 CLE@MIA MIA
 Quellenstatus: reported_raw
 
 <pre>Antetokounmpo,
 Giannis
-Probable
+Available
 Injury/Illness
 -
 Left
@@ -425,6 +434,9 @@ League
 -
 Two-
 Way
+
+
+
 Goldin,
 Vladislav
 Out
@@ -433,9 +445,6 @@ League
 -
 Two-
 Way
-
-
-
 Thompson,
 Klay
 Available
@@ -587,6 +596,9 @@ Right
 Calf
 Injury
 Management
+
+
+
 Sharpe,
 Shaedon
 Out
@@ -594,9 +606,6 @@ Injury/Illness
 -
 Right
 Meniscus
-
-
-
 Surgery
 Yang,
 Hansen
@@ -621,7 +630,7 @@ Bursitis
 Clayton
 Jr.,
 Walter
-Questionable
+Available
 Injury/Illness
 -
 Left
@@ -655,7 +664,7 @@ Thumb
 Splint
 Washington,
 P.J.
-Questionable
+Available
 Injury/Illness
 -
 Illness</pre>
@@ -665,7 +674,7 @@ Quellenstatus: reported_raw
 
 <pre>Barrett,
 RJ
-Questionable
+Available
 Return
 to
 Competition
@@ -716,7 +725,23 @@ Way</pre>
 ## 2026-12-10 TOR@MIL MIL
 Quellenstatus: reported_raw
 
-<pre>Trent
+<pre>Jones,
+Kam
+Out
+G
+League
+-
+Two-
+Way
+Ryan,
+Cormac
+Out
+G
+League
+-
+Two-
+Way
+Trent
 Jr.,
 Gary
 Out
@@ -754,9 +779,6 @@ Injury/Illness
 Right
 Knee
 Surgery
-
-
-
 Wallace,
 Cason
 Out
@@ -787,7 +809,7 @@ Quellenstatus: reported_raw
 
 <pre>Kennard,
 Luke
-Questionable
+Out
 Injury/Illness
 -
 Cervical
@@ -893,6 +915,9 @@ Injury/Illness
 Left
 Ankle
 Sprain
+
+
+
 Beringer,
 Joan
 Out
@@ -917,9 +942,6 @@ Injury/Illness
 Right
 Achilles
 Tendon
-
-
-
 Repair
 /
 Surgery
@@ -1044,6 +1066,9 @@ Injury/Illness
 Right
 Hand
 Fracture
+
+
+
 Mykhailiuk,
 Svi
 Out
@@ -1072,9 +1097,6 @@ Injury/Illness
 Right
 Finger
 Splint
-
-
-
 Thiero,
 Adou
 Available

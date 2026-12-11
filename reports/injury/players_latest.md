@@ -1,11 +1,11 @@
 # Strukturierte Spielerstatus-Daten
 
-Verarbeitungszeit UTC: 2026-12-10T23:37:14.815053+00:00
+Verarbeitungszeit UTC: 2026-12-11T00:47:31.303467+00:00
 Ausfuehrung erfolgreich: True
 Namenskandidaten ohne verifizierte Spieler-ID. Keine Rollenbewertung oder Wettfreigabe.
 
-Quellenzeit UTC: 2026-12-10T23:30:00+00:00
-Datensaetze: 124; ungeklaerte Abschnitte: 0
+Quellenzeit UTC: 2026-12-11T00:45:00+00:00
+Datensaetze: 127; ungeklaerte Abschnitte: 0
 [Vollstaendige Datensaetze und Originaltext](players_latest.json) | [Quellbericht](latest.json)
 
 ## 2026-12-10 CHI ORL CHI
@@ -109,10 +109,11 @@ Offene Parserbefunde: keine
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
 | Diop, Khalifa | Out | G League -On Assignment |
-| Mobley, Evan | Probable | Injury/Illness -Left Great Toe Sprain |
+| Mobley, Evan | Available | Injury/Illness -Left Great Toe Sprain |
 | Porter Jr., Craig | Out | Injury/Illness -Illness |
-| Thomas, Meleek | Doubtful | Injury/Illness -Illness |
+| Thomas, Meleek | Out | Injury/Illness -Illness |
 | Tomlin, Nae&#x27;Qwan | Out | Injury/Illness -Low Back Stress Reaction |
+| Udeh Jr., Ernest | Out | G League -Two-Way |
 
 ## 2026-12-10 CLE MIA MIA
 Quellenstatus: reported_raw; Parser vollstaendig: True
@@ -120,7 +121,7 @@ Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
-| Antetokounmpo, Giannis | Probable | Injury/Illness -Left Toe Soreness |
+| Antetokounmpo, Giannis | Available | Injury/Illness -Left Toe Soreness |
 | Donaldson, Tre | Out | G League -Two-Way |
 | Goldin, Vladislav | Out | G League -Two-Way |
 | Thompson, Klay | Available | Injury/Illness -Left Ankle Sprain |
@@ -171,11 +172,11 @@ Offene Parserbefunde: keine
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
 | Biberovic, Tarik | Out | Injury/Illness -Right Heel Bursitis |
-| Clayton Jr., Walter | Questionable | Injury/Illness -Left Knee Sprain |
+| Clayton Jr., Walter | Available | Injury/Illness -Left Knee Sprain |
 | de Larrea, Sergio | Out | Injury/Illness -Right Knee Sprain |
 | Lively II, Dereck | Out | Injury/Illness -Right Foot Surgery |
 | Martin, Caleb | Available | Injury/Illness -Right Thumb Splint |
-| Washington, P.J. | Questionable | Injury/Illness -Illness |
+| Washington, P.J. | Available | Injury/Illness -Illness |
 
 ## 2026-12-10 TOR MIL TOR
 Quellenstatus: reported_raw; Parser vollstaendig: True
@@ -183,7 +184,7 @@ Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
-| Barrett, RJ | Questionable | Return to Competition Reconditioning |
+| Barrett, RJ | Available | Return to Competition Reconditioning |
 | Bradley, Jaden | Out | G League -On Assignment |
 | Jackson-Davis, Trayce | Out | Injury/Illness -Left Ankle Sprain |
 | Leonard, Kawhi | Out | G League -On Assignment |
@@ -196,6 +197,8 @@ Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Jones, Kam | Out | G League -Two-Way |
+| Ryan, Cormac | Out | G League -Two-Way |
 | Trent Jr., Gary | Out | Injury/Illness -Left Adductor soreness |
 | Turner, Myles | Out | Injury/Illness -Right MCL Sprain |
 
@@ -217,7 +220,7 @@ Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
-| Kennard, Luke | Questionable | Injury/Illness -Cervical Thoracic Soreness |
+| Kennard, Luke | Out | Injury/Illness -Cervical Thoracic Soreness |
 | Williams, Mark | Out | Injury/Illness -Left Shoulder Surgery |
 
 ## 2026-12-10 DEN GSW DEN

@@ -1,10 +1,10 @@
 # Spieler-ID-Zuordnungen
 
-Verarbeitungszeit UTC: 2026-12-10T23:37:16.807442+00:00
+Verarbeitungszeit UTC: 2026-12-11T00:47:34.066383+00:00
 Ausfuehrung erfolgreich: True
 Datenbankabgleich, keine sportliche Bewertung und keine Wettfreigabe.
 
-Datensaetze: 124; zugeordnet: 115; offen: 9
+Datensaetze: 127; zugeordnet: 118; offen: 9
 Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 0
 [Quellen und Abgleichdetails](identities_latest.json) | [Spielerstatus](players_latest.md)
 
@@ -53,6 +53,7 @@ Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 0
 | 2026-12-10 CLE MIA CLE | Porter Jr., Craig | Craig Porter Jr. | 1641854 | unique_exact_name_and_prior_team_reference | 2026-12-09 |
 | 2026-12-10 CLE MIA CLE | Thomas, Meleek | Meleek Thomas | 1643509 | unique_exact_name_and_prior_team_reference | 2026-12-09 |
 | 2026-12-10 CLE MIA CLE | Tomlin, Nae&#x27;Qwan | Nae&#x27;Qwan Tomlin | 1641772 | unique_exact_name_and_prior_team_reference | 2026-12-09 |
+| 2026-12-10 CLE MIA CLE | Udeh Jr., Ernest | Ernest Udeh Jr. | 1643640 | unique_exact_name_and_prior_team_reference | 2026-12-09 |
 | 2026-12-10 CLE MIA MIA | Antetokounmpo, Giannis | Giannis Antetokounmpo | 203507 | unique_exact_name_and_prior_team_reference | 2026-12-09 |
 | 2026-12-10 CLE MIA MIA | Donaldson, Tre | Tre Donaldson | 1643621 | unique_exact_name_and_prior_team_reference | 2026-12-09 |
 | 2026-12-10 CLE MIA MIA | Goldin, Vladislav | Vladislav Goldin | 1642884 | unique_exact_name_and_prior_team_reference | 2026-12-09 |
@@ -87,6 +88,8 @@ Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 0
 | 2026-12-10 TOR MIL TOR | Leonard, Kawhi | Kawhi Leonard | 202695 | unique_exact_name_and_prior_team_reference | 2026-12-09 |
 | 2026-12-10 TOR MIL TOR | McCullar Jr., Kevin | Kevin McCullar Jr. | 1641755 | unique_exact_name_and_prior_team_reference | 2026-12-09 |
 | 2026-12-10 TOR MIL TOR | Smith, Malachi | Malachi Smith | 1641869 | unique_exact_name_and_prior_team_reference | 2026-12-09 |
+| 2026-12-10 TOR MIL MIL | Jones, Kam | Kam Jones | 1642880 | unique_exact_name_and_prior_team_reference | 2026-12-09 |
+| 2026-12-10 TOR MIL MIL | Ryan, Cormac | Cormac Ryan | 1642504 | unique_exact_name_and_prior_team_reference | 2026-12-09 |
 | 2026-12-10 TOR MIL MIL | Trent Jr., Gary | Gary Trent Jr. | 1629018 | unique_exact_name_and_prior_team_reference | 2026-12-09 |
 | 2026-12-10 TOR MIL MIL | Turner, Myles | Myles Turner | 1626167 | unique_exact_name_and_prior_team_reference | 2026-12-09 |
 | 2026-12-10 OKC PHX OKC | Holmgren, Chet | Chet Holmgren | 1631096 | unique_exact_name_and_prior_team_reference | 2026-12-09 |
