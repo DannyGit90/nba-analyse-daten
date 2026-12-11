@@ -1,11 +1,11 @@
 # Strukturierte Spielerstatus-Daten
 
-Verarbeitungszeit UTC: 2026-12-11T18:48:34.561431+00:00
+Verarbeitungszeit UTC: 2026-12-11T20:36:47.978559+00:00
 Ausfuehrung erfolgreich: True
 Namenskandidaten ohne verifizierte Spieler-ID. Keine Rollenbewertung oder Wettfreigabe.
 
-Quellenzeit UTC: 2026-12-11T18:45:00+00:00
-Datensaetze: 12; ungeklaerte Abschnitte: 0
+Quellenzeit UTC: 2026-12-11T20:30:00+00:00
+Datensaetze: 22; ungeklaerte Abschnitte: 0
 [Vollstaendige Datensaetze und Originaltext](players_latest.json) | [Quellbericht](latest.json)
 
 ## 2026-12-11 SAS BOS SAS
@@ -50,11 +50,16 @@ Offene Parserbefunde: keine
 |---|---|---|
 
 ## 2026-12-12 ORL PHI ORL
-Quellenstatus: not_submitted; Parser vollstaendig: True
+Quellenstatus: reported_raw; Parser vollstaendig: True
 Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Banchero, Paolo | Out | Injury/Illness -Right High Ankle Sprain |
+| Castleton, Colin | Out | G League -Two-Way |
+| Isaac, Jonathan | Out | Injury/Illness -Left Knee Injury Management |
+| Nelson, Izaiyah | Out | Injury/Illness -Left Ankle injury recovery |
+| Penda, Noah | Out | Injury/Illness -Right Partially torn hamstring |
 
 ## 2026-12-12 ORL PHI PHI
 Quellenstatus: not_submitted; Parser vollstaendig: True
@@ -77,11 +82,16 @@ Offene Parserbefunde: keine
 | Porzingis, Kristaps | Out | Not With Team |
 
 ## 2026-12-12 GSW CLE CLE
-Quellenstatus: not_submitted; Parser vollstaendig: True
+Quellenstatus: reported_raw; Parser vollstaendig: True
 Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Diop, Khalifa | Out | G League -On Assignment |
+| Porter Jr., Craig | Questionable | Injury/Illness -Illness |
+| Thomas, Meleek | Questionable | Injury/Illness -Illness |
+| Tomlin, Nae&#x27;Qwan | Out | Injury/Illness -Low Back Stress Reaction |
+| Udeh Jr., Ernest | Out | G League -Two-Way |
 
 ## 2026-12-12 NYK MIA NYK
 Quellenstatus: not_submitted; Parser vollstaendig: True
