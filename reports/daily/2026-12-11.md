@@ -1,12 +1,12 @@
 # NBA-Tagesbericht 2026-12-11
 
-Bericht erstellt: 2026-12-11T12:10:08+01:00 (Europe/Berlin).
-Laufbeginn UTC: 2026-12-11T11:09:29+00:00.
+Bericht erstellt: 2026-12-11T16:12:07+01:00 (Europe/Berlin).
+Laufbeginn UTC: 2026-12-11T15:11:41+00:00.
 
 ## Betriebsstand
 
 Workflow vor Veroeffentlichung: success.
-Quellstand UTC: 2026-12-11T11:09:49.926051+00:00.
+Quellstand UTC: 2026-12-11T15:11:57.964227+00:00.
 Health-Status: no_upcoming_games.
 
 Keine Echtgeldfreigabe. Papierberechnung ist keine abgeschlossene fachliche Bewertung.
@@ -34,17 +34,3 @@ Detaildaten: [Marktindex](../chat_index.json), [Pruefstand](../pipeline_readines
 
 Der Tagesbericht dokumentiert den gespeicherten Lauf, nicht die erfolgreiche Ausfuehrung noch fehlender Analyseschritte.
 Ein fehlerhafter Lauf bleibt fehlerhaft; die Veroeffentlichung setzt seinen Status nicht auf erfolgreich.
-
-## Automatischer Personalstand
-
-Separater Abruf UTC: 2026-12-11T11:10:36.908224+00:00; Quellenstatus: captured_raw.
-Berichtszeit UTC: 2026-12-11T11:00:00+00:00.
-Ergaenzt den bestehenden Berichtsstand; keine neue Prognose- oder Preispruefung.
-Berichtsabschnitte eingelesen; Teamzuordnung siehe Tabelle. Spielerbezogene Bewertung offen.
-[Personalbelege und Quellzeit](../injury/latest.md) | [Maschinenlesbare Belege](../injury/latest.json)
-
-| Begegnung | Auswaertsteam | Heimteam |
-|---|---|---|
-
-not_submitted bedeutet nicht eingereicht, nicht gesund. reported_raw bedeutet nur Quelltext zugeordnet.
-Fehlende, alte oder nicht eindeutig zuordenbare Personalbelege sperren keine unabhaengige Quotenfassung.
