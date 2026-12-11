@@ -1,6 +1,12 @@
 {
   "schema": "research-packet-v1",
+  "generated_at_utc": "2026-12-11T07:12:29.993956+00:00",
+  "protocol": "season-prior10-paper-v1",
   "available": false,
   "betting_release": false,
-  "error": "Source paper execution failed"
+  "limitations": [
+    "Pooled historical forward errors; not calibrated for spread/total lines.",
+    "Only half-point lines; no push estimate. Match timestamps and protocol.",
+    "Future error distribution may differ; no profitability validation."
+  ]
 }

@@ -1,8 +1,16 @@
 {
   "schema": "research-packet-v1",
-  "execution_ok": false,
+  "generated_at_utc": "2026-12-11T07:12:29.993956+00:00",
+  "protocol": "season-prior10-paper-v1",
+  "execution_ok": true,
   "betting_release": false,
+  "source": "https://basketball-data.billmill.org/nba/nba.duckdb",
   "markets_linked": false,
   "fixtures": [],
-  "error": "Source paper execution failed"
+  "limitations": [
+    "Means of per-game ratings, not possession-weighted aggregates.",
+    "No opponent adjustment or quantified injury correction.",
+    "No bookmaker feed or offer validation; no recommendations."
+  ],
+  "status": "no_available_forecasts"
 }
