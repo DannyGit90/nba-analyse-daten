@@ -1,11 +1,11 @@
 # Strukturierte Spielerstatus-Daten
 
-Verarbeitungszeit UTC: 2026-12-11T00:47:31.303467+00:00
+Verarbeitungszeit UTC: 2026-12-11T02:30:47.747303+00:00
 Ausfuehrung erfolgreich: True
 Namenskandidaten ohne verifizierte Spieler-ID. Keine Rollenbewertung oder Wettfreigabe.
 
-Quellenzeit UTC: 2026-12-11T00:45:00+00:00
-Datensaetze: 127; ungeklaerte Abschnitte: 0
+Quellenzeit UTC: 2026-12-11T02:30:00+00:00
+Datensaetze: 132; ungeklaerte Abschnitte: 0
 [Vollstaendige Datensaetze und Originaltext](players_latest.json) | [Quellbericht](latest.json)
 
 ## 2026-12-10 CHI ORL CHI
@@ -221,6 +221,8 @@ Offene Parserbefunde: keine
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
 | Kennard, Luke | Out | Injury/Illness -Cervical Thoracic Soreness |
+| Reath, Duop | Out | G League -Two-Way |
+| Timme, Drew | Out | G League -Two-Way |
 | Williams, Mark | Out | Injury/Illness -Left Shoulder Surgery |
 
 ## 2026-12-10 DEN GSW DEN
@@ -241,8 +243,9 @@ Offene Parserbefunde: keine
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
 | Butler III, Jimmy | Out | Injury/Illness -Right ACL Repair / Surgery |
+| Melton, De&#x27;Anthony | Out | Injury/Illness -Right Low Back Spasms |
 | Moody, Moses | Out | Injury/Illness -Left Patellar Tendon Repair / Surgery |
-| Payton II, Gary | Questionable | Injury/Illness -Left Knee Effusion / Swelling |
+| Payton II, Gary | Available | Injury/Illness -Left Knee Effusion / Swelling |
 | Porzingis, Kristaps | Out | Not With Team |
 
 ## 2026-12-10 MIN SAC MIN
@@ -281,7 +284,7 @@ Offene Parserbefunde: keine
 | Green, Josh | Out | Injury/Illness -Right Ankle Sprain |
 | Ingram, Harrison | Out | G League -Two-Way |
 | Jackson Jr., Jaren | Out | Injury/Illness -Right MCL Tear |
-| Markkanen, Lauri | Questionable | Injury/Illness -Right Hand Fracture |
+| Markkanen, Lauri | Available | Injury/Illness -Right Hand Fracture |
 | Mykhailiuk, Svi | Out | Injury/Illness -Left Calf Strain |
 
 ## 2026-12-10 UTA LAL LAL
@@ -301,8 +304,10 @@ Offene Parserbefunde: keine
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
 | Beal, Bradley | Out | Injury/Illness -Right Knee Injury Management |
+| Christie, Cam | Out | G League -Two-Way |
+| Martinelli, Nick | Out | G League -Two-Way |
 | Miller, Jordan | Out | Injury/Illness -Left Rotator Cuff Surgery |
-| Niederhauser, Yanic Konan | Questionable | Injury/Illness -Right Toe Injury Management |
+| Niederhauser, Yanic Konan | Out | Injury/Illness -Right Toe Injury Management |
 
 ## 2026-12-11 SAS BOS SAS
 Quellenstatus: reported_raw; Parser vollstaendig: True

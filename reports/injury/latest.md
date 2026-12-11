@@ -1,6 +1,6 @@
 # Automatischer offizieller Personalstand
 
-Pruefzeit UTC: 2026-12-11T00:47:30.366298+00:00
+Pruefzeit UTC: 2026-12-11T02:30:47.167800+00:00
 Erfassung: captured_raw
 Keine Personalkorrektur, Empfehlung oder Wettfreigabe.
 
@@ -8,8 +8,8 @@ Tagesbericht ergaenzt: True
 
 [Letzter gesicherter Stand, nicht als neuer Abruf zu verstehen](last_good.json)
 
-Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-10_07_45PM.pdf
-Berichtszeit UTC: 2026-12-11T00:45:00+00:00
+Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-10_09_30PM.pdf
+Berichtszeit UTC: 2026-12-11T02:30:00+00:00
 
 ## 2026-12-10 CHI@ORL CHI
 Quellenstatus: reported_raw
@@ -815,6 +815,22 @@ Injury/Illness
 Cervical
 Thoracic
 Soreness
+Reath,
+Duop
+Out
+G
+League
+-
+Two-
+Way
+Timme,
+Drew
+Out
+G
+League
+-
+Two-
+Way
 Williams,
 Mark
 Out
@@ -875,6 +891,15 @@ ACL
 Repair
 /
 Surgery
+Melton,
+De&#x27;Anthony
+Out
+Injury/Illness
+-
+Right
+Low
+Back
+Spasms
 Moody,
 Moses
 Out
@@ -886,10 +911,13 @@ Tendon
 Repair
 /
 Surgery
+
+
+
 Payton
 II,
 Gary
-Questionable
+Available
 Injury/Illness
 -
 Left
@@ -915,9 +943,6 @@ Injury/Illness
 Left
 Ankle
 Sprain
-
-
-
 Beringer,
 Joan
 Out
@@ -1041,6 +1066,9 @@ Injury/Illness
 Right
 Ankle
 Sprain
+
+
+
 Ingram,
 Harrison
 Out
@@ -1060,15 +1088,12 @@ MCL
 Tear
 Markkanen,
 Lauri
-Questionable
+Available
 Injury/Illness
 -
 Right
 Hand
 Fracture
-
-
-
 Mykhailiuk,
 Svi
 Out
@@ -1116,6 +1141,22 @@ Right
 Knee
 Injury
 Management
+Christie,
+Cam
+Out
+G
+League
+-
+Two-
+Way
+Martinelli,
+Nick
+Out
+G
+League
+-
+Two-
+Way
 Miller,
 Jordan
 Out
@@ -1128,7 +1169,7 @@ Surgery
 Niederhauser,
 Yanic
 Konan
-Questionable
+Out
 Injury/Illness
 -
 Right
