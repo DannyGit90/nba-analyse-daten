@@ -1,6 +1,6 @@
 {
   "protocol": "season-prior10-paper-v1",
-  "checked_at_utc": "2026-12-10T22:51:14.555753+00:00",
+  "checked_at_utc": "2026-12-11T03:16:36.422245+00:00",
   "execution_ok": true,
   "status": "prospective_paper_only",
   "betting_release": false,
@@ -16,17 +16,17 @@
   "results_source_files": [
     "data/nba/team_game_logs/season=2027.jsonl"
   ],
-  "results_rows_read": 684,
-  "games_scored": 137,
-  "games_waiting_for_results": 13,
+  "results_rows_read": 686,
+  "games_scored": 138,
+  "games_waiting_for_results": 12,
   "invalid_result_pairs": [],
   "metrics": {
-    "model_brier": 0.23717034926130748,
-    "baseline_brier": 0.2518966882996329,
-    "margin_abs_error": 10.373004779722253,
-    "total_abs_error": 15.299925957838314,
-    "margin_coverage80": 0.8467153284671532,
-    "total_coverage80": 0.8175182481751825
+    "model_brier": 0.23688002340071396,
+    "baseline_brier": 0.2522329890649543,
+    "margin_abs_error": 10.408668643279976,
+    "total_abs_error": 15.291883531996117,
+    "margin_coverage80": 0.8478260869565217,
+    "total_coverage80": 0.8188405797101449
   },
   "calibration_home": [
     {
@@ -56,15 +56,15 @@
       "hi": 0.4
     },
     {
-      "n": 36,
-      "mean_probability": 0.5012307471291311,
-      "observed_win_rate": 0.3611111111111111,
-      "mean_probability_minus_observed": 0.14011963601801997,
+      "n": 37,
+      "mean_probability": 0.4996830382132459,
+      "observed_win_rate": 0.35135135135135137,
+      "mean_probability_minus_observed": 0.14833168686189452,
       "observed_rate_wilson95": [
-        0.22475592946515371,
-        0.5242492451444196
+        0.2182560713392713,
+        0.5124097687744917
       ],
-      "brier": 0.26274531203898804,
+      "brier": 0.2609712598352155,
       "lo": 0.4,
       "hi": 0.6
     },
@@ -126,8 +126,8 @@
       0.7,
       0.75
     ],
-    "games_scored": 137,
-    "games_below_profile": 58,
+    "games_scored": 138,
+    "games_below_profile": 59,
     "selected": {
       "n": 79,
       "mean_probability": 0.748192274524248,
