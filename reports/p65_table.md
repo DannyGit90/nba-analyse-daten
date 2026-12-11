@@ -1,6 +1,6 @@
 # Zeilen mit Papier-p mindestens 65 %
 
-Stand Berechnung: 2026-12-11T15:11:57.964227+00:00 UTC; Tabelle erzeugt: 2026-12-11T15:12:21.717076+00:00 UTC.
+Stand Berechnung: 2026-12-11T18:47:51.615563+00:00 UTC; Tabelle erzeugt: 2026-12-11T18:48:18.356281+00:00 UTC.
 
 Berechnete Angebote: 0 von 0 (nicht berechnet: 0).
 Papier-p ist unkalibriert; keine Empfehlung, keine Freigabe.
