@@ -4,7 +4,7 @@
   "archive_root": "paper_log",
   "status": "complete",
   "execution_ok": true,
-  "files_read": 167,
+  "files_read": 169,
   "unreadable_files": [],
   "games": [
     {
@@ -3488,6 +3488,35 @@
       }
     },
     {
+      "game_id": "0022600341",
+      "valid_candidate_count": 1,
+      "status": "selected",
+      "source_path": "paper_log/20261211T224005227392Z.json",
+      "generated_at_utc": "2026-12-11T22:40:05.227392+00:00",
+      "forecast": {
+        "game_id": "0022600341",
+        "start_time_utc": "2026-12-12T22:00:00+00:00",
+        "home_team_id": "1610612763",
+        "away_team_id": "1610612749",
+        "home": "MEM",
+        "away": "MIL",
+        "p_home_experimental": 0.8087105038428694,
+        "p_away_experimental": 0.19128949615713065,
+        "home_margin_point": 13.33699983337167,
+        "total_point": 221.86637915020714,
+        "margin_interval80": [
+          -5.468899331708695,
+          32.169126897028605
+        ],
+        "total_interval80": [
+          196.57611055363657,
+          244.6463341822724
+        ],
+        "baseline_home_probability": 0.5461741424802111,
+        "betting_release": false
+      }
+    },
+    {
       "game_id": "0022601201",
       "valid_candidate_count": 5,
       "status": "selected",
@@ -4358,7 +4387,7 @@
       }
     }
   ],
-  "selected_count": 150,
+  "selected_count": 151,
   "conflict_count": 0,
   "no_valid_forecast_count": 0,
   "forecasts_without_game_id": 0,
@@ -4366,12 +4395,12 @@
   "outcomes_used": false,
   "forecast_validation": "not_assessed",
   "betting_release": false,
-  "source_commit": "c598cf9729bdb0fb0cdff8ee2e20cf72b8c3d880",
-  "workflow_run_id": "48810831319",
+  "source_commit": "0199e9b9ac31db7c1331e82b85ee6dbb752ec00c",
+  "workflow_run_id": "48891156688",
   "trigger_event": "workflow_run",
   "tests_status": "success",
   "earliest_by_filename_comparison": {
-    "games_with_legacy_first_forecast": 150,
+    "games_with_legacy_first_forecast": 151,
     "selected_with_different_source": [],
     "legacy_first_without_selection": []
   },
