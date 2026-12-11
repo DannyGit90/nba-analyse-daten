@@ -1,0 +1,246 @@
+# Automatische Team-Grundanalyse
+
+
+
+Teilbaustein, keine abgeschlossene Marktanalyse oder Empfehlung.
+
+
+
+## 0022600341 - MIL bei MEM
+
+descriptive_team_analysis_only
+
+
+
+Saison: MEM minus MIL: Offensivrating +6.112, Defensivrating -9.808, Nettorating +15.920, Pace -2.050. Beim Defensivrating ist niedriger guenstiger.
+
+letzte Spiele: MEM minus MIL: Offensivrating -5.980, Defensivrating -12.930, Nettorating +6.950, Pace -4.050. Beim Defensivrating ist niedriger guenstiger.
+
+MEM: letzte 10 gegen Saison (25 Spiele): Offensivrating -7.084, Defensivrating -3.366; Ruhetage 3.
+
+MIL: letzte 10 gegen Saison (25 Spiele): Offensivrating +5.008, Defensivrating -0.244; Ruhetage 1.
+
+Deskriptiver Teamvergleich vorhanden; keine unabhaengige Siegchance nachgewiesen.
+
+Nettorating-Differenz ist weder erwartete Siegmarge noch Handicap-Wahrscheinlichkeit.
+
+Pace und Effizienz getrennt ausgewiesen; kein Total oder Ueber/Unter-p aus Mittelwerten erfunden.
+
+
+
+## Verknuepfter Personalstand
+
+{"status": "bound_snapshot_only", "published_at_utc": "2026-12-11T20:30:00+00:00", "source": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-11_03_30PM.pdf", "raw_sha256": "701a1af02bf9bff3a6116179a620d83872500962425de08daca4d160d6a19280", "players_sha256": "e1de490fc71b9d97b8acfb94bd519e5ff22378374ff51ab820b0981948d6be68", "identities_sha256": "32209f2892928824c55d0aa667c5e0ecb4bda49fbde15a8dbbf53aed99975cc3", "latest_available_verified": false, "role_assessment_complete": false, "historical_publication_verified": false}
+
+### 0022600341
+{
+  "home": {
+    "status": "not_submitted",
+    "records": [],
+    "role_assessment_complete": false,
+    "absence_of_entry_means_healthy": false
+  },
+  "away": {
+    "status": "not_submitted",
+    "records": [],
+    "role_assessment_complete": false,
+    "absence_of_entry_means_healthy": false
+  }
+}
+
+
+## Historische Spielerbeitraege
+
+{"status": "observed_contributions_only", "source": "https://basketball-data.billmill.org/nba/nba.duckdb", "read_only": true, "source_read_attempted": true, "role_assessment_complete": false, "limitations": ["Last ten source-known completed regular-season team games; no independent completion or publication verification.", "Means use returned player records, not assumed appearances. Missing rows are not zero-filled or labelled injured.", "Attempts, assists and rebounds describe recorded contributions, not causal impact or complete basketball roles.", "Recent teammates are not verified current roster members, available replacements or lineup-compatible substitutes.", "No minutes conversion, scenario weights, point adjustments or probability changes."], "team_profiles": 2, "errors": []}
+
+### 0022600341 home
+
+Status: observed_contributions_only
+
+1629660: 8 Quellzeilen; pts=17.12, fga=16.50, fg3a=6.88, ast=4.25, reb=3.50
+
+1630191: 9 Quellzeilen; pts=9.89, fga=8.44, fg3a=2.67, ast=0.56, reb=5.00
+
+1630590: 1 Quellzeilen; pts=11.00, fga=9.00, fg3a=3.00, ast=1.00, reb=1.00
+
+1631200: 10 Quellzeilen; pts=6.90, fga=5.70, fg3a=2.80, ast=1.70, reb=3.70
+
+1641707: 10 Quellzeilen; pts=8.80, fga=7.30, fg3a=3.50, ast=0.90, reb=4.00
+
+1641744: 7 Quellzeilen; pts=7.14, fga=4.86, fg3a=0.00, ast=0.71, reb=6.57
+
+1641765: 9 Quellzeilen; pts=5.67, fga=5.22, fg3a=2.56, ast=0.56, reb=3.00
+
+1642285: 10 Quellzeilen; pts=15.00, fga=10.90, fg3a=4.80, ast=6.00, reb=3.60
+
+1642366: 6 Quellzeilen; pts=1.50, fga=2.67, fg3a=1.83, ast=0.33, reb=2.00
+
+1642377: 10 Quellzeilen; pts=11.10, fga=8.40, fg3a=4.40, ast=0.80, reb=4.00
+
+1642907: 10 Quellzeilen; pts=17.20, fga=14.40, fg3a=6.60, ast=3.00, reb=7.50
+
+1642914: 9 Quellzeilen; pts=7.22, fga=6.78, fg3a=2.78, ast=2.89, reb=3.11
+
+1642942: 8 Quellzeilen; pts=1.00, fga=1.38, fg3a=0.38, ast=1.50, reb=2.50
+
+1643133: 5 Quellzeilen; pts=1.40, fga=1.40, fg3a=0.00, ast=0.40, reb=1.80
+
+1643409: 1 Quellzeilen; pts=16.00, fga=6.00, fg3a=0.00, ast=5.00, reb=6.00
+
+1643510: 2 Quellzeilen; pts=2.50, fga=2.50, fg3a=2.00, ast=0.00, reb=1.00
+
+203924: 1 Quellzeilen; pts=3.00, fga=2.00, fg3a=1.00, ast=0.00, reb=0.00
+
+### 0022600341 away
+
+Status: observed_contributions_only
+
+1626167: 5 Quellzeilen; pts=10.00, fga=6.40, fg3a=4.20, ast=2.00, reb=7.60
+
+1627747: 7 Quellzeilen; pts=1.86, fga=1.71, fg3a=0.29, ast=0.57, reb=1.00
+
+1628398: 8 Quellzeilen; pts=13.62, fga=12.00, fg3a=5.62, ast=2.12, reb=4.38
+
+1629018: 3 Quellzeilen; pts=1.33, fga=3.00, fg3a=1.00, ast=0.33, reb=1.00
+
+1629639: 9 Quellzeilen; pts=25.78, fga=17.00, fg3a=7.22, ast=5.56, reb=4.89
+
+1630579: 3 Quellzeilen; pts=0.33, fga=0.33, fg3a=0.00, ast=0.33, reb=0.33
+
+1631157: 10 Quellzeilen; pts=12.10, fga=11.80, fg3a=5.70, ast=4.60, reb=3.40
+
+1631170: 8 Quellzeilen; pts=12.62, fga=10.38, fg3a=4.12, ast=2.88, reb=4.88
+
+1631172: 5 Quellzeilen; pts=10.00, fga=7.20, fg3a=4.00, ast=5.40, reb=5.20
+
+1631250: 7 Quellzeilen; pts=6.57, fga=4.86, fg3a=3.14, ast=1.71, reb=3.14
+
+1631260: 9 Quellzeilen; pts=6.78, fga=4.44, fg3a=4.11, ast=1.00, reb=1.44
+
+1642276: 10 Quellzeilen; pts=13.10, fga=9.70, fg3a=3.00, ast=1.70, reb=9.30
+
+1642857: 5 Quellzeilen; pts=6.60, fga=5.60, fg3a=3.40, ast=2.20, reb=2.20
+
+1643415: 10 Quellzeilen; pts=13.70, fga=10.80, fg3a=3.40, ast=3.10, reb=6.20
+
+1643417: 10 Quellzeilen; pts=5.80, fga=4.50, fg3a=2.20, ast=0.70, reb=3.60
+
+
+## Ersatzpruefung: belegte Voraussetzungen, keine fertige Rollenbewertung
+
+### 0022600341 home
+
+evidence_screen_only
+
+| Spieler-ID | Name laut Meldung | Gemeldeter Status | Kaderreferenz | Teilnahmeanteil | Anteil erfasster Wurfversuche | Gruppe |
+
+|---|---|---|---|---|---|---|
+
+| 1629660 | - | unbekannt | matching_prior_team | 0.80 | 0.151 | nicht eingeordnet |
+
+| 1630191 | - | unbekannt | matching_prior_team | 0.90 | 0.087 | nicht eingeordnet |
+
+| 1630590 | - | unbekannt | matching_prior_team | 0.10 | 0.010 | nicht eingeordnet |
+
+| 1631200 | - | unbekannt | matching_prior_team | 1.00 | 0.065 | nicht eingeordnet |
+
+| 1641707 | - | unbekannt | matching_prior_team | 1.00 | 0.084 | nicht eingeordnet |
+
+| 1641744 | - | unbekannt | matching_prior_team | 0.70 | 0.039 | nicht eingeordnet |
+
+| 1641765 | - | unbekannt | matching_prior_team | 0.90 | 0.054 | nicht eingeordnet |
+
+| 1642285 | - | unbekannt | matching_prior_team | 1.00 | 0.125 | nicht eingeordnet |
+
+| 1642366 | - | unbekannt | matching_prior_team | 0.60 | 0.018 | nicht eingeordnet |
+
+| 1642377 | - | unbekannt | matching_prior_team | 1.00 | 0.096 | nicht eingeordnet |
+
+| 1642907 | - | unbekannt | matching_prior_team | 1.00 | 0.165 | nicht eingeordnet |
+
+| 1642914 | - | unbekannt | matching_prior_team | 0.90 | 0.070 | nicht eingeordnet |
+
+| 1642942 | - | unbekannt | matching_prior_team | 0.80 | 0.013 | nicht eingeordnet |
+
+| 1643133 | - | unbekannt | matching_prior_team | 0.50 | 0.008 | nicht eingeordnet |
+
+| 1643409 | - | unbekannt | matching_prior_team | 0.10 | 0.007 | nicht eingeordnet |
+
+| 1643510 | - | unbekannt | matching_prior_team | 0.20 | 0.006 | nicht eingeordnet |
+
+| 203924 | - | unbekannt | matching_prior_team | 0.10 | 0.002 | nicht eingeordnet |
+
+### 0022600341 away
+
+evidence_screen_only
+
+| Spieler-ID | Name laut Meldung | Gemeldeter Status | Kaderreferenz | Teilnahmeanteil | Anteil erfasster Wurfversuche | Gruppe |
+
+|---|---|---|---|---|---|---|
+
+| 1626167 | - | unbekannt | matching_prior_team | 0.50 | 0.036 | nicht eingeordnet |
+
+| 1627747 | - | unbekannt | matching_prior_team | 0.70 | 0.013 | nicht eingeordnet |
+
+| 1628398 | - | unbekannt | matching_prior_team | 0.80 | 0.108 | nicht eingeordnet |
+
+| 1629018 | - | unbekannt | matching_prior_team | 0.30 | 0.010 | nicht eingeordnet |
+
+| 1629639 | - | unbekannt | matching_prior_team | 0.90 | 0.172 | nicht eingeordnet |
+
+| 1630579 | - | unbekannt | matching_prior_team | 0.30 | 0.001 | nicht eingeordnet |
+
+| 1631157 | - | unbekannt | matching_prior_team | 1.00 | 0.132 | nicht eingeordnet |
+
+| 1631170 | - | unbekannt | matching_prior_team | 0.80 | 0.093 | nicht eingeordnet |
+
+| 1631172 | - | unbekannt | matching_prior_team | 0.50 | 0.040 | nicht eingeordnet |
+
+| 1631250 | - | unbekannt | matching_prior_team | 0.70 | 0.038 | nicht eingeordnet |
+
+| 1631260 | - | unbekannt | matching_prior_team | 0.90 | 0.045 | nicht eingeordnet |
+
+| 1642276 | - | unbekannt | matching_prior_team | 1.00 | 0.109 | nicht eingeordnet |
+
+| 1642857 | - | unbekannt | matching_prior_team | 0.50 | 0.031 | nicht eingeordnet |
+
+| 1643415 | - | unbekannt | matching_prior_team | 1.00 | 0.121 | nicht eingeordnet |
+
+| 1643417 | - | unbekannt | matching_prior_team | 1.00 | 0.050 | nicht eingeordnet |
+
+
+## Angebote mit belegten Befunden und Luecken: keine Bewertung, keine Empfehlung
+
+### 0022600341 MIL bei MEM
+
+| Markt | Seite | Linie | Anbieter | Bestquote | Offene Luecken |
+
+|---|---|---|---|---|---|
+
+| moneyline | away | - | 8 | 4.1 | independent_line_probability_missing, calibration_unvalidated, offer_rules_unverified, price_time_unknown |
+
+| moneyline | home | - | 8 | 1.2857142857142856 | independent_line_probability_missing, calibration_unvalidated, offer_rules_unverified, price_time_unknown |
+
+| spread | away | 8.5 | 7 | 2.0 | independent_line_probability_missing, calibration_unvalidated, offer_rules_unverified, price_time_unknown |
+
+| spread | away | 9.5 | 1 | 1.8771929824561404 | independent_line_probability_missing, calibration_unvalidated, offer_rules_unverified, price_time_unknown, single_provider_reference |
+
+| spread | home | -9.5 | 1 | 1.9433962264150944 | independent_line_probability_missing, calibration_unvalidated, offer_rules_unverified, price_time_unknown, single_provider_reference |
+
+| spread | home | -8.5 | 7 | 1.8928571428571428 | independent_line_probability_missing, calibration_unvalidated, offer_rules_unverified, price_time_unknown |
+
+| total | over | 225.5 | 2 | 1.8928571428571428 | independent_line_probability_missing, calibration_unvalidated, offer_rules_unverified, price_time_unknown |
+
+| total | over | 226.0 | 1 | 1.9090909090909092 | independent_line_probability_missing, calibration_unvalidated, offer_rules_unverified, price_time_unknown, integer_line_push_rules, paper_calculation_missing, single_provider_reference |
+
+| total | over | 226.5 | 4 | 1.9090909090909092 | independent_line_probability_missing, calibration_unvalidated, offer_rules_unverified, price_time_unknown |
+
+| total | over | 227.5 | 1 | 1.9090909090909092 | independent_line_probability_missing, calibration_unvalidated, offer_rules_unverified, price_time_unknown, single_provider_reference |
+
+| total | under | 225.5 | 2 | 1.9523809523809523 | independent_line_probability_missing, calibration_unvalidated, offer_rules_unverified, price_time_unknown |
+
+| total | under | 226.0 | 1 | 1.9090909090909092 | independent_line_probability_missing, calibration_unvalidated, offer_rules_unverified, price_time_unknown, integer_line_push_rules, paper_calculation_missing, single_provider_reference |
+
+| total | under | 226.5 | 4 | 1.925925925925926 | independent_line_probability_missing, calibration_unvalidated, offer_rules_unverified, price_time_unknown |
+
+| total | under | 227.5 | 1 | 1.8928571428571428 | independent_line_probability_missing, calibration_unvalidated, offer_rules_unverified, price_time_unknown, single_provider_reference |
