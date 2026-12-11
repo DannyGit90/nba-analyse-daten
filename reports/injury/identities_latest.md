@@ -1,11 +1,11 @@
 # Spieler-ID-Zuordnungen
 
-Verarbeitungszeit UTC: 2026-12-11T20:36:49.992544+00:00
+Verarbeitungszeit UTC: 2026-12-11T22:40:56.331267+00:00
 Ausfuehrung erfolgreich: True
 Datenbankabgleich, keine sportliche Bewertung und keine Wettfreigabe.
 
-Datensaetze: 22; zugeordnet: 21; offen: 1
-Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 13
+Datensaetze: 48; zugeordnet: 45; offen: 3
+Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 7
 [Quellen und Abgleichdetails](identities_latest.json) | [Spielerstatus](players_latest.md)
 
 | Spieltag ET / Partie / Team | Namenskandidat | Datenbankname | Spieler-ID (DB) | Abgleichstatus | Kaderdatum |
@@ -16,11 +16,31 @@ Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 13
 | 2026-12-11 SAS BOS SAS | Kornet, Luke | Luke Kornet | 1628436 | unique_exact_name_and_prior_team_reference | 2026-12-10 |
 | 2026-12-11 SAS BOS SAS | Quaintance, Jayden | Jayden Quaintance | 1643519 | unique_exact_name_and_prior_team_reference | 2026-12-10 |
 | 2026-12-11 SAS BOS SAS | Wembanyama, Victor | Victor Wembanyama | 1641705 | unique_exact_name_and_prior_team_reference | 2026-12-10 |
+| 2026-12-12 MIL MEM MIL | Jakucionis, Kasparas | - | - | name_not_found | - |
+| 2026-12-12 MIL MEM MIL | Jones, Kam | Kam Jones | 1642880 | unique_exact_name_and_prior_team_reference | 2026-12-10 |
+| 2026-12-12 MIL MEM MIL | Kuzma, Kyle | Kyle Kuzma | 1628398 | unique_exact_name_and_prior_team_reference | 2026-12-10 |
+| 2026-12-12 MIL MEM MIL | Markovic, Bogoljub | Bogoljub Marković | 1642881 | unique_explicit_alias_and_prior_team_reference | 2026-12-10 |
+| 2026-12-12 MIL MEM MIL | Trent Jr., Gary | Gary Trent Jr. | 1629018 | unique_exact_name_and_prior_team_reference | 2026-12-10 |
+| 2026-12-12 MIL MEM MIL | Turner, Myles | Myles Turner | 1626167 | unique_exact_name_and_prior_team_reference | 2026-12-10 |
+| 2026-12-12 CHA WAS CHA | Ajayi, Michael | Michael Ajayi | 1642369 | unique_exact_name_and_prior_team_reference | 2026-12-10 |
+| 2026-12-12 CHA WAS CHA | Boswell, Kylan | Kylan Boswell | 1643573 | unique_exact_name_and_prior_team_reference | 2026-12-10 |
+| 2026-12-12 CHA WAS CHA | Hall, PJ | PJ Hall | 1641790 | unique_exact_name_and_prior_team_reference | 2026-12-10 |
+| 2026-12-12 CHA WAS CHA | Knueppel, Kon | Kon Knueppel | 1642851 | unique_exact_name_and_prior_team_reference | 2026-12-10 |
+| 2026-12-12 CHA WAS CHA | McNeeley, Liam | Liam McNeeley | 1642862 | unique_exact_name_and_prior_team_reference | 2026-12-10 |
+| 2026-12-12 CHA WAS CHA | Steinbach, Hannes | Hannes Steinbach | 1643419 | unique_exact_name_and_prior_team_reference | 2026-12-10 |
+| 2026-12-12 CHA WAS WAS | Champagnie, Justin | Justin Champagnie | 1630551 | unique_exact_name_and_prior_team_reference | 2026-12-10 |
+| 2026-12-12 CHA WAS WAS | Vukcevic, Tristan | - | - | name_not_found | - |
+| 2026-12-12 CHA WAS WAS | Watkins, Jamir | Jamir Watkins | 1642364 | unique_exact_name_and_prior_team_reference | 2026-12-10 |
 | 2026-12-12 ORL PHI ORL | Banchero, Paolo | Paolo Banchero | 1631094 | unique_exact_name_and_prior_team_reference | 2026-12-10 |
 | 2026-12-12 ORL PHI ORL | Castleton, Colin | Colin Castleton | 1630658 | unique_exact_name_and_prior_team_reference | 2026-12-10 |
 | 2026-12-12 ORL PHI ORL | Isaac, Jonathan | Jonathan Isaac | 1628371 | unique_exact_name_and_prior_team_reference | 2026-12-10 |
+| 2026-12-12 ORL PHI ORL | Morales, Alex | Alex Morales | 1631457 | unique_exact_name_and_prior_team_reference | 2026-12-10 |
 | 2026-12-12 ORL PHI ORL | Nelson, Izaiyah | Izaiyah Nelson | 1643593 | unique_exact_name_and_prior_team_reference | 2026-12-10 |
 | 2026-12-12 ORL PHI ORL | Penda, Noah | Noah Penda | 1642869 | unique_exact_name_and_prior_team_reference | 2026-12-10 |
+| 2026-12-12 ORL PHI PHI | Brown, Jaylen | Jaylen Brown | 1627759 | unique_exact_name_and_prior_team_reference | 2026-12-10 |
+| 2026-12-12 ORL PHI PHI | Edwards, Justin | Justin Edwards | 1642348 | unique_exact_name_and_prior_team_reference | 2026-12-10 |
+| 2026-12-12 ORL PHI PHI | Hukporti, Ariel | Ariel Hukporti | 1630574 | unique_exact_name_and_prior_team_reference | 2026-12-10 |
+| 2026-12-12 ORL PHI PHI | Wade, Dean | Dean Wade | 1629731 | unique_exact_name_and_prior_team_reference | 2026-12-10 |
 | 2026-12-12 GSW CLE GSW | Bassey, Charles | Charles Bassey | 1629646 | unique_exact_name_and_prior_team_reference | 2026-12-10 |
 | 2026-12-12 GSW CLE GSW | Butler III, Jimmy | Jimmy Butler III | 202710 | unique_exact_name_and_prior_team_reference | 2026-12-10 |
 | 2026-12-12 GSW CLE GSW | Green, Draymond | Draymond Green | 203110 | unique_exact_name_and_prior_team_reference | 2026-12-10 |
@@ -32,6 +52,12 @@ Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 13
 | 2026-12-12 GSW CLE CLE | Thomas, Meleek | Meleek Thomas | 1643509 | unique_exact_name_and_prior_team_reference | 2026-12-10 |
 | 2026-12-12 GSW CLE CLE | Tomlin, Nae&#x27;Qwan | Nae&#x27;Qwan Tomlin | 1641772 | unique_exact_name_and_prior_team_reference | 2026-12-10 |
 | 2026-12-12 GSW CLE CLE | Udeh Jr., Ernest | Ernest Udeh Jr. | 1643640 | unique_exact_name_and_prior_team_reference | 2026-12-10 |
+| 2026-12-12 NYK MIA NYK | Anunoby, OG | OG Anunoby | 1628384 | unique_exact_name_and_prior_team_reference | 2026-12-10 |
+| 2026-12-12 NYK MIA NYK | Clarkson, Jordan | Jordan Clarkson | 203903 | unique_exact_name_and_prior_team_reference | 2026-12-10 |
+| 2026-12-12 NYK MIA NYK | McBride, Miles | Miles McBride | 1630540 | unique_exact_name_and_prior_team_reference | 2026-12-10 |
+| 2026-12-12 NYK MIA MIA | Antetokounmpo, Giannis | Giannis Antetokounmpo | 203507 | unique_exact_name_and_prior_team_reference | 2026-12-10 |
+| 2026-12-12 NYK MIA MIA | Larsson, Pelle | Pelle Larsson | 1641796 | unique_exact_name_and_prior_team_reference | 2026-12-10 |
+| 2026-12-12 NYK MIA MIA | Thompson, Klay | Klay Thompson | 202691 | unique_exact_name_and_prior_team_reference | 2026-12-10 |
 
 Only named source records are matched, not all roster players. Missing source entries do not mean healthy.
 Database matches use the exact policy from 5a and earlier dated team references; not independent identity-registry or historical publication verification.
