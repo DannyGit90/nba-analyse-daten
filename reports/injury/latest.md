@@ -1,6 +1,6 @@
 # Automatischer offizieller Personalstand
 
-Pruefzeit UTC: 2026-12-12T00:40:25.309176+00:00
+Pruefzeit UTC: 2026-12-12T02:32:38.594479+00:00
 Erfassung: captured_raw
 Keine Personalkorrektur, Empfehlung oder Wettfreigabe.
 
@@ -8,8 +8,8 @@ Tagesbericht ergaenzt: True
 
 [Letzter gesicherter Stand, nicht als neuer Abruf zu verstehen](last_good.json)
 
-Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-11_07_30PM.pdf
-Berichtszeit UTC: 2026-12-12T00:30:00+00:00
+Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-11_09_30PM.pdf
+Berichtszeit UTC: 2026-12-12T02:30:00+00:00
 
 ## 2026-12-11 SAS@BOS SAS
 Quellenstatus: reported_raw
@@ -673,14 +673,117 @@ Injury/Illness
 Illness</pre>
 
 ## 2026-12-12 ATL@POR ATL
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Castro,
+Rafael
+Doubtful
+G
+League
+-
+Two-
+Way
+Dort,
+Luguentz
+Out
+Injury/Illness
+-
+Left
+Shoulder
+AC
+joint
+sprain
+Gueye,
+Mouhamed
+Out
+Injury/Illness
+-
+Left
+Foot
+Fracture
+McCollum,
+CJ
+Out
+Injury/Illness
+-
+Left
+Calf
+Strain
+Newell,
+Asa
+Out
+Injury/Illness
+-
+Left
+Great
+toe
+surgery
+Veesaar,
+Henri
+Out
+Injury/Illness
+-
+Right
+ACL
+Repair
+/
+Surgery
+Wilson,
+Jalen
+Questionable
+G
+League
+-
+Two-
+Way</pre>
 
 ## 2026-12-12 ATL@POR POR
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Holiday,
+Jrue
+Out
+Injury/Illness
+-
+Left
+Shoulder
+Strain
+Krejci,
+Vit
+Out
+Injury/Illness
+-
+Left
+Ankle
+Fracture
+
+
+
+Lillard,
+Damian
+Doubtful
+Injury/Illness
+-
+Right
+Calf
+Injury
+Management
+Sharpe,
+Shaedon
+Out
+Injury/Illness
+-
+Right
+Meniscus
+Surgery
+Yang,
+Hansen
+Questionable
+Injury/Illness
+-
+Left
+Ankle
+Sprain</pre>
 ## Strukturierte Spielerstatus-Daten
 
 [Spielerstatus-Bericht](players_latest.md) | [Datensaetze](players_latest.json)

@@ -1,11 +1,11 @@
 # Spieler-ID-Zuordnungen
 
-Verarbeitungszeit UTC: 2026-12-12T00:40:29.353276+00:00
+Verarbeitungszeit UTC: 2026-12-12T02:32:41.533477+00:00
 Ausfuehrung erfolgreich: True
 Datenbankabgleich, keine sportliche Bewertung und keine Wettfreigabe.
 
-Datensaetze: 72; zugeordnet: 67; offen: 5
-Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 2
+Datensaetze: 84; zugeordnet: 78; offen: 6
+Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 0
 [Quellen und Abgleichdetails](identities_latest.json) | [Spielerstatus](players_latest.md)
 
 | Spieltag ET / Partie / Team | Namenskandidat | Datenbankname | Spieler-ID (DB) | Abgleichstatus | Kaderdatum |
@@ -82,6 +82,18 @@ Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 2
 | 2026-12-12 DEN UTA UTA | Jackson Jr., Jaren | Jaren Jackson Jr. | 1628991 | unique_exact_name_and_prior_team_reference | 2026-12-10 |
 | 2026-12-12 DEN UTA UTA | Mykhailiuk, Svi | Svi Mykhailiuk | 1629004 | unique_exact_name_and_prior_team_reference | 2026-12-10 |
 | 2026-12-12 DEN UTA UTA | Nurkic, Jusuf | - | - | name_not_found | - |
+| 2026-12-12 ATL POR ATL | Castro, Rafael | Rafael Castro | 1643572 | unique_exact_name_and_prior_team_reference | 2026-12-10 |
+| 2026-12-12 ATL POR ATL | Dort, Luguentz | Luguentz Dort | 1629652 | unique_exact_name_and_prior_team_reference | 2026-12-10 |
+| 2026-12-12 ATL POR ATL | Gueye, Mouhamed | Mouhamed Gueye | 1631243 | unique_exact_name_and_prior_team_reference | 2026-12-10 |
+| 2026-12-12 ATL POR ATL | McCollum, CJ | CJ McCollum | 203468 | unique_exact_name_and_prior_team_reference | 2026-12-10 |
+| 2026-12-12 ATL POR ATL | Newell, Asa | Asa Newell | 1642854 | unique_exact_name_and_prior_team_reference | 2026-12-10 |
+| 2026-12-12 ATL POR ATL | Veesaar, Henri | Henri Veesaar | 1643539 | unique_exact_name_and_prior_team_reference | 2026-12-10 |
+| 2026-12-12 ATL POR ATL | Wilson, Jalen | Jalen Wilson | 1630592 | unique_exact_name_and_prior_team_reference | 2026-12-10 |
+| 2026-12-12 ATL POR POR | Holiday, Jrue | Jrue Holiday | 201950 | unique_exact_name_and_prior_team_reference | 2026-12-10 |
+| 2026-12-12 ATL POR POR | Krejci, Vit | Vít Krejčí | 1630249 | unique_explicit_alias_and_prior_team_reference | 2026-12-10 |
+| 2026-12-12 ATL POR POR | Lillard, Damian | Damian Lillard | 203081 | unique_exact_name_and_prior_team_reference | 2026-12-10 |
+| 2026-12-12 ATL POR POR | Sharpe, Shaedon | Shaedon Sharpe | 1631101 | unique_exact_name_and_prior_team_reference | 2026-12-10 |
+| 2026-12-12 ATL POR POR | Yang, Hansen | - | - | name_not_found | - |
 
 Only named source records are matched, not all roster players. Missing source entries do not mean healthy.
 Database matches use the exact policy from 5a and earlier dated team references; not independent identity-registry or historical publication verification.

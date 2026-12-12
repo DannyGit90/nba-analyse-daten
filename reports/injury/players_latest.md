@@ -1,11 +1,11 @@
 # Strukturierte Spielerstatus-Daten
 
-Verarbeitungszeit UTC: 2026-12-12T00:40:26.917631+00:00
+Verarbeitungszeit UTC: 2026-12-12T02:32:39.375950+00:00
 Ausfuehrung erfolgreich: True
 Namenskandidaten ohne verifizierte Spieler-ID. Keine Rollenbewertung oder Wettfreigabe.
 
-Quellenzeit UTC: 2026-12-12T00:30:00+00:00
-Datensaetze: 72; ungeklaerte Abschnitte: 0
+Quellenzeit UTC: 2026-12-12T02:30:00+00:00
+Datensaetze: 84; ungeklaerte Abschnitte: 0
 [Vollstaendige Datensaetze und Originaltext](players_latest.json) | [Quellbericht](latest.json)
 
 ## 2026-12-11 SAS BOS SAS
@@ -186,18 +186,30 @@ Offene Parserbefunde: keine
 | Nurkic, Jusuf | Questionable | Injury/Illness -Illness |
 
 ## 2026-12-12 ATL POR ATL
-Quellenstatus: not_submitted; Parser vollstaendig: True
+Quellenstatus: reported_raw; Parser vollstaendig: True
 Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Castro, Rafael | Doubtful | G League -Two-Way |
+| Dort, Luguentz | Out | Injury/Illness -Left Shoulder AC joint sprain |
+| Gueye, Mouhamed | Out | Injury/Illness -Left Foot Fracture |
+| McCollum, CJ | Out | Injury/Illness -Left Calf Strain |
+| Newell, Asa | Out | Injury/Illness -Left Great toe surgery |
+| Veesaar, Henri | Out | Injury/Illness -Right ACL Repair / Surgery |
+| Wilson, Jalen | Questionable | G League -Two-Way |
 
 ## 2026-12-12 ATL POR POR
-Quellenstatus: not_submitted; Parser vollstaendig: True
+Quellenstatus: reported_raw; Parser vollstaendig: True
 Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Holiday, Jrue | Out | Injury/Illness -Left Shoulder Strain |
+| Krejci, Vit | Out | Injury/Illness -Left Ankle Fracture |
+| Lillard, Damian | Doubtful | Injury/Illness -Right Calf Injury Management |
+| Sharpe, Shaedon | Out | Injury/Illness -Right Meniscus Surgery |
+| Yang, Hansen | Questionable | Injury/Illness -Left Ankle Sprain |
 ## Spieler-ID-Abgleich
 
 [Zuordnungsbericht](identities_latest.md) | [Abgleichdaten](identities_latest.json)
