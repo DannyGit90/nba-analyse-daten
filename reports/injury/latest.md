@@ -1,6 +1,6 @@
 # Automatischer offizieller Personalstand
 
-Pruefzeit UTC: 2026-12-11T23:43:42.335587+00:00
+Pruefzeit UTC: 2026-12-12T00:40:25.309176+00:00
 Erfassung: captured_raw
 Keine Personalkorrektur, Empfehlung oder Wettfreigabe.
 
@@ -8,20 +8,16 @@ Tagesbericht ergaenzt: True
 
 [Letzter gesicherter Stand, nicht als neuer Abruf zu verstehen](last_good.json)
 
-Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-11_06_30PM.pdf
-Berichtszeit UTC: 2026-12-11T23:30:00+00:00
+Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-11_07_30PM.pdf
+Berichtszeit UTC: 2026-12-12T00:30:00+00:00
 
 ## 2026-12-11 SAS@BOS SAS
 Quellenstatus: reported_raw
 
 <pre>Harper,
 Dylan
-Questionable
-Injury/Illness
+Available
 -
-Right
-Ankle
-Sprain
 Harris,
 Tobias
 Out
@@ -53,12 +49,8 @@ Knee
 Surgery
 Wembanyama,
 Victor
-Questionable
-Injury/Illness
--
-Left
-Knee
-Contusion</pre>
+Available
+-</pre>
 
 ## 2026-12-12 MIL@MEM MIL
 Quellenstatus: reported_raw
@@ -507,24 +499,178 @@ Ankle
 Sprain</pre>
 
 ## 2026-12-12 MIN@PHX MIN
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Ball,
+LaMelo
+Out
+Injury/Illness
+-
+Left
+Ankle
+Sprain
+Beringer,
+Joan
+Questionable
+Injury/Illness
+-
+Left
+Knee
+Soreness
+Clark,
+Jaylen
+Questionable
+Injury/Illness
+-
+Right
+Hamstring
+Strain
+DiVincenzo,
+Donte
+Out
+Injury/Illness
+-
+Right
+Achilles
+Tendon
+Repair
+/
+Surgery
+Edwards,
+Anthony
+Out
+Injury/Illness
+-
+Right
+Knee
+Arthroscopy
+Zikarsky,
+Rocco
+Out
+G
+League
+-
+Two-
+Way</pre>
 
 ## 2026-12-12 MIN@PHX PHX
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Kennard,
+Luke
+Doubtful
+Injury/Illness
+-
+Cervical
+Thoracic
+Soreness
+Williams,
+Mark
+Out
+Injury/Illness
+-
+Left
+Shoulder
+Surgery</pre>
 
 ## 2026-12-12 DEN@UTA DEN
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Holmes
+II,
+DaRon
+Out
+G
+League
+-
+On
+Assignment
+Hopkins,
+Bryce
+Out
+G
+League
+-
+Two-
+Way
+
+
+
+Jones,
+Spencer
+Out
+Injury/Illness
+-
+Left
+Thumb
+Sprain
+Whitmore,
+Cam
+Out
+G
+League
+-
+Two-
+Way</pre>
 
 ## 2026-12-12 DEN@UTA UTA
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Aidoo,
+Jonas
+Out
+G
+League
+-
+Two-
+Way
+Bufkin,
+Kobe
+Out
+G
+League
+-
+Two-
+Way
+Green,
+Josh
+Out
+Injury/Illness
+-
+Right
+Ankle
+Sprain
+Ingram,
+Harrison
+Out
+G
+League
+-
+Two-
+Way
+Jackson
+Jr.,
+Jaren
+Out
+Injury/Illness
+-
+Right
+MCL
+Tear
+Mykhailiuk,
+Svi
+Questionable
+Injury/Illness
+-
+Left
+Calf
+Strain
+Nurkic,
+Jusuf
+Questionable
+Injury/Illness
+-
+Illness</pre>
 
 ## 2026-12-12 ATL@POR ATL
 Quellenstatus: not_submitted
