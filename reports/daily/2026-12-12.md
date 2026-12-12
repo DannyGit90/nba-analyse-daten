@@ -1,12 +1,12 @@
 # NBA-Tagesbericht 2026-12-12
 
-Bericht erstellt: 2026-12-12T11:43:45+01:00 (Europe/Berlin).
-Laufbeginn UTC: 2026-12-12T10:42:44+00:00.
+Bericht erstellt: 2026-12-12T15:47:41+01:00 (Europe/Berlin).
+Laufbeginn UTC: 2026-12-12T14:47:03+00:00.
 
 ## Betriebsstand
 
 Workflow vor Veroeffentlichung: success.
-Quellstand UTC: 2026-12-12T10:43:07.456419+00:00.
+Quellstand UTC: 2026-12-12T14:47:20.777401+00:00.
 Health-Status: ready_paper_only.
 
 Keine Echtgeldfreigabe. Papierberechnung ist keine abgeschlossene fachliche Bewertung.
@@ -15,7 +15,7 @@ Keine Echtgeldfreigabe. Papierberechnung ist keine abgeschlossene fachliche Bewe
 
 Anstehende Spiele laut Quelle: 8.
 Prognosen: 8; uebersprungen: 0.
-Referenzangebote: 48; experimentell berechnet: 48.
+Referenzangebote: 426; experimentell berechnet: 416.
 
 Der Umfang folgt dem gespeicherten Lauf; der Bericht erfindet keine vollstaendige Alternativmarktabdeckung.
 
@@ -23,14 +23,14 @@ Der Umfang folgt dem gespeicherten Lauf; der Bericht erfindet keine vollstaendig
 
 | Beginn Berlin | Begegnung | Angebote | Sieger | Handicap | Gesamtpunkte |
 |---|---|---:|---|---|---|
-| 12.12. 23:00 | MIL bei MEM | 6 | 2/2 Papierberechnungen; Bewertung: nicht dokumentiert | 2/2 Papierberechnungen; Bewertung: nicht dokumentiert | 2/2 Papierberechnungen; Bewertung: nicht dokumentiert |
-| 13.12. 01:00 | CHA bei WAS | 6 | 2/2 Papierberechnungen; Bewertung: nicht dokumentiert | 2/2 Papierberechnungen; Bewertung: nicht dokumentiert | 2/2 Papierberechnungen; Bewertung: nicht dokumentiert |
-| 13.12. 01:30 | ORL bei PHI | 6 | 2/2 Papierberechnungen; Bewertung: nicht dokumentiert | 2/2 Papierberechnungen; Bewertung: nicht dokumentiert | 2/2 Papierberechnungen; Bewertung: nicht dokumentiert |
-| 13.12. 02:00 | GSW bei CLE | 6 | 2/2 Papierberechnungen; Bewertung: nicht dokumentiert | 2/2 Papierberechnungen; Bewertung: nicht dokumentiert | 2/2 Papierberechnungen; Bewertung: nicht dokumentiert |
-| 13.12. 02:30 | NYK bei MIA | 6 | 2/2 Papierberechnungen; Bewertung: nicht dokumentiert | 2/2 Papierberechnungen; Bewertung: nicht dokumentiert | 2/2 Papierberechnungen; Bewertung: nicht dokumentiert |
-| 13.12. 03:00 | MIN bei PHX | 6 | 2/2 Papierberechnungen; Bewertung: nicht dokumentiert | 2/2 Papierberechnungen; Bewertung: nicht dokumentiert | 2/2 Papierberechnungen; Bewertung: nicht dokumentiert |
-| 13.12. 03:30 | DEN bei UTA | 6 | 2/2 Papierberechnungen; Bewertung: nicht dokumentiert | 2/2 Papierberechnungen; Bewertung: nicht dokumentiert | 2/2 Papierberechnungen; Bewertung: nicht dokumentiert |
-| 13.12. 04:00 | ATL bei POR | 6 | 2/2 Papierberechnungen; Bewertung: nicht dokumentiert | 2/2 Papierberechnungen; Bewertung: nicht dokumentiert | 2/2 Papierberechnungen; Bewertung: nicht dokumentiert |
+| 12.12. 23:00 | MIL bei MEM | 50 | 18/18 Papierberechnungen; Bewertung: nicht dokumentiert | 18/18 Papierberechnungen; Bewertung: nicht dokumentiert | 14/14 Papierberechnungen; Bewertung: nicht dokumentiert |
+| 13.12. 01:00 | CHA bei WAS | 52 | 16/16 Papierberechnungen; Bewertung: nicht dokumentiert | 18/18 Papierberechnungen; Bewertung: nicht dokumentiert | 16/18 Papierberechnungen; Bewertung: nicht dokumentiert |
+| 13.12. 01:30 | ORL bei PHI | 54 | 18/18 Papierberechnungen; Bewertung: nicht dokumentiert | 18/18 Papierberechnungen; Bewertung: nicht dokumentiert | 18/18 Papierberechnungen; Bewertung: nicht dokumentiert |
+| 13.12. 02:00 | GSW bei CLE | 54 | 18/18 Papierberechnungen; Bewertung: nicht dokumentiert | 18/18 Papierberechnungen; Bewertung: nicht dokumentiert | 16/18 Papierberechnungen; Bewertung: nicht dokumentiert |
+| 13.12. 02:30 | NYK bei MIA | 54 | 18/18 Papierberechnungen; Bewertung: nicht dokumentiert | 18/18 Papierberechnungen; Bewertung: nicht dokumentiert | 16/18 Papierberechnungen; Bewertung: nicht dokumentiert |
+| 13.12. 03:00 | MIN bei PHX | 54 | 18/18 Papierberechnungen; Bewertung: nicht dokumentiert | 18/18 Papierberechnungen; Bewertung: nicht dokumentiert | 16/18 Papierberechnungen; Bewertung: nicht dokumentiert |
+| 13.12. 03:30 | DEN bei UTA | 54 | 18/18 Papierberechnungen; Bewertung: nicht dokumentiert | 18/18 Papierberechnungen; Bewertung: nicht dokumentiert | 18/18 Papierberechnungen; Bewertung: nicht dokumentiert |
+| 13.12. 04:00 | ATL bei POR | 54 | 18/18 Papierberechnungen; Bewertung: nicht dokumentiert | 18/18 Papierberechnungen; Bewertung: nicht dokumentiert | 16/18 Papierberechnungen; Bewertung: nicht dokumentiert |
 
 ## Fachlicher Abschluss
 
