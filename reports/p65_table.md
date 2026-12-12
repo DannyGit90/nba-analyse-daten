@@ -1,18 +1,18 @@
 # Zeilen mit Papier-p mindestens 65 %
 
-Stand Berechnung: 2026-12-12T06:55:30.761081+00:00 UTC; Tabelle erzeugt: 2026-12-12T06:56:20.472456+00:00 UTC.
+Stand Berechnung: 2026-12-12T10:43:07.456419+00:00 UTC; Tabelle erzeugt: 2026-12-12T10:44:03.459071+00:00 UTC.
 
-Berechnete Angebote: 420 von 430 (nicht berechnet: 10).
+Berechnete Angebote: 48 von 48 (nicht berechnet: 0).
 Papier-p ist unkalibriert; keine Empfehlung, keine Freigabe.
 
 Hoechstes berechnetes p im Bestand: 80,9 % (MIL@MEM, Sieger inkl. OT, MEM).
 
 | Beginn Berlin | Spiel | Markt | Auswahl | p Papier | Quote jetzt | Anbieter | Quote fuer EV > 0 | Abstand | Quote fuer +3 % EV | EV bei Quote | Stand / Hinweise |
 |---|---|---|---|---:|---:|---|---:|---:|---:|---:|---|
-| 12.12. 23:00 | MIL bei MEM | Sieger inkl. OT | MEM | 80,9 % | 1,270 | FanDuel (9 Anbieter) | 1,236 | +0,034 | 1,273 | +2,8 % | Preiszeit unbekannt; Alter seit Abruf 0 min; Regeln ungeprueft |
-| 13.12. 03:30 | DEN bei UTA | Gesamtpunkte | Unter 235.5 | 68,5 % | 1,909 | BetMGM, DraftKings, Fanatics Sportsbook, Hard Rock Bet, bet365, theScore Bet (9 Anbieter) | 1,461 | +0,449 | 1,504 | +30,7 % | Preiszeit unbekannt; Alter seit Abruf 0 min; Regeln ungeprueft |
-| 13.12. 02:00 | GSW bei CLE | Gesamtpunkte | Unter 233.5 | 68,1 % | 1,909 | BetMGM, FanDuel, Fanatics Sportsbook, Hard Rock Bet, theScore Bet (9 Anbieter) | 1,468 | +0,441 | 1,512 | +30,1 % | Preiszeit unbekannt; Alter seit Abruf 0 min; Regeln ungeprueft |
-| 13.12. 03:30 | DEN bei UTA | Handicap | UTA +6.5 | 65,2 % | 1,847 | BetRivers (1 Anbieter) | 1,534 | +0,314 | 1,580 | +20,5 % | Preiszeit unbekannt; Alter seit Abruf 0 min; Regeln ungeprueft; ein Anbieter |
+| 12.12. 23:00 | MIL bei MEM | Sieger inkl. OT | MEM | 80,9 % | 1,259 | Draft Kings (1 Anbieter) | 1,236 | +0,023 | 1,273 | +1,8 % | Preiszeit unbekannt; Alter seit Abruf 0 min; Regeln ungeprueft; ein Anbieter |
+| 13.12. 03:30 | DEN bei UTA | Gesamtpunkte | Unter 236.5 | 70,0 % | 1,877 | Draft Kings (1 Anbieter) | 1,428 | +0,449 | 1,471 | +31,4 % | Preiszeit unbekannt; Alter seit Abruf 0 min; Regeln ungeprueft; ein Anbieter |
+| 13.12. 02:00 | GSW bei CLE | Gesamtpunkte | Unter 233.5 | 68,1 % | 1,893 | Draft Kings (1 Anbieter) | 1,468 | +0,425 | 1,512 | +28,9 % | Preiszeit unbekannt; Alter seit Abruf 0 min; Regeln ungeprueft; ein Anbieter |
+| 13.12. 04:00 | ATL bei POR | Gesamtpunkte | Unter 228.5 | 65,7 % | 1,909 | Draft Kings (1 Anbieter) | 1,522 | +0,388 | 1,567 | +25,5 % | Preiszeit unbekannt; Alter seit Abruf 0 min; Regeln ungeprueft; ein Anbieter |
 
 Abstand = beste Quote minus Quote fuer EV > 0; positiv heisst: Papier-EV positiv, bleibt aber unvalidiert.
 
