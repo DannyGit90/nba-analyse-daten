@@ -1,6 +1,6 @@
 # Automatischer offizieller Personalstand
 
-Pruefzeit UTC: 2026-12-12T20:44:48.421537+00:00
+Pruefzeit UTC: 2026-12-12T21:46:00.946764+00:00
 Erfassung: captured_raw
 Keine Personalkorrektur, Empfehlung oder Wettfreigabe.
 
@@ -8,8 +8,8 @@ Tagesbericht ergaenzt: True
 
 [Letzter gesicherter Stand, nicht als neuer Abruf zu verstehen](last_good.json)
 
-Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-12_03_30PM.pdf
-Berichtszeit UTC: 2026-12-12T20:30:00+00:00
+Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-12_04_45PM.pdf
+Berichtszeit UTC: 2026-12-12T21:45:00+00:00
 
 ## 2026-12-12 MIL@MEM MIL
 Quellenstatus: reported_raw
@@ -49,7 +49,7 @@ Assignment
 Trent
 Jr.,
 Gary
-Questionable
+Out
 Injury/Illness
 -
 Left
@@ -748,14 +748,80 @@ Ankle
 Sprain</pre>
 
 ## 2026-12-13 BOS@BKN BOS
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>George,
+Paul
+Questionable
+Rest
+Queta,
+Neemias
+Questionable
+Rest</pre>
 
 ## 2026-12-13 BOS@BKN BKN
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Jefferson,
+Joshua
+Out
+G
+League
+-
+On
+Assignment
+Murphy
+III,
+Trey
+Questionable
+Trade
+Pending
+Nelson,
+Grant
+Out
+Injury/Illness
+-
+Right
+Ankle
+Sprain
+Poole,
+Jordan
+Questionable
+Trade
+Pending
+Powell,
+Drake
+Out
+G
+League
+-
+On
+Assignment
+Saraf,
+Ben
+Out
+G
+League
+-
+On
+Assignment
+Traore,
+Nolan
+Out
+Injury/Illness
+-
+Right
+Hamstring
+Strain
+Wagner,
+Moritz
+Out
+Injury/Illness
+-
+Left
+Knee
+Injury
+Management</pre>
 
 ## 2026-12-13 TOR@OKC TOR
 Quellenstatus: not_submitted
@@ -768,9 +834,62 @@ Quellenstatus: not_submitted
 <pre>NOT YET SUBMITTED</pre>
 
 ## 2026-12-13 DET@IND DET
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Cunningham,
+Cade
+Out
+Injury/Illness
+-
+Right
+Knee
+Tendinopathy
+Duren,
+Jalen
+Out
+Injury/Illness
+-
+Right
+Hamstring
+Strain,
+Left
+Ankle
+Sprain
+Green,
+Javonte
+Out
+Injury/Illness
+-
+Left
+Adductor
+Strain
+Onyenso,
+Ugonna
+Out
+G
+League
+-
+Two-
+Way
+Prince,
+Taurean
+Out
+Injury/Illness
+-
+Right
+Knee
+Arthroscopy
+
+
+
+Reed,
+Paul
+Out
+Injury/Illness
+-
+Right
+Ankle
+Sprain</pre>
 
 ## 2026-12-13 DET@IND IND
 Quellenstatus: not_submitted

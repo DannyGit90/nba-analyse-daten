@@ -1,11 +1,11 @@
 # Strukturierte Spielerstatus-Daten
 
-Verarbeitungszeit UTC: 2026-12-12T20:44:49.052943+00:00
+Verarbeitungszeit UTC: 2026-12-12T21:46:02.444031+00:00
 Ausfuehrung erfolgreich: True
 Namenskandidaten ohne verifizierte Spieler-ID. Keine Rollenbewertung oder Wettfreigabe.
 
-Quellenzeit UTC: 2026-12-12T20:30:00+00:00
-Datensaetze: 85; ungeklaerte Abschnitte: 0
+Quellenzeit UTC: 2026-12-12T21:45:00+00:00
+Datensaetze: 100; ungeklaerte Abschnitte: 1
 [Vollstaendige Datensaetze und Originaltext](players_latest.json) | [Quellbericht](latest.json)
 
 ## 2026-12-12 MIL MEM MIL
@@ -18,7 +18,7 @@ Offene Parserbefunde: keine
 | Jones, Kam | Out | G League -Two-Way |
 | Kuzma, Kyle | Out | Injury/Illness -Right Adductor soreness |
 | Markovic, Bogoljub | Out | G League -On Assignment |
-| Trent Jr., Gary | Questionable | Injury/Illness -Left Adductor soreness |
+| Trent Jr., Gary | Out | Injury/Illness -Left Adductor soreness |
 | Turner, Myles | Out | Injury/Illness -Right MCL Sprain |
 
 ## 2026-12-12 MIL MEM MEM
@@ -201,18 +201,28 @@ Offene Parserbefunde: keine
 | Yang, Hansen | Questionable | Injury/Illness -Left Ankle Sprain |
 
 ## 2026-12-13 BOS BKN BOS
-Quellenstatus: not_submitted; Parser vollstaendig: True
+Quellenstatus: reported_raw; Parser vollstaendig: True
 Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| George, Paul | Questionable | Rest |
+| Queta, Neemias | Questionable | Rest |
 
 ## 2026-12-13 BOS BKN BKN
-Quellenstatus: not_submitted; Parser vollstaendig: True
+Quellenstatus: reported_raw; Parser vollstaendig: True
 Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Jefferson, Joshua | Out | G League -On Assignment |
+| Murphy III, Trey | Questionable | Trade Pending |
+| Nelson, Grant | Out | Injury/Illness -Right Ankle Sprain |
+| Poole, Jordan | Questionable | Trade Pending |
+| Powell, Drake | Out | G League -On Assignment |
+| Saraf, Ben | Out | G League -On Assignment |
+| Traore, Nolan | Out | Injury/Illness -Right Hamstring Strain |
+| Wagner, Moritz | Out | Injury/Illness -Left Knee Injury Management |
 
 ## 2026-12-13 TOR OKC TOR
 Quellenstatus: not_submitted; Parser vollstaendig: True
@@ -229,11 +239,16 @@ Offene Parserbefunde: keine
 |---|---|---|
 
 ## 2026-12-13 DET IND DET
-Quellenstatus: not_submitted; Parser vollstaendig: True
-Offene Parserbefunde: keine
+Quellenstatus: reported_raw; Parser vollstaendig: False
+Offene Parserbefunde: status_without_unique_name, unparsed_name_or_comma
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Cunningham, Cade | Out | Injury/Illness -Right Knee Tendinopathy |
+| Duren, Jalen | Out | Injury/Illness -Right Hamstring Strain, Left Ankle Sprain Green, Javonte Out Injury/Illness -Left Adductor Strain |
+| Onyenso, Ugonna | Out | G League -Two-Way |
+| Prince, Taurean | Out | Injury/Illness -Right Knee Arthroscopy |
+| Reed, Paul | Out | Injury/Illness -Right Ankle Sprain |
 
 ## 2026-12-13 DET IND IND
 Quellenstatus: not_submitted; Parser vollstaendig: True

@@ -1,11 +1,11 @@
 # Spieler-ID-Zuordnungen
 
-Verarbeitungszeit UTC: 2026-12-12T20:44:51.057398+00:00
+Verarbeitungszeit UTC: 2026-12-12T21:46:04.651077+00:00
 Ausfuehrung erfolgreich: True
 Datenbankabgleich, keine sportliche Bewertung und keine Wettfreigabe.
 
-Datensaetze: 85; zugeordnet: 79; offen: 6
-Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 10
+Datensaetze: 100; zugeordnet: 85; offen: 15
+Ungeklaerte Quellabschnitte: 1; nicht eingereicht: 7
 [Quellen und Abgleichdetails](identities_latest.json) | [Spielerstatus](players_latest.md)
 
 | Spieltag ET / Partie / Team | Namenskandidat | Datenbankname | Spieler-ID (DB) | Abgleichstatus | Kaderdatum |
@@ -90,6 +90,21 @@ Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 10
 | 2026-12-12 ATL POR POR | Lillard, Damian | Damian Lillard | 203081 | unique_exact_name_and_prior_team_reference | 2026-12-11 |
 | 2026-12-12 ATL POR POR | Sharpe, Shaedon | Shaedon Sharpe | 1631101 | unique_exact_name_and_prior_team_reference | 2026-12-11 |
 | 2026-12-12 ATL POR POR | Yang, Hansen | - | - | name_not_found | - |
+| 2026-12-13 BOS BKN BOS | George, Paul | Paul George | 202331 | unique_exact_name_and_prior_team_reference | 2026-12-11 |
+| 2026-12-13 BOS BKN BOS | Queta, Neemias | Neemias Queta | 1629674 | unique_exact_name_and_prior_team_reference | 2026-12-11 |
+| 2026-12-13 BOS BKN BKN | Jefferson, Joshua | Joshua Jefferson | 1643538 | unique_exact_name_and_prior_team_reference | 2026-12-11 |
+| 2026-12-13 BOS BKN BKN | Murphy III, Trey | Trey Murphy III | - | roster_team_conflict | 2026-12-11 |
+| 2026-12-13 BOS BKN BKN | Nelson, Grant | Grant Nelson | 1641761 | unique_exact_name_and_prior_team_reference | 2026-12-11 |
+| 2026-12-13 BOS BKN BKN | Poole, Jordan | Jordan Poole | - | roster_team_conflict | 2026-12-11 |
+| 2026-12-13 BOS BKN BKN | Powell, Drake | Drake Powell | 1642962 | unique_exact_name_and_prior_team_reference | 2026-12-11 |
+| 2026-12-13 BOS BKN BKN | Saraf, Ben | - | - | ambiguous_name | - |
+| 2026-12-13 BOS BKN BKN | Traore, Nolan | Nolan Traore | 1642849 | unique_exact_name_and_prior_team_reference | 2026-12-11 |
+| 2026-12-13 BOS BKN BKN | Wagner, Moritz | - | - | ambiguous_name | - |
+| 2026-12-13 DET IND DET | Cunningham, Cade | - | - | parser_unresolved | - |
+| 2026-12-13 DET IND DET | Duren, Jalen | - | - | parser_unresolved | - |
+| 2026-12-13 DET IND DET | Onyenso, Ugonna | - | - | parser_unresolved | - |
+| 2026-12-13 DET IND DET | Prince, Taurean | - | - | parser_unresolved | - |
+| 2026-12-13 DET IND DET | Reed, Paul | - | - | parser_unresolved | - |
 | 2026-12-13 HOU CHI CHI | Awaka, Tobe | Tobe Awaka | 1643591 | unique_exact_name_and_prior_team_reference | 2026-12-11 |
 | 2026-12-13 HOU CHI CHI | Miller, Leonard | Leonard Miller | 1631159 | unique_exact_name_and_prior_team_reference | 2026-12-11 |
 | 2026-12-13 HOU CHI CHI | Powell, Norman | Norman Powell | 1626181 | unique_exact_name_and_prior_team_reference | 2026-12-11 |
