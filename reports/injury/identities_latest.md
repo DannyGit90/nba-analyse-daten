@@ -1,11 +1,11 @@
 # Spieler-ID-Zuordnungen
 
-Verarbeitungszeit UTC: 2026-12-12T19:30:40.670360+00:00
+Verarbeitungszeit UTC: 2026-12-12T20:44:51.057398+00:00
 Ausfuehrung erfolgreich: True
 Datenbankabgleich, keine sportliche Bewertung und keine Wettfreigabe.
 
-Datensaetze: 80; zugeordnet: 74; offen: 6
-Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 12
+Datensaetze: 85; zugeordnet: 79; offen: 6
+Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 10
 [Quellen und Abgleichdetails](identities_latest.json) | [Spielerstatus](players_latest.md)
 
 | Spieltag ET / Partie / Team | Namenskandidat | Datenbankname | Spieler-ID (DB) | Abgleichstatus | Kaderdatum |
@@ -90,6 +90,11 @@ Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 12
 | 2026-12-12 ATL POR POR | Lillard, Damian | Damian Lillard | 203081 | unique_exact_name_and_prior_team_reference | 2026-12-11 |
 | 2026-12-12 ATL POR POR | Sharpe, Shaedon | Shaedon Sharpe | 1631101 | unique_exact_name_and_prior_team_reference | 2026-12-11 |
 | 2026-12-12 ATL POR POR | Yang, Hansen | - | - | name_not_found | - |
+| 2026-12-13 HOU CHI CHI | Awaka, Tobe | Tobe Awaka | 1643591 | unique_exact_name_and_prior_team_reference | 2026-12-11 |
+| 2026-12-13 HOU CHI CHI | Miller, Leonard | Leonard Miller | 1631159 | unique_exact_name_and_prior_team_reference | 2026-12-11 |
+| 2026-12-13 HOU CHI CHI | Powell, Norman | Norman Powell | 1626181 | unique_exact_name_and_prior_team_reference | 2026-12-11 |
+| 2026-12-13 HOU CHI CHI | Sellers, Jaylin | Jaylin Sellers | 1643637 | unique_exact_name_and_prior_team_reference | 2026-12-11 |
+| 2026-12-13 HOU CHI CHI | Wilson, Caleb | Caleb Wilson | 1643410 | unique_exact_name_and_prior_team_reference | 2026-12-11 |
 
 Only named source records are matched, not all roster players. Missing source entries do not mean healthy.
 Database matches use the exact policy from 5a and earlier dated team references; not independent identity-registry or historical publication verification.

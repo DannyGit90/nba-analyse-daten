@@ -1,6 +1,6 @@
 {
   "schema": "personnel-identities-v1",
-  "generated_at_utc": "2026-12-12T19:30:40.670360+00:00",
+  "generated_at_utc": "2026-12-12T20:44:51.057398+00:00",
   "execution_ok": true,
   "database_source": "https://basketball-data.billmill.org/nba/nba.duckdb",
   "database_read_only": true,
@@ -10,9 +10,9 @@
     {
       "season": 2027,
       "cutoff_exclusive": "2026-12-12",
-      "player_ids_requested": 75,
-      "rows_read": 74,
-      "rows_sha256": "25360b0aef728752b6e2af176eb553c041fbde20d13bcfcbeb2611681f548255"
+      "player_ids_requested": 80,
+      "rows_read": 79,
+      "rows_sha256": "46830596a56c2a7e9a9b6a63c297829e251ad5ed3eee8302e1d712bca688477c"
     }
   ],
   "records": [
@@ -2386,7 +2386,7 @@
       "section_index": 14,
       "source_record_index": 6,
       "name_candidate": "Wilson, Jalen",
-      "status": "Questionable",
+      "status": "Available",
       "match": {
         "player_id": "1630592",
         "match_verified": true,
@@ -2569,22 +2569,182 @@
       },
       "team_mapping_status": "unique",
       "expected_team_id": "1610612757"
+    },
+    {
+      "game_date_et": "2026-12-13",
+      "away": "HOU",
+      "home": "CHI",
+      "team": "CHI",
+      "section_index": 22,
+      "source_record_index": 0,
+      "name_candidate": "Awaka, Tobe",
+      "status": "Out",
+      "match": {
+        "player_id": "1643591",
+        "match_verified": true,
+        "match_status": "unique_exact_name_and_prior_team_reference",
+        "lookup_name": "tobe awaka",
+        "database_name": "Tobe Awaka",
+        "name_match_count": 1,
+        "candidate_player_ids": [
+          "1643591"
+        ],
+        "roster_as_of_date": "2026-12-11",
+        "roster_team_id": "1610612741",
+        "roster_cutoff_date_exclusive": "2026-12-12",
+        "normalization_policy": "NFKC; casefold; whitespace; typographic apostrophe/hyphen equivalents; periods removed. No accents, suffixes or name components removed; no fuzzy or nickname matching.",
+        "match_scope": "Supplied complete database catalog and supplied dated team references only.",
+        "reference_provenance_verified": false,
+        "historical_publication_verified": false,
+        "model_input_approved": false,
+        "betting_release": false
+      },
+      "team_mapping_status": "unique",
+      "expected_team_id": "1610612741"
+    },
+    {
+      "game_date_et": "2026-12-13",
+      "away": "HOU",
+      "home": "CHI",
+      "team": "CHI",
+      "section_index": 22,
+      "source_record_index": 1,
+      "name_candidate": "Miller, Leonard",
+      "status": "Questionable",
+      "match": {
+        "player_id": "1631159",
+        "match_verified": true,
+        "match_status": "unique_exact_name_and_prior_team_reference",
+        "lookup_name": "leonard miller",
+        "database_name": "Leonard Miller",
+        "name_match_count": 1,
+        "candidate_player_ids": [
+          "1631159"
+        ],
+        "roster_as_of_date": "2026-12-11",
+        "roster_team_id": "1610612741",
+        "roster_cutoff_date_exclusive": "2026-12-12",
+        "normalization_policy": "NFKC; casefold; whitespace; typographic apostrophe/hyphen equivalents; periods removed. No accents, suffixes or name components removed; no fuzzy or nickname matching.",
+        "match_scope": "Supplied complete database catalog and supplied dated team references only.",
+        "reference_provenance_verified": false,
+        "historical_publication_verified": false,
+        "model_input_approved": false,
+        "betting_release": false
+      },
+      "team_mapping_status": "unique",
+      "expected_team_id": "1610612741"
+    },
+    {
+      "game_date_et": "2026-12-13",
+      "away": "HOU",
+      "home": "CHI",
+      "team": "CHI",
+      "section_index": 22,
+      "source_record_index": 2,
+      "name_candidate": "Powell, Norman",
+      "status": "Out",
+      "match": {
+        "player_id": "1626181",
+        "match_verified": true,
+        "match_status": "unique_exact_name_and_prior_team_reference",
+        "lookup_name": "norman powell",
+        "database_name": "Norman Powell",
+        "name_match_count": 1,
+        "candidate_player_ids": [
+          "1626181"
+        ],
+        "roster_as_of_date": "2026-12-11",
+        "roster_team_id": "1610612741",
+        "roster_cutoff_date_exclusive": "2026-12-12",
+        "normalization_policy": "NFKC; casefold; whitespace; typographic apostrophe/hyphen equivalents; periods removed. No accents, suffixes or name components removed; no fuzzy or nickname matching.",
+        "match_scope": "Supplied complete database catalog and supplied dated team references only.",
+        "reference_provenance_verified": false,
+        "historical_publication_verified": false,
+        "model_input_approved": false,
+        "betting_release": false
+      },
+      "team_mapping_status": "unique",
+      "expected_team_id": "1610612741"
+    },
+    {
+      "game_date_et": "2026-12-13",
+      "away": "HOU",
+      "home": "CHI",
+      "team": "CHI",
+      "section_index": 22,
+      "source_record_index": 3,
+      "name_candidate": "Sellers, Jaylin",
+      "status": "Out",
+      "match": {
+        "player_id": "1643637",
+        "match_verified": true,
+        "match_status": "unique_exact_name_and_prior_team_reference",
+        "lookup_name": "jaylin sellers",
+        "database_name": "Jaylin Sellers",
+        "name_match_count": 1,
+        "candidate_player_ids": [
+          "1643637"
+        ],
+        "roster_as_of_date": "2026-12-11",
+        "roster_team_id": "1610612741",
+        "roster_cutoff_date_exclusive": "2026-12-12",
+        "normalization_policy": "NFKC; casefold; whitespace; typographic apostrophe/hyphen equivalents; periods removed. No accents, suffixes or name components removed; no fuzzy or nickname matching.",
+        "match_scope": "Supplied complete database catalog and supplied dated team references only.",
+        "reference_provenance_verified": false,
+        "historical_publication_verified": false,
+        "model_input_approved": false,
+        "betting_release": false
+      },
+      "team_mapping_status": "unique",
+      "expected_team_id": "1610612741"
+    },
+    {
+      "game_date_et": "2026-12-13",
+      "away": "HOU",
+      "home": "CHI",
+      "team": "CHI",
+      "section_index": 22,
+      "source_record_index": 4,
+      "name_candidate": "Wilson, Caleb",
+      "status": "Out",
+      "match": {
+        "player_id": "1643410",
+        "match_verified": true,
+        "match_status": "unique_exact_name_and_prior_team_reference",
+        "lookup_name": "caleb wilson",
+        "database_name": "Caleb Wilson",
+        "name_match_count": 1,
+        "candidate_player_ids": [
+          "1643410"
+        ],
+        "roster_as_of_date": "2026-12-11",
+        "roster_team_id": "1610612741",
+        "roster_cutoff_date_exclusive": "2026-12-12",
+        "normalization_policy": "NFKC; casefold; whitespace; typographic apostrophe/hyphen equivalents; periods removed. No accents, suffixes or name components removed; no fuzzy or nickname matching.",
+        "match_scope": "Supplied complete database catalog and supplied dated team references only.",
+        "reference_provenance_verified": false,
+        "historical_publication_verified": false,
+        "model_input_approved": false,
+        "betting_release": false
+      },
+      "team_mapping_status": "unique",
+      "expected_team_id": "1610612741"
     }
   ],
-  "record_count": 80,
-  "matched_records": 74,
+  "record_count": 85,
+  "matched_records": 79,
   "unmatched_records": 6,
   "all_reported_records_matched": false,
   "match_status_counts": {
     "name_not_found": 5,
-    "unique_exact_name_and_prior_team_reference": 72,
+    "unique_exact_name_and_prior_team_reference": 77,
     "unique_explicit_alias_and_prior_team_reference": 2,
     "prior_roster_missing": 1
   },
   "unresolved_source_sections": 0,
-  "not_submitted_source_sections": 12,
-  "source_published_at_utc": "2026-12-12T19:30:00+00:00",
-  "parser_generated_at_utc": "2026-12-12T19:30:38.261531+00:00",
+  "not_submitted_source_sections": 10,
+  "source_published_at_utc": "2026-12-12T20:30:00+00:00",
+  "parser_generated_at_utc": "2026-12-12T20:44:49.052943+00:00",
   "historical_publication_verified": false,
   "player_level_assessment_complete": false,
   "model_input_approved": false,
@@ -2594,10 +2754,10 @@
     "Database matches use the exact policy from 5a and earlier dated team references; not independent identity-registry or historical publication verification.",
     "Resource limits reject the lookup instead of silently omitting records. No probabilities, injury weights or recommendations."
   ],
-  "source": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-12_02_30PM.pdf",
-  "source_pdf_sha256": "a31571aa75cbaec1a673cd25a5b27552dce0210aec8c94e72b6d21b5b622053e",
-  "source_checked_at_utc": "2026-12-12T19:30:37.209701+00:00",
-  "raw_snapshot_sha256": "af2eb4af5b4a1a29ec97b321fb97ea0025abb9b75048b9b6f0e1565d123a1784",
-  "player_snapshot_sha256": "a114ec2f24e5d27928aeb98cd75cc1c723ce5d54955745ee58cff70f07723eb3",
+  "source": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-12_03_30PM.pdf",
+  "source_pdf_sha256": "24eda983960a059d3130ce9c3815276760705a1ea6bb4a729391accf566088c8",
+  "source_checked_at_utc": "2026-12-12T20:44:48.421537+00:00",
+  "raw_snapshot_sha256": "29c35a56b516d78ef5730ff3c1dab2f23c8168f22e009cb421be30f060fde73e",
+  "player_snapshot_sha256": "c99c455e803314e30274692e604fbc147b4be4cd6985f4a8f42240c912ba640d",
   "player_report_linked": true
 }

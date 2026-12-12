@@ -1,12 +1,12 @@
 {
   "schema": "personnel-records-v1",
-  "generated_at_utc": "2026-12-12T19:30:38.261531+00:00",
+  "generated_at_utc": "2026-12-12T20:44:49.052943+00:00",
   "execution_ok": true,
-  "source": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-12_02_30PM.pdf",
-  "source_checked_at_utc": "2026-12-12T19:30:37.209701+00:00",
-  "source_published_at_utc": "2026-12-12T19:30:00+00:00",
-  "source_retrieved_at_utc": "2026-12-12T19:30:37.209701+00:00",
-  "source_pdf_sha256": "a31571aa75cbaec1a673cd25a5b27552dce0210aec8c94e72b6d21b5b622053e",
+  "source": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-12_03_30PM.pdf",
+  "source_checked_at_utc": "2026-12-12T20:44:48.421537+00:00",
+  "source_published_at_utc": "2026-12-12T20:30:00+00:00",
+  "source_retrieved_at_utc": "2026-12-12T20:44:48.421537+00:00",
+  "source_pdf_sha256": "24eda983960a059d3130ce9c3815276760705a1ea6bb4a729391accf566088c8",
   "sections": [
     {
       "game_date_et": "2026-12-12",
@@ -1148,7 +1148,7 @@
       "home": "POR",
       "team": "ATL",
       "status": "reported_raw",
-      "raw_text": "Castro,\nRafael\nDoubtful\nG\nLeague\n-\nTwo-\nWay\nDort,\nLuguentz\nOut\nInjury/Illness\n-\nLeft\nShoulder\nAC\njoint\nsprain\nGueye,\nMouhamed\nOut\nInjury/Illness\n-\nLeft\nFoot\nFracture\nMcCollum,\nCJ\nOut\nInjury/Illness\n-\nLeft\nCalf\nStrain\nNewell,\nAsa\nOut\nInjury/Illness\n-\nLeft\nGreat\ntoe\nsurgery\nVeesaar,\nHenri\nOut\nInjury/Illness\n-\nRight\nACL\nRepair\n/\nSurgery\nWilson,\nJalen\nQuestionable\nG\nLeague\n-\nTwo-\nWay",
+      "raw_text": "Castro,\nRafael\nDoubtful\nG\nLeague\n-\nTwo-\nWay\nDort,\nLuguentz\nOut\nInjury/Illness\n-\nLeft\nShoulder\nAC\njoint\nsprain\nGueye,\nMouhamed\nOut\nInjury/Illness\n-\nLeft\nFoot\nFracture\nMcCollum,\nCJ\nOut\nInjury/Illness\n-\nLeft\nCalf\nStrain\nNewell,\nAsa\nOut\nInjury/Illness\n-\nLeft\nGreat\ntoe\nsurgery\nVeesaar,\nHenri\nOut\nInjury/Illness\n-\nRight\nACL\nRepair\n/\nSurgery\nWilson,\nJalen\nAvailable\nG\nLeague\n-\nTwo-\nWay",
       "players": [
         {
           "name_candidate": "Castro, Rafael",
@@ -1236,8 +1236,8 @@
         },
         {
           "name_candidate": "Wilson, Jalen",
-          "status": "Questionable",
-          "status_raw": "Questionable",
+          "status": "Available",
+          "status_raw": "Available",
           "reason_text": "G League -Two-Way",
           "source_line_start": 54,
           "source_status_line": 56,
@@ -1412,22 +1412,81 @@
       "game_date_et": "2026-12-13",
       "away": "HOU",
       "home": "CHI",
-      "team": "HOU",
-      "status": "not_submitted",
-      "raw_text": "NOT YET SUBMITTED",
-      "players": [],
-      "errors": [],
-      "parsing_complete": true,
-      "player_level_assessment_complete": false
-    },
-    {
-      "game_date_et": "2026-12-13",
-      "away": "HOU",
-      "home": "CHI",
       "team": "CHI",
-      "status": "not_submitted",
-      "raw_text": "NOT YET SUBMITTED",
-      "players": [],
+      "status": "reported_raw",
+      "raw_text": "Awaka,\nTobe\nOut\nG\nLeague\n-\nTwo-\nWay\nMiller,\nLeonard\nQuestionable\nInjury/Illness\n-\nIllness\nPowell,\nNorman\nOut\nInjury/Illness\n-\nRight\nHamstring\nInjury\nManagement\nSellers,\nJaylin\nOut\nG\nLeague\n-\nTwo-\nWay\nWilson,\nCaleb\nOut\nInjury/Illness\n-\nRight\nMetacarpal\nFracture",
+      "players": [
+        {
+          "name_candidate": "Awaka, Tobe",
+          "status": "Out",
+          "status_raw": "Out",
+          "reason_text": "G League -Two-Way",
+          "source_line_start": 1,
+          "source_status_line": 3,
+          "source_line_end": 8,
+          "raw_name_text": "Awaka,\nTobe",
+          "raw_reason_text": "G\nLeague\n-\nTwo-\nWay",
+          "player_id": null,
+          "identity_verified": false,
+          "usable_for_identity_lookup": true
+        },
+        {
+          "name_candidate": "Miller, Leonard",
+          "status": "Questionable",
+          "status_raw": "Questionable",
+          "reason_text": "Injury/Illness -Illness",
+          "source_line_start": 9,
+          "source_status_line": 11,
+          "source_line_end": 14,
+          "raw_name_text": "Miller,\nLeonard",
+          "raw_reason_text": "Injury/Illness\n-\nIllness",
+          "player_id": null,
+          "identity_verified": false,
+          "usable_for_identity_lookup": true
+        },
+        {
+          "name_candidate": "Powell, Norman",
+          "status": "Out",
+          "status_raw": "Out",
+          "reason_text": "Injury/Illness -Right Hamstring Injury Management",
+          "source_line_start": 15,
+          "source_status_line": 17,
+          "source_line_end": 23,
+          "raw_name_text": "Powell,\nNorman",
+          "raw_reason_text": "Injury/Illness\n-\nRight\nHamstring\nInjury\nManagement",
+          "player_id": null,
+          "identity_verified": false,
+          "usable_for_identity_lookup": true
+        },
+        {
+          "name_candidate": "Sellers, Jaylin",
+          "status": "Out",
+          "status_raw": "Out",
+          "reason_text": "G League -Two-Way",
+          "source_line_start": 24,
+          "source_status_line": 26,
+          "source_line_end": 31,
+          "raw_name_text": "Sellers,\nJaylin",
+          "raw_reason_text": "G\nLeague\n-\nTwo-\nWay",
+          "player_id": null,
+          "identity_verified": false,
+          "usable_for_identity_lookup": true
+        },
+        {
+          "name_candidate": "Wilson, Caleb",
+          "status": "Out",
+          "status_raw": "Out",
+          "reason_text": "Injury/Illness -Right Metacarpal Fracture",
+          "source_line_start": 32,
+          "source_status_line": 34,
+          "source_line_end": 39,
+          "raw_name_text": "Wilson,\nCaleb",
+          "raw_reason_text": "Injury/Illness\n-\nRight\nMetacarpal\nFracture",
+          "player_id": null,
+          "identity_verified": false,
+          "usable_for_identity_lookup": true
+        }
+      ],
       "errors": [],
       "parsing_complete": true,
       "player_level_assessment_complete": false
@@ -1481,10 +1540,10 @@
       "player_level_assessment_complete": false
     }
   ],
-  "section_count": 28,
-  "player_record_count": 80,
+  "section_count": 27,
+  "player_record_count": 85,
   "unresolved_section_count": 0,
-  "not_submitted_section_count": 12,
+  "not_submitted_section_count": 10,
   "parsing_complete": true,
   "identity_resolution_complete": false,
   "player_level_assessment_complete": false,
@@ -1494,6 +1553,6 @@
     "Parsing completeness is not roster coverage, verified identity, personal impact assessment or recommendation.",
     "Only statuses explicitly present in the official source are represented. An omitted player is not inferred healthy."
   ],
-  "source_snapshot_sha256": "af2eb4af5b4a1a29ec97b321fb97ea0025abb9b75048b9b6f0e1565d123a1784",
+  "source_snapshot_sha256": "29c35a56b516d78ef5730ff3c1dab2f23c8168f22e009cb421be30f060fde73e",
   "raw_report_linked": true
 }

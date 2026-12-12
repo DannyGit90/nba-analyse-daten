@@ -1,6 +1,6 @@
 # Automatischer offizieller Personalstand
 
-Pruefzeit UTC: 2026-12-12T19:30:37.209701+00:00
+Pruefzeit UTC: 2026-12-12T20:44:48.421537+00:00
 Erfassung: captured_raw
 Keine Personalkorrektur, Empfehlung oder Wettfreigabe.
 
@@ -8,8 +8,8 @@ Tagesbericht ergaenzt: True
 
 [Letzter gesicherter Stand, nicht als neuer Abruf zu verstehen](last_good.json)
 
-Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-12_02_30PM.pdf
-Berichtszeit UTC: 2026-12-12T19:30:00+00:00
+Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-12_03_30PM.pdf
+Berichtszeit UTC: 2026-12-12T20:30:00+00:00
 
 ## 2026-12-12 MIL@MEM MIL
 Quellenstatus: reported_raw
@@ -695,7 +695,7 @@ Repair
 Surgery
 Wilson,
 Jalen
-Questionable
+Available
 G
 League
 -
@@ -777,15 +777,48 @@ Quellenstatus: not_submitted
 
 <pre>NOT YET SUBMITTED</pre>
 
-## 2026-12-13 HOU@CHI HOU
-Quellenstatus: not_submitted
-
-<pre>NOT YET SUBMITTED</pre>
-
 ## 2026-12-13 HOU@CHI CHI
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Awaka,
+Tobe
+Out
+G
+League
+-
+Two-
+Way
+Miller,
+Leonard
+Questionable
+Injury/Illness
+-
+Illness
+Powell,
+Norman
+Out
+Injury/Illness
+-
+Right
+Hamstring
+Injury
+Management
+Sellers,
+Jaylin
+Out
+G
+League
+-
+Two-
+Way
+Wilson,
+Caleb
+Out
+Injury/Illness
+-
+Right
+Metacarpal
+Fracture</pre>
 
 ## 2026-12-13 LAC@SAS LAC
 Quellenstatus: not_submitted

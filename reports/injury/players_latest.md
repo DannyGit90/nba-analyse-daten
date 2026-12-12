@@ -1,11 +1,11 @@
 # Strukturierte Spielerstatus-Daten
 
-Verarbeitungszeit UTC: 2026-12-12T19:30:38.261531+00:00
+Verarbeitungszeit UTC: 2026-12-12T20:44:49.052943+00:00
 Ausfuehrung erfolgreich: True
 Namenskandidaten ohne verifizierte Spieler-ID. Keine Rollenbewertung oder Wettfreigabe.
 
-Quellenzeit UTC: 2026-12-12T19:30:00+00:00
-Datensaetze: 80; ungeklaerte Abschnitte: 0
+Quellenzeit UTC: 2026-12-12T20:30:00+00:00
+Datensaetze: 85; ungeklaerte Abschnitte: 0
 [Vollstaendige Datensaetze und Originaltext](players_latest.json) | [Quellbericht](latest.json)
 
 ## 2026-12-12 MIL MEM MIL
@@ -186,7 +186,7 @@ Offene Parserbefunde: keine
 | McCollum, CJ | Out | Injury/Illness -Left Calf Strain |
 | Newell, Asa | Out | Injury/Illness -Left Great toe surgery |
 | Veesaar, Henri | Out | Injury/Illness -Right ACL Repair / Surgery |
-| Wilson, Jalen | Questionable | G League -Two-Way |
+| Wilson, Jalen | Available | G League -Two-Way |
 
 ## 2026-12-12 ATL POR POR
 Quellenstatus: reported_raw; Parser vollstaendig: True
@@ -242,19 +242,17 @@ Offene Parserbefunde: keine
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
 
-## 2026-12-13 HOU CHI HOU
-Quellenstatus: not_submitted; Parser vollstaendig: True
-Offene Parserbefunde: keine
-
-| Namenskandidat | Gemeldeter Status | Quellgrund |
-|---|---|---|
-
 ## 2026-12-13 HOU CHI CHI
-Quellenstatus: not_submitted; Parser vollstaendig: True
+Quellenstatus: reported_raw; Parser vollstaendig: True
 Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Awaka, Tobe | Out | G League -Two-Way |
+| Miller, Leonard | Questionable | Injury/Illness -Illness |
+| Powell, Norman | Out | Injury/Illness -Right Hamstring Injury Management |
+| Sellers, Jaylin | Out | G League -Two-Way |
+| Wilson, Caleb | Out | Injury/Illness -Right Metacarpal Fracture |
 
 ## 2026-12-13 LAC SAS LAC
 Quellenstatus: not_submitted; Parser vollstaendig: True
