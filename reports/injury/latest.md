@@ -1,6 +1,6 @@
 # Automatischer offizieller Personalstand
 
-Pruefzeit UTC: 2026-12-12T17:19:22.592770+00:00
+Pruefzeit UTC: 2026-12-12T18:17:00.945933+00:00
 Erfassung: captured_raw
 Keine Personalkorrektur, Empfehlung oder Wettfreigabe.
 
@@ -8,8 +8,8 @@ Tagesbericht ergaenzt: True
 
 [Letzter gesicherter Stand, nicht als neuer Abruf zu verstehen](last_good.json)
 
-Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-12_12_15PM.pdf
-Berichtszeit UTC: 2026-12-12T17:15:00+00:00
+Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-12_01_15PM.pdf
+Berichtszeit UTC: 2026-12-12T18:15:00+00:00
 
 ## 2026-12-12 MIL@MEM MIL
 Quellenstatus: reported_raw
@@ -322,17 +322,15 @@ Repair
 Surgery
 Green,
 Draymond
-Questionable
+Out
 Injury/Illness
 -
 Right
-Neck
-Stiffness
-/
-Soreness
+Shoulder
+Impingement
 Melton,
 De&#x27;Anthony
-Questionable
+Probable
 Injury/Illness
 -
 Right
@@ -441,7 +439,7 @@ Toe
 Soreness
 Larsson,
 Pelle
-Doubtful
+Out
 Injury/Illness
 -
 Left
@@ -502,6 +500,15 @@ Injury/Illness
 Right
 Knee
 Arthroscopy
+Shannon
+Jr,
+Terrence
+Questionable
+Injury/Illness
+-
+Left
+Wrist
+Contusion
 Zikarsky,
 Rocco
 Out
@@ -587,6 +594,9 @@ League
 -
 Two-
 Way
+
+
+
 Green,
 Josh
 Out
@@ -595,9 +605,6 @@ Injury/Illness
 Right
 Ankle
 Sprain
-
-
-
 Ingram,
 Harrison
 Out

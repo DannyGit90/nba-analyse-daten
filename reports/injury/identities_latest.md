@@ -1,10 +1,10 @@
 # Spieler-ID-Zuordnungen
 
-Verarbeitungszeit UTC: 2026-12-12T17:19:25.087519+00:00
+Verarbeitungszeit UTC: 2026-12-12T18:17:03.617435+00:00
 Ausfuehrung erfolgreich: True
 Datenbankabgleich, keine sportliche Bewertung und keine Wettfreigabe.
 
-Datensaetze: 79; zugeordnet: 73; offen: 6
+Datensaetze: 80; zugeordnet: 74; offen: 6
 Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 12
 [Quellen und Abgleichdetails](identities_latest.json) | [Spielerstatus](players_latest.md)
 
@@ -63,6 +63,7 @@ Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 12
 | 2026-12-12 MIN PHX MIN | Clark, Jaylen | Jaylen Clark | 1641740 | unique_exact_name_and_prior_team_reference | 2026-12-11 |
 | 2026-12-12 MIN PHX MIN | DiVincenzo, Donte | Donte DiVincenzo | 1628978 | unique_exact_name_and_prior_team_reference | 2026-12-11 |
 | 2026-12-12 MIN PHX MIN | Edwards, Anthony | Anthony Edwards | 1630162 | unique_exact_name_and_prior_team_reference | 2026-12-11 |
+| 2026-12-12 MIN PHX MIN | Shannon Jr, Terrence | Terrence Shannon Jr | 1630545 | unique_exact_name_and_prior_team_reference | 2026-12-11 |
 | 2026-12-12 MIN PHX MIN | Zikarsky, Rocco | Rocco Zikarsky | 1642911 | unique_exact_name_and_prior_team_reference | 2026-12-11 |
 | 2026-12-12 MIN PHX PHX | Kennard, Luke | Luke Kennard | 1628379 | unique_exact_name_and_prior_team_reference | 2026-12-11 |
 | 2026-12-12 MIN PHX PHX | Williams, Mark | Mark Williams | 1631109 | unique_exact_name_and_prior_team_reference | 2026-12-11 |

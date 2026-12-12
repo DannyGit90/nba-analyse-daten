@@ -1,11 +1,11 @@
 # Strukturierte Spielerstatus-Daten
 
-Verarbeitungszeit UTC: 2026-12-12T17:19:23.045063+00:00
+Verarbeitungszeit UTC: 2026-12-12T18:17:01.732105+00:00
 Ausfuehrung erfolgreich: True
 Namenskandidaten ohne verifizierte Spieler-ID. Keine Rollenbewertung oder Wettfreigabe.
 
-Quellenzeit UTC: 2026-12-12T17:15:00+00:00
-Datensaetze: 79; ungeklaerte Abschnitte: 0
+Quellenzeit UTC: 2026-12-12T18:15:00+00:00
+Datensaetze: 80; ungeklaerte Abschnitte: 0
 [Vollstaendige Datensaetze und Originaltext](players_latest.json) | [Quellbericht](latest.json)
 
 ## 2026-12-12 MIL MEM MIL
@@ -89,8 +89,8 @@ Offene Parserbefunde: keine
 |---|---|---|
 | Bassey, Charles | Questionable | Injury/Illness -Left Quadriceps Soreness |
 | Butler III, Jimmy | Out | Injury/Illness -Right ACL Repair / Surgery |
-| Green, Draymond | Questionable | Injury/Illness -Right Neck Stiffness / Soreness |
-| Melton, De&#x27;Anthony | Questionable | Injury/Illness -Right Low Back Tightness |
+| Green, Draymond | Out | Injury/Illness -Right Shoulder Impingement |
+| Melton, De&#x27;Anthony | Probable | Injury/Illness -Right Low Back Tightness |
 | Moody, Moses | Out | Injury/Illness -Left Patellar Tendon Repair / Surgery |
 | Porzingis, Kristaps | Out | Not With Team |
 
@@ -123,7 +123,7 @@ Offene Parserbefunde: keine
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
 | Antetokounmpo, Giannis | Available | Injury/Illness -Left Toe Soreness |
-| Larsson, Pelle | Doubtful | Injury/Illness -Left Ankle Sprain |
+| Larsson, Pelle | Out | Injury/Illness -Left Ankle Sprain |
 | Thompson, Klay | Available | Injury/Illness -Left Ankle Sprain |
 
 ## 2026-12-12 MIN PHX MIN
@@ -137,6 +137,7 @@ Offene Parserbefunde: keine
 | Clark, Jaylen | Questionable | Injury/Illness -Right Hamstring Strain |
 | DiVincenzo, Donte | Out | Injury/Illness -Right Achilles Tendon Repair / Surgery |
 | Edwards, Anthony | Out | Injury/Illness -Right Knee Arthroscopy |
+| Shannon Jr, Terrence | Questionable | Injury/Illness -Left Wrist Contusion |
 | Zikarsky, Rocco | Out | G League -Two-Way |
 
 ## 2026-12-12 MIN PHX PHX
