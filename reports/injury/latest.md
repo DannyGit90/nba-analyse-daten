@@ -1,6 +1,6 @@
 # Automatischer offizieller Personalstand
 
-Pruefzeit UTC: 2026-12-12T14:48:07.298681+00:00
+Pruefzeit UTC: 2026-12-12T17:19:22.592770+00:00
 Erfassung: captured_raw
 Keine Personalkorrektur, Empfehlung oder Wettfreigabe.
 
@@ -8,8 +8,8 @@ Tagesbericht ergaenzt: True
 
 [Letzter gesicherter Stand, nicht als neuer Abruf zu verstehen](last_good.json)
 
-Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-12_09_45AM.pdf
-Berichtszeit UTC: 2026-12-12T14:45:00+00:00
+Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-12_12_15PM.pdf
+Berichtszeit UTC: 2026-12-12T17:15:00+00:00
 
 ## 2026-12-12 MIL@MEM MIL
 Quellenstatus: reported_raw
@@ -168,7 +168,13 @@ Assignment</pre>
 ## 2026-12-12 CHA@WAS WAS
 Quellenstatus: reported_raw
 
-<pre>Champagnie,
+<pre>Ayton,
+Deandre
+Questionable
+Injury/Illness
+-
+Illness
+Champagnie,
 Justin
 Out
 Injury/Illness
@@ -278,6 +284,9 @@ Tendon
 Rupture
 /
 Tear
+
+
+
 Wade,
 Dean
 Out
@@ -286,9 +295,6 @@ Injury/Illness
 Left
 Hamstring
 Injury
-
-
-
 Management;
 Illness</pre>
 
@@ -433,9 +439,6 @@ Injury/Illness
 Left
 Toe
 Soreness
-
-
-
 Larsson,
 Pelle
 Doubtful
@@ -592,6 +595,9 @@ Injury/Illness
 Right
 Ankle
 Sprain
+
+
+
 Ingram,
 Harrison
 Out
@@ -600,9 +606,6 @@ League
 -
 Two-
 Way
-
-
-
 Jackson
 Jr.,
 Jaren

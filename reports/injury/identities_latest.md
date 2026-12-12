@@ -1,10 +1,10 @@
 # Spieler-ID-Zuordnungen
 
-Verarbeitungszeit UTC: 2026-12-12T14:48:10.397373+00:00
+Verarbeitungszeit UTC: 2026-12-12T17:19:25.087519+00:00
 Ausfuehrung erfolgreich: True
 Datenbankabgleich, keine sportliche Bewertung und keine Wettfreigabe.
 
-Datensaetze: 78; zugeordnet: 72; offen: 6
+Datensaetze: 79; zugeordnet: 73; offen: 6
 Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 12
 [Quellen und Abgleichdetails](identities_latest.json) | [Spielerstatus](players_latest.md)
 
@@ -27,6 +27,7 @@ Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 12
 | 2026-12-12 CHA WAS CHA | Knueppel, Kon | Kon Knueppel | 1642851 | unique_exact_name_and_prior_team_reference | 2026-12-11 |
 | 2026-12-12 CHA WAS CHA | McNeeley, Liam | Liam McNeeley | 1642862 | unique_exact_name_and_prior_team_reference | 2026-12-11 |
 | 2026-12-12 CHA WAS CHA | Steinbach, Hannes | Hannes Steinbach | 1643419 | unique_exact_name_and_prior_team_reference | 2026-12-11 |
+| 2026-12-12 CHA WAS WAS | Ayton, Deandre | Deandre Ayton | 1629028 | unique_exact_name_and_prior_team_reference | 2026-12-11 |
 | 2026-12-12 CHA WAS WAS | Champagnie, Justin | Justin Champagnie | 1630551 | unique_exact_name_and_prior_team_reference | 2026-12-11 |
 | 2026-12-12 CHA WAS WAS | Vukcevic, Tristan | - | - | name_not_found | - |
 | 2026-12-12 CHA WAS WAS | Watkins, Jamir | Jamir Watkins | 1642364 | unique_exact_name_and_prior_team_reference | 2026-12-11 |

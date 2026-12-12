@@ -1,11 +1,11 @@
 # Strukturierte Spielerstatus-Daten
 
-Verarbeitungszeit UTC: 2026-12-12T14:48:08.305499+00:00
+Verarbeitungszeit UTC: 2026-12-12T17:19:23.045063+00:00
 Ausfuehrung erfolgreich: True
 Namenskandidaten ohne verifizierte Spieler-ID. Keine Rollenbewertung oder Wettfreigabe.
 
-Quellenzeit UTC: 2026-12-12T14:45:00+00:00
-Datensaetze: 78; ungeklaerte Abschnitte: 0
+Quellenzeit UTC: 2026-12-12T17:15:00+00:00
+Datensaetze: 79; ungeklaerte Abschnitte: 0
 [Vollstaendige Datensaetze und Originaltext](players_latest.json) | [Quellbericht](latest.json)
 
 ## 2026-12-12 MIL MEM MIL
@@ -52,6 +52,7 @@ Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Ayton, Deandre | Questionable | Injury/Illness -Illness |
 | Champagnie, Justin | Out | Injury/Illness -Right Foot Surgery |
 | Vukcevic, Tristan | Out | Injury/Illness -Left Hip Impingement |
 | Watkins, Jamir | Out | Injury/Illness -Left ACL Repair / Surgery |
