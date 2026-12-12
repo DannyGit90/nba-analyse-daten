@@ -1,11 +1,11 @@
 # Strukturierte Spielerstatus-Daten
 
-Verarbeitungszeit UTC: 2026-12-12T21:46:02.444031+00:00
+Verarbeitungszeit UTC: 2026-12-12T22:39:32.404080+00:00
 Ausfuehrung erfolgreich: True
 Namenskandidaten ohne verifizierte Spieler-ID. Keine Rollenbewertung oder Wettfreigabe.
 
-Quellenzeit UTC: 2026-12-12T21:45:00+00:00
-Datensaetze: 100; ungeklaerte Abschnitte: 1
+Quellenzeit UTC: 2026-12-12T22:30:00+00:00
+Datensaetze: 110; ungeklaerte Abschnitte: 1
 [Vollstaendige Datensaetze und Originaltext](players_latest.json) | [Quellbericht](latest.json)
 
 ## 2026-12-12 MIL MEM MIL
@@ -225,11 +225,17 @@ Offene Parserbefunde: keine
 | Wagner, Moritz | Out | Injury/Illness -Left Knee Injury Management |
 
 ## 2026-12-13 TOR OKC TOR
-Quellenstatus: not_submitted; Parser vollstaendig: True
+Quellenstatus: reported_raw; Parser vollstaendig: True
 Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Bradley, Jaden | Out | G League -On Assignment |
+| Jackson-Davis, Trayce | Out | Injury/Illness -Left Ankle Sprain |
+| Leonard, Kawhi | Out | Injury/Illness -Left Knee Injury Management |
+| McCullar Jr., Kevin | Out | G League -Two-Way |
+| Murray-Boyles, Collin | Questionable | Injury/Illness -Left Shin / Tibia Contusion |
+| Smith, Malachi | Out | G League -Two-Way |
 
 ## 2026-12-13 TOR OKC OKC
 Quellenstatus: not_submitted; Parser vollstaendig: True
@@ -251,11 +257,15 @@ Offene Parserbefunde: status_without_unique_name, unparsed_name_or_comma
 | Reed, Paul | Out | Injury/Illness -Right Ankle Sprain |
 
 ## 2026-12-13 DET IND IND
-Quellenstatus: not_submitted; Parser vollstaendig: True
+Quellenstatus: reported_raw; Parser vollstaendig: True
 Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Furphy, Johnny | Out | Return to Competition Reconditioning |
+| Haliburton, Tyrese | Questionable | Injury/Illness -Right Calf Tightness / Soreness |
+| Jackson, Quenton | Out | Injury/Illness -Left 5th Metatarsal Fracture (Jones Fracture) |
+| Sheppard, Ben | Out | Injury/Illness -Left Meniscus Surgery |
 
 ## 2026-12-13 HOU CHI CHI
 Quellenstatus: reported_raw; Parser vollstaendig: True

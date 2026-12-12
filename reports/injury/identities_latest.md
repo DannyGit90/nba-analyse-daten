@@ -1,11 +1,11 @@
 # Spieler-ID-Zuordnungen
 
-Verarbeitungszeit UTC: 2026-12-12T21:46:04.651077+00:00
+Verarbeitungszeit UTC: 2026-12-12T22:39:34.428544+00:00
 Ausfuehrung erfolgreich: True
 Datenbankabgleich, keine sportliche Bewertung und keine Wettfreigabe.
 
-Datensaetze: 100; zugeordnet: 85; offen: 15
-Ungeklaerte Quellabschnitte: 1; nicht eingereicht: 7
+Datensaetze: 110; zugeordnet: 95; offen: 15
+Ungeklaerte Quellabschnitte: 1; nicht eingereicht: 5
 [Quellen und Abgleichdetails](identities_latest.json) | [Spielerstatus](players_latest.md)
 
 | Spieltag ET / Partie / Team | Namenskandidat | Datenbankname | Spieler-ID (DB) | Abgleichstatus | Kaderdatum |
@@ -100,11 +100,21 @@ Ungeklaerte Quellabschnitte: 1; nicht eingereicht: 7
 | 2026-12-13 BOS BKN BKN | Saraf, Ben | - | - | ambiguous_name | - |
 | 2026-12-13 BOS BKN BKN | Traore, Nolan | Nolan Traore | 1642849 | unique_exact_name_and_prior_team_reference | 2026-12-11 |
 | 2026-12-13 BOS BKN BKN | Wagner, Moritz | - | - | ambiguous_name | - |
+| 2026-12-13 TOR OKC TOR | Bradley, Jaden | Jaden Bradley | 1643558 | unique_exact_name_and_prior_team_reference | 2026-12-11 |
+| 2026-12-13 TOR OKC TOR | Jackson-Davis, Trayce | Trayce Jackson-Davis | 1631218 | unique_exact_name_and_prior_team_reference | 2026-12-11 |
+| 2026-12-13 TOR OKC TOR | Leonard, Kawhi | Kawhi Leonard | 202695 | unique_exact_name_and_prior_team_reference | 2026-12-11 |
+| 2026-12-13 TOR OKC TOR | McCullar Jr., Kevin | Kevin McCullar Jr. | 1641755 | unique_exact_name_and_prior_team_reference | 2026-12-11 |
+| 2026-12-13 TOR OKC TOR | Murray-Boyles, Collin | Collin Murray-Boyles | 1642867 | unique_exact_name_and_prior_team_reference | 2026-12-11 |
+| 2026-12-13 TOR OKC TOR | Smith, Malachi | Malachi Smith | 1641869 | unique_exact_name_and_prior_team_reference | 2026-12-11 |
 | 2026-12-13 DET IND DET | Cunningham, Cade | - | - | parser_unresolved | - |
 | 2026-12-13 DET IND DET | Duren, Jalen | - | - | parser_unresolved | - |
 | 2026-12-13 DET IND DET | Onyenso, Ugonna | - | - | parser_unresolved | - |
 | 2026-12-13 DET IND DET | Prince, Taurean | - | - | parser_unresolved | - |
 | 2026-12-13 DET IND DET | Reed, Paul | - | - | parser_unresolved | - |
+| 2026-12-13 DET IND IND | Furphy, Johnny | Johnny Furphy | 1642277 | unique_exact_name_and_prior_team_reference | 2026-12-11 |
+| 2026-12-13 DET IND IND | Haliburton, Tyrese | Tyrese Haliburton | 1630169 | unique_exact_name_and_prior_team_reference | 2026-12-11 |
+| 2026-12-13 DET IND IND | Jackson, Quenton | Quenton Jackson | 1631245 | unique_exact_name_and_prior_team_reference | 2026-12-11 |
+| 2026-12-13 DET IND IND | Sheppard, Ben | Ben Sheppard | 1641767 | unique_exact_name_and_prior_team_reference | 2026-12-11 |
 | 2026-12-13 HOU CHI CHI | Awaka, Tobe | Tobe Awaka | 1643591 | unique_exact_name_and_prior_team_reference | 2026-12-11 |
 | 2026-12-13 HOU CHI CHI | Miller, Leonard | Leonard Miller | 1631159 | unique_exact_name_and_prior_team_reference | 2026-12-11 |
 | 2026-12-13 HOU CHI CHI | Powell, Norman | Norman Powell | 1626181 | unique_exact_name_and_prior_team_reference | 2026-12-11 |

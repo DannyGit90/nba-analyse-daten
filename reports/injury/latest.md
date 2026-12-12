@@ -1,6 +1,6 @@
 # Automatischer offizieller Personalstand
 
-Pruefzeit UTC: 2026-12-12T21:46:00.946764+00:00
+Pruefzeit UTC: 2026-12-12T22:39:31.432066+00:00
 Erfassung: captured_raw
 Keine Personalkorrektur, Empfehlung oder Wettfreigabe.
 
@@ -8,8 +8,8 @@ Tagesbericht ergaenzt: True
 
 [Letzter gesicherter Stand, nicht als neuer Abruf zu verstehen](last_good.json)
 
-Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-12_04_45PM.pdf
-Berichtszeit UTC: 2026-12-12T21:45:00+00:00
+Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-12_05_30PM.pdf
+Berichtszeit UTC: 2026-12-12T22:30:00+00:00
 
 ## 2026-12-12 MIL@MEM MIL
 Quellenstatus: reported_raw
@@ -824,9 +824,62 @@ Injury
 Management</pre>
 
 ## 2026-12-13 TOR@OKC TOR
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Bradley,
+Jaden
+Out
+G
+League
+-
+On
+Assignment
+Jackson-
+Davis,
+Trayce
+Out
+Injury/Illness
+-
+Left
+Ankle
+Sprain
+Leonard,
+Kawhi
+Out
+Injury/Illness
+-
+Left
+Knee
+Injury
+Management
+McCullar
+Jr.,
+Kevin
+Out
+G
+League
+-
+Two-
+Way
+Murray-
+Boyles,
+Collin
+Questionable
+Injury/Illness
+-
+Left
+Shin
+/
+Tibia
+Contusion
+Smith,
+Malachi
+Out
+G
+League
+-
+Two-
+Way</pre>
 
 ## 2026-12-13 TOR@OKC OKC
 Quellenstatus: not_submitted
@@ -843,6 +896,9 @@ Injury/Illness
 -
 Right
 Knee
+
+
+
 Tendinopathy
 Duren,
 Jalen
@@ -879,9 +935,6 @@ Injury/Illness
 Right
 Knee
 Arthroscopy
-
-
-
 Reed,
 Paul
 Out
@@ -892,9 +945,44 @@ Ankle
 Sprain</pre>
 
 ## 2026-12-13 DET@IND IND
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Furphy,
+Johnny
+Out
+Return
+to
+Competition
+Reconditioning
+Haliburton,
+Tyrese
+Questionable
+Injury/Illness
+-
+Right
+Calf
+Tightness
+/
+Soreness
+Jackson,
+Quenton
+Out
+Injury/Illness
+-
+Left
+5th
+Metatarsal
+Fracture
+(Jones
+Fracture)
+Sheppard,
+Ben
+Out
+Injury/Illness
+-
+Left
+Meniscus
+Surgery</pre>
 
 ## 2026-12-13 HOU@CHI CHI
 Quellenstatus: reported_raw
