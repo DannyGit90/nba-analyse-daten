@@ -1,12 +1,12 @@
 {
   "schema": "personnel-records-v1",
-  "generated_at_utc": "2026-12-12T03:08:33.981958+00:00",
+  "generated_at_utc": "2026-12-12T04:14:37.578576+00:00",
   "execution_ok": true,
-  "source": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-11_10_00PM.pdf",
-  "source_checked_at_utc": "2026-12-12T03:08:32.736181+00:00",
-  "source_published_at_utc": "2026-12-12T03:00:00+00:00",
-  "source_retrieved_at_utc": "2026-12-12T03:08:32.736181+00:00",
-  "source_pdf_sha256": "3eed65f034f9ccb2464c412beaea9e9ee750e1d87a57baccbc8fbcd9b3e6799e",
+  "source": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-11_11_00PM.pdf",
+  "source_checked_at_utc": "2026-12-12T04:14:36.456529+00:00",
+  "source_published_at_utc": "2026-12-12T04:00:00+00:00",
+  "source_retrieved_at_utc": "2026-12-12T04:14:36.456529+00:00",
+  "source_pdf_sha256": "7cabc453a0f428af063cc140d729b51e03a454f75d231f4058f926067d7a41a6",
   "sections": [
     {
       "game_date_et": "2026-12-11",
@@ -540,7 +540,7 @@
       "home": "PHI",
       "team": "PHI",
       "status": "reported_raw",
-      "raw_text": "Brown,\nJaylen\nOut\nInjury/Illness\n-\nLeft\nHamstring\nInjury\nManagement\nEdwards,\nJustin\nQuestionable\nG\nLeague\n-\nOn\nAssignment\nHukporti,\nAriel\nOut\nInjury/Illness\n-\nRight\nAchilles\nTendon\nRupture\n/\nTear\nWade,\nDean\nOut\nInjury/Illness\n-\nLeft\nHamstring\nInjury\nManagement;\nIllness",
+      "raw_text": "Brown,\nJaylen\nOut\nInjury/Illness\n-\nLeft\nHamstring\nInjury\nManagement\nEdwards,\nJustin\nAvailable\n-\nHukporti,\nAriel\nOut\nInjury/Illness\n-\nRight\nAchilles\nTendon\nRupture\n/\nTear\nWade,\nDean\nOut\nInjury/Illness\n-\nLeft\nHamstring\nInjury\nManagement;\nIllness",
       "players": [
         {
           "name_candidate": "Brown, Jaylen",
@@ -558,14 +558,14 @@
         },
         {
           "name_candidate": "Edwards, Justin",
-          "status": "Questionable",
-          "status_raw": "Questionable",
-          "reason_text": "G League -On Assignment",
+          "status": "Available",
+          "status_raw": "Available",
+          "reason_text": "-",
           "source_line_start": 10,
           "source_status_line": 12,
-          "source_line_end": 17,
+          "source_line_end": 13,
           "raw_name_text": "Edwards,\nJustin",
-          "raw_reason_text": "G\nLeague\n-\nOn\nAssignment",
+          "raw_reason_text": "-",
           "player_id": null,
           "identity_verified": false,
           "usable_for_identity_lookup": true
@@ -575,9 +575,9 @@
           "status": "Out",
           "status_raw": "Out",
           "reason_text": "Injury/Illness -Right Achilles Tendon Rupture / Tear",
-          "source_line_start": 18,
-          "source_status_line": 20,
-          "source_line_end": 28,
+          "source_line_start": 14,
+          "source_status_line": 16,
+          "source_line_end": 24,
           "raw_name_text": "Hukporti,\nAriel",
           "raw_reason_text": "Injury/Illness\n-\nRight\nAchilles\nTendon\nRupture\n/\nTear",
           "player_id": null,
@@ -589,9 +589,9 @@
           "status": "Out",
           "status_raw": "Out",
           "reason_text": "Injury/Illness -Left Hamstring Injury Management; Illness",
-          "source_line_start": 29,
-          "source_status_line": 31,
-          "source_line_end": 38,
+          "source_line_start": 25,
+          "source_status_line": 27,
+          "source_line_end": 34,
           "raw_name_text": "Wade,\nDean",
           "raw_reason_text": "Injury/Illness\n-\nLeft\nHamstring\nInjury\nManagement;\nIllness",
           "player_id": null,
@@ -1419,6 +1419,6 @@
     "Parsing completeness is not roster coverage, verified identity, personal impact assessment or recommendation.",
     "Only statuses explicitly present in the official source are represented. An omitted player is not inferred healthy."
   ],
-  "source_snapshot_sha256": "660480bfdb2919b2ce59c267ef87db4ae2a69809eff75f262d0351ffa3a447f9",
+  "source_snapshot_sha256": "46533aca6ce0bef5c9a8da9ae1457797e3fee04a13c14c3cd0459842a663de5d",
   "raw_report_linked": true
 }

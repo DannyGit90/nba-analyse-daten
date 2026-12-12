@@ -1,10 +1,10 @@
 # Strukturierte Spielerstatus-Daten
 
-Verarbeitungszeit UTC: 2026-12-12T03:08:33.981958+00:00
+Verarbeitungszeit UTC: 2026-12-12T04:14:37.578576+00:00
 Ausfuehrung erfolgreich: True
 Namenskandidaten ohne verifizierte Spieler-ID. Keine Rollenbewertung oder Wettfreigabe.
 
-Quellenzeit UTC: 2026-12-12T03:00:00+00:00
+Quellenzeit UTC: 2026-12-12T04:00:00+00:00
 Datensaetze: 84; ungeklaerte Abschnitte: 0
 [Vollstaendige Datensaetze und Originaltext](players_latest.json) | [Quellbericht](latest.json)
 
@@ -89,7 +89,7 @@ Offene Parserbefunde: keine
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
 | Brown, Jaylen | Out | Injury/Illness -Left Hamstring Injury Management |
-| Edwards, Justin | Questionable | G League -On Assignment |
+| Edwards, Justin | Available | - |
 | Hukporti, Ariel | Out | Injury/Illness -Right Achilles Tendon Rupture / Tear |
 | Wade, Dean | Out | Injury/Illness -Left Hamstring Injury Management; Illness |
 

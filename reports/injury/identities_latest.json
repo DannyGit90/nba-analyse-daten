@@ -1,6 +1,6 @@
 {
   "schema": "personnel-identities-v1",
-  "generated_at_utc": "2026-12-12T03:08:36.485251+00:00",
+  "generated_at_utc": "2026-12-12T04:14:40.288712+00:00",
   "execution_ok": true,
   "database_source": "https://basketball-data.billmill.org/nba/nba.duckdb",
   "database_read_only": true,
@@ -1078,7 +1078,7 @@
       "section_index": 6,
       "source_record_index": 1,
       "name_candidate": "Edwards, Justin",
-      "status": "Questionable",
+      "status": "Available",
       "match": {
         "player_id": "1642348",
         "match_verified": true,
@@ -2711,8 +2711,8 @@
   },
   "unresolved_source_sections": 0,
   "not_submitted_source_sections": 0,
-  "source_published_at_utc": "2026-12-12T03:00:00+00:00",
-  "parser_generated_at_utc": "2026-12-12T03:08:33.981958+00:00",
+  "source_published_at_utc": "2026-12-12T04:00:00+00:00",
+  "parser_generated_at_utc": "2026-12-12T04:14:37.578576+00:00",
   "historical_publication_verified": false,
   "player_level_assessment_complete": false,
   "model_input_approved": false,
@@ -2722,10 +2722,10 @@
     "Database matches use the exact policy from 5a and earlier dated team references; not independent identity-registry or historical publication verification.",
     "Resource limits reject the lookup instead of silently omitting records. No probabilities, injury weights or recommendations."
   ],
-  "source": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-11_10_00PM.pdf",
-  "source_pdf_sha256": "3eed65f034f9ccb2464c412beaea9e9ee750e1d87a57baccbc8fbcd9b3e6799e",
-  "source_checked_at_utc": "2026-12-12T03:08:32.736181+00:00",
-  "raw_snapshot_sha256": "660480bfdb2919b2ce59c267ef87db4ae2a69809eff75f262d0351ffa3a447f9",
-  "player_snapshot_sha256": "e4d6dbd9d8363e1cff44f8516fc880463bf2eb9fe6f5d75576caccfd519e260f",
+  "source": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-11_11_00PM.pdf",
+  "source_pdf_sha256": "7cabc453a0f428af063cc140d729b51e03a454f75d231f4058f926067d7a41a6",
+  "source_checked_at_utc": "2026-12-12T04:14:36.456529+00:00",
+  "raw_snapshot_sha256": "46533aca6ce0bef5c9a8da9ae1457797e3fee04a13c14c3cd0459842a663de5d",
+  "player_snapshot_sha256": "56066c27a2ab57860508bbcc22308502a5a9a66d83fda066cc1cabd42e132507",
   "player_report_linked": true
 }
