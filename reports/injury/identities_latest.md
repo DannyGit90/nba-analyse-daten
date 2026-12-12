@@ -1,11 +1,11 @@
 # Spieler-ID-Zuordnungen
 
-Verarbeitungszeit UTC: 2026-12-12T22:39:34.428544+00:00
+Verarbeitungszeit UTC: 2026-12-12T23:42:13.458304+00:00
 Ausfuehrung erfolgreich: True
 Datenbankabgleich, keine sportliche Bewertung und keine Wettfreigabe.
 
-Datensaetze: 110; zugeordnet: 95; offen: 15
-Ungeklaerte Quellabschnitte: 1; nicht eingereicht: 5
+Datensaetze: 125; zugeordnet: 109; offen: 16
+Ungeklaerte Quellabschnitte: 1; nicht eingereicht: 2
 [Quellen und Abgleichdetails](identities_latest.json) | [Spielerstatus](players_latest.md)
 
 | Spieltag ET / Partie / Team | Namenskandidat | Datenbankname | Spieler-ID (DB) | Abgleichstatus | Kaderdatum |
@@ -106,6 +106,10 @@ Ungeklaerte Quellabschnitte: 1; nicht eingereicht: 5
 | 2026-12-13 TOR OKC TOR | McCullar Jr., Kevin | Kevin McCullar Jr. | 1641755 | unique_exact_name_and_prior_team_reference | 2026-12-11 |
 | 2026-12-13 TOR OKC TOR | Murray-Boyles, Collin | Collin Murray-Boyles | 1642867 | unique_exact_name_and_prior_team_reference | 2026-12-11 |
 | 2026-12-13 TOR OKC TOR | Smith, Malachi | Malachi Smith | 1641869 | unique_exact_name_and_prior_team_reference | 2026-12-11 |
+| 2026-12-13 TOR OKC OKC | Holmgren, Chet | Chet Holmgren | 1631096 | unique_exact_name_and_prior_team_reference | 2026-12-11 |
+| 2026-12-13 TOR OKC OKC | Sorber, Thomas | Thomas Sorber | 1642850 | unique_exact_name_and_prior_team_reference | 2026-12-11 |
+| 2026-12-13 TOR OKC OKC | Wallace, Cason | Cason Wallace | 1641717 | unique_exact_name_and_prior_team_reference | 2026-12-11 |
+| 2026-12-13 TOR OKC OKC | Williams, Jalen | Jalen Williams | 1631114 | unique_exact_name_and_prior_team_reference | 2026-12-11 |
 | 2026-12-13 DET IND DET | Cunningham, Cade | - | - | parser_unresolved | - |
 | 2026-12-13 DET IND DET | Duren, Jalen | - | - | parser_unresolved | - |
 | 2026-12-13 DET IND DET | Onyenso, Ugonna | - | - | parser_unresolved | - |
@@ -120,6 +124,17 @@ Ungeklaerte Quellabschnitte: 1; nicht eingereicht: 5
 | 2026-12-13 HOU CHI CHI | Powell, Norman | Norman Powell | 1626181 | unique_exact_name_and_prior_team_reference | 2026-12-11 |
 | 2026-12-13 HOU CHI CHI | Sellers, Jaylin | Jaylin Sellers | 1643637 | unique_exact_name_and_prior_team_reference | 2026-12-11 |
 | 2026-12-13 HOU CHI CHI | Wilson, Caleb | Caleb Wilson | 1643410 | unique_exact_name_and_prior_team_reference | 2026-12-11 |
+| 2026-12-13 LAC SAS LAC | Beal, Bradley | Bradley Beal | 203078 | unique_exact_name_and_prior_team_reference | 2026-12-11 |
+| 2026-12-13 LAC SAS LAC | Christie, Cam | Cam Christie | 1642353 | unique_exact_name_and_prior_team_reference | 2026-12-11 |
+| 2026-12-13 LAC SAS LAC | Martinelli, Nick | Nick Martinelli | 1643568 | unique_exact_name_and_prior_team_reference | 2026-12-11 |
+| 2026-12-13 LAC SAS LAC | Miller, Jordan | Jordan Miller | 1641757 | unique_exact_name_and_prior_team_reference | 2026-12-11 |
+| 2026-12-13 LAC SAS LAC | Niederhauser, Yanic Konan | - | - | name_not_found | - |
+| 2026-12-13 LAC SAS SAS | Fox, De&#x27;Aaron | De&#x27;Aaron Fox | 1628368 | unique_exact_name_and_prior_team_reference | 2026-12-11 |
+| 2026-12-13 LAC SAS SAS | Harper, Dylan | Dylan Harper | 1642844 | unique_exact_name_and_prior_team_reference | 2026-12-11 |
+| 2026-12-13 LAC SAS SAS | Harris, Tobias | Tobias Harris | 202699 | unique_exact_name_and_prior_team_reference | 2026-12-11 |
+| 2026-12-13 LAC SAS SAS | Johnson, Keldon | Keldon Johnson | 1629640 | unique_exact_name_and_prior_team_reference | 2026-12-11 |
+| 2026-12-13 LAC SAS SAS | Quaintance, Jayden | Jayden Quaintance | 1643519 | unique_exact_name_and_prior_team_reference | 2026-12-11 |
+| 2026-12-13 LAC SAS SAS | Wembanyama, Victor | Victor Wembanyama | 1641705 | unique_exact_name_and_prior_team_reference | 2026-12-11 |
 
 Only named source records are matched, not all roster players. Missing source entries do not mean healthy.
 Database matches use the exact policy from 5a and earlier dated team references; not independent identity-registry or historical publication verification.

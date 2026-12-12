@@ -1,6 +1,6 @@
 # Automatischer offizieller Personalstand
 
-Pruefzeit UTC: 2026-12-12T22:39:31.432066+00:00
+Pruefzeit UTC: 2026-12-12T23:42:11.176624+00:00
 Erfassung: captured_raw
 Keine Personalkorrektur, Empfehlung oder Wettfreigabe.
 
@@ -8,8 +8,8 @@ Tagesbericht ergaenzt: True
 
 [Letzter gesicherter Stand, nicht als neuer Abruf zu verstehen](last_good.json)
 
-Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-12_05_30PM.pdf
-Berichtszeit UTC: 2026-12-12T22:30:00+00:00
+Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-12_06_30PM.pdf
+Berichtszeit UTC: 2026-12-12T23:30:00+00:00
 
 ## 2026-12-12 MIL@MEM MIL
 Quellenstatus: reported_raw
@@ -170,7 +170,7 @@ Quellenstatus: reported_raw
 
 <pre>Ayton,
 Deandre
-Questionable
+Available
 Injury/Illness
 -
 Illness
@@ -232,7 +232,7 @@ Injury
 Management
 Morales,
 Alex
-Questionable
+Out
 Injury/Illness
 -
 Left
@@ -295,8 +295,7 @@ Injury/Illness
 Left
 Hamstring
 Injury
-Management;
-Illness</pre>
+Management</pre>
 
 ## 2026-12-12 GSW@CLE GSW
 Quellenstatus: reported_raw
@@ -369,13 +368,13 @@ Assignment
 Porter
 Jr.,
 Craig
-Questionable
+Available
 Injury/Illness
 -
 Illness
 Thomas,
 Meleek
-Questionable
+Available
 Injury/Illness
 -
 Illness
@@ -503,7 +502,7 @@ Arthroscopy
 Shannon
 Jr,
 Terrence
-Questionable
+Out
 Injury/Illness
 -
 Left
@@ -882,9 +881,44 @@ Two-
 Way</pre>
 
 ## 2026-12-13 TOR@OKC OKC
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Holmgren,
+Chet
+Out
+Injury/Illness
+-
+Right
+Knee/
+Injury
+Recovery
+
+
+
+Sorber,
+Thomas
+Out
+Injury/Illness
+-
+Right
+Knee
+Surgery
+Wallace,
+Cason
+Out
+Injury/Illness
+-
+Left
+Shoulder
+Surgery
+Williams,
+Jalen
+Out
+Injury/Illness
+-
+Left
+Ankle
+Surgery</pre>
 
 ## 2026-12-13 DET@IND DET
 Quellenstatus: reported_raw
@@ -896,9 +930,6 @@ Injury/Illness
 -
 Right
 Knee
-
-
-
 Tendinopathy
 Duren,
 Jalen
@@ -1009,6 +1040,9 @@ Injury/Illness
 Right
 Hamstring
 Injury
+
+
+
 Management
 Sellers,
 Jaylin
@@ -1028,14 +1062,103 @@ Metacarpal
 Fracture</pre>
 
 ## 2026-12-13 LAC@SAS LAC
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Beal,
+Bradley
+Out
+Injury/Illness
+-
+Right
+Knee
+Injury
+Management
+Christie,
+Cam
+Out
+G
+League
+-
+Two-
+Way
+Martinelli,
+Nick
+Out
+G
+League
+-
+Two-
+Way
+Miller,
+Jordan
+Out
+Injury/Illness
+-
+Left
+Rotator
+Cuff
+Surgery
+Niederhauser,
+Yanic
+Konan
+Out
+G
+League
+-
+On
+Assignment</pre>
 
 ## 2026-12-13 LAC@SAS SAS
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Fox,
+De&#x27;Aaron
+Out
+Injury/Illness
+-
+Right
+Hamstring
+Soreness
+Harper,
+Dylan
+Questionable
+Injury/Illness
+-
+Right
+Ankle
+Soreness
+Harris,
+Tobias
+Questionable
+Injury/Illness
+-
+Left
+Calf
+Strain
+Johnson,
+Keldon
+Out
+Injury/Illness
+-
+Right
+Hamstring
+Strain
+Quaintance,
+Jayden
+Out
+Injury/Illness
+-
+Right
+Knee
+Surgery
+Wembanyama,
+Victor
+Questionable
+Injury/Illness
+-
+Left
+Hip
+Contusion</pre>
 
 ## 2026-12-13 NOP@SAC NOP
 Quellenstatus: not_submitted
