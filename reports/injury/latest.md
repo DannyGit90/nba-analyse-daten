@@ -1,6 +1,6 @@
 # Automatischer offizieller Personalstand
 
-Pruefzeit UTC: 2026-12-12T04:14:36.456529+00:00
+Pruefzeit UTC: 2026-12-12T06:56:34.067642+00:00
 Erfassung: captured_raw
 Keine Personalkorrektur, Empfehlung oder Wettfreigabe.
 
@@ -8,49 +8,8 @@ Tagesbericht ergaenzt: True
 
 [Letzter gesicherter Stand, nicht als neuer Abruf zu verstehen](last_good.json)
 
-Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-11_11_00PM.pdf
-Berichtszeit UTC: 2026-12-12T04:00:00+00:00
-
-## 2026-12-11 SAS@BOS SAS
-Quellenstatus: reported_raw
-
-<pre>Harper,
-Dylan
-Available
--
-Harris,
-Tobias
-Out
-Injury/Illness
--
-Left
-Calf
-Strain
-Johnson,
-Keldon
-Out
-Injury/Illness
--
-Right
-Hamstring
-Strain
-Kornet,
-Luke
-Out
-Personal
-Reasons
-Quaintance,
-Jayden
-Out
-Injury/Illness
--
-Right
-Knee
-Surgery
-Wembanyama,
-Victor
-Available
--</pre>
+Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-12_01_45AM.pdf
+Berichtszeit UTC: 2026-12-12T06:45:00+00:00
 
 ## 2026-12-12 MIL@MEM MIL
 Quellenstatus: reported_raw
@@ -134,9 +93,6 @@ Injury/Illness
 Right
 Hamstring
 Strain
-
-
-
 Lopez,
 Karim
 Out
@@ -189,6 +145,9 @@ Injury/Illness
 Left
 Hamstring
 Strain
+
+
+
 McNeeley,
 Liam
 Out
@@ -290,9 +249,6 @@ Injury/Illness
 Right
 Partially
 torn
-
-
-
 hamstring</pre>
 
 ## 2026-12-12 ORL@PHI PHI
@@ -330,6 +286,9 @@ Injury/Illness
 Left
 Hamstring
 Injury
+
+
+
 Management;
 Illness</pre>
 
@@ -424,9 +383,6 @@ Injury/Illness
 Low
 Back
 Stress
-
-
-
 Reaction
 Udeh
 Jr.,
@@ -477,6 +433,9 @@ Injury/Illness
 Left
 Toe
 Soreness
+
+
+
 Larsson,
 Pelle
 Doubtful
@@ -589,9 +548,6 @@ League
 -
 Two-
 Way
-
-
-
 Jones,
 Spencer
 Out
@@ -644,6 +600,9 @@ League
 -
 Two-
 Way
+
+
+
 Jackson
 Jr.,
 Jaren
@@ -752,9 +711,6 @@ Injury/Illness
 Left
 Ankle
 Fracture
-
-
-
 Lillard,
 Damian
 Doubtful
@@ -780,6 +736,66 @@ Injury/Illness
 Left
 Ankle
 Sprain</pre>
+
+## 2026-12-13 BOS@BKN BOS
+Quellenstatus: not_submitted
+
+<pre>NOT YET SUBMITTED</pre>
+
+## 2026-12-13 BOS@BKN BKN
+Quellenstatus: not_submitted
+
+<pre>NOT YET SUBMITTED</pre>
+
+## 2026-12-13 TOR@OKC TOR
+Quellenstatus: not_submitted
+
+<pre>NOT YET SUBMITTED</pre>
+
+## 2026-12-13 TOR@OKC OKC
+Quellenstatus: not_submitted
+
+<pre>NOT YET SUBMITTED</pre>
+
+## 2026-12-13 DET@IND DET
+Quellenstatus: not_submitted
+
+<pre>NOT YET SUBMITTED</pre>
+
+## 2026-12-13 DET@IND IND
+Quellenstatus: not_submitted
+
+<pre>NOT YET SUBMITTED</pre>
+
+## 2026-12-13 HOU@CHI HOU
+Quellenstatus: not_submitted
+
+<pre>NOT YET SUBMITTED</pre>
+
+## 2026-12-13 HOU@CHI CHI
+Quellenstatus: not_submitted
+
+<pre>NOT YET SUBMITTED</pre>
+
+## 2026-12-13 LAC@SAS LAC
+Quellenstatus: not_submitted
+
+<pre>NOT YET SUBMITTED</pre>
+
+## 2026-12-13 LAC@SAS SAS
+Quellenstatus: not_submitted
+
+<pre>NOT YET SUBMITTED</pre>
+
+## 2026-12-13 NOP@SAC NOP
+Quellenstatus: not_submitted
+
+<pre>NOT YET SUBMITTED</pre>
+
+## 2026-12-13 NOP@SAC SAC
+Quellenstatus: not_submitted
+
+<pre>NOT YET SUBMITTED</pre>
 ## Strukturierte Spielerstatus-Daten
 
 [Spielerstatus-Bericht](players_latest.md) | [Datensaetze](players_latest.json)
