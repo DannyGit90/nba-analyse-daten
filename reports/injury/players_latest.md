@@ -1,11 +1,11 @@
 # Strukturierte Spielerstatus-Daten
 
-Verarbeitungszeit UTC: 2026-12-13T22:23:27.624160+00:00
+Verarbeitungszeit UTC: 2026-12-13T23:38:33.531033+00:00
 Ausfuehrung erfolgreich: True
 Namenskandidaten ohne verifizierte Spieler-ID. Keine Rollenbewertung oder Wettfreigabe.
 
-Quellenzeit UTC: 2026-12-13T22:15:00+00:00
-Datensaetze: 86; ungeklaerte Abschnitte: 1
+Quellenzeit UTC: 2026-12-13T23:30:00+00:00
+Datensaetze: 108; ungeklaerte Abschnitte: 1
 [Vollstaendige Datensaetze und Originaltext](players_latest.json) | [Quellbericht](latest.json)
 
 ## 2026-12-13 BOS BKN BOS
@@ -113,12 +113,13 @@ Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
-| Fox, De&#x27;Aaron | Out | Injury/Illness -Right Hamstring Soreness |
-| Harper, Dylan | Questionable | Injury/Illness -Right Ankle Soreness |
-| Harris, Tobias | Questionable | Injury/Illness -Left Calf Strain |
+| Brown, Maliq | Out | G League -Two-Way |
+| Fox, De&#x27;Aaron | Out | Injury/Illness -Right Hamstring Strain |
+| Harper, Dylan | Out | Injury/Illness -Right Ankle Soreness |
+| Harris, Tobias | Available | - |
 | Johnson, Keldon | Out | Injury/Illness -Right Hamstring Strain |
 | Quaintance, Jayden | Out | Injury/Illness -Right Knee Surgery |
-| Wembanyama, Victor | Questionable | Injury/Illness -Left Hip Contusion |
+| Wembanyama, Victor | Available | - |
 
 ## 2026-12-13 NOP SAC NOP
 Quellenstatus: reported_raw; Parser vollstaendig: True
@@ -233,11 +234,16 @@ Offene Parserbefunde: keine
 | Porzingis, Kristaps | Out | Not With Team |
 
 ## 2026-12-14 GSW MEM MEM
-Quellenstatus: not_submitted; Parser vollstaendig: True
+Quellenstatus: reported_raw; Parser vollstaendig: True
 Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Boozer, Cameron | Out | Injury/Illness -Right Medial Ankle Sprain |
+| Jackson, GG | Out | Injury/Illness -Left 5th Metatarsal Fracture |
+| Jerome, Ty | Out | Injury/Illness -Right Hamstring Strain |
+| Lopez, Karim | Out | Injury/Illness -Right Hamstring Strain |
+| Saunders, Richie | Out | Injury/Illness -Right Knee Surgery |
 
 ## 2026-12-14 MIA CHI MIA
 Quellenstatus: reported_raw; Parser vollstaendig: True
@@ -256,25 +262,41 @@ Offene Parserbefunde: keine
 |---|---|---|
 
 ## 2026-12-14 MIL DAL MIL
-Quellenstatus: not_submitted; Parser vollstaendig: True
+Quellenstatus: reported_raw; Parser vollstaendig: True
 Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Jakucionis, Kasparas | Out | G League -On Assignment |
+| Jones, Kam | Out | G League -Two-Way |
+| Kuzma, Kyle | Questionable | Injury/Illness -Right Adductor soreness |
+| Markovic, Bogoljub | Out | G League -On Assignment |
+| Trent Jr., Gary | Probable | Injury/Illness -Left Adductor injury management |
+| Turner, Myles | Out | Injury/Illness -Right MCL Sprain |
 
 ## 2026-12-14 MIL DAL DAL
-Quellenstatus: not_submitted; Parser vollstaendig: True
+Quellenstatus: reported_raw; Parser vollstaendig: True
 Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Biberovic, Tarik | Out | Injury/Illness -Right Heel Bursitis |
+| Cisse, Moussa | Questionable | Injury/Illness -Right Shoulder Sprain |
+| de Larrea, Sergio | Out | Injury/Illness -Right Knee Sprain |
+| Howard, Jett | Questionable | G League -Two-Way |
+| Irving, Kyrie | Doubtful | Injury/Illness -Left Thumb Splint |
+| Lawal, Tobi | Questionable | G League -Two-Way |
+| Lively II, Dereck | Out | Injury/Illness -Right Foot Surgery |
+| Martin, Caleb | Available | Injury/Illness -Right Thumb Splint |
 
 ## 2026-12-14 NYK HOU NYK
-Quellenstatus: not_submitted; Parser vollstaendig: True
+Quellenstatus: reported_raw; Parser vollstaendig: True
 Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Clarkson, Jordan | Out | Injury/Illness -Right Plantar Fasciitis |
+| McBride, Miles | Out | Injury/Illness -Left Athletic Pubalgia |
 
 ## 2026-12-14 NYK HOU HOU
 Quellenstatus: not_submitted; Parser vollstaendig: True

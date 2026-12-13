@@ -1,11 +1,11 @@
 # Spieler-ID-Zuordnungen
 
-Verarbeitungszeit UTC: 2026-12-13T22:23:29.838525+00:00
+Verarbeitungszeit UTC: 2026-12-13T23:38:35.721861+00:00
 Ausfuehrung erfolgreich: True
 Datenbankabgleich, keine sportliche Bewertung und keine Wettfreigabe.
 
-Datensaetze: 86; zugeordnet: 75; offen: 11
-Ungeklaerte Quellabschnitte: 1; nicht eingereicht: 16
+Datensaetze: 108; zugeordnet: 93; offen: 15
+Ungeklaerte Quellabschnitte: 1; nicht eingereicht: 12
 [Quellen und Abgleichdetails](identities_latest.json) | [Spielerstatus](players_latest.md)
 
 | Spieltag ET / Partie / Team | Namenskandidat | Datenbankname | Spieler-ID (DB) | Abgleichstatus | Kaderdatum |
@@ -53,6 +53,7 @@ Ungeklaerte Quellabschnitte: 1; nicht eingereicht: 16
 | 2026-12-13 LAC SAS LAC | Martinelli, Nick | Nick Martinelli | 1643568 | unique_exact_name_and_prior_team_reference | 2026-12-12 |
 | 2026-12-13 LAC SAS LAC | Miller, Jordan | Jordan Miller | 1641757 | unique_exact_name_and_prior_team_reference | 2026-12-12 |
 | 2026-12-13 LAC SAS LAC | Niederhauser, Yanic Konan | - | - | name_not_found | - |
+| 2026-12-13 LAC SAS SAS | Brown, Maliq | Maliq Brown | 1643576 | unique_exact_name_and_prior_team_reference | 2026-12-12 |
 | 2026-12-13 LAC SAS SAS | Fox, De&#x27;Aaron | De&#x27;Aaron Fox | 1628368 | unique_exact_name_and_prior_team_reference | 2026-12-12 |
 | 2026-12-13 LAC SAS SAS | Harper, Dylan | Dylan Harper | 1642844 | unique_exact_name_and_prior_team_reference | 2026-12-12 |
 | 2026-12-13 LAC SAS SAS | Harris, Tobias | Tobias Harris | 202699 | unique_exact_name_and_prior_team_reference | 2026-12-12 |
@@ -94,8 +95,29 @@ Ungeklaerte Quellabschnitte: 1; nicht eingereicht: 16
 | 2026-12-14 GSW MEM GSW | Moody, Moses | Moses Moody | 1630541 | unique_exact_name_and_prior_team_reference | 2026-12-12 |
 | 2026-12-14 GSW MEM GSW | Payton II, Gary | Gary Payton II | 1627780 | unique_exact_name_and_prior_team_reference | 2026-12-12 |
 | 2026-12-14 GSW MEM GSW | Porzingis, Kristaps | - | - | name_not_found | - |
+| 2026-12-14 GSW MEM MEM | Boozer, Cameron | Cameron Boozer | 1643409 | unique_exact_name_and_prior_team_reference | 2026-12-12 |
+| 2026-12-14 GSW MEM MEM | Jackson, GG | GG Jackson | 1641713 | unique_exact_name_and_prior_team_reference | 2026-12-12 |
+| 2026-12-14 GSW MEM MEM | Jerome, Ty | Ty Jerome | 1629660 | unique_exact_name_and_prior_team_reference | 2026-12-12 |
+| 2026-12-14 GSW MEM MEM | Lopez, Karim | Karim Lopez | - | prior_roster_missing | - |
+| 2026-12-14 GSW MEM MEM | Saunders, Richie | Richie Saunders | 1643563 | unique_exact_name_and_prior_team_reference | 2026-12-12 |
 | 2026-12-14 MIA CHI MIA | Antetokounmpo, Giannis | Giannis Antetokounmpo | 203507 | unique_exact_name_and_prior_team_reference | 2026-12-12 |
 | 2026-12-14 MIA CHI MIA | Larsson, Pelle | Pelle Larsson | 1641796 | unique_exact_name_and_prior_team_reference | 2026-12-12 |
+| 2026-12-14 MIL DAL MIL | Jakucionis, Kasparas | - | - | name_not_found | - |
+| 2026-12-14 MIL DAL MIL | Jones, Kam | Kam Jones | 1642880 | unique_exact_name_and_prior_team_reference | 2026-12-12 |
+| 2026-12-14 MIL DAL MIL | Kuzma, Kyle | Kyle Kuzma | 1628398 | unique_exact_name_and_prior_team_reference | 2026-12-12 |
+| 2026-12-14 MIL DAL MIL | Markovic, Bogoljub | Bogoljub Marković | 1642881 | unique_explicit_alias_and_prior_team_reference | 2026-12-12 |
+| 2026-12-14 MIL DAL MIL | Trent Jr., Gary | Gary Trent Jr. | 1629018 | unique_exact_name_and_prior_team_reference | 2026-12-12 |
+| 2026-12-14 MIL DAL MIL | Turner, Myles | Myles Turner | 1626167 | unique_exact_name_and_prior_team_reference | 2026-12-12 |
+| 2026-12-14 MIL DAL DAL | Biberovic, Tarik | - | - | name_not_found | - |
+| 2026-12-14 MIL DAL DAL | Cisse, Moussa | - | - | name_not_found | - |
+| 2026-12-14 MIL DAL DAL | de Larrea, Sergio | Sergio de Larrea | 1643547 | unique_exact_name_and_prior_team_reference | 2026-12-12 |
+| 2026-12-14 MIL DAL DAL | Howard, Jett | Jett Howard | 1641724 | unique_exact_name_and_prior_team_reference | 2026-12-12 |
+| 2026-12-14 MIL DAL DAL | Irving, Kyrie | Kyrie Irving | 202681 | unique_exact_name_and_prior_team_reference | 2026-12-12 |
+| 2026-12-14 MIL DAL DAL | Lawal, Tobi | Tobi Lawal | 1643588 | unique_exact_name_and_prior_team_reference | 2026-12-12 |
+| 2026-12-14 MIL DAL DAL | Lively II, Dereck | Dereck Lively II | 1641726 | unique_exact_name_and_prior_team_reference | 2026-12-12 |
+| 2026-12-14 MIL DAL DAL | Martin, Caleb | Caleb Martin | 1628997 | unique_exact_name_and_prior_team_reference | 2026-12-12 |
+| 2026-12-14 NYK HOU NYK | Clarkson, Jordan | Jordan Clarkson | 203903 | unique_exact_name_and_prior_team_reference | 2026-12-12 |
+| 2026-12-14 NYK HOU NYK | McBride, Miles | Miles McBride | 1630540 | unique_exact_name_and_prior_team_reference | 2026-12-12 |
 
 Only named source records are matched, not all roster players. Missing source entries do not mean healthy.
 Database matches use the exact policy from 5a and earlier dated team references; not independent identity-registry or historical publication verification.
