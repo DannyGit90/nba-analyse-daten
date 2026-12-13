@@ -1,6 +1,6 @@
 # Automatischer offizieller Personalstand
 
-Pruefzeit UTC: 2026-12-13T00:53:08.598134+00:00
+Pruefzeit UTC: 2026-12-13T02:58:20.658867+00:00
 Erfassung: captured_raw
 Keine Personalkorrektur, Empfehlung oder Wettfreigabe.
 
@@ -8,8 +8,8 @@ Tagesbericht ergaenzt: True
 
 [Letzter gesicherter Stand, nicht als neuer Abruf zu verstehen](last_good.json)
 
-Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-12_07_45PM.pdf
-Berichtszeit UTC: 2026-12-13T00:45:00+00:00
+Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-12_09_45PM.pdf
+Berichtszeit UTC: 2026-12-13T02:45:00+00:00
 
 ## 2026-12-12 MIL@MEM MIL
 Quellenstatus: reported_raw
@@ -466,7 +466,7 @@ Ankle
 Sprain
 Beringer,
 Joan
-Questionable
+Out
 Injury/Illness
 -
 Left
@@ -636,7 +636,7 @@ MCL
 Tear
 Mykhailiuk,
 Svi
-Questionable
+Available
 Injury/Illness
 -
 Left
@@ -644,7 +644,7 @@ Calf
 Strain
 Nurkic,
 Jusuf
-Questionable
+Available
 Injury/Illness
 -
 Illness</pre>
@@ -654,7 +654,7 @@ Quellenstatus: reported_raw
 
 <pre>Castro,
 Rafael
-Doubtful
+Out
 G
 League
 -
@@ -735,7 +735,7 @@ Ankle
 Fracture
 Lillard,
 Damian
-Doubtful
+Out
 Injury/Illness
 -
 Right
@@ -755,7 +755,7 @@ Meniscus
 Surgery
 Yang,
 Hansen
-Questionable
+Available
 Injury/Illness
 -
 Left
@@ -788,7 +788,7 @@ Assignment
 Murphy
 III,
 Trey
-Questionable
+Available
 Trade
 Pending
 Nelson,
@@ -801,7 +801,7 @@ Ankle
 Sprain
 Poole,
 Jordan
-Questionable
+Available
 Trade
 Pending
 Powell,
@@ -1246,9 +1246,44 @@ Two-
 Way</pre>
 
 ## 2026-12-13 NOP@SAC SAC
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Mogbo,
+Jonathan
+Out
+G
+League
+-
+Two-
+Way
+Murray,
+Keegan
+Questionable
+Injury/Illness
+-
+Left
+Ankle
+Injury
+Management
+Pedulla,
+Sean
+Out
+G
+League
+-
+Two-
+Way
+Simmons,
+Ben
+Out
+Injury/Illness
+-
+Right
+Achilles
+Tendon
+Repair
+/
+Surgery</pre>
 ## Strukturierte Spielerstatus-Daten
 
 [Spielerstatus-Bericht](players_latest.md) | [Datensaetze](players_latest.json)

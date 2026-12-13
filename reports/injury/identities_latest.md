@@ -1,11 +1,11 @@
 # Spieler-ID-Zuordnungen
 
-Verarbeitungszeit UTC: 2026-12-13T00:53:11.346913+00:00
+Verarbeitungszeit UTC: 2026-12-13T02:58:23.408497+00:00
 Ausfuehrung erfolgreich: True
 Datenbankabgleich, keine sportliche Bewertung und keine Wettfreigabe.
 
-Datensaetze: 135; zugeordnet: 118; offen: 17
-Ungeklaerte Quellabschnitte: 1; nicht eingereicht: 1
+Datensaetze: 139; zugeordnet: 122; offen: 17
+Ungeklaerte Quellabschnitte: 1; nicht eingereicht: 0
 [Quellen und Abgleichdetails](identities_latest.json) | [Spielerstatus](players_latest.md)
 
 | Spieltag ET / Partie / Team | Namenskandidat | Datenbankname | Spieler-ID (DB) | Abgleichstatus | Kaderdatum |
@@ -145,6 +145,10 @@ Ungeklaerte Quellabschnitte: 1; nicht eingereicht: 1
 | 2026-12-13 NOP SAC NOP | Matkovic, Karlo | - | - | name_not_found | - |
 | 2026-12-13 NOP SAC NOP | Pierre Jr., Jaron | Jaron Pierre Jr. | 1643555 | unique_exact_name_and_prior_team_reference | 2026-12-11 |
 | 2026-12-13 NOP SAC NOP | Reese, Julian | Julian Reese | 1642882 | unique_exact_name_and_prior_team_reference | 2026-12-11 |
+| 2026-12-13 NOP SAC SAC | Mogbo, Jonathan | Jonathan Mogbo | 1642367 | unique_exact_name_and_prior_team_reference | 2026-12-11 |
+| 2026-12-13 NOP SAC SAC | Murray, Keegan | Keegan Murray | 1631099 | unique_exact_name_and_prior_team_reference | 2026-12-11 |
+| 2026-12-13 NOP SAC SAC | Pedulla, Sean | Sean Pedulla | 1642951 | unique_exact_name_and_prior_team_reference | 2026-12-11 |
+| 2026-12-13 NOP SAC SAC | Simmons, Ben | Ben Simmons | 1627732 | unique_exact_name_and_prior_team_reference | 2026-12-11 |
 
 Only named source records are matched, not all roster players. Missing source entries do not mean healthy.
 Database matches use the exact policy from 5a and earlier dated team references; not independent identity-registry or historical publication verification.

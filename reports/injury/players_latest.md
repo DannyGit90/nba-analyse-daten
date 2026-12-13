@@ -1,11 +1,11 @@
 # Strukturierte Spielerstatus-Daten
 
-Verarbeitungszeit UTC: 2026-12-13T00:53:09.239516+00:00
+Verarbeitungszeit UTC: 2026-12-13T02:58:21.411637+00:00
 Ausfuehrung erfolgreich: True
 Namenskandidaten ohne verifizierte Spieler-ID. Keine Rollenbewertung oder Wettfreigabe.
 
-Quellenzeit UTC: 2026-12-13T00:45:00+00:00
-Datensaetze: 135; ungeklaerte Abschnitte: 1
+Quellenzeit UTC: 2026-12-13T02:45:00+00:00
+Datensaetze: 139; ungeklaerte Abschnitte: 1
 [Vollstaendige Datensaetze und Originaltext](players_latest.json) | [Quellbericht](latest.json)
 
 ## 2026-12-12 MIL MEM MIL
@@ -133,7 +133,7 @@ Offene Parserbefunde: keine
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
 | Ball, LaMelo | Out | Injury/Illness -Left Ankle Sprain |
-| Beringer, Joan | Questionable | Injury/Illness -Left Knee Soreness |
+| Beringer, Joan | Out | Injury/Illness -Left Knee Soreness |
 | Clark, Jaylen | Out | Injury/Illness -Right Hamstring Strain |
 | DiVincenzo, Donte | Out | Injury/Illness -Right Achilles Tendon Repair / Surgery |
 | Edwards, Anthony | Out | Injury/Illness -Right Knee Arthroscopy |
@@ -173,8 +173,8 @@ Offene Parserbefunde: keine
 | Green, Josh | Out | Injury/Illness -Right Ankle Sprain |
 | Ingram, Harrison | Out | G League -Two-Way |
 | Jackson Jr., Jaren | Out | Injury/Illness -Right MCL Tear |
-| Mykhailiuk, Svi | Questionable | Injury/Illness -Left Calf Strain |
-| Nurkic, Jusuf | Questionable | Injury/Illness -Illness |
+| Mykhailiuk, Svi | Available | Injury/Illness -Left Calf Strain |
+| Nurkic, Jusuf | Available | Injury/Illness -Illness |
 
 ## 2026-12-12 ATL POR ATL
 Quellenstatus: reported_raw; Parser vollstaendig: True
@@ -182,7 +182,7 @@ Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
-| Castro, Rafael | Doubtful | G League -Two-Way |
+| Castro, Rafael | Out | G League -Two-Way |
 | Dort, Luguentz | Out | Injury/Illness -Left Shoulder AC joint sprain |
 | Gueye, Mouhamed | Out | Injury/Illness -Left Foot Fracture |
 | McCollum, CJ | Out | Injury/Illness -Left Calf Strain |
@@ -198,9 +198,9 @@ Offene Parserbefunde: keine
 |---|---|---|
 | Holiday, Jrue | Out | Injury/Illness -Left Shoulder Strain |
 | Krejci, Vit | Out | Injury/Illness -Left Ankle Fracture |
-| Lillard, Damian | Doubtful | Injury/Illness -Right Calf Injury Management |
+| Lillard, Damian | Out | Injury/Illness -Right Calf Injury Management |
 | Sharpe, Shaedon | Out | Injury/Illness -Right Meniscus Surgery |
-| Yang, Hansen | Questionable | Injury/Illness -Left Ankle Sprain |
+| Yang, Hansen | Available | Injury/Illness -Left Ankle Sprain |
 
 ## 2026-12-13 BOS BKN BOS
 Quellenstatus: reported_raw; Parser vollstaendig: True
@@ -218,9 +218,9 @@ Offene Parserbefunde: keine
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
 | Jefferson, Joshua | Out | G League -On Assignment |
-| Murphy III, Trey | Questionable | Trade Pending |
+| Murphy III, Trey | Available | Trade Pending |
 | Nelson, Grant | Out | Injury/Illness -Right Ankle Sprain |
-| Poole, Jordan | Questionable | Trade Pending |
+| Poole, Jordan | Available | Trade Pending |
 | Powell, Drake | Out | G League -On Assignment |
 | Saraf, Ben | Out | G League -On Assignment |
 | Traore, Nolan | Out | Injury/Illness -Right Hamstring Strain |
@@ -326,11 +326,15 @@ Offene Parserbefunde: keine
 | Reese, Julian | Out | G League -Two-Way |
 
 ## 2026-12-13 NOP SAC SAC
-Quellenstatus: not_submitted; Parser vollstaendig: True
+Quellenstatus: reported_raw; Parser vollstaendig: True
 Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Mogbo, Jonathan | Out | G League -Two-Way |
+| Murray, Keegan | Questionable | Injury/Illness -Left Ankle Injury Management |
+| Pedulla, Sean | Out | G League -Two-Way |
+| Simmons, Ben | Out | Injury/Illness -Right Achilles Tendon Repair / Surgery |
 ## Spieler-ID-Abgleich
 
 [Zuordnungsbericht](identities_latest.md) | [Abgleichdaten](identities_latest.json)
