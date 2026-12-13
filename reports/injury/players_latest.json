@@ -1,12 +1,12 @@
 {
   "schema": "personnel-records-v1",
-  "generated_at_utc": "2026-12-13T10:57:06.989146+00:00",
+  "generated_at_utc": "2026-12-13T14:46:27.451438+00:00",
   "execution_ok": true,
-  "source": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-13_05_45AM.pdf",
-  "source_checked_at_utc": "2026-12-13T10:57:06.295909+00:00",
-  "source_published_at_utc": "2026-12-13T10:45:00+00:00",
-  "source_retrieved_at_utc": "2026-12-13T10:57:06.295909+00:00",
-  "source_pdf_sha256": "b937ee89cc897655f00a16b965eec0a360d634a1e45801d41323cf50d636888d",
+  "source": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-13_09_45AM.pdf",
+  "source_checked_at_utc": "2026-12-13T14:46:26.862638+00:00",
+  "source_published_at_utc": "2026-12-13T14:45:00+00:00",
+  "source_retrieved_at_utc": "2026-12-13T14:46:26.862638+00:00",
+  "source_pdf_sha256": "94230b51b76a3977771b187cb72b429b037a96e7fd30885ed2b6938130254b66",
   "sections": [
     {
       "game_date_et": "2026-12-13",
@@ -14,7 +14,7 @@
       "home": "BKN",
       "team": "BOS",
       "status": "reported_raw",
-      "raw_text": "George,\nPaul\nQuestionable\nRest\nQueta,\nNeemias\nQuestionable\nRest",
+      "raw_text": "George,\nPaul\nQuestionable\nRest\nPritchard,\nPayton\nOut\nPersonal\nReasons\nQueta,\nNeemias\nQuestionable\nRest",
       "players": [
         {
           "name_candidate": "George, Paul",
@@ -31,13 +31,27 @@
           "usable_for_identity_lookup": true
         },
         {
+          "name_candidate": "Pritchard, Payton",
+          "status": "Out",
+          "status_raw": "Out",
+          "reason_text": "Personal Reasons",
+          "source_line_start": 5,
+          "source_status_line": 7,
+          "source_line_end": 9,
+          "raw_name_text": "Pritchard,\nPayton",
+          "raw_reason_text": "Personal\nReasons",
+          "player_id": null,
+          "identity_verified": false,
+          "usable_for_identity_lookup": true
+        },
+        {
           "name_candidate": "Queta, Neemias",
           "status": "Questionable",
           "status_raw": "Questionable",
           "reason_text": "Rest",
-          "source_line_start": 5,
-          "source_status_line": 7,
-          "source_line_end": 8,
+          "source_line_start": 10,
+          "source_status_line": 12,
+          "source_line_end": 13,
           "raw_name_text": "Queta,\nNeemias",
           "raw_reason_text": "Rest",
           "player_id": null,
@@ -180,7 +194,7 @@
       "home": "OKC",
       "team": "TOR",
       "status": "reported_raw",
-      "raw_text": "Bradley,\nJaden\nOut\nG\nLeague\n-\nOn\nAssignment\nJackson-\nDavis,\nTrayce\nOut\nInjury/Illness\n-\nLeft\nAnkle\nSprain\nLeonard,\nKawhi\nOut\nInjury/Illness\n-\nLeft\nKnee\nInjury\nManagement\nMcCullar\nJr.,\nKevin\nOut\nG\nLeague\n-\nTwo-\nWay\nMurray-\nBoyles,\nCollin\nQuestionable\nInjury/Illness\n-\nLeft\nShin\n/\nTibia\nContusion\nSmith,\nMalachi\nOut\nG\nLeague\n-\nTwo-\nWay",
+      "raw_text": "Bradley,\nJaden\nOut\nG\nLeague\n-\nOn\nAssignment\nJackson-\nDavis,\nTrayce\nOut\nInjury/Illness\n-\nLeft\nAnkle\nSprain\nLeonard,\nKawhi\nOut\nInjury/Illness\n-\nLeft\nKnee\nInjury\nManagement\nMcCullar\nJr.,\nKevin\nOut\nG\nLeague\n-\nTwo-\nWay\nMurray-\nBoyles,\nCollin\nQuestionable\nInjury/Illness\n-\nLeft\nShin\n/\nTibia\nContusion\n\n\n\nSmith,\nMalachi\nOut\nG\nLeague\n-\nTwo-\nWay",
       "players": [
         {
           "name_candidate": "Bradley, Jaden",
@@ -257,9 +271,9 @@
           "status": "Out",
           "status_raw": "Out",
           "reason_text": "G League -Two-Way",
-          "source_line_start": 47,
-          "source_status_line": 49,
-          "source_line_end": 54,
+          "source_line_start": 50,
+          "source_status_line": 52,
+          "source_line_end": 57,
           "raw_name_text": "Smith,\nMalachi",
           "raw_reason_text": "G\nLeague\n-\nTwo-\nWay",
           "player_id": null,
@@ -460,7 +474,7 @@
       "home": "IND",
       "team": "IND",
       "status": "reported_raw",
-      "raw_text": "Furphy,\nJohnny\nOut\nReturn\nto\nCompetition\nReconditioning\nHaliburton,\nTyrese\nQuestionable\nInjury/Illness\n-\nRight\nCalf\nTightness\n/\nSoreness\nJackson,\nQuenton\nOut\nInjury/Illness\n-\nLeft\n5th\nMetatarsal\nFracture\n(Jones\nFracture)\n\n\n\nSheppard,\nBen\nOut\nInjury/Illness\n-\nLeft\nMeniscus\nSurgery",
+      "raw_text": "Furphy,\nJohnny\nOut\nReturn\nto\nCompetition\nReconditioning\nHaliburton,\nTyrese\nQuestionable\nInjury/Illness\n-\nRight\nCalf\nTightness\n/\nSoreness\nJackson,\nQuenton\nOut\nInjury/Illness\n-\nLeft\n5th\nMetatarsal\n\n\n\nFracture\n(Jones\nFracture)\nSheppard,\nBen\nOut\nInjury/Illness\n-\nLeft\nMeniscus\nSurgery",
       "players": [
         {
           "name_candidate": "Furphy, Johnny",
@@ -497,9 +511,9 @@
           "reason_text": "Injury/Illness -Left 5th Metatarsal Fracture (Jones Fracture)",
           "source_line_start": 18,
           "source_status_line": 20,
-          "source_line_end": 28,
+          "source_line_end": 31,
           "raw_name_text": "Jackson,\nQuenton",
-          "raw_reason_text": "Injury/Illness\n-\nLeft\n5th\nMetatarsal\nFracture\n(Jones\nFracture)",
+          "raw_reason_text": "Injury/Illness\n-\nLeft\n5th\nMetatarsal\n\n\n\nFracture\n(Jones\nFracture)",
           "player_id": null,
           "identity_verified": false,
           "usable_for_identity_lookup": true
@@ -695,7 +709,7 @@
       "home": "SAS",
       "team": "SAS",
       "status": "reported_raw",
-      "raw_text": "Fox,\nDe'Aaron\nOut\nInjury/Illness\n-\nRight\nHamstring\nSoreness\nHarper,\nDylan\nQuestionable\nInjury/Illness\n-\nRight\nAnkle\nSoreness\nHarris,\nTobias\nQuestionable\nInjury/Illness\n-\nLeft\nCalf\nStrain\nJohnson,\nKeldon\nOut\nInjury/Illness\n-\nRight\nHamstring\nStrain\nQuaintance,\nJayden\nOut\nInjury/Illness\n-\nRight\nKnee\nSurgery\n\n\n\nWembanyama,\nVictor\nQuestionable\nInjury/Illness\n-\nLeft\nHip\nContusion",
+      "raw_text": "Fox,\nDe'Aaron\nOut\nInjury/Illness\n-\nRight\nHamstring\nSoreness\nHarper,\nDylan\nQuestionable\nInjury/Illness\n-\nRight\nAnkle\nSoreness\nHarris,\nTobias\nQuestionable\nInjury/Illness\n-\nLeft\nCalf\nStrain\nJohnson,\nKeldon\nOut\nInjury/Illness\n-\nRight\nHamstring\nStrain\n\n\n\nQuaintance,\nJayden\nOut\nInjury/Illness\n-\nRight\nKnee\nSurgery\nWembanyama,\nVictor\nQuestionable\nInjury/Illness\n-\nLeft\nHip\nContusion",
       "players": [
         {
           "name_candidate": "Fox, De'Aaron",
@@ -758,9 +772,9 @@
           "status": "Out",
           "status_raw": "Out",
           "reason_text": "Injury/Illness -Right Knee Surgery",
-          "source_line_start": 33,
-          "source_status_line": 35,
-          "source_line_end": 40,
+          "source_line_start": 36,
+          "source_status_line": 38,
+          "source_line_end": 43,
           "raw_name_text": "Quaintance,\nJayden",
           "raw_reason_text": "Injury/Illness\n-\nRight\nKnee\nSurgery",
           "player_id": null,
@@ -1218,7 +1232,7 @@
     }
   ],
   "section_count": 33,
-  "player_record_count": 57,
+  "player_record_count": 58,
   "unresolved_section_count": 1,
   "not_submitted_section_count": 22,
   "parsing_complete": false,
@@ -1230,6 +1244,6 @@
     "Parsing completeness is not roster coverage, verified identity, personal impact assessment or recommendation.",
     "Only statuses explicitly present in the official source are represented. An omitted player is not inferred healthy."
   ],
-  "source_snapshot_sha256": "ecc823d1f14aaf3ce465a36cc804ace5727c657b43f4cf98ec5b3086b3d5c86a",
+  "source_snapshot_sha256": "8e4bca5efcfdf78eafba5cde823f0ed5199907ae5aa59629e7c8c296540a3835",
   "raw_report_linked": true
 }

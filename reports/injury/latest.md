@@ -1,6 +1,6 @@
 # Automatischer offizieller Personalstand
 
-Pruefzeit UTC: 2026-12-13T10:57:06.295909+00:00
+Pruefzeit UTC: 2026-12-13T14:46:26.862638+00:00
 Erfassung: captured_raw
 Keine Personalkorrektur, Empfehlung oder Wettfreigabe.
 
@@ -8,8 +8,8 @@ Tagesbericht ergaenzt: True
 
 [Letzter gesicherter Stand, nicht als neuer Abruf zu verstehen](last_good.json)
 
-Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-13_05_45AM.pdf
-Berichtszeit UTC: 2026-12-13T10:45:00+00:00
+Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-13_09_45AM.pdf
+Berichtszeit UTC: 2026-12-13T14:45:00+00:00
 
 ## 2026-12-13 BOS@BKN BOS
 Quellenstatus: reported_raw
@@ -18,6 +18,11 @@ Quellenstatus: reported_raw
 Paul
 Questionable
 Rest
+Pritchard,
+Payton
+Out
+Personal
+Reasons
 Queta,
 Neemias
 Questionable
@@ -136,6 +141,9 @@ Shin
 /
 Tibia
 Contusion
+
+
+
 Smith,
 Malachi
 Out
@@ -281,12 +289,12 @@ Injury/Illness
 Left
 5th
 Metatarsal
+
+
+
 Fracture
 (Jones
 Fracture)
-
-
-
 Sheppard,
 Ben
 Out
@@ -421,6 +429,9 @@ Injury/Illness
 Right
 Hamstring
 Strain
+
+
+
 Quaintance,
 Jayden
 Out
@@ -429,9 +440,6 @@ Injury/Illness
 Right
 Knee
 Surgery
-
-
-
 Wembanyama,
 Victor
 Questionable

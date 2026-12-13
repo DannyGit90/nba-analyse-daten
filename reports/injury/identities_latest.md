@@ -1,16 +1,17 @@
 # Spieler-ID-Zuordnungen
 
-Verarbeitungszeit UTC: 2026-12-13T10:57:08.965876+00:00
+Verarbeitungszeit UTC: 2026-12-13T14:46:29.437701+00:00
 Ausfuehrung erfolgreich: True
 Datenbankabgleich, keine sportliche Bewertung und keine Wettfreigabe.
 
-Datensaetze: 57; zugeordnet: 48; offen: 9
+Datensaetze: 58; zugeordnet: 49; offen: 9
 Ungeklaerte Quellabschnitte: 1; nicht eingereicht: 22
 [Quellen und Abgleichdetails](identities_latest.json) | [Spielerstatus](players_latest.md)
 
 | Spieltag ET / Partie / Team | Namenskandidat | Datenbankname | Spieler-ID (DB) | Abgleichstatus | Kaderdatum |
 |---|---|---|---|---|---|
 | 2026-12-13 BOS BKN BOS | George, Paul | Paul George | 202331 | unique_exact_name_and_prior_team_reference | 2026-12-12 |
+| 2026-12-13 BOS BKN BOS | Pritchard, Payton | Payton Pritchard | 1630202 | unique_exact_name_and_prior_team_reference | 2026-12-12 |
 | 2026-12-13 BOS BKN BOS | Queta, Neemias | Neemias Queta | 1629674 | unique_exact_name_and_prior_team_reference | 2026-12-12 |
 | 2026-12-13 BOS BKN BKN | Jefferson, Joshua | Joshua Jefferson | 1643538 | unique_exact_name_and_prior_team_reference | 2026-12-12 |
 | 2026-12-13 BOS BKN BKN | Murphy III, Trey | Trey Murphy III | 1630530 | unique_exact_name_and_prior_team_reference | 2026-12-12 |

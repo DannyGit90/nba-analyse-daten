@@ -1,6 +1,6 @@
 {
   "schema": "personnel-identities-v1",
-  "generated_at_utc": "2026-12-13T10:57:08.965876+00:00",
+  "generated_at_utc": "2026-12-13T14:46:29.437701+00:00",
   "execution_ok": true,
   "database_source": "https://basketball-data.billmill.org/nba/nba.duckdb",
   "database_read_only": true,
@@ -10,9 +10,9 @@
     {
       "season": 2027,
       "cutoff_exclusive": "2026-12-13",
-      "player_ids_requested": 48,
-      "rows_read": 48,
-      "rows_sha256": "b2238cc0676fd8337a18e44c515ec9a2902bb02f0a112cb70811040a31f2eb65"
+      "player_ids_requested": 49,
+      "rows_read": 49,
+      "rows_sha256": "1fe4f242449bea760d231059915330d51e659da07cba0feb0375edb85916bc9b"
     }
   ],
   "records": [
@@ -55,6 +55,38 @@
       "team": "BOS",
       "section_index": 0,
       "source_record_index": 1,
+      "name_candidate": "Pritchard, Payton",
+      "status": "Out",
+      "match": {
+        "player_id": "1630202",
+        "match_verified": true,
+        "match_status": "unique_exact_name_and_prior_team_reference",
+        "lookup_name": "payton pritchard",
+        "database_name": "Payton Pritchard",
+        "name_match_count": 1,
+        "candidate_player_ids": [
+          "1630202"
+        ],
+        "roster_as_of_date": "2026-12-12",
+        "roster_team_id": "1610612738",
+        "roster_cutoff_date_exclusive": "2026-12-13",
+        "normalization_policy": "NFKC; casefold; whitespace; typographic apostrophe/hyphen equivalents; periods removed. No accents, suffixes or name components removed; no fuzzy or nickname matching.",
+        "match_scope": "Supplied complete database catalog and supplied dated team references only.",
+        "reference_provenance_verified": false,
+        "historical_publication_verified": false,
+        "model_input_approved": false,
+        "betting_release": false
+      },
+      "team_mapping_status": "unique",
+      "expected_team_id": "1610612738"
+    },
+    {
+      "game_date_et": "2026-12-13",
+      "away": "BOS",
+      "home": "BKN",
+      "team": "BOS",
+      "section_index": 0,
+      "source_record_index": 2,
       "name_candidate": "Queta, Neemias",
       "status": "Questionable",
       "match": {
@@ -1754,20 +1786,20 @@
       "expected_team_id": "1610612758"
     }
   ],
-  "record_count": 57,
-  "matched_records": 48,
+  "record_count": 58,
+  "matched_records": 49,
   "unmatched_records": 9,
   "all_reported_records_matched": false,
   "match_status_counts": {
-    "unique_exact_name_and_prior_team_reference": 48,
+    "unique_exact_name_and_prior_team_reference": 49,
     "ambiguous_name": 2,
     "parser_unresolved": 5,
     "name_not_found": 2
   },
   "unresolved_source_sections": 1,
   "not_submitted_source_sections": 22,
-  "source_published_at_utc": "2026-12-13T10:45:00+00:00",
-  "parser_generated_at_utc": "2026-12-13T10:57:06.989146+00:00",
+  "source_published_at_utc": "2026-12-13T14:45:00+00:00",
+  "parser_generated_at_utc": "2026-12-13T14:46:27.451438+00:00",
   "historical_publication_verified": false,
   "player_level_assessment_complete": false,
   "model_input_approved": false,
@@ -1777,10 +1809,10 @@
     "Database matches use the exact policy from 5a and earlier dated team references; not independent identity-registry or historical publication verification.",
     "Resource limits reject the lookup instead of silently omitting records. No probabilities, injury weights or recommendations."
   ],
-  "source": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-13_05_45AM.pdf",
-  "source_pdf_sha256": "b937ee89cc897655f00a16b965eec0a360d634a1e45801d41323cf50d636888d",
-  "source_checked_at_utc": "2026-12-13T10:57:06.295909+00:00",
-  "raw_snapshot_sha256": "ecc823d1f14aaf3ce465a36cc804ace5727c657b43f4cf98ec5b3086b3d5c86a",
-  "player_snapshot_sha256": "092021fa8a5e9d22d68d74545bc12da10a5f60c5d1380e88064094505c242e21",
+  "source": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-13_09_45AM.pdf",
+  "source_pdf_sha256": "94230b51b76a3977771b187cb72b429b037a96e7fd30885ed2b6938130254b66",
+  "source_checked_at_utc": "2026-12-13T14:46:26.862638+00:00",
+  "raw_snapshot_sha256": "8e4bca5efcfdf78eafba5cde823f0ed5199907ae5aa59629e7c8c296540a3835",
+  "player_snapshot_sha256": "cb84d0e1a2881833c6827a85489cded7704a91781d37f391d2d69fa8a430d054",
   "player_report_linked": true
 }

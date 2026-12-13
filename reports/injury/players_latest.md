@@ -1,11 +1,11 @@
 # Strukturierte Spielerstatus-Daten
 
-Verarbeitungszeit UTC: 2026-12-13T10:57:06.989146+00:00
+Verarbeitungszeit UTC: 2026-12-13T14:46:27.451438+00:00
 Ausfuehrung erfolgreich: True
 Namenskandidaten ohne verifizierte Spieler-ID. Keine Rollenbewertung oder Wettfreigabe.
 
-Quellenzeit UTC: 2026-12-13T10:45:00+00:00
-Datensaetze: 57; ungeklaerte Abschnitte: 1
+Quellenzeit UTC: 2026-12-13T14:45:00+00:00
+Datensaetze: 58; ungeklaerte Abschnitte: 1
 [Vollstaendige Datensaetze und Originaltext](players_latest.json) | [Quellbericht](latest.json)
 
 ## 2026-12-13 BOS BKN BOS
@@ -15,6 +15,7 @@ Offene Parserbefunde: keine
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
 | George, Paul | Questionable | Rest |
+| Pritchard, Payton | Out | Personal Reasons |
 | Queta, Neemias | Questionable | Rest |
 
 ## 2026-12-13 BOS BKN BKN
