@@ -1,6 +1,6 @@
 # Automatischer offizieller Personalstand
 
-Pruefzeit UTC: 2026-12-13T21:12:43.017406+00:00
+Pruefzeit UTC: 2026-12-13T22:23:26.822282+00:00
 Erfassung: captured_raw
 Keine Personalkorrektur, Empfehlung oder Wettfreigabe.
 
@@ -8,8 +8,8 @@ Tagesbericht ergaenzt: True
 
 [Letzter gesicherter Stand, nicht als neuer Abruf zu verstehen](last_good.json)
 
-Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-13_04_00PM.pdf
-Berichtszeit UTC: 2026-12-13T21:00:00+00:00
+Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-13_05_15PM.pdf
+Berichtszeit UTC: 2026-12-13T22:15:00+00:00
 
 ## 2026-12-13 BOS@BKN BOS
 Quellenstatus: reported_raw
@@ -523,7 +523,7 @@ Two-
 Way
 Murray,
 Keegan
-Questionable
+Out
 Injury/Illness
 -
 Left
@@ -561,14 +561,101 @@ Quellenstatus: not_submitted
 <pre>NOT YET SUBMITTED</pre>
 
 ## 2026-12-14 PHI@ORL PHI
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Barlow,
+Dominick
+Probable
+Injury/Illness
+-
+Right
+Knee
+Sprain
+Brown,
+Jaylen
+Out
+Injury/Illness
+-
+Left
+Hamstring
+Injury
+Management
+Hukporti,
+Ariel
+Out
+Injury/Illness
+-
+Right
+Achilles
+Tendon
+Rupture
+/
+Tear
+
+
+
+Wade,
+Dean
+Out
+Injury/Illness
+-
+Left
+Hamstring
+Injury
+Management</pre>
 
 ## 2026-12-14 PHI@ORL ORL
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Banchero,
+Paolo
+Out
+Injury/Illness
+-
+Right
+High
+Ankle
+Sprain
+Bitadze,
+Goga
+Available
+Injury/Illness
+-
+Face
+mask
+Isaac,
+Jonathan
+Out
+Injury/Illness
+-
+Left
+Knee
+Injury
+Management
+Nelson,
+Izaiyah
+Out
+Injury/Illness
+-
+Left
+Ankle
+injury
+recovery
+Penda,
+Noah
+Out
+Injury/Illness
+-
+Right
+Hamstring
+Wagner,
+Franz
+Out
+Injury/Illness
+-
+Left
+Ankle
+Sprain</pre>
 
 ## 2026-12-14 TOR@CHA TOR
 Quellenstatus: not_submitted
@@ -576,14 +663,97 @@ Quellenstatus: not_submitted
 <pre>NOT YET SUBMITTED</pre>
 
 ## 2026-12-14 TOR@CHA CHA
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Ajayi,
+Michael
+Out
+G
+League
+-
+Two-
+Way
+Boswell,
+Kylan
+Out
+G
+League
+-
+Two-
+Way
+Hall,
+PJ
+Out
+G
+League
+-
+Two-
+Way
+Knueppel,
+Kon
+Out
+Injury/Illness
+-
+Left
+Hamstring
+Strain
+McNeeley,
+Liam
+Out
+G
+League
+-
+On
+Assignment
+Steinbach,
+Hannes
+Out
+G
+League
+-
+On
+Assignment</pre>
 
 ## 2026-12-14 WAS@BOS WAS
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Champagnie,
+Justin
+Out
+Injury/Illness
+-
+Right
+Foot
+Surgery
+George,
+Kyshawn
+Questionable
+Injury/Illness
+-
+Left
+Wrist
+Contusion
+Vukcevic,
+Tristan
+Out
+Injury/Illness
+-
+Left
+Hip
+Impingement
+
+
+
+Watkins,
+Jamir
+Out
+Injury/Illness
+-
+Left
+ACL
+Repair
+/
+Surgery</pre>
 
 ## 2026-12-14 WAS@BOS BOS
 Quellenstatus: not_submitted
@@ -591,9 +761,55 @@ Quellenstatus: not_submitted
 <pre>NOT YET SUBMITTED</pre>
 
 ## 2026-12-14 GSW@MEM GSW
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Butler
+III,
+Jimmy
+Out
+Injury/Illness
+-
+Right
+ACL
+Repair
+/
+Surgery
+Green,
+Draymond
+Questionable
+Injury/Illness
+-
+Right
+Shoulder
+Impingement
+Moody,
+Moses
+Out
+Injury/Illness
+-
+Left
+Patellar
+Tendon
+Repair
+/
+Surgery
+Payton
+II,
+Gary
+Questionable
+Injury/Illness
+-
+Left
+Knee
+Effusion
+/
+Swelling
+Porzingis,
+Kristaps
+Out
+Not
+With
+Team</pre>
 
 ## 2026-12-14 GSW@MEM MEM
 Quellenstatus: not_submitted
@@ -601,9 +817,24 @@ Quellenstatus: not_submitted
 <pre>NOT YET SUBMITTED</pre>
 
 ## 2026-12-14 MIA@CHI MIA
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Antetokounmpo,
+Giannis
+Available
+Injury/Illness
+-
+Left
+Toe
+soreness
+Larsson,
+Pelle
+Questionable
+Injury/Illness
+-
+Left
+Ankle
+Sprain</pre>
 
 ## 2026-12-14 MIA@CHI CHI
 Quellenstatus: not_submitted

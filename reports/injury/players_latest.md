@@ -1,11 +1,11 @@
 # Strukturierte Spielerstatus-Daten
 
-Verarbeitungszeit UTC: 2026-12-13T21:12:43.892988+00:00
+Verarbeitungszeit UTC: 2026-12-13T22:23:27.624160+00:00
 Ausfuehrung erfolgreich: True
 Namenskandidaten ohne verifizierte Spieler-ID. Keine Rollenbewertung oder Wettfreigabe.
 
-Quellenzeit UTC: 2026-12-13T21:00:00+00:00
-Datensaetze: 59; ungeklaerte Abschnitte: 1
+Quellenzeit UTC: 2026-12-13T22:15:00+00:00
+Datensaetze: 86; ungeklaerte Abschnitte: 1
 [Vollstaendige Datensaetze und Originaltext](players_latest.json) | [Quellbericht](latest.json)
 
 ## 2026-12-13 BOS BKN BOS
@@ -140,7 +140,7 @@ Offene Parserbefunde: keine
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
 | Mogbo, Jonathan | Out | G League -Two-Way |
-| Murray, Keegan | Questionable | Injury/Illness -Left Ankle Injury Management |
+| Murray, Keegan | Out | Injury/Illness -Left Ankle Injury Management |
 | Pedulla, Sean | Out | G League -Two-Way |
 | Simmons, Ben | Out | Injury/Illness -Right Achilles Tendon Repair / Surgery |
 
@@ -159,18 +159,28 @@ Offene Parserbefunde: keine
 |---|---|---|
 
 ## 2026-12-14 PHI ORL PHI
-Quellenstatus: not_submitted; Parser vollstaendig: True
+Quellenstatus: reported_raw; Parser vollstaendig: True
 Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Barlow, Dominick | Probable | Injury/Illness -Right Knee Sprain |
+| Brown, Jaylen | Out | Injury/Illness -Left Hamstring Injury Management |
+| Hukporti, Ariel | Out | Injury/Illness -Right Achilles Tendon Rupture / Tear |
+| Wade, Dean | Out | Injury/Illness -Left Hamstring Injury Management |
 
 ## 2026-12-14 PHI ORL ORL
-Quellenstatus: not_submitted; Parser vollstaendig: True
+Quellenstatus: reported_raw; Parser vollstaendig: True
 Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Banchero, Paolo | Out | Injury/Illness -Right High Ankle Sprain |
+| Bitadze, Goga | Available | Injury/Illness -Face mask |
+| Isaac, Jonathan | Out | Injury/Illness -Left Knee Injury Management |
+| Nelson, Izaiyah | Out | Injury/Illness -Left Ankle injury recovery |
+| Penda, Noah | Out | Injury/Illness -Right Hamstring |
+| Wagner, Franz | Out | Injury/Illness -Left Ankle Sprain |
 
 ## 2026-12-14 TOR CHA TOR
 Quellenstatus: not_submitted; Parser vollstaendig: True
@@ -180,18 +190,28 @@ Offene Parserbefunde: keine
 |---|---|---|
 
 ## 2026-12-14 TOR CHA CHA
-Quellenstatus: not_submitted; Parser vollstaendig: True
+Quellenstatus: reported_raw; Parser vollstaendig: True
 Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Ajayi, Michael | Out | G League -Two-Way |
+| Boswell, Kylan | Out | G League -Two-Way |
+| Hall, PJ | Out | G League -Two-Way |
+| Knueppel, Kon | Out | Injury/Illness -Left Hamstring Strain |
+| McNeeley, Liam | Out | G League -On Assignment |
+| Steinbach, Hannes | Out | G League -On Assignment |
 
 ## 2026-12-14 WAS BOS WAS
-Quellenstatus: not_submitted; Parser vollstaendig: True
+Quellenstatus: reported_raw; Parser vollstaendig: True
 Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Champagnie, Justin | Out | Injury/Illness -Right Foot Surgery |
+| George, Kyshawn | Questionable | Injury/Illness -Left Wrist Contusion |
+| Vukcevic, Tristan | Out | Injury/Illness -Left Hip Impingement |
+| Watkins, Jamir | Out | Injury/Illness -Left ACL Repair / Surgery |
 
 ## 2026-12-14 WAS BOS BOS
 Quellenstatus: not_submitted; Parser vollstaendig: True
@@ -201,11 +221,16 @@ Offene Parserbefunde: keine
 |---|---|---|
 
 ## 2026-12-14 GSW MEM GSW
-Quellenstatus: not_submitted; Parser vollstaendig: True
+Quellenstatus: reported_raw; Parser vollstaendig: True
 Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Butler III, Jimmy | Out | Injury/Illness -Right ACL Repair / Surgery |
+| Green, Draymond | Questionable | Injury/Illness -Right Shoulder Impingement |
+| Moody, Moses | Out | Injury/Illness -Left Patellar Tendon Repair / Surgery |
+| Payton II, Gary | Questionable | Injury/Illness -Left Knee Effusion / Swelling |
+| Porzingis, Kristaps | Out | Not With Team |
 
 ## 2026-12-14 GSW MEM MEM
 Quellenstatus: not_submitted; Parser vollstaendig: True
@@ -215,11 +240,13 @@ Offene Parserbefunde: keine
 |---|---|---|
 
 ## 2026-12-14 MIA CHI MIA
-Quellenstatus: not_submitted; Parser vollstaendig: True
+Quellenstatus: reported_raw; Parser vollstaendig: True
 Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Antetokounmpo, Giannis | Available | Injury/Illness -Left Toe soreness |
+| Larsson, Pelle | Questionable | Injury/Illness -Left Ankle Sprain |
 
 ## 2026-12-14 MIA CHI CHI
 Quellenstatus: not_submitted; Parser vollstaendig: True

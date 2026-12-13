@@ -1,11 +1,11 @@
 # Spieler-ID-Zuordnungen
 
-Verarbeitungszeit UTC: 2026-12-13T21:12:46.174330+00:00
+Verarbeitungszeit UTC: 2026-12-13T22:23:29.838525+00:00
 Ausfuehrung erfolgreich: True
 Datenbankabgleich, keine sportliche Bewertung und keine Wettfreigabe.
 
-Datensaetze: 59; zugeordnet: 50; offen: 9
-Ungeklaerte Quellabschnitte: 1; nicht eingereicht: 22
+Datensaetze: 86; zugeordnet: 75; offen: 11
+Ungeklaerte Quellabschnitte: 1; nicht eingereicht: 16
 [Quellen und Abgleichdetails](identities_latest.json) | [Spielerstatus](players_latest.md)
 
 | Spieltag ET / Partie / Team | Namenskandidat | Datenbankname | Spieler-ID (DB) | Abgleichstatus | Kaderdatum |
@@ -69,6 +69,33 @@ Ungeklaerte Quellabschnitte: 1; nicht eingereicht: 22
 | 2026-12-13 NOP SAC SAC | Murray, Keegan | Keegan Murray | 1631099 | unique_exact_name_and_prior_team_reference | 2026-12-12 |
 | 2026-12-13 NOP SAC SAC | Pedulla, Sean | Sean Pedulla | 1642951 | unique_exact_name_and_prior_team_reference | 2026-12-12 |
 | 2026-12-13 NOP SAC SAC | Simmons, Ben | Ben Simmons | 1627732 | unique_exact_name_and_prior_team_reference | 2026-12-12 |
+| 2026-12-14 PHI ORL PHI | Barlow, Dominick | Dominick Barlow | 1631230 | unique_exact_name_and_prior_team_reference | 2026-12-12 |
+| 2026-12-14 PHI ORL PHI | Brown, Jaylen | Jaylen Brown | 1627759 | unique_exact_name_and_prior_team_reference | 2026-12-12 |
+| 2026-12-14 PHI ORL PHI | Hukporti, Ariel | Ariel Hukporti | 1630574 | unique_exact_name_and_prior_team_reference | 2026-12-12 |
+| 2026-12-14 PHI ORL PHI | Wade, Dean | Dean Wade | 1629731 | unique_exact_name_and_prior_team_reference | 2026-12-12 |
+| 2026-12-14 PHI ORL ORL | Banchero, Paolo | Paolo Banchero | 1631094 | unique_exact_name_and_prior_team_reference | 2026-12-12 |
+| 2026-12-14 PHI ORL ORL | Bitadze, Goga | Goga Bitadze | 1629048 | unique_exact_name_and_prior_team_reference | 2026-12-12 |
+| 2026-12-14 PHI ORL ORL | Isaac, Jonathan | Jonathan Isaac | 1628371 | unique_exact_name_and_prior_team_reference | 2026-12-12 |
+| 2026-12-14 PHI ORL ORL | Nelson, Izaiyah | Izaiyah Nelson | 1643593 | unique_exact_name_and_prior_team_reference | 2026-12-12 |
+| 2026-12-14 PHI ORL ORL | Penda, Noah | Noah Penda | 1642869 | unique_exact_name_and_prior_team_reference | 2026-12-12 |
+| 2026-12-14 PHI ORL ORL | Wagner, Franz | Franz Wagner | 1630532 | unique_exact_name_and_prior_team_reference | 2026-12-12 |
+| 2026-12-14 TOR CHA CHA | Ajayi, Michael | Michael Ajayi | 1642369 | unique_exact_name_and_prior_team_reference | 2026-12-12 |
+| 2026-12-14 TOR CHA CHA | Boswell, Kylan | Kylan Boswell | 1643573 | unique_exact_name_and_prior_team_reference | 2026-12-12 |
+| 2026-12-14 TOR CHA CHA | Hall, PJ | PJ Hall | 1641790 | unique_exact_name_and_prior_team_reference | 2026-12-12 |
+| 2026-12-14 TOR CHA CHA | Knueppel, Kon | Kon Knueppel | 1642851 | unique_exact_name_and_prior_team_reference | 2026-12-12 |
+| 2026-12-14 TOR CHA CHA | McNeeley, Liam | Liam McNeeley | 1642862 | unique_exact_name_and_prior_team_reference | 2026-12-12 |
+| 2026-12-14 TOR CHA CHA | Steinbach, Hannes | Hannes Steinbach | 1643419 | unique_exact_name_and_prior_team_reference | 2026-12-12 |
+| 2026-12-14 WAS BOS WAS | Champagnie, Justin | Justin Champagnie | 1630551 | unique_exact_name_and_prior_team_reference | 2026-12-12 |
+| 2026-12-14 WAS BOS WAS | George, Kyshawn | Kyshawn George | 1642273 | unique_exact_name_and_prior_team_reference | 2026-12-12 |
+| 2026-12-14 WAS BOS WAS | Vukcevic, Tristan | - | - | name_not_found | - |
+| 2026-12-14 WAS BOS WAS | Watkins, Jamir | Jamir Watkins | 1642364 | unique_exact_name_and_prior_team_reference | 2026-12-12 |
+| 2026-12-14 GSW MEM GSW | Butler III, Jimmy | Jimmy Butler III | 202710 | unique_exact_name_and_prior_team_reference | 2026-12-12 |
+| 2026-12-14 GSW MEM GSW | Green, Draymond | Draymond Green | 203110 | unique_exact_name_and_prior_team_reference | 2026-12-12 |
+| 2026-12-14 GSW MEM GSW | Moody, Moses | Moses Moody | 1630541 | unique_exact_name_and_prior_team_reference | 2026-12-12 |
+| 2026-12-14 GSW MEM GSW | Payton II, Gary | Gary Payton II | 1627780 | unique_exact_name_and_prior_team_reference | 2026-12-12 |
+| 2026-12-14 GSW MEM GSW | Porzingis, Kristaps | - | - | name_not_found | - |
+| 2026-12-14 MIA CHI MIA | Antetokounmpo, Giannis | Giannis Antetokounmpo | 203507 | unique_exact_name_and_prior_team_reference | 2026-12-12 |
+| 2026-12-14 MIA CHI MIA | Larsson, Pelle | Pelle Larsson | 1641796 | unique_exact_name_and_prior_team_reference | 2026-12-12 |
 
 Only named source records are matched, not all roster players. Missing source entries do not mean healthy.
 Database matches use the exact policy from 5a and earlier dated team references; not independent identity-registry or historical publication verification.
