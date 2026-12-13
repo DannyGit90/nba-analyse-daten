@@ -1,6 +1,6 @@
 {
   "schema": "personnel-identities-v1",
-  "generated_at_utc": "2026-12-13T18:38:11.851779+00:00",
+  "generated_at_utc": "2026-12-13T19:58:43.944432+00:00",
   "execution_ok": true,
   "database_source": "https://basketball-data.billmill.org/nba/nba.duckdb",
   "database_read_only": true,
@@ -10,9 +10,9 @@
     {
       "season": 2027,
       "cutoff_exclusive": "2026-12-13",
-      "player_ids_requested": 49,
-      "rows_read": 49,
-      "rows_sha256": "1fe4f242449bea760d231059915330d51e659da07cba0feb0375edb85916bc9b"
+      "player_ids_requested": 50,
+      "rows_read": 50,
+      "rows_sha256": "219c993b5a05f4ad8a94d0cf5868b01305a382bbcfe631cbbf02dec7c2449b8e"
     }
   ],
   "records": [
@@ -24,7 +24,7 @@
       "section_index": 0,
       "source_record_index": 0,
       "name_candidate": "George, Paul",
-      "status": "Questionable",
+      "status": "Out",
       "match": {
         "player_id": "202331",
         "match_verified": true,
@@ -88,7 +88,7 @@
       "section_index": 0,
       "source_record_index": 2,
       "name_candidate": "Queta, Neemias",
-      "status": "Questionable",
+      "status": "Out",
       "match": {
         "player_id": "1629674",
         "match_verified": true,
@@ -506,7 +506,7 @@
       "section_index": 2,
       "source_record_index": 4,
       "name_candidate": "Murray-Boyles, Collin",
-      "status": "Questionable",
+      "status": "Out",
       "match": {
         "player_id": "1642867",
         "match_verified": true,
@@ -601,6 +601,38 @@
       "team": "OKC",
       "section_index": 3,
       "source_record_index": 1,
+      "name_candidate": "Hartenstein, Isaiah",
+      "status": "Out",
+      "match": {
+        "player_id": "1628392",
+        "match_verified": true,
+        "match_status": "unique_exact_name_and_prior_team_reference",
+        "lookup_name": "isaiah hartenstein",
+        "database_name": "Isaiah Hartenstein",
+        "name_match_count": 1,
+        "candidate_player_ids": [
+          "1628392"
+        ],
+        "roster_as_of_date": "2026-12-12",
+        "roster_team_id": "1610612760",
+        "roster_cutoff_date_exclusive": "2026-12-13",
+        "normalization_policy": "NFKC; casefold; whitespace; typographic apostrophe/hyphen equivalents; periods removed. No accents, suffixes or name components removed; no fuzzy or nickname matching.",
+        "match_scope": "Supplied complete database catalog and supplied dated team references only.",
+        "reference_provenance_verified": false,
+        "historical_publication_verified": false,
+        "model_input_approved": false,
+        "betting_release": false
+      },
+      "team_mapping_status": "unique",
+      "expected_team_id": "1610612760"
+    },
+    {
+      "game_date_et": "2026-12-13",
+      "away": "TOR",
+      "home": "OKC",
+      "team": "OKC",
+      "section_index": 3,
+      "source_record_index": 2,
       "name_candidate": "Holmgren, Chet",
       "status": "Out",
       "match": {
@@ -632,7 +664,7 @@
       "home": "OKC",
       "team": "OKC",
       "section_index": 3,
-      "source_record_index": 2,
+      "source_record_index": 3,
       "name_candidate": "Peavy, Micah",
       "status": "Out",
       "match": {
@@ -664,7 +696,7 @@
       "home": "OKC",
       "team": "OKC",
       "section_index": 3,
-      "source_record_index": 3,
+      "source_record_index": 4,
       "name_candidate": "Sorber, Thomas",
       "status": "Out",
       "match": {
@@ -696,7 +728,7 @@
       "home": "OKC",
       "team": "OKC",
       "section_index": 3,
-      "source_record_index": 4,
+      "source_record_index": 5,
       "name_candidate": "Wallace, Cason",
       "status": "Out",
       "match": {
@@ -728,7 +760,7 @@
       "home": "OKC",
       "team": "OKC",
       "section_index": 3,
-      "source_record_index": 5,
+      "source_record_index": 6,
       "name_candidate": "Williams, Jalen",
       "status": "Out",
       "match": {
@@ -1786,20 +1818,20 @@
       "expected_team_id": "1610612758"
     }
   ],
-  "record_count": 58,
-  "matched_records": 49,
+  "record_count": 59,
+  "matched_records": 50,
   "unmatched_records": 9,
   "all_reported_records_matched": false,
   "match_status_counts": {
-    "unique_exact_name_and_prior_team_reference": 49,
+    "unique_exact_name_and_prior_team_reference": 50,
     "ambiguous_name": 2,
     "parser_unresolved": 5,
     "name_not_found": 2
   },
   "unresolved_source_sections": 1,
   "not_submitted_source_sections": 22,
-  "source_published_at_utc": "2026-12-13T18:30:00+00:00",
-  "parser_generated_at_utc": "2026-12-13T18:38:09.996141+00:00",
+  "source_published_at_utc": "2026-12-13T19:45:00+00:00",
+  "parser_generated_at_utc": "2026-12-13T19:58:41.208749+00:00",
   "historical_publication_verified": false,
   "player_level_assessment_complete": false,
   "model_input_approved": false,
@@ -1809,10 +1841,10 @@
     "Database matches use the exact policy from 5a and earlier dated team references; not independent identity-registry or historical publication verification.",
     "Resource limits reject the lookup instead of silently omitting records. No probabilities, injury weights or recommendations."
   ],
-  "source": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-13_01_30PM.pdf",
-  "source_pdf_sha256": "106d57cad220393af35502f8fee123b4ce88def0e960a529726662e7fac9b26c",
-  "source_checked_at_utc": "2026-12-13T18:38:09.192545+00:00",
-  "raw_snapshot_sha256": "c4973b88b0553ac2af04f4567edd2a9eadcaa21c26c223a005b120942120f2f0",
-  "player_snapshot_sha256": "99934a8eb90208659170d7d3e332cef1127e468de7307dca79738f4cb19ae4c2",
+  "source": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-13_02_45PM.pdf",
+  "source_pdf_sha256": "5751d20074d3dd8b33e561e0df54b6f06ca3d9151b164daf39c4e4a1a08af59f",
+  "source_checked_at_utc": "2026-12-13T19:58:40.260770+00:00",
+  "raw_snapshot_sha256": "fafe31eaa5bfdf04c796545a0759a9c801dcedfd639e8ba623d2f9e543950ffa",
+  "player_snapshot_sha256": "3c583063fb0091217bee8dd64c7747bf7473f60e5fbece3040a5dc8f7f061d0c",
   "player_report_linked": true
 }

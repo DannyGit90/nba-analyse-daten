@@ -1,10 +1,10 @@
 # Spieler-ID-Zuordnungen
 
-Verarbeitungszeit UTC: 2026-12-13T18:38:11.851779+00:00
+Verarbeitungszeit UTC: 2026-12-13T19:58:43.944432+00:00
 Ausfuehrung erfolgreich: True
 Datenbankabgleich, keine sportliche Bewertung und keine Wettfreigabe.
 
-Datensaetze: 58; zugeordnet: 49; offen: 9
+Datensaetze: 59; zugeordnet: 50; offen: 9
 Ungeklaerte Quellabschnitte: 1; nicht eingereicht: 22
 [Quellen und Abgleichdetails](identities_latest.json) | [Spielerstatus](players_latest.md)
 
@@ -28,6 +28,7 @@ Ungeklaerte Quellabschnitte: 1; nicht eingereicht: 22
 | 2026-12-13 TOR OKC TOR | Murray-Boyles, Collin | Collin Murray-Boyles | 1642867 | unique_exact_name_and_prior_team_reference | 2026-12-12 |
 | 2026-12-13 TOR OKC TOR | Smith, Malachi | Malachi Smith | 1641869 | unique_exact_name_and_prior_team_reference | 2026-12-12 |
 | 2026-12-13 TOR OKC OKC | Dix, Josh | Josh Dix | 1643717 | unique_exact_name_and_prior_team_reference | 2026-12-12 |
+| 2026-12-13 TOR OKC OKC | Hartenstein, Isaiah | Isaiah Hartenstein | 1628392 | unique_exact_name_and_prior_team_reference | 2026-12-12 |
 | 2026-12-13 TOR OKC OKC | Holmgren, Chet | Chet Holmgren | 1631096 | unique_exact_name_and_prior_team_reference | 2026-12-12 |
 | 2026-12-13 TOR OKC OKC | Peavy, Micah | Micah Peavy | 1642877 | unique_exact_name_and_prior_team_reference | 2026-12-12 |
 | 2026-12-13 TOR OKC OKC | Sorber, Thomas | Thomas Sorber | 1642850 | unique_exact_name_and_prior_team_reference | 2026-12-12 |

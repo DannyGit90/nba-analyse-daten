@@ -1,11 +1,11 @@
 # Strukturierte Spielerstatus-Daten
 
-Verarbeitungszeit UTC: 2026-12-13T18:38:09.996141+00:00
+Verarbeitungszeit UTC: 2026-12-13T19:58:41.208749+00:00
 Ausfuehrung erfolgreich: True
 Namenskandidaten ohne verifizierte Spieler-ID. Keine Rollenbewertung oder Wettfreigabe.
 
-Quellenzeit UTC: 2026-12-13T18:30:00+00:00
-Datensaetze: 58; ungeklaerte Abschnitte: 1
+Quellenzeit UTC: 2026-12-13T19:45:00+00:00
+Datensaetze: 59; ungeklaerte Abschnitte: 1
 [Vollstaendige Datensaetze und Originaltext](players_latest.json) | [Quellbericht](latest.json)
 
 ## 2026-12-13 BOS BKN BOS
@@ -14,9 +14,9 @@ Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
-| George, Paul | Questionable | Rest |
+| George, Paul | Out | Rest |
 | Pritchard, Payton | Out | Personal Reasons |
-| Queta, Neemias | Questionable | Rest |
+| Queta, Neemias | Out | Rest |
 
 ## 2026-12-13 BOS BKN BKN
 Quellenstatus: reported_raw; Parser vollstaendig: True
@@ -43,7 +43,7 @@ Offene Parserbefunde: keine
 | Jackson-Davis, Trayce | Out | Injury/Illness -Left Ankle Sprain |
 | Leonard, Kawhi | Out | Injury/Illness -Left Knee Injury Management |
 | McCullar Jr., Kevin | Out | G League -Two-Way |
-| Murray-Boyles, Collin | Questionable | Injury/Illness -Left Shin / Tibia Contusion |
+| Murray-Boyles, Collin | Out | Injury/Illness -Left Shin / Tibia Contusion |
 | Smith, Malachi | Out | G League -Two-Way |
 
 ## 2026-12-13 TOR OKC OKC
@@ -53,6 +53,7 @@ Offene Parserbefunde: keine
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
 | Dix, Josh | Out | G League -Two-Way |
+| Hartenstein, Isaiah | Out | Injury/Illness -Low Back Spasms |
 | Holmgren, Chet | Out | Injury/Illness -Right Knee/ Injury Recovery |
 | Peavy, Micah | Out | G League -Two-Way |
 | Sorber, Thomas | Out | Injury/Illness -Right Knee Surgery |
