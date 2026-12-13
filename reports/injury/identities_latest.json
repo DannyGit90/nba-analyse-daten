@@ -1,6 +1,6 @@
 {
   "schema": "personnel-identities-v1",
-  "generated_at_utc": "2026-12-13T19:58:43.944432+00:00",
+  "generated_at_utc": "2026-12-13T21:12:46.174330+00:00",
   "execution_ok": true,
   "database_source": "https://basketball-data.billmill.org/nba/nba.duckdb",
   "database_read_only": true,
@@ -901,7 +901,7 @@
       "section_index": 5,
       "source_record_index": 1,
       "name_candidate": "Haliburton, Tyrese",
-      "status": "Questionable",
+      "status": "Out",
       "match": {
         "player_id": "1630169",
         "match_verified": true,
@@ -1603,7 +1603,7 @@
       "section_index": 9,
       "source_record_index": 3,
       "name_candidate": "Matkovic, Karlo",
-      "status": "Questionable",
+      "status": "Probable",
       "match": {
         "player_id": null,
         "match_verified": false,
@@ -1830,8 +1830,8 @@
   },
   "unresolved_source_sections": 1,
   "not_submitted_source_sections": 22,
-  "source_published_at_utc": "2026-12-13T19:45:00+00:00",
-  "parser_generated_at_utc": "2026-12-13T19:58:41.208749+00:00",
+  "source_published_at_utc": "2026-12-13T21:00:00+00:00",
+  "parser_generated_at_utc": "2026-12-13T21:12:43.892988+00:00",
   "historical_publication_verified": false,
   "player_level_assessment_complete": false,
   "model_input_approved": false,
@@ -1841,10 +1841,10 @@
     "Database matches use the exact policy from 5a and earlier dated team references; not independent identity-registry or historical publication verification.",
     "Resource limits reject the lookup instead of silently omitting records. No probabilities, injury weights or recommendations."
   ],
-  "source": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-13_02_45PM.pdf",
-  "source_pdf_sha256": "5751d20074d3dd8b33e561e0df54b6f06ca3d9151b164daf39c4e4a1a08af59f",
-  "source_checked_at_utc": "2026-12-13T19:58:40.260770+00:00",
-  "raw_snapshot_sha256": "fafe31eaa5bfdf04c796545a0759a9c801dcedfd639e8ba623d2f9e543950ffa",
-  "player_snapshot_sha256": "3c583063fb0091217bee8dd64c7747bf7473f60e5fbece3040a5dc8f7f061d0c",
+  "source": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-13_04_00PM.pdf",
+  "source_pdf_sha256": "7d5dced8798767b9a54652b72b285f295bc0de1f2e20a78a3132970fceb8b8cf",
+  "source_checked_at_utc": "2026-12-13T21:12:43.017406+00:00",
+  "raw_snapshot_sha256": "97acdd27766e2e4c091843cb4bd4f2ad643fb715414c80b7074fb1ea34d6ad7c",
+  "player_snapshot_sha256": "bc4d9f349258a013fca9332bed23eafa8d10fac7e4c4333634bf7803b22128be",
   "player_report_linked": true
 }

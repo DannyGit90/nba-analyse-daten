@@ -1,12 +1,12 @@
 {
   "schema": "personnel-records-v1",
-  "generated_at_utc": "2026-12-13T19:58:41.208749+00:00",
+  "generated_at_utc": "2026-12-13T21:12:43.892988+00:00",
   "execution_ok": true,
-  "source": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-13_02_45PM.pdf",
-  "source_checked_at_utc": "2026-12-13T19:58:40.260770+00:00",
-  "source_published_at_utc": "2026-12-13T19:45:00+00:00",
-  "source_retrieved_at_utc": "2026-12-13T19:58:40.260770+00:00",
-  "source_pdf_sha256": "5751d20074d3dd8b33e561e0df54b6f06ca3d9151b164daf39c4e4a1a08af59f",
+  "source": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-13_04_00PM.pdf",
+  "source_checked_at_utc": "2026-12-13T21:12:43.017406+00:00",
+  "source_published_at_utc": "2026-12-13T21:00:00+00:00",
+  "source_retrieved_at_utc": "2026-12-13T21:12:43.017406+00:00",
+  "source_pdf_sha256": "7d5dced8798767b9a54652b72b285f295bc0de1f2e20a78a3132970fceb8b8cf",
   "sections": [
     {
       "game_date_et": "2026-12-13",
@@ -488,7 +488,7 @@
       "home": "IND",
       "team": "IND",
       "status": "reported_raw",
-      "raw_text": "Furphy,\nJohnny\nOut\nReturn\nto\nCompetition\nReconditioning\nHaliburton,\nTyrese\nQuestionable\nInjury/Illness\n-\nRight\nCalf\nTightness\n/\nSoreness\n\n\n\nJackson,\nQuenton\nOut\nInjury/Illness\n-\nLeft\n5th\nMetatarsal\nFracture\n(Jones\nFracture)\nSheppard,\nBen\nOut\nInjury/Illness\n-\nLeft\nMeniscus\nSurgery",
+      "raw_text": "Furphy,\nJohnny\nOut\nReturn\nto\nCompetition\nReconditioning\nHaliburton,\nTyrese\nOut\nInjury/Illness\n-\nRight\nCalf\nTightness\n/\nSoreness\n\n\n\nJackson,\nQuenton\nOut\nInjury/Illness\n-\nLeft\n5th\nMetatarsal\nFracture\n(Jones\nFracture)\nSheppard,\nBen\nOut\nInjury/Illness\n-\nLeft\nMeniscus\nSurgery",
       "players": [
         {
           "name_candidate": "Furphy, Johnny",
@@ -506,8 +506,8 @@
         },
         {
           "name_candidate": "Haliburton, Tyrese",
-          "status": "Questionable",
-          "status_raw": "Questionable",
+          "status": "Out",
+          "status_raw": "Out",
           "reason_text": "Injury/Illness -Right Calf Tightness / Soreness",
           "source_line_start": 8,
           "source_status_line": 10,
@@ -820,7 +820,7 @@
       "home": "SAC",
       "team": "NOP",
       "status": "reported_raw",
-      "raw_text": "Dia,\nMalik\nOut\nG\nLeague\n-\nTwo-\nWay\nJohnson,\nAJ\nOut\nG\nLeague\n-\nOn\nAssignment\nMathurin,\nBennedict\nQuestionable\nInjury/Illness\n-\nLeft\nPlantar\nFasciitis\nMatkovic,\nKarlo\nQuestionable\nInjury/Illness\n-\nLeft\nAchilles\nTendinitis\nPierre\nJr.,\nJaron\nOut\nG\nLeague\n-\nTwo-\nWay\nReese,\nJulian\nOut\nG\nLeague\n-\nTwo-\nWay",
+      "raw_text": "Dia,\nMalik\nOut\nG\nLeague\n-\nTwo-\nWay\nJohnson,\nAJ\nOut\nG\nLeague\n-\nOn\nAssignment\nMathurin,\nBennedict\nQuestionable\nInjury/Illness\n-\nLeft\nPlantar\nFasciitis\nMatkovic,\nKarlo\nProbable\nInjury/Illness\n-\nLeft\nAchilles\nTendinitis\nPierre\nJr.,\nJaron\nOut\nG\nLeague\n-\nTwo-\nWay\nReese,\nJulian\nOut\nG\nLeague\n-\nTwo-\nWay",
       "players": [
         {
           "name_candidate": "Dia, Malik",
@@ -866,8 +866,8 @@
         },
         {
           "name_candidate": "Matkovic, Karlo",
-          "status": "Questionable",
-          "status_raw": "Questionable",
+          "status": "Probable",
+          "status_raw": "Probable",
           "reason_text": "Injury/Illness -Left Achilles Tendinitis",
           "source_line_start": 25,
           "source_status_line": 27,
@@ -1258,6 +1258,6 @@
     "Parsing completeness is not roster coverage, verified identity, personal impact assessment or recommendation.",
     "Only statuses explicitly present in the official source are represented. An omitted player is not inferred healthy."
   ],
-  "source_snapshot_sha256": "fafe31eaa5bfdf04c796545a0759a9c801dcedfd639e8ba623d2f9e543950ffa",
+  "source_snapshot_sha256": "97acdd27766e2e4c091843cb4bd4f2ad643fb715414c80b7074fb1ea34d6ad7c",
   "raw_report_linked": true
 }

@@ -1,10 +1,10 @@
 # Strukturierte Spielerstatus-Daten
 
-Verarbeitungszeit UTC: 2026-12-13T19:58:41.208749+00:00
+Verarbeitungszeit UTC: 2026-12-13T21:12:43.892988+00:00
 Ausfuehrung erfolgreich: True
 Namenskandidaten ohne verifizierte Spieler-ID. Keine Rollenbewertung oder Wettfreigabe.
 
-Quellenzeit UTC: 2026-12-13T19:45:00+00:00
+Quellenzeit UTC: 2026-12-13T21:00:00+00:00
 Datensaetze: 59; ungeklaerte Abschnitte: 1
 [Vollstaendige Datensaetze und Originaltext](players_latest.json) | [Quellbericht](latest.json)
 
@@ -79,7 +79,7 @@ Offene Parserbefunde: keine
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
 | Furphy, Johnny | Out | Return to Competition Reconditioning |
-| Haliburton, Tyrese | Questionable | Injury/Illness -Right Calf Tightness / Soreness |
+| Haliburton, Tyrese | Out | Injury/Illness -Right Calf Tightness / Soreness |
 | Jackson, Quenton | Out | Injury/Illness -Left 5th Metatarsal Fracture (Jones Fracture) |
 | Sheppard, Ben | Out | Injury/Illness -Left Meniscus Surgery |
 
@@ -129,7 +129,7 @@ Offene Parserbefunde: keine
 | Dia, Malik | Out | G League -Two-Way |
 | Johnson, AJ | Out | G League -On Assignment |
 | Mathurin, Bennedict | Questionable | Injury/Illness -Left Plantar Fasciitis |
-| Matkovic, Karlo | Questionable | Injury/Illness -Left Achilles Tendinitis |
+| Matkovic, Karlo | Probable | Injury/Illness -Left Achilles Tendinitis |
 | Pierre Jr., Jaron | Out | G League -Two-Way |
 | Reese, Julian | Out | G League -Two-Way |
 
