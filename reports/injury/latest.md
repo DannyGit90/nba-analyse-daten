@@ -1,6 +1,6 @@
 # Automatischer offizieller Personalstand
 
-Pruefzeit UTC: 2026-12-12T23:42:11.176624+00:00
+Pruefzeit UTC: 2026-12-13T00:53:08.598134+00:00
 Erfassung: captured_raw
 Keine Personalkorrektur, Empfehlung oder Wettfreigabe.
 
@@ -8,8 +8,8 @@ Tagesbericht ergaenzt: True
 
 [Letzter gesicherter Stand, nicht als neuer Abruf zu verstehen](last_good.json)
 
-Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-12_06_30PM.pdf
-Berichtszeit UTC: 2026-12-12T23:30:00+00:00
+Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-12_07_45PM.pdf
+Berichtszeit UTC: 2026-12-13T00:45:00+00:00
 
 ## 2026-12-12 MIL@MEM MIL
 Quellenstatus: reported_raw
@@ -302,7 +302,7 @@ Quellenstatus: reported_raw
 
 <pre>Bassey,
 Charles
-Questionable
+Available
 Injury/Illness
 -
 Left
@@ -329,7 +329,7 @@ Shoulder
 Impingement
 Melton,
 De&#x27;Anthony
-Probable
+Available
 Injury/Illness
 -
 Right
@@ -402,7 +402,7 @@ Quellenstatus: reported_raw
 
 <pre>Anunoby,
 OG
-Questionable
+Available
 Injury/Illness
 -
 Right
@@ -474,7 +474,7 @@ Knee
 Soreness
 Clark,
 Jaylen
-Questionable
+Out
 Injury/Illness
 -
 Right
@@ -522,12 +522,28 @@ Quellenstatus: reported_raw
 
 <pre>Kennard,
 Luke
-Doubtful
+Out
 Injury/Illness
 -
 Cervical
 Thoracic
 Soreness
+Reath,
+Duop
+Out
+G
+League
+-
+Two-
+Way
+Timme,
+Drew
+Out
+G
+League
+-
+Two-
+Way
 Williams,
 Mark
 Out
@@ -593,9 +609,6 @@ League
 -
 Two-
 Way
-
-
-
 Green,
 Josh
 Out
@@ -736,6 +749,9 @@ Injury/Illness
 -
 Right
 Meniscus
+
+
+
 Surgery
 Yang,
 Hansen
@@ -883,7 +899,15 @@ Way</pre>
 ## 2026-12-13 TOR@OKC OKC
 Quellenstatus: reported_raw
 
-<pre>Holmgren,
+<pre>Dix,
+Josh
+Out
+G
+League
+-
+Two-
+Way
+Holmgren,
 Chet
 Out
 Injury/Illness
@@ -892,9 +916,14 @@ Right
 Knee/
 Injury
 Recovery
-
-
-
+Peavy,
+Micah
+Out
+G
+League
+-
+Two-
+Way
 Sorber,
 Thomas
 Out
@@ -1006,6 +1035,9 @@ Metatarsal
 Fracture
 (Jones
 Fracture)
+
+
+
 Sheppard,
 Ben
 Out
@@ -1040,9 +1072,6 @@ Injury/Illness
 Right
 Hamstring
 Injury
-
-
-
 Management
 Sellers,
 Jaylin
@@ -1151,6 +1180,9 @@ Injury/Illness
 Right
 Knee
 Surgery
+
+
+
 Wembanyama,
 Victor
 Questionable
@@ -1161,9 +1193,57 @@ Hip
 Contusion</pre>
 
 ## 2026-12-13 NOP@SAC NOP
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Dia,
+Malik
+Out
+G
+League
+-
+Two-
+Way
+Johnson,
+AJ
+Out
+G
+League
+-
+On
+Assignment
+Mathurin,
+Bennedict
+Questionable
+Injury/Illness
+-
+Left
+Plantar
+Fasciitis
+Matkovic,
+Karlo
+Questionable
+Injury/Illness
+-
+Left
+Achilles
+Tendinitis
+Pierre
+Jr.,
+Jaron
+Out
+G
+League
+-
+Two-
+Way
+Reese,
+Julian
+Out
+G
+League
+-
+Two-
+Way</pre>
 
 ## 2026-12-13 NOP@SAC SAC
 Quellenstatus: not_submitted

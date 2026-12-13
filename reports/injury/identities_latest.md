@@ -1,11 +1,11 @@
 # Spieler-ID-Zuordnungen
 
-Verarbeitungszeit UTC: 2026-12-12T23:42:13.458304+00:00
+Verarbeitungszeit UTC: 2026-12-13T00:53:11.346913+00:00
 Ausfuehrung erfolgreich: True
 Datenbankabgleich, keine sportliche Bewertung und keine Wettfreigabe.
 
-Datensaetze: 125; zugeordnet: 109; offen: 16
-Ungeklaerte Quellabschnitte: 1; nicht eingereicht: 2
+Datensaetze: 135; zugeordnet: 118; offen: 17
+Ungeklaerte Quellabschnitte: 1; nicht eingereicht: 1
 [Quellen und Abgleichdetails](identities_latest.json) | [Spielerstatus](players_latest.md)
 
 | Spieltag ET / Partie / Team | Namenskandidat | Datenbankname | Spieler-ID (DB) | Abgleichstatus | Kaderdatum |
@@ -66,6 +66,8 @@ Ungeklaerte Quellabschnitte: 1; nicht eingereicht: 2
 | 2026-12-12 MIN PHX MIN | Shannon Jr, Terrence | Terrence Shannon Jr | 1630545 | unique_exact_name_and_prior_team_reference | 2026-12-11 |
 | 2026-12-12 MIN PHX MIN | Zikarsky, Rocco | Rocco Zikarsky | 1642911 | unique_exact_name_and_prior_team_reference | 2026-12-11 |
 | 2026-12-12 MIN PHX PHX | Kennard, Luke | Luke Kennard | 1628379 | unique_exact_name_and_prior_team_reference | 2026-12-11 |
+| 2026-12-12 MIN PHX PHX | Reath, Duop | Duop Reath | 1641871 | unique_exact_name_and_prior_team_reference | 2026-12-11 |
+| 2026-12-12 MIN PHX PHX | Timme, Drew | Drew Timme | 1631166 | unique_exact_name_and_prior_team_reference | 2026-12-11 |
 | 2026-12-12 MIN PHX PHX | Williams, Mark | Mark Williams | 1631109 | unique_exact_name_and_prior_team_reference | 2026-12-11 |
 | 2026-12-12 DEN UTA DEN | Holmes II, DaRon | DaRon Holmes II | 1641747 | unique_exact_name_and_prior_team_reference | 2026-12-11 |
 | 2026-12-12 DEN UTA DEN | Hopkins, Bryce | Bryce Hopkins | 1643624 | unique_exact_name_and_prior_team_reference | 2026-12-11 |
@@ -106,7 +108,9 @@ Ungeklaerte Quellabschnitte: 1; nicht eingereicht: 2
 | 2026-12-13 TOR OKC TOR | McCullar Jr., Kevin | Kevin McCullar Jr. | 1641755 | unique_exact_name_and_prior_team_reference | 2026-12-11 |
 | 2026-12-13 TOR OKC TOR | Murray-Boyles, Collin | Collin Murray-Boyles | 1642867 | unique_exact_name_and_prior_team_reference | 2026-12-11 |
 | 2026-12-13 TOR OKC TOR | Smith, Malachi | Malachi Smith | 1641869 | unique_exact_name_and_prior_team_reference | 2026-12-11 |
+| 2026-12-13 TOR OKC OKC | Dix, Josh | Josh Dix | 1643717 | unique_exact_name_and_prior_team_reference | 2026-12-11 |
 | 2026-12-13 TOR OKC OKC | Holmgren, Chet | Chet Holmgren | 1631096 | unique_exact_name_and_prior_team_reference | 2026-12-11 |
+| 2026-12-13 TOR OKC OKC | Peavy, Micah | Micah Peavy | 1642877 | unique_exact_name_and_prior_team_reference | 2026-12-11 |
 | 2026-12-13 TOR OKC OKC | Sorber, Thomas | Thomas Sorber | 1642850 | unique_exact_name_and_prior_team_reference | 2026-12-11 |
 | 2026-12-13 TOR OKC OKC | Wallace, Cason | Cason Wallace | 1641717 | unique_exact_name_and_prior_team_reference | 2026-12-11 |
 | 2026-12-13 TOR OKC OKC | Williams, Jalen | Jalen Williams | 1631114 | unique_exact_name_and_prior_team_reference | 2026-12-11 |
@@ -135,6 +139,12 @@ Ungeklaerte Quellabschnitte: 1; nicht eingereicht: 2
 | 2026-12-13 LAC SAS SAS | Johnson, Keldon | Keldon Johnson | 1629640 | unique_exact_name_and_prior_team_reference | 2026-12-11 |
 | 2026-12-13 LAC SAS SAS | Quaintance, Jayden | Jayden Quaintance | 1643519 | unique_exact_name_and_prior_team_reference | 2026-12-11 |
 | 2026-12-13 LAC SAS SAS | Wembanyama, Victor | Victor Wembanyama | 1641705 | unique_exact_name_and_prior_team_reference | 2026-12-11 |
+| 2026-12-13 NOP SAC NOP | Dia, Malik | Malik Dia | 1643738 | unique_exact_name_and_prior_team_reference | 2026-12-11 |
+| 2026-12-13 NOP SAC NOP | Johnson, AJ | AJ Johnson | 1642358 | unique_exact_name_and_prior_team_reference | 2026-12-11 |
+| 2026-12-13 NOP SAC NOP | Mathurin, Bennedict | Bennedict Mathurin | 1631097 | unique_exact_name_and_prior_team_reference | 2026-12-11 |
+| 2026-12-13 NOP SAC NOP | Matkovic, Karlo | - | - | name_not_found | - |
+| 2026-12-13 NOP SAC NOP | Pierre Jr., Jaron | Jaron Pierre Jr. | 1643555 | unique_exact_name_and_prior_team_reference | 2026-12-11 |
+| 2026-12-13 NOP SAC NOP | Reese, Julian | Julian Reese | 1642882 | unique_exact_name_and_prior_team_reference | 2026-12-11 |
 
 Only named source records are matched, not all roster players. Missing source entries do not mean healthy.
 Database matches use the exact policy from 5a and earlier dated team references; not independent identity-registry or historical publication verification.

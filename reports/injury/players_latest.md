@@ -1,11 +1,11 @@
 # Strukturierte Spielerstatus-Daten
 
-Verarbeitungszeit UTC: 2026-12-12T23:42:11.749701+00:00
+Verarbeitungszeit UTC: 2026-12-13T00:53:09.239516+00:00
 Ausfuehrung erfolgreich: True
 Namenskandidaten ohne verifizierte Spieler-ID. Keine Rollenbewertung oder Wettfreigabe.
 
-Quellenzeit UTC: 2026-12-12T23:30:00+00:00
-Datensaetze: 125; ungeklaerte Abschnitte: 1
+Quellenzeit UTC: 2026-12-13T00:45:00+00:00
+Datensaetze: 135; ungeklaerte Abschnitte: 1
 [Vollstaendige Datensaetze und Originaltext](players_latest.json) | [Quellbericht](latest.json)
 
 ## 2026-12-12 MIL MEM MIL
@@ -87,10 +87,10 @@ Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
-| Bassey, Charles | Questionable | Injury/Illness -Left Quadriceps Soreness |
+| Bassey, Charles | Available | Injury/Illness -Left Quadriceps Soreness |
 | Butler III, Jimmy | Out | Injury/Illness -Right ACL Repair / Surgery |
 | Green, Draymond | Out | Injury/Illness -Right Shoulder Impingement |
-| Melton, De&#x27;Anthony | Probable | Injury/Illness -Right Low Back Tightness |
+| Melton, De&#x27;Anthony | Available | Injury/Illness -Right Low Back Tightness |
 | Moody, Moses | Out | Injury/Illness -Left Patellar Tendon Repair / Surgery |
 | Porzingis, Kristaps | Out | Not With Team |
 
@@ -112,7 +112,7 @@ Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
-| Anunoby, OG | Questionable | Injury/Illness -Right Hamstring Strain |
+| Anunoby, OG | Available | Injury/Illness -Right Hamstring Strain |
 | Clarkson, Jordan | Out | Injury/Illness -Right Plantar Fasciitis |
 | McBride, Miles | Out | Injury/Illness -Left Athletic Pubalgia |
 
@@ -134,7 +134,7 @@ Offene Parserbefunde: keine
 |---|---|---|
 | Ball, LaMelo | Out | Injury/Illness -Left Ankle Sprain |
 | Beringer, Joan | Questionable | Injury/Illness -Left Knee Soreness |
-| Clark, Jaylen | Questionable | Injury/Illness -Right Hamstring Strain |
+| Clark, Jaylen | Out | Injury/Illness -Right Hamstring Strain |
 | DiVincenzo, Donte | Out | Injury/Illness -Right Achilles Tendon Repair / Surgery |
 | Edwards, Anthony | Out | Injury/Illness -Right Knee Arthroscopy |
 | Shannon Jr, Terrence | Out | Injury/Illness -Left Wrist Contusion |
@@ -146,7 +146,9 @@ Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
-| Kennard, Luke | Doubtful | Injury/Illness -Cervical Thoracic Soreness |
+| Kennard, Luke | Out | Injury/Illness -Cervical Thoracic Soreness |
+| Reath, Duop | Out | G League -Two-Way |
+| Timme, Drew | Out | G League -Two-Way |
 | Williams, Mark | Out | Injury/Illness -Left Shoulder Surgery |
 
 ## 2026-12-12 DEN UTA DEN
@@ -243,7 +245,9 @@ Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Dix, Josh | Out | G League -Two-Way |
 | Holmgren, Chet | Out | Injury/Illness -Right Knee/ Injury Recovery |
+| Peavy, Micah | Out | G League -Two-Way |
 | Sorber, Thomas | Out | Injury/Illness -Right Knee Surgery |
 | Wallace, Cason | Out | Injury/Illness -Left Shoulder Surgery |
 | Williams, Jalen | Out | Injury/Illness -Left Ankle Surgery |
@@ -309,11 +313,17 @@ Offene Parserbefunde: keine
 | Wembanyama, Victor | Questionable | Injury/Illness -Left Hip Contusion |
 
 ## 2026-12-13 NOP SAC NOP
-Quellenstatus: not_submitted; Parser vollstaendig: True
+Quellenstatus: reported_raw; Parser vollstaendig: True
 Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Dia, Malik | Out | G League -Two-Way |
+| Johnson, AJ | Out | G League -On Assignment |
+| Mathurin, Bennedict | Questionable | Injury/Illness -Left Plantar Fasciitis |
+| Matkovic, Karlo | Questionable | Injury/Illness -Left Achilles Tendinitis |
+| Pierre Jr., Jaron | Out | G League -Two-Way |
+| Reese, Julian | Out | G League -Two-Way |
 
 ## 2026-12-13 NOP SAC SAC
 Quellenstatus: not_submitted; Parser vollstaendig: True
