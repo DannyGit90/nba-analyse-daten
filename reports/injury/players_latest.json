@@ -1,12 +1,12 @@
 {
   "schema": "personnel-records-v1",
-  "generated_at_utc": "2026-12-13T17:21:17.206505+00:00",
+  "generated_at_utc": "2026-12-13T18:38:09.996141+00:00",
   "execution_ok": true,
-  "source": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-13_12_15PM.pdf",
-  "source_checked_at_utc": "2026-12-13T17:21:16.085564+00:00",
-  "source_published_at_utc": "2026-12-13T17:15:00+00:00",
-  "source_retrieved_at_utc": "2026-12-13T17:21:16.085564+00:00",
-  "source_pdf_sha256": "aa5676c37905e580aadcc643f7d90e90e7f3ed6a3c6f0be2d7ad2de71f5a06bb",
+  "source": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-13_01_30PM.pdf",
+  "source_checked_at_utc": "2026-12-13T18:38:09.192545+00:00",
+  "source_published_at_utc": "2026-12-13T18:30:00+00:00",
+  "source_retrieved_at_utc": "2026-12-13T18:38:09.192545+00:00",
+  "source_pdf_sha256": "106d57cad220393af35502f8fee123b4ce88def0e960a529726662e7fac9b26c",
   "sections": [
     {
       "game_date_et": "2026-12-13",
@@ -543,7 +543,7 @@
       "home": "CHI",
       "team": "CHI",
       "status": "reported_raw",
-      "raw_text": "Awaka,\nTobe\nOut\nG\nLeague\n-\nTwo-\nWay\nMiller,\nLeonard\nQuestionable\nInjury/Illness\n-\nIllness\nPowell,\nNorman\nOut\nInjury/Illness\n-\nRight\nHamstring\nInjury\nManagement\nSellers,\nJaylin\nOut\nG\nLeague\n-\nTwo-\nWay\nWilson,\nCaleb\nOut\nInjury/Illness\n-\nRight\nMetacarpal\nFracture",
+      "raw_text": "Awaka,\nTobe\nOut\nG\nLeague\n-\nTwo-\nWay\nMiller,\nLeonard\nOut\nInjury/Illness\n-\nIllness\nPowell,\nNorman\nOut\nInjury/Illness\n-\nRight\nHamstring\nInjury\nManagement\nSellers,\nJaylin\nOut\nG\nLeague\n-\nTwo-\nWay\nWilson,\nCaleb\nOut\nInjury/Illness\n-\nRight\nMetacarpal\nFracture",
       "players": [
         {
           "name_candidate": "Awaka, Tobe",
@@ -561,8 +561,8 @@
         },
         {
           "name_candidate": "Miller, Leonard",
-          "status": "Questionable",
-          "status_raw": "Questionable",
+          "status": "Out",
+          "status_raw": "Out",
           "reason_text": "Injury/Illness -Illness",
           "source_line_start": 9,
           "source_status_line": 11,
@@ -1244,6 +1244,6 @@
     "Parsing completeness is not roster coverage, verified identity, personal impact assessment or recommendation.",
     "Only statuses explicitly present in the official source are represented. An omitted player is not inferred healthy."
   ],
-  "source_snapshot_sha256": "cceb0cadb44d7fd3511b02d34b1718b0f47366b00ab17d21ecf66ead578630f3",
+  "source_snapshot_sha256": "c4973b88b0553ac2af04f4567edd2a9eadcaa21c26c223a005b120942120f2f0",
   "raw_report_linked": true
 }

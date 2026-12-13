@@ -1,6 +1,6 @@
 # Automatischer offizieller Personalstand
 
-Pruefzeit UTC: 2026-12-13T17:21:16.085564+00:00
+Pruefzeit UTC: 2026-12-13T18:38:09.192545+00:00
 Erfassung: captured_raw
 Keine Personalkorrektur, Empfehlung oder Wettfreigabe.
 
@@ -8,8 +8,8 @@ Tagesbericht ergaenzt: True
 
 [Letzter gesicherter Stand, nicht als neuer Abruf zu verstehen](last_good.json)
 
-Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-13_12_15PM.pdf
-Berichtszeit UTC: 2026-12-13T17:15:00+00:00
+Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-13_01_30PM.pdf
+Berichtszeit UTC: 2026-12-13T18:30:00+00:00
 
 ## 2026-12-13 BOS@BKN BOS
 Quellenstatus: reported_raw
@@ -317,7 +317,7 @@ Two-
 Way
 Miller,
 Leonard
-Questionable
+Out
 Injury/Illness
 -
 Illness

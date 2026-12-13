@@ -1,10 +1,10 @@
 # Strukturierte Spielerstatus-Daten
 
-Verarbeitungszeit UTC: 2026-12-13T17:21:17.206505+00:00
+Verarbeitungszeit UTC: 2026-12-13T18:38:09.996141+00:00
 Ausfuehrung erfolgreich: True
 Namenskandidaten ohne verifizierte Spieler-ID. Keine Rollenbewertung oder Wettfreigabe.
 
-Quellenzeit UTC: 2026-12-13T17:15:00+00:00
+Quellenzeit UTC: 2026-12-13T18:30:00+00:00
 Datensaetze: 58; ungeklaerte Abschnitte: 1
 [Vollstaendige Datensaetze und Originaltext](players_latest.json) | [Quellbericht](latest.json)
 
@@ -89,7 +89,7 @@ Offene Parserbefunde: keine
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
 | Awaka, Tobe | Out | G League -Two-Way |
-| Miller, Leonard | Questionable | Injury/Illness -Illness |
+| Miller, Leonard | Out | Injury/Illness -Illness |
 | Powell, Norman | Out | Injury/Illness -Right Hamstring Injury Management |
 | Sellers, Jaylin | Out | G League -Two-Way |
 | Wilson, Caleb | Out | Injury/Illness -Right Metacarpal Fracture |
