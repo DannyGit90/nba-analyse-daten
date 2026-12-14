@@ -1,11 +1,11 @@
 # Spieler-ID-Zuordnungen
 
-Verarbeitungszeit UTC: 2026-12-14T18:58:51.334407+00:00
+Verarbeitungszeit UTC: 2026-12-14T19:02:14.794298+00:00
 Ausfuehrung erfolgreich: True
 Datenbankabgleich, keine sportliche Bewertung und keine Wettfreigabe.
 
-Datensaetze: 98; zugeordnet: 84; offen: 14
-Ungeklaerte Quellabschnitte: 1; nicht eingereicht: 6
+Datensaetze: 103; zugeordnet: 89; offen: 14
+Ungeklaerte Quellabschnitte: 1; nicht eingereicht: 5
 [Quellen und Abgleichdetails](identities_latest.json) | [Spielerstatus](players_latest.md)
 
 | Spieltag ET / Partie / Team | Namenskandidat | Datenbankname | Spieler-ID (DB) | Abgleichstatus | Kaderdatum |
@@ -67,6 +67,7 @@ Ungeklaerte Quellabschnitte: 1; nicht eingereicht: 6
 | 2026-12-14 MIA CHI CHI | Sellers, Jaylin | Jaylin Sellers | 1643637 | unique_exact_name_and_prior_team_reference | 2026-12-13 |
 | 2026-12-14 MIA CHI CHI | Wilson, Caleb | Caleb Wilson | 1643410 | unique_exact_name_and_prior_team_reference | 2026-12-13 |
 | 2026-12-14 MIL DAL MIL | Jakucionis, Kasparas | - | - | name_not_found | - |
+| 2026-12-14 MIL DAL MIL | Jaquez Jr., Jaime | Jaime Jaquez Jr. | 1631170 | unique_exact_name_and_prior_team_reference | 2026-12-13 |
 | 2026-12-14 MIL DAL MIL | Jones, Kam | Kam Jones | 1642880 | unique_exact_name_and_prior_team_reference | 2026-12-13 |
 | 2026-12-14 MIL DAL MIL | Kuzma, Kyle | Kyle Kuzma | 1628398 | unique_exact_name_and_prior_team_reference | 2026-12-13 |
 | 2026-12-14 MIL DAL MIL | Markovic, Bogoljub | Bogoljub Marković | 1642881 | unique_explicit_alias_and_prior_team_reference | 2026-12-13 |
@@ -84,6 +85,10 @@ Ungeklaerte Quellabschnitte: 1; nicht eingereicht: 6
 | 2026-12-14 NYK HOU NYK | Clarkson, Jordan | Jordan Clarkson | 203903 | unique_exact_name_and_prior_team_reference | 2026-12-13 |
 | 2026-12-14 NYK HOU NYK | Drummond, Andre | Andre Drummond | 203083 | unique_exact_name_and_prior_team_reference | 2026-12-13 |
 | 2026-12-14 NYK HOU NYK | McBride, Miles | Miles McBride | 1630540 | unique_exact_name_and_prior_team_reference | 2026-12-13 |
+| 2026-12-14 NYK HOU HOU | Copeland, Quadir | Quadir Copeland | 1643595 | unique_exact_name_and_prior_team_reference | 2026-12-13 |
+| 2026-12-14 NYK HOU HOU | Phillips, Julian | Julian Phillips | 1641763 | unique_exact_name_and_prior_team_reference | 2026-12-13 |
+| 2026-12-14 NYK HOU HOU | Sengun, Alperen | Alperen Sengun | 1630578 | unique_exact_name_and_prior_team_reference | 2026-12-13 |
+| 2026-12-14 NYK HOU HOU | VanVleet, Fred | Fred VanVleet | 1627832 | unique_exact_name_and_prior_team_reference | 2026-12-13 |
 | 2026-12-14 ATL PHX ATL | Castro, Rafael | Rafael Castro | 1643572 | unique_exact_name_and_prior_team_reference | 2026-12-13 |
 | 2026-12-14 ATL PHX ATL | Dort, Luguentz | Luguentz Dort | 1629652 | unique_exact_name_and_prior_team_reference | 2026-12-13 |
 | 2026-12-14 ATL PHX ATL | Gueye, Mouhamed | Mouhamed Gueye | 1631243 | unique_exact_name_and_prior_team_reference | 2026-12-13 |

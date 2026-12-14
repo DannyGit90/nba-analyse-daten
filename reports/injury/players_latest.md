@@ -1,11 +1,11 @@
 # Strukturierte Spielerstatus-Daten
 
-Verarbeitungszeit UTC: 2026-12-14T18:58:49.405414+00:00
+Verarbeitungszeit UTC: 2026-12-14T19:02:13.204576+00:00
 Ausfuehrung erfolgreich: True
 Namenskandidaten ohne verifizierte Spieler-ID. Keine Rollenbewertung oder Wettfreigabe.
 
-Quellenzeit UTC: 2026-12-14T18:45:00+00:00
-Datensaetze: 98; ungeklaerte Abschnitte: 1
+Quellenzeit UTC: 2026-12-14T19:00:00+00:00
+Datensaetze: 103; ungeklaerte Abschnitte: 1
 [Vollstaendige Datensaetze und Originaltext](players_latest.json) | [Quellbericht](latest.json)
 
 ## 2026-12-14 BKN DET BKN
@@ -155,10 +155,11 @@ Offene Parserbefunde: keine
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
 | Jakucionis, Kasparas | Out | G League -On Assignment |
+| Jaquez Jr., Jaime | Out | Injury/Illness -Left Ankle Inflammation |
 | Jones, Kam | Out | G League -Two-Way |
-| Kuzma, Kyle | Questionable | Injury/Illness -Right Adductor soreness |
+| Kuzma, Kyle | Out | Injury/Illness -Right Adductor soreness |
 | Markovic, Bogoljub | Out | G League -On Assignment |
-| Trent Jr., Gary | Probable | Injury/Illness -Left Adductor injury management |
+| Trent Jr., Gary | Available | Injury/Illness -Left Adductor injury management |
 | Turner, Myles | Out | Injury/Illness -Right MCL Sprain |
 
 ## 2026-12-14 MIL DAL DAL
@@ -168,11 +169,11 @@ Offene Parserbefunde: keine
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
 | Biberovic, Tarik | Out | Injury/Illness -Right Heel Bursitis |
-| Cisse, Moussa | Questionable | Injury/Illness -Right Shoulder Sprain |
+| Cisse, Moussa | Probable | Injury/Illness -Right Shoulder Sprain |
 | de Larrea, Sergio | Out | Injury/Illness -Right Knee Sprain |
-| Howard, Jett | Questionable | G League -Two-Way |
+| Howard, Jett | Doubtful | G League -Two-Way |
 | Irving, Kyrie | Doubtful | Injury/Illness -Left Thumb Splint |
-| Lawal, Tobi | Questionable | G League -Two-Way |
+| Lawal, Tobi | Doubtful | G League -Two-Way |
 | Lively II, Dereck | Out | Injury/Illness -Right Foot Surgery |
 | Martin, Caleb | Available | Injury/Illness -Right Thumb Splint |
 
@@ -188,11 +189,15 @@ Offene Parserbefunde: keine
 | McBride, Miles | Out | Injury/Illness -Left Athletic Pubalgia |
 
 ## 2026-12-14 NYK HOU HOU
-Quellenstatus: not_submitted; Parser vollstaendig: True
+Quellenstatus: reported_raw; Parser vollstaendig: True
 Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Copeland, Quadir | Out | G League -Two-Way |
+| Phillips, Julian | Out | G League -Two-Way |
+| Sengun, Alperen | Questionable | Injury/Illness -Illness |
+| VanVleet, Fred | Out | Injury/Illness -Right Knee Injury Management |
 
 ## 2026-12-14 ATL PHX ATL
 Quellenstatus: reported_raw; Parser vollstaendig: True

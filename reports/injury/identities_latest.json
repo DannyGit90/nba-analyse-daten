@@ -1,6 +1,6 @@
 {
   "schema": "personnel-identities-v1",
-  "generated_at_utc": "2026-12-14T18:58:51.334407+00:00",
+  "generated_at_utc": "2026-12-14T19:02:14.794298+00:00",
   "execution_ok": true,
   "database_source": "https://basketball-data.billmill.org/nba/nba.duckdb",
   "database_read_only": true,
@@ -10,9 +10,9 @@
     {
       "season": 2027,
       "cutoff_exclusive": "2026-12-14",
-      "player_ids_requested": 85,
-      "rows_read": 84,
-      "rows_sha256": "9e429171355373d244090332d53948f75267b32b671c129730e0be7af6803011"
+      "player_ids_requested": 90,
+      "rows_read": 89,
+      "rows_sha256": "5a2dfb5b49783be5b44111a6d234b0a19c48985615fc67cc68d796df73d04c9f"
     }
   ],
   "records": [
@@ -1758,6 +1758,38 @@
       "team": "MIL",
       "section_index": 12,
       "source_record_index": 1,
+      "name_candidate": "Jaquez Jr., Jaime",
+      "status": "Out",
+      "match": {
+        "player_id": "1631170",
+        "match_verified": true,
+        "match_status": "unique_exact_name_and_prior_team_reference",
+        "lookup_name": "jaime jaquez jr",
+        "database_name": "Jaime Jaquez Jr.",
+        "name_match_count": 1,
+        "candidate_player_ids": [
+          "1631170"
+        ],
+        "roster_as_of_date": "2026-12-13",
+        "roster_team_id": "1610612749",
+        "roster_cutoff_date_exclusive": "2026-12-14",
+        "normalization_policy": "NFKC; casefold; whitespace; typographic apostrophe/hyphen equivalents; periods removed. No accents, suffixes or name components removed; no fuzzy or nickname matching.",
+        "match_scope": "Supplied complete database catalog and supplied dated team references only.",
+        "reference_provenance_verified": false,
+        "historical_publication_verified": false,
+        "model_input_approved": false,
+        "betting_release": false
+      },
+      "team_mapping_status": "unique",
+      "expected_team_id": "1610612749"
+    },
+    {
+      "game_date_et": "2026-12-14",
+      "away": "MIL",
+      "home": "DAL",
+      "team": "MIL",
+      "section_index": 12,
+      "source_record_index": 2,
       "name_candidate": "Jones, Kam",
       "status": "Out",
       "match": {
@@ -1789,9 +1821,9 @@
       "home": "DAL",
       "team": "MIL",
       "section_index": 12,
-      "source_record_index": 2,
+      "source_record_index": 3,
       "name_candidate": "Kuzma, Kyle",
-      "status": "Questionable",
+      "status": "Out",
       "match": {
         "player_id": "1628398",
         "match_verified": true,
@@ -1821,7 +1853,7 @@
       "home": "DAL",
       "team": "MIL",
       "section_index": 12,
-      "source_record_index": 3,
+      "source_record_index": 4,
       "name_candidate": "Markovic, Bogoljub",
       "status": "Out",
       "match": {
@@ -1855,9 +1887,9 @@
       "home": "DAL",
       "team": "MIL",
       "section_index": 12,
-      "source_record_index": 4,
+      "source_record_index": 5,
       "name_candidate": "Trent Jr., Gary",
-      "status": "Probable",
+      "status": "Available",
       "match": {
         "player_id": "1629018",
         "match_verified": true,
@@ -1887,7 +1919,7 @@
       "home": "DAL",
       "team": "MIL",
       "section_index": 12,
-      "source_record_index": 5,
+      "source_record_index": 6,
       "name_candidate": "Turner, Myles",
       "status": "Out",
       "match": {
@@ -1951,7 +1983,7 @@
       "section_index": 13,
       "source_record_index": 1,
       "name_candidate": "Cisse, Moussa",
-      "status": "Questionable",
+      "status": "Probable",
       "match": {
         "player_id": null,
         "match_verified": false,
@@ -2013,7 +2045,7 @@
       "section_index": 13,
       "source_record_index": 3,
       "name_candidate": "Howard, Jett",
-      "status": "Questionable",
+      "status": "Doubtful",
       "match": {
         "player_id": "1641724",
         "match_verified": true,
@@ -2077,7 +2109,7 @@
       "section_index": 13,
       "source_record_index": 5,
       "name_candidate": "Lawal, Tobi",
-      "status": "Questionable",
+      "status": "Doubtful",
       "match": {
         "player_id": "1643588",
         "match_verified": true,
@@ -2292,6 +2324,134 @@
       },
       "team_mapping_status": "unique",
       "expected_team_id": "1610612752"
+    },
+    {
+      "game_date_et": "2026-12-14",
+      "away": "NYK",
+      "home": "HOU",
+      "team": "HOU",
+      "section_index": 15,
+      "source_record_index": 0,
+      "name_candidate": "Copeland, Quadir",
+      "status": "Out",
+      "match": {
+        "player_id": "1643595",
+        "match_verified": true,
+        "match_status": "unique_exact_name_and_prior_team_reference",
+        "lookup_name": "quadir copeland",
+        "database_name": "Quadir Copeland",
+        "name_match_count": 1,
+        "candidate_player_ids": [
+          "1643595"
+        ],
+        "roster_as_of_date": "2026-12-13",
+        "roster_team_id": "1610612745",
+        "roster_cutoff_date_exclusive": "2026-12-14",
+        "normalization_policy": "NFKC; casefold; whitespace; typographic apostrophe/hyphen equivalents; periods removed. No accents, suffixes or name components removed; no fuzzy or nickname matching.",
+        "match_scope": "Supplied complete database catalog and supplied dated team references only.",
+        "reference_provenance_verified": false,
+        "historical_publication_verified": false,
+        "model_input_approved": false,
+        "betting_release": false
+      },
+      "team_mapping_status": "unique",
+      "expected_team_id": "1610612745"
+    },
+    {
+      "game_date_et": "2026-12-14",
+      "away": "NYK",
+      "home": "HOU",
+      "team": "HOU",
+      "section_index": 15,
+      "source_record_index": 1,
+      "name_candidate": "Phillips, Julian",
+      "status": "Out",
+      "match": {
+        "player_id": "1641763",
+        "match_verified": true,
+        "match_status": "unique_exact_name_and_prior_team_reference",
+        "lookup_name": "julian phillips",
+        "database_name": "Julian Phillips",
+        "name_match_count": 1,
+        "candidate_player_ids": [
+          "1641763"
+        ],
+        "roster_as_of_date": "2026-12-13",
+        "roster_team_id": "1610612745",
+        "roster_cutoff_date_exclusive": "2026-12-14",
+        "normalization_policy": "NFKC; casefold; whitespace; typographic apostrophe/hyphen equivalents; periods removed. No accents, suffixes or name components removed; no fuzzy or nickname matching.",
+        "match_scope": "Supplied complete database catalog and supplied dated team references only.",
+        "reference_provenance_verified": false,
+        "historical_publication_verified": false,
+        "model_input_approved": false,
+        "betting_release": false
+      },
+      "team_mapping_status": "unique",
+      "expected_team_id": "1610612745"
+    },
+    {
+      "game_date_et": "2026-12-14",
+      "away": "NYK",
+      "home": "HOU",
+      "team": "HOU",
+      "section_index": 15,
+      "source_record_index": 2,
+      "name_candidate": "Sengun, Alperen",
+      "status": "Questionable",
+      "match": {
+        "player_id": "1630578",
+        "match_verified": true,
+        "match_status": "unique_exact_name_and_prior_team_reference",
+        "lookup_name": "alperen sengun",
+        "database_name": "Alperen Sengun",
+        "name_match_count": 1,
+        "candidate_player_ids": [
+          "1630578"
+        ],
+        "roster_as_of_date": "2026-12-13",
+        "roster_team_id": "1610612745",
+        "roster_cutoff_date_exclusive": "2026-12-14",
+        "normalization_policy": "NFKC; casefold; whitespace; typographic apostrophe/hyphen equivalents; periods removed. No accents, suffixes or name components removed; no fuzzy or nickname matching.",
+        "match_scope": "Supplied complete database catalog and supplied dated team references only.",
+        "reference_provenance_verified": false,
+        "historical_publication_verified": false,
+        "model_input_approved": false,
+        "betting_release": false
+      },
+      "team_mapping_status": "unique",
+      "expected_team_id": "1610612745"
+    },
+    {
+      "game_date_et": "2026-12-14",
+      "away": "NYK",
+      "home": "HOU",
+      "team": "HOU",
+      "section_index": 15,
+      "source_record_index": 3,
+      "name_candidate": "VanVleet, Fred",
+      "status": "Out",
+      "match": {
+        "player_id": "1627832",
+        "match_verified": true,
+        "match_status": "unique_exact_name_and_prior_team_reference",
+        "lookup_name": "fred vanvleet",
+        "database_name": "Fred VanVleet",
+        "name_match_count": 1,
+        "candidate_player_ids": [
+          "1627832"
+        ],
+        "roster_as_of_date": "2026-12-13",
+        "roster_team_id": "1610612745",
+        "roster_cutoff_date_exclusive": "2026-12-14",
+        "normalization_policy": "NFKC; casefold; whitespace; typographic apostrophe/hyphen equivalents; periods removed. No accents, suffixes or name components removed; no fuzzy or nickname matching.",
+        "match_scope": "Supplied complete database catalog and supplied dated team references only.",
+        "reference_provenance_verified": false,
+        "historical_publication_verified": false,
+        "model_input_approved": false,
+        "betting_release": false
+      },
+      "team_mapping_status": "unique",
+      "expected_team_id": "1610612745"
     },
     {
       "game_date_et": "2026-12-14",
@@ -3063,12 +3223,12 @@
       "expected_team_id": "1610612747"
     }
   ],
-  "record_count": 98,
-  "matched_records": 84,
+  "record_count": 103,
+  "matched_records": 89,
   "unmatched_records": 14,
   "all_reported_records_matched": false,
   "match_status_counts": {
-    "unique_exact_name_and_prior_team_reference": 83,
+    "unique_exact_name_and_prior_team_reference": 88,
     "ambiguous_name": 3,
     "parser_unresolved": 5,
     "name_not_found": 5,
@@ -3076,9 +3236,9 @@
     "unique_explicit_alias_and_prior_team_reference": 1
   },
   "unresolved_source_sections": 1,
-  "not_submitted_source_sections": 6,
-  "source_published_at_utc": "2026-12-14T18:45:00+00:00",
-  "parser_generated_at_utc": "2026-12-14T18:58:49.405414+00:00",
+  "not_submitted_source_sections": 5,
+  "source_published_at_utc": "2026-12-14T19:00:00+00:00",
+  "parser_generated_at_utc": "2026-12-14T19:02:13.204576+00:00",
   "historical_publication_verified": false,
   "player_level_assessment_complete": false,
   "model_input_approved": false,
@@ -3088,10 +3248,10 @@
     "Database matches use the exact policy from 5a and earlier dated team references; not independent identity-registry or historical publication verification.",
     "Resource limits reject the lookup instead of silently omitting records. No probabilities, injury weights or recommendations."
   ],
-  "source": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_01_45PM.pdf",
-  "source_pdf_sha256": "badeef075db05275842c4e37d4e9b412f6294e6a1acfd23708d7cee4c1c233e3",
-  "source_checked_at_utc": "2026-12-14T18:58:47.792509+00:00",
-  "raw_snapshot_sha256": "8e0b83422428613149dd882e94e85408604f6d481b78474a9022f2175bd65896",
-  "player_snapshot_sha256": "12675608fcf46a9bf2ffc0d3c9fb10248726c008372248439628cfe40bcb4e41",
+  "source": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_02_00PM.pdf",
+  "source_pdf_sha256": "75b09120145ff1d654ba96934f6d378be0c987d703a7cdc059e18c3ff48dd5e0",
+  "source_checked_at_utc": "2026-12-14T19:02:11.601571+00:00",
+  "raw_snapshot_sha256": "cd77e757e4263c0af85addd51b72ef4e63dd1708718f09287272a0be05d8db2e",
+  "player_snapshot_sha256": "a09a735d23723cac098bd625d773c5594ca7e91ee4b482019181c28fb38e5270",
   "player_report_linked": true
 }

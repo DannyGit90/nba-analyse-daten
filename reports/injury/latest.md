@@ -1,6 +1,6 @@
 # Automatischer offizieller Personalstand
 
-Pruefzeit UTC: 2026-12-14T18:58:47.792509+00:00
+Pruefzeit UTC: 2026-12-14T19:02:11.601571+00:00
 Erfassung: captured_raw
 Keine Personalkorrektur, Empfehlung oder Wettfreigabe.
 
@@ -8,8 +8,8 @@ Tagesbericht ergaenzt: True
 
 [Letzter gesicherter Stand, nicht als neuer Abruf zu verstehen](last_good.json)
 
-Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_01_45PM.pdf
-Berichtszeit UTC: 2026-12-14T18:45:00+00:00
+Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_02_00PM.pdf
+Berichtszeit UTC: 2026-12-14T19:00:00+00:00
 
 ## 2026-12-14 BKN@DET BKN
 Quellenstatus: reported_raw
@@ -553,6 +553,15 @@ League
 -
 On
 Assignment
+Jaquez
+Jr.,
+Jaime
+Out
+Injury/Illness
+-
+Left
+Ankle
+Inflammation
 Jones,
 Kam
 Out
@@ -563,11 +572,14 @@ Two-
 Way
 Kuzma,
 Kyle
-Questionable
+Out
 Injury/Illness
 -
 Right
 Adductor
+
+
+
 soreness
 Markovic,
 Bogoljub
@@ -577,13 +589,10 @@ League
 -
 On
 Assignment
-
-
-
 Trent
 Jr.,
 Gary
-Probable
+Available
 Injury/Illness
 -
 Left
@@ -612,7 +621,7 @@ Heel
 Bursitis
 Cisse,
 Moussa
-Questionable
+Probable
 Injury/Illness
 -
 Right
@@ -629,7 +638,7 @@ Knee
 Sprain
 Howard,
 Jett
-Questionable
+Doubtful
 G
 League
 -
@@ -645,7 +654,7 @@ Thumb
 Splint
 Lawal,
 Tobi
-Questionable
+Doubtful
 G
 League
 -
@@ -704,9 +713,42 @@ Athletic
 Pubalgia</pre>
 
 ## 2026-12-14 NYK@HOU HOU
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Copeland,
+Quadir
+Out
+G
+League
+-
+Two-
+Way
+Phillips,
+Julian
+Out
+G
+League
+-
+Two-
+Way
+Sengun,
+Alperen
+Questionable
+Injury/Illness
+-
+Illness
+
+
+
+VanVleet,
+Fred
+Out
+Injury/Illness
+-
+Right
+Knee
+Injury
+Management</pre>
 
 ## 2026-12-14 ATL@PHX ATL
 Quellenstatus: reported_raw
@@ -737,9 +779,6 @@ Injury/Illness
 Left
 Foot
 Fracture
-
-
-
 Johnson,
 Jalen
 Out
@@ -850,6 +889,9 @@ Injury/Illness
 Right
 Knee
 Arthroscopy
+
+
+
 Shannon
 Jr,
 Terrence
@@ -895,9 +937,6 @@ Injury/Illness
 Right
 Ankle
 Sprain
-
-
-
 Ingram,
 Harrison
 Out
