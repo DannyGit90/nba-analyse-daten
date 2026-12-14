@@ -1,11 +1,11 @@
 # Spieler-ID-Zuordnungen
 
-Verarbeitungszeit UTC: 2026-12-14T20:34:46.266498+00:00
+Verarbeitungszeit UTC: 2026-12-14T21:44:06.329098+00:00
 Ausfuehrung erfolgreich: True
 Datenbankabgleich, keine sportliche Bewertung und keine Wettfreigabe.
 
-Datensaetze: 103; zugeordnet: 89; offen: 14
-Ungeklaerte Quellabschnitte: 1; nicht eingereicht: 5
+Datensaetze: 110; zugeordnet: 95; offen: 15
+Ungeklaerte Quellabschnitte: 1; nicht eingereicht: 4
 [Quellen und Abgleichdetails](identities_latest.json) | [Spielerstatus](players_latest.md)
 
 | Spieltag ET / Partie / Team | Namenskandidat | Datenbankname | Spieler-ID (DB) | Abgleichstatus | Kaderdatum |
@@ -111,8 +111,15 @@ Ungeklaerte Quellabschnitte: 1; nicht eingereicht: 5
 | 2026-12-14 MIN UTA UTA | Green, Josh | Josh Green | 1630182 | unique_exact_name_and_prior_team_reference | 2026-12-13 |
 | 2026-12-14 MIN UTA UTA | Ingram, Harrison | Harrison Ingram | 1631127 | unique_exact_name_and_prior_team_reference | 2026-12-13 |
 | 2026-12-14 MIN UTA UTA | Jackson Jr., Jaren | Jaren Jackson Jr. | 1628991 | unique_exact_name_and_prior_team_reference | 2026-12-13 |
+| 2026-12-14 NOP LAL NOP | Dia, Malik | Malik Dia | 1643738 | unique_exact_name_and_prior_team_reference | 2026-12-13 |
+| 2026-12-14 NOP LAL NOP | Johnson, AJ | AJ Johnson | 1642358 | unique_exact_name_and_prior_team_reference | 2026-12-13 |
+| 2026-12-14 NOP LAL NOP | Mathurin, Bennedict | Bennedict Mathurin | 1631097 | unique_exact_name_and_prior_team_reference | 2026-12-13 |
+| 2026-12-14 NOP LAL NOP | Matkovic, Karlo | - | - | name_not_found | - |
+| 2026-12-14 NOP LAL NOP | Pierre Jr., Jaron | Jaron Pierre Jr. | 1643555 | unique_exact_name_and_prior_team_reference | 2026-12-13 |
+| 2026-12-14 NOP LAL NOP | Reese, Julian | Julian Reese | 1642882 | unique_exact_name_and_prior_team_reference | 2026-12-13 |
 | 2026-12-14 NOP LAL LAL | Doncic, Luka | - | - | ambiguous_name | - |
 | 2026-12-14 NOP LAL LAL | Grimes, Quentin | Quentin Grimes | 1629656 | unique_exact_name_and_prior_team_reference | 2026-12-13 |
+| 2026-12-14 NOP LAL LAL | James, Bronny | Bronny James | 1642355 | unique_exact_name_and_prior_team_reference | 2026-12-13 |
 
 Only named source records are matched, not all roster players. Missing source entries do not mean healthy.
 Database matches use the exact policy from 5a and earlier dated team references; not independent identity-registry or historical publication verification.

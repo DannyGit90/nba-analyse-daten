@@ -1,12 +1,12 @@
 {
   "schema": "personnel-records-v1",
-  "generated_at_utc": "2026-12-14T20:34:43.949797+00:00",
+  "generated_at_utc": "2026-12-14T21:44:03.884064+00:00",
   "execution_ok": true,
-  "source": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_03_30PM.pdf",
-  "source_checked_at_utc": "2026-12-14T20:34:43.239904+00:00",
-  "source_published_at_utc": "2026-12-14T20:30:00+00:00",
-  "source_retrieved_at_utc": "2026-12-14T20:34:43.239904+00:00",
-  "source_pdf_sha256": "108073d2e221da1e7c650bf9aac1540c2a1c4bcf2e3e684fbba5e8947efb5615",
+  "source": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_04_30PM.pdf",
+  "source_checked_at_utc": "2026-12-14T21:44:03.176161+00:00",
+  "source_published_at_utc": "2026-12-14T21:30:00+00:00",
+  "source_retrieved_at_utc": "2026-12-14T21:44:03.176161+00:00",
+  "source_pdf_sha256": "1fc7ac673bd0f09c4b7078216e3a9e66c799e693a09fdc4d59ddfc1389a585ff",
   "sections": [
     {
       "game_date_et": "2026-12-14",
@@ -1690,9 +1690,94 @@
       "away": "NOP",
       "home": "LAL",
       "team": "NOP",
-      "status": "not_submitted",
-      "raw_text": "NOT YET SUBMITTED",
-      "players": [],
+      "status": "reported_raw",
+      "raw_text": "Dia,\nMalik\nOut\nG\nLeague\n-\nTwo-\nWay\nJohnson,\nAJ\nOut\nG\nLeague\n-\nOn\nAssignment\nMathurin,\nBennedict\nOut\nInjury/Illness\n-\nLeft\nPlantar\nFasciitis\nMatkovic,\nKarlo\nOut\nInjury/Illness\n-\nLeft\nAchilles\nTendinitis\nPierre\nJr.,\nJaron\nOut\nG\nLeague\n-\nTwo-\nWay\nReese,\nJulian\nOut\nG\nLeague\n-\nTwo-\nWay",
+      "players": [
+        {
+          "name_candidate": "Dia, Malik",
+          "status": "Out",
+          "status_raw": "Out",
+          "reason_text": "G League -Two-Way",
+          "source_line_start": 1,
+          "source_status_line": 3,
+          "source_line_end": 8,
+          "raw_name_text": "Dia,\nMalik",
+          "raw_reason_text": "G\nLeague\n-\nTwo-\nWay",
+          "player_id": null,
+          "identity_verified": false,
+          "usable_for_identity_lookup": true
+        },
+        {
+          "name_candidate": "Johnson, AJ",
+          "status": "Out",
+          "status_raw": "Out",
+          "reason_text": "G League -On Assignment",
+          "source_line_start": 9,
+          "source_status_line": 11,
+          "source_line_end": 16,
+          "raw_name_text": "Johnson,\nAJ",
+          "raw_reason_text": "G\nLeague\n-\nOn\nAssignment",
+          "player_id": null,
+          "identity_verified": false,
+          "usable_for_identity_lookup": true
+        },
+        {
+          "name_candidate": "Mathurin, Bennedict",
+          "status": "Out",
+          "status_raw": "Out",
+          "reason_text": "Injury/Illness -Left Plantar Fasciitis",
+          "source_line_start": 17,
+          "source_status_line": 19,
+          "source_line_end": 24,
+          "raw_name_text": "Mathurin,\nBennedict",
+          "raw_reason_text": "Injury/Illness\n-\nLeft\nPlantar\nFasciitis",
+          "player_id": null,
+          "identity_verified": false,
+          "usable_for_identity_lookup": true
+        },
+        {
+          "name_candidate": "Matkovic, Karlo",
+          "status": "Out",
+          "status_raw": "Out",
+          "reason_text": "Injury/Illness -Left Achilles Tendinitis",
+          "source_line_start": 25,
+          "source_status_line": 27,
+          "source_line_end": 32,
+          "raw_name_text": "Matkovic,\nKarlo",
+          "raw_reason_text": "Injury/Illness\n-\nLeft\nAchilles\nTendinitis",
+          "player_id": null,
+          "identity_verified": false,
+          "usable_for_identity_lookup": true
+        },
+        {
+          "name_candidate": "Pierre Jr., Jaron",
+          "status": "Out",
+          "status_raw": "Out",
+          "reason_text": "G League -Two-Way",
+          "source_line_start": 33,
+          "source_status_line": 36,
+          "source_line_end": 41,
+          "raw_name_text": "Pierre\nJr.,\nJaron",
+          "raw_reason_text": "G\nLeague\n-\nTwo-\nWay",
+          "player_id": null,
+          "identity_verified": false,
+          "usable_for_identity_lookup": true
+        },
+        {
+          "name_candidate": "Reese, Julian",
+          "status": "Out",
+          "status_raw": "Out",
+          "reason_text": "G League -Two-Way",
+          "source_line_start": 42,
+          "source_status_line": 44,
+          "source_line_end": 49,
+          "raw_name_text": "Reese,\nJulian",
+          "raw_reason_text": "G\nLeague\n-\nTwo-\nWay",
+          "player_id": null,
+          "identity_verified": false,
+          "usable_for_identity_lookup": true
+        }
+      ],
       "errors": [],
       "parsing_complete": true,
       "player_level_assessment_complete": false
@@ -1703,7 +1788,7 @@
       "home": "LAL",
       "team": "LAL",
       "status": "reported_raw",
-      "raw_text": "Doncic,\nLuka\nOut\nInjury/Illness\n-\nRight\nCalf\nContusion\nGrimes,\nQuentin\nAvailable\nInjury/Illness\n-\nRight\nFinger\nSplint",
+      "raw_text": "Doncic,\nLuka\nOut\nInjury/Illness\n-\nRight\nCalf\nContusion\nGrimes,\nQuentin\nAvailable\nInjury/Illness\n-\nRight\nFinger\nSplint\nJames,\nBronny\nOut\nInjury/Illness\n-\nIllness",
       "players": [
         {
           "name_candidate": "Doncic, Luka",
@@ -1729,6 +1814,20 @@
           "source_line_end": 16,
           "raw_name_text": "Grimes,\nQuentin",
           "raw_reason_text": "Injury/Illness\n-\nRight\nFinger\nSplint",
+          "player_id": null,
+          "identity_verified": false,
+          "usable_for_identity_lookup": true
+        },
+        {
+          "name_candidate": "James, Bronny",
+          "status": "Out",
+          "status_raw": "Out",
+          "reason_text": "Injury/Illness -Illness",
+          "source_line_start": 17,
+          "source_status_line": 19,
+          "source_line_end": 22,
+          "raw_name_text": "James,\nBronny",
+          "raw_reason_text": "Injury/Illness\n-\nIllness",
           "player_id": null,
           "identity_verified": false,
           "usable_for_identity_lookup": true
@@ -1788,9 +1887,9 @@
     }
   ],
   "section_count": 26,
-  "player_record_count": 103,
+  "player_record_count": 110,
   "unresolved_section_count": 1,
-  "not_submitted_section_count": 5,
+  "not_submitted_section_count": 4,
   "parsing_complete": false,
   "identity_resolution_complete": false,
   "player_level_assessment_complete": false,
@@ -1800,6 +1899,6 @@
     "Parsing completeness is not roster coverage, verified identity, personal impact assessment or recommendation.",
     "Only statuses explicitly present in the official source are represented. An omitted player is not inferred healthy."
   ],
-  "source_snapshot_sha256": "218bf404106627191632bf8886a773cf756294d5020fb9988109b2f817dfe40a",
+  "source_snapshot_sha256": "3cb74d4e4caa46388efc1984c350b26d737c5a610e7f3ccb2eabbf3e0d5555c1",
   "raw_report_linked": true
 }

@@ -1,6 +1,6 @@
 # Automatischer offizieller Personalstand
 
-Pruefzeit UTC: 2026-12-14T20:34:43.239904+00:00
+Pruefzeit UTC: 2026-12-14T21:44:03.176161+00:00
 Erfassung: captured_raw
 Keine Personalkorrektur, Empfehlung oder Wettfreigabe.
 
@@ -8,8 +8,8 @@ Tagesbericht ergaenzt: True
 
 [Letzter gesicherter Stand, nicht als neuer Abruf zu verstehen](last_good.json)
 
-Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_03_30PM.pdf
-Berichtszeit UTC: 2026-12-14T20:30:00+00:00
+Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_04_30PM.pdf
+Berichtszeit UTC: 2026-12-14T21:30:00+00:00
 
 ## 2026-12-14 BKN@DET BKN
 Quellenstatus: reported_raw
@@ -956,9 +956,57 @@ MCL
 Tear</pre>
 
 ## 2026-12-14 NOP@LAL NOP
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Dia,
+Malik
+Out
+G
+League
+-
+Two-
+Way
+Johnson,
+AJ
+Out
+G
+League
+-
+On
+Assignment
+Mathurin,
+Bennedict
+Out
+Injury/Illness
+-
+Left
+Plantar
+Fasciitis
+Matkovic,
+Karlo
+Out
+Injury/Illness
+-
+Left
+Achilles
+Tendinitis
+Pierre
+Jr.,
+Jaron
+Out
+G
+League
+-
+Two-
+Way
+Reese,
+Julian
+Out
+G
+League
+-
+Two-
+Way</pre>
 
 ## 2026-12-14 NOP@LAL LAL
 Quellenstatus: reported_raw
@@ -978,7 +1026,13 @@ Injury/Illness
 -
 Right
 Finger
-Splint</pre>
+Splint
+James,
+Bronny
+Out
+Injury/Illness
+-
+Illness</pre>
 
 ## 2026-12-15 SAS@CLE SAS
 Quellenstatus: not_submitted
