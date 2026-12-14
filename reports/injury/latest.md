@@ -1,6 +1,6 @@
 # Automatischer offizieller Personalstand
 
-Pruefzeit UTC: 2026-12-14T02:38:57.939750+00:00
+Pruefzeit UTC: 2026-12-14T03:16:25.447755+00:00
 Erfassung: captured_raw
 Keine Personalkorrektur, Empfehlung oder Wettfreigabe.
 
@@ -8,8 +8,8 @@ Tagesbericht ergaenzt: True
 
 [Letzter gesicherter Stand, nicht als neuer Abruf zu verstehen](last_good.json)
 
-Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-13_09_30PM.pdf
-Berichtszeit UTC: 2026-12-14T02:30:00+00:00
+Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-13_10_15PM.pdf
+Berichtszeit UTC: 2026-12-14T03:15:00+00:00
 
 ## 2026-12-13 BOS@BKN BOS
 Quellenstatus: reported_raw
@@ -647,7 +647,9 @@ Out
 Injury/Illness
 -
 Right
-Hamstring
+Partially
+torn
+hamstring
 Wagner,
 Franz
 Out
@@ -725,6 +727,9 @@ Injury/Illness
 Right
 Foot
 Surgery
+
+
+
 George,
 Kyshawn
 Questionable
@@ -733,9 +738,6 @@ Injury/Illness
 Left
 Wrist
 Contusion
-
-
-
 Vukcevic,
 Tristan
 Out
@@ -868,6 +870,9 @@ Injury/Illness
 Left
 Toe
 soreness
+
+
+
 Larsson,
 Pelle
 Questionable
@@ -1009,7 +1014,15 @@ Splint</pre>
 ## 2026-12-14 NYK@HOU NYK
 Quellenstatus: reported_raw
 
-<pre>Clarkson,
+<pre>Brunson,
+Jalen
+Questionable
+Injury/Illness
+-
+Left
+Wrist
+Soreness
+Clarkson,
 Jordan
 Out
 Injury/Illness
@@ -1017,6 +1030,9 @@ Injury/Illness
 Right
 Plantar
 Fasciitis
+
+
+
 McBride,
 Miles
 Out
@@ -1169,6 +1185,9 @@ Injury/Illness
 -
 Right
 Knee
+
+
+
 Arthroscopy
 Shannon
 Jr,
@@ -1179,9 +1198,6 @@ Injury/Illness
 Left
 Wrist
 Contusion
-
-
-
 Zikarsky,
 Rocco
 Out

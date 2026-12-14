@@ -1,11 +1,11 @@
 # Strukturierte Spielerstatus-Daten
 
-Verarbeitungszeit UTC: 2026-12-14T02:38:58.964542+00:00
+Verarbeitungszeit UTC: 2026-12-14T03:16:26.227460+00:00
 Ausfuehrung erfolgreich: True
 Namenskandidaten ohne verifizierte Spieler-ID. Keine Rollenbewertung oder Wettfreigabe.
 
-Quellenzeit UTC: 2026-12-14T02:30:00+00:00
-Datensaetze: 132; ungeklaerte Abschnitte: 1
+Quellenzeit UTC: 2026-12-14T03:15:00+00:00
+Datensaetze: 133; ungeklaerte Abschnitte: 1
 [Vollstaendige Datensaetze und Originaltext](players_latest.json) | [Quellbericht](latest.json)
 
 ## 2026-12-13 BOS BKN BOS
@@ -180,7 +180,7 @@ Offene Parserbefunde: keine
 | Bitadze, Goga | Available | Injury/Illness -Face mask |
 | Isaac, Jonathan | Out | Injury/Illness -Left Knee Injury Management |
 | Nelson, Izaiyah | Out | Injury/Illness -Left Ankle injury recovery |
-| Penda, Noah | Out | Injury/Illness -Right Hamstring |
+| Penda, Noah | Out | Injury/Illness -Right Partially torn hamstring |
 | Wagner, Franz | Out | Injury/Illness -Left Ankle Sprain |
 
 ## 2026-12-14 TOR CHA TOR
@@ -295,6 +295,7 @@ Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Brunson, Jalen | Questionable | Injury/Illness -Left Wrist Soreness |
 | Clarkson, Jordan | Out | Injury/Illness -Right Plantar Fasciitis |
 | McBride, Miles | Out | Injury/Illness -Left Athletic Pubalgia |
 

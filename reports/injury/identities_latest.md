@@ -1,10 +1,10 @@
 # Spieler-ID-Zuordnungen
 
-Verarbeitungszeit UTC: 2026-12-14T02:39:01.079256+00:00
+Verarbeitungszeit UTC: 2026-12-14T03:16:27.925702+00:00
 Ausfuehrung erfolgreich: True
 Datenbankabgleich, keine sportliche Bewertung und keine Wettfreigabe.
 
-Datensaetze: 132; zugeordnet: 116; offen: 16
+Datensaetze: 133; zugeordnet: 117; offen: 16
 Ungeklaerte Quellabschnitte: 1; nicht eingereicht: 7
 [Quellen und Abgleichdetails](identities_latest.json) | [Spielerstatus](players_latest.md)
 
@@ -116,6 +116,7 @@ Ungeklaerte Quellabschnitte: 1; nicht eingereicht: 7
 | 2026-12-14 MIL DAL DAL | Lawal, Tobi | Tobi Lawal | 1643588 | unique_exact_name_and_prior_team_reference | 2026-12-12 |
 | 2026-12-14 MIL DAL DAL | Lively II, Dereck | Dereck Lively II | 1641726 | unique_exact_name_and_prior_team_reference | 2026-12-12 |
 | 2026-12-14 MIL DAL DAL | Martin, Caleb | Caleb Martin | 1628997 | unique_exact_name_and_prior_team_reference | 2026-12-12 |
+| 2026-12-14 NYK HOU NYK | Brunson, Jalen | Jalen Brunson | 1628973 | unique_exact_name_and_prior_team_reference | 2026-12-12 |
 | 2026-12-14 NYK HOU NYK | Clarkson, Jordan | Jordan Clarkson | 203903 | unique_exact_name_and_prior_team_reference | 2026-12-12 |
 | 2026-12-14 NYK HOU NYK | McBride, Miles | Miles McBride | 1630540 | unique_exact_name_and_prior_team_reference | 2026-12-12 |
 | 2026-12-14 ATL PHX ATL | Castro, Rafael | Rafael Castro | 1643572 | unique_exact_name_and_prior_team_reference | 2026-12-12 |
