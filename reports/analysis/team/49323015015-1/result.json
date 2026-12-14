@@ -1,0 +1,1184 @@
+{
+  "schema": "team-analysis-v1",
+  "generated_at_utc": "2026-12-14T15:33:27.328021+00:00",
+  "source_generated_at_utc": "2026-12-14T15:32:04.168815+00:00",
+  "protocol": "season-prior10-paper-v1",
+  "execution_ok": true,
+  "method": "Unweighted per-game source means; not possession-weighted, opponent-adjusted or independent validation. Last10 is a subset of season, not independent confirmation.",
+  "fixtures": [
+    {
+      "game_id": "0022600355",
+      "home": "CHA",
+      "away": "TOR",
+      "start_time_utc": "2026-12-15T00:00:00+00:00",
+      "status": "descriptive_team_analysis_only",
+      "teams": {
+        "home": {
+          "team": "CHA",
+          "team_id": "1610612766",
+          "season_games": 23,
+          "last10_games": 10,
+          "latest_game_date": "2026-12-12",
+          "rest_days": 1,
+          "means": {
+            "season": {
+              "off_rating": 107.45217391304348,
+              "def_rating": 115.26086956521739,
+              "pace": 94.9886956521739,
+              "net_rating": -7.80869565217391
+            },
+            "last10": {
+              "off_rating": 113.83999999999999,
+              "def_rating": 117.35999999999999,
+              "pace": 92.824,
+              "net_rating": -3.519999999999996
+            }
+          },
+          "last10_minus_season": {
+            "off_rating": 6.387826086956508,
+            "def_rating": 2.0991304347825945,
+            "pace": -2.1646956521739043,
+            "net_rating": 4.288695652173914
+          }
+        },
+        "away": {
+          "team": "TOR",
+          "team_id": "1610612761",
+          "season_games": 24,
+          "last10_games": 10,
+          "latest_game_date": "2026-12-13",
+          "rest_days": 0,
+          "means": {
+            "season": {
+              "off_rating": 116.14999999999999,
+              "def_rating": 114.7958333333333,
+              "pace": 97.33333333333333,
+              "net_rating": 1.3541666666666856
+            },
+            "last10": {
+              "off_rating": 119.03,
+              "def_rating": 115.89000000000001,
+              "pace": 95.7,
+              "net_rating": 3.1399999999999864
+            }
+          },
+          "last10_minus_season": {
+            "off_rating": 2.8800000000000097,
+            "def_rating": 1.094166666666709,
+            "pace": -1.6333333333333258,
+            "net_rating": 1.7858333333333007
+          }
+        }
+      },
+      "home_minus_away": {
+        "season": {
+          "off_rating": -8.69782608695651,
+          "def_rating": 0.4650362318840848,
+          "pace": -2.3446376811594263,
+          "net_rating": -9.162862318840595
+        },
+        "last10": {
+          "off_rating": -5.190000000000012,
+          "def_rating": 1.4699999999999704,
+          "pace": -2.8760000000000048,
+          "net_rating": -6.659999999999982
+        }
+      },
+      "findings": [
+        "Saison: CHA minus TOR: Offensivrating -8.698, Defensivrating +0.465, Nettorating -9.163, Pace -2.345. Beim Defensivrating ist niedriger guenstiger.",
+        "letzte Spiele: CHA minus TOR: Offensivrating -5.190, Defensivrating +1.470, Nettorating -6.660, Pace -2.876. Beim Defensivrating ist niedriger guenstiger.",
+        "CHA: letzte 10 gegen Saison (23 Spiele): Offensivrating +6.388, Defensivrating +2.099; Ruhetage 1.",
+        "TOR: letzte 10 gegen Saison (24 Spiele): Offensivrating +2.880, Defensivrating +1.094; Ruhetage 0.",
+        "Mindestens ein Team spielt laut Quelldaten an aufeinanderfolgenden Tagen; kein erfundener Punkteabschlag."
+      ],
+      "market_implications": {
+        "moneyline": "Deskriptiver Teamvergleich vorhanden; keine unabhaengige Siegchance nachgewiesen.",
+        "spread": "Nettorating-Differenz ist weder erwartete Siegmarge noch Handicap-Wahrscheinlichkeit.",
+        "total": "Pace und Effizienz getrennt ausgewiesen; kein Total oder Ueber/Unter-p aus Mittelwerten erfunden."
+      },
+      "missing": [
+        "current_personnel_and_replacement_roles",
+        "opponent_adjustment_and_schedule_strength",
+        "travel_and_home_away_splits",
+        "independent_line_probabilities",
+        "offer_bound_rules_and_price_assessment"
+      ],
+      "model_input_approved": false,
+      "betting_release": false,
+      "recommendation": null,
+      "context_path": "reports/chat/0022600355.json",
+      "context_sha256": "977a1806b042d329dbfab9c1d25e1c64664b07abe552c75cb3cd5bb0bee69b12"
+    },
+    {
+      "game_id": "0022600356",
+      "home": "DET",
+      "away": "BKN",
+      "start_time_utc": "2026-12-15T00:00:00+00:00",
+      "status": "descriptive_team_analysis_only",
+      "teams": {
+        "home": {
+          "team": "DET",
+          "team_id": "1610612765",
+          "season_games": 24,
+          "last10_games": 10,
+          "latest_game_date": "2026-12-13",
+          "rest_days": 0,
+          "means": {
+            "season": {
+              "off_rating": 112.74583333333334,
+              "def_rating": 108.2,
+              "pace": 97.32916666666667,
+              "net_rating": 4.545833333333334
+            },
+            "last10": {
+              "off_rating": 109.93999999999998,
+              "def_rating": 107.66000000000001,
+              "pace": 95.3,
+              "net_rating": 2.2799999999999727
+            }
+          },
+          "last10_minus_season": {
+            "off_rating": -2.8058333333333536,
+            "def_rating": -0.539999999999992,
+            "pace": -2.0291666666666686,
+            "net_rating": -2.2658333333333616
+          }
+        },
+        "away": {
+          "team": "BKN",
+          "team_id": "1610612751",
+          "season_games": 24,
+          "last10_games": 10,
+          "latest_game_date": "2026-12-13",
+          "rest_days": 0,
+          "means": {
+            "season": {
+              "off_rating": 112.45833333333331,
+              "def_rating": 118.2166666666667,
+              "pace": 97.94083333333333,
+              "net_rating": -5.758333333333383
+            },
+            "last10": {
+              "off_rating": 115.11000000000001,
+              "def_rating": 117.27000000000001,
+              "pace": 95.755,
+              "net_rating": -2.1599999999999966
+            }
+          },
+          "last10_minus_season": {
+            "off_rating": 2.6516666666666993,
+            "def_rating": -0.9466666666666868,
+            "pace": -2.185833333333335,
+            "net_rating": 3.598333333333386
+          }
+        }
+      },
+      "home_minus_away": {
+        "season": {
+          "off_rating": 0.28750000000002274,
+          "def_rating": -10.016666666666694,
+          "pace": -0.6116666666666646,
+          "net_rating": 10.304166666666717
+        },
+        "last10": {
+          "off_rating": -5.17000000000003,
+          "def_rating": -9.61,
+          "pace": -0.4549999999999983,
+          "net_rating": 4.439999999999969
+        }
+      },
+      "findings": [
+        "Saison: DET minus BKN: Offensivrating +0.288, Defensivrating -10.017, Nettorating +10.304, Pace -0.612. Beim Defensivrating ist niedriger guenstiger.",
+        "letzte Spiele: DET minus BKN: Offensivrating -5.170, Defensivrating -9.610, Nettorating +4.440, Pace -0.455. Beim Defensivrating ist niedriger guenstiger.",
+        "DET: letzte 10 gegen Saison (24 Spiele): Offensivrating -2.806, Defensivrating -0.540; Ruhetage 0.",
+        "BKN: letzte 10 gegen Saison (24 Spiele): Offensivrating +2.652, Defensivrating -0.947; Ruhetage 0.",
+        "Mindestens ein Team spielt laut Quelldaten an aufeinanderfolgenden Tagen; kein erfundener Punkteabschlag."
+      ],
+      "market_implications": {
+        "moneyline": "Deskriptiver Teamvergleich vorhanden; keine unabhaengige Siegchance nachgewiesen.",
+        "spread": "Nettorating-Differenz ist weder erwartete Siegmarge noch Handicap-Wahrscheinlichkeit.",
+        "total": "Pace und Effizienz getrennt ausgewiesen; kein Total oder Ueber/Unter-p aus Mittelwerten erfunden."
+      },
+      "missing": [
+        "current_personnel_and_replacement_roles",
+        "opponent_adjustment_and_schedule_strength",
+        "travel_and_home_away_splits",
+        "independent_line_probabilities",
+        "offer_bound_rules_and_price_assessment"
+      ],
+      "model_input_approved": false,
+      "betting_release": false,
+      "recommendation": null,
+      "context_path": "reports/chat/0022600356.json",
+      "context_sha256": "e2cb5d554de56022a2cee0ae216599a2dff142963829fb7803393cc4c7aeb80b"
+    },
+    {
+      "game_id": "0022600357",
+      "home": "ORL",
+      "away": "PHI",
+      "start_time_utc": "2026-12-15T00:00:00+00:00",
+      "status": "descriptive_team_analysis_only",
+      "teams": {
+        "home": {
+          "team": "ORL",
+          "team_id": "1610612753",
+          "season_games": 23,
+          "last10_games": 10,
+          "latest_game_date": "2026-12-12",
+          "rest_days": 1,
+          "means": {
+            "season": {
+              "off_rating": 111.8086956521739,
+              "def_rating": 111.97826086956522,
+              "pace": 96.72478260869566,
+              "net_rating": -0.16956521739132313
+            },
+            "last10": {
+              "off_rating": 113.49000000000001,
+              "def_rating": 110.79,
+              "pace": 94.85,
+              "net_rating": 2.700000000000003
+            }
+          },
+          "last10_minus_season": {
+            "off_rating": 1.6813043478261136,
+            "def_rating": -1.1882608695652124,
+            "pace": -1.8747826086956678,
+            "net_rating": 2.869565217391326
+          }
+        },
+        "away": {
+          "team": "PHI",
+          "team_id": "1610612755",
+          "season_games": 26,
+          "last10_games": 10,
+          "latest_game_date": "2026-12-12",
+          "rest_days": 1,
+          "means": {
+            "season": {
+              "off_rating": 112.75769230769232,
+              "def_rating": 113.06538461538463,
+              "pace": 98.86538461538461,
+              "net_rating": -0.3076923076923066
+            },
+            "last10": {
+              "off_rating": 109.91,
+              "def_rating": 114.77000000000001,
+              "pace": 97.25,
+              "net_rating": -4.860000000000014
+            }
+          },
+          "last10_minus_season": {
+            "off_rating": -2.847692307692327,
+            "def_rating": 1.70461538461538,
+            "pace": -1.6153846153846132,
+            "net_rating": -4.552307692307707
+          }
+        }
+      },
+      "home_minus_away": {
+        "season": {
+          "off_rating": -0.9489966555184282,
+          "def_rating": -1.0871237458194116,
+          "pace": -2.140602006688951,
+          "net_rating": 0.13812709030098347
+        },
+        "last10": {
+          "off_rating": 3.5800000000000125,
+          "def_rating": -3.980000000000004,
+          "pace": -2.4000000000000057,
+          "net_rating": 7.5600000000000165
+        }
+      },
+      "findings": [
+        "Saison: ORL minus PHI: Offensivrating -0.949, Defensivrating -1.087, Nettorating +0.138, Pace -2.141. Beim Defensivrating ist niedriger guenstiger.",
+        "letzte Spiele: ORL minus PHI: Offensivrating +3.580, Defensivrating -3.980, Nettorating +7.560, Pace -2.400. Beim Defensivrating ist niedriger guenstiger.",
+        "ORL: letzte 10 gegen Saison (23 Spiele): Offensivrating +1.681, Defensivrating -1.188; Ruhetage 1.",
+        "PHI: letzte 10 gegen Saison (26 Spiele): Offensivrating -2.848, Defensivrating +1.705; Ruhetage 1."
+      ],
+      "market_implications": {
+        "moneyline": "Deskriptiver Teamvergleich vorhanden; keine unabhaengige Siegchance nachgewiesen.",
+        "spread": "Nettorating-Differenz ist weder erwartete Siegmarge noch Handicap-Wahrscheinlichkeit.",
+        "total": "Pace und Effizienz getrennt ausgewiesen; kein Total oder Ueber/Unter-p aus Mittelwerten erfunden."
+      },
+      "missing": [
+        "current_personnel_and_replacement_roles",
+        "opponent_adjustment_and_schedule_strength",
+        "travel_and_home_away_splits",
+        "independent_line_probabilities",
+        "offer_bound_rules_and_price_assessment"
+      ],
+      "model_input_approved": false,
+      "betting_release": false,
+      "recommendation": null,
+      "context_path": "reports/chat/0022600357.json",
+      "context_sha256": "558d609857bd8caee280a0296b9d3ef11d66575ba3848d8d1259b07c6f350eae"
+    },
+    {
+      "game_id": "0022600358",
+      "home": "BOS",
+      "away": "WAS",
+      "start_time_utc": "2026-12-15T00:30:00+00:00",
+      "status": "descriptive_team_analysis_only",
+      "teams": {
+        "home": {
+          "team": "BOS",
+          "team_id": "1610612738",
+          "season_games": 25,
+          "last10_games": 10,
+          "latest_game_date": "2026-12-13",
+          "rest_days": 0,
+          "means": {
+            "season": {
+              "off_rating": 114.84800000000001,
+              "def_rating": 105.87199999999999,
+              "pace": 96.60119999999999,
+              "net_rating": 8.976000000000028
+            },
+            "last10": {
+              "off_rating": 111.66000000000001,
+              "def_rating": 105.59,
+              "pace": 96.4,
+              "net_rating": 6.070000000000007
+            }
+          },
+          "last10_minus_season": {
+            "off_rating": -3.1880000000000024,
+            "def_rating": -0.28199999999998226,
+            "pace": -0.20119999999998583,
+            "net_rating": -2.90600000000002
+          }
+        },
+        "away": {
+          "team": "WAS",
+          "team_id": "1610612764",
+          "season_games": 25,
+          "last10_games": 10,
+          "latest_game_date": "2026-12-12",
+          "rest_days": 1,
+          "means": {
+            "season": {
+              "off_rating": 109.72800000000001,
+              "def_rating": 115.94,
+              "pace": 98.376,
+              "net_rating": -6.211999999999989
+            },
+            "last10": {
+              "off_rating": 109.77000000000001,
+              "def_rating": 113.69999999999997,
+              "pace": 96.05,
+              "net_rating": -3.929999999999964
+            }
+          },
+          "last10_minus_season": {
+            "off_rating": 0.04200000000000159,
+            "def_rating": -2.2400000000000233,
+            "pace": -2.3260000000000076,
+            "net_rating": 2.282000000000025
+          }
+        }
+      },
+      "home_minus_away": {
+        "season": {
+          "off_rating": 5.1200000000000045,
+          "def_rating": -10.068000000000012,
+          "pace": -1.7748000000000133,
+          "net_rating": 15.188000000000017
+        },
+        "last10": {
+          "off_rating": 1.8900000000000006,
+          "def_rating": -8.109999999999971,
+          "pace": 0.3500000000000085,
+          "net_rating": 9.999999999999972
+        }
+      },
+      "findings": [
+        "Saison: BOS minus WAS: Offensivrating +5.120, Defensivrating -10.068, Nettorating +15.188, Pace -1.775. Beim Defensivrating ist niedriger guenstiger.",
+        "letzte Spiele: BOS minus WAS: Offensivrating +1.890, Defensivrating -8.110, Nettorating +10.000, Pace +0.350. Beim Defensivrating ist niedriger guenstiger.",
+        "BOS: letzte 10 gegen Saison (25 Spiele): Offensivrating -3.188, Defensivrating -0.282; Ruhetage 0.",
+        "WAS: letzte 10 gegen Saison (25 Spiele): Offensivrating +0.042, Defensivrating -2.240; Ruhetage 1.",
+        "Mindestens ein Team spielt laut Quelldaten an aufeinanderfolgenden Tagen; kein erfundener Punkteabschlag."
+      ],
+      "market_implications": {
+        "moneyline": "Deskriptiver Teamvergleich vorhanden; keine unabhaengige Siegchance nachgewiesen.",
+        "spread": "Nettorating-Differenz ist weder erwartete Siegmarge noch Handicap-Wahrscheinlichkeit.",
+        "total": "Pace und Effizienz getrennt ausgewiesen; kein Total oder Ueber/Unter-p aus Mittelwerten erfunden."
+      },
+      "missing": [
+        "current_personnel_and_replacement_roles",
+        "opponent_adjustment_and_schedule_strength",
+        "travel_and_home_away_splits",
+        "independent_line_probabilities",
+        "offer_bound_rules_and_price_assessment"
+      ],
+      "model_input_approved": false,
+      "betting_release": false,
+      "recommendation": null,
+      "context_path": "reports/chat/0022600358.json",
+      "context_sha256": "3859f808c88cee24ae3325f66cf51b0533af20444a9ea5f49dc7c1bee155ea73"
+    },
+    {
+      "game_id": "0022600359",
+      "home": "CHI",
+      "away": "MIA",
+      "start_time_utc": "2026-12-15T01:00:00+00:00",
+      "status": "descriptive_team_analysis_only",
+      "teams": {
+        "home": {
+          "team": "CHI",
+          "team_id": "1610612741",
+          "season_games": 24,
+          "last10_games": 10,
+          "latest_game_date": "2026-12-13",
+          "rest_days": 0,
+          "means": {
+            "season": {
+              "off_rating": 112.25833333333334,
+              "def_rating": 117.49166666666669,
+              "pace": 100.96375,
+              "net_rating": -5.2333333333333485
+            },
+            "last10": {
+              "off_rating": 113.25,
+              "def_rating": 114.88999999999999,
+              "pace": 97.003,
+              "net_rating": -1.6399999999999864
+            }
+          },
+          "last10_minus_season": {
+            "off_rating": 0.99166666666666,
+            "def_rating": -2.601666666666702,
+            "pace": -3.9607500000000044,
+            "net_rating": 3.593333333333362
+          }
+        },
+        "away": {
+          "team": "MIA",
+          "team_id": "1610612748",
+          "season_games": 24,
+          "last10_games": 10,
+          "latest_game_date": "2026-12-12",
+          "rest_days": 1,
+          "means": {
+            "season": {
+              "off_rating": 116.825,
+              "def_rating": 114.5166666666667,
+              "pace": 101.20958333333333,
+              "net_rating": 2.3083333333333087
+            },
+            "last10": {
+              "off_rating": 117.58,
+              "def_rating": 112.11999999999998,
+              "pace": 100.15,
+              "net_rating": 5.460000000000022
+            }
+          },
+          "last10_minus_season": {
+            "off_rating": 0.7549999999999955,
+            "def_rating": -2.396666666666718,
+            "pace": -1.0595833333333218,
+            "net_rating": 3.1516666666667135
+          }
+        }
+      },
+      "home_minus_away": {
+        "season": {
+          "off_rating": -4.566666666666663,
+          "def_rating": 2.9749999999999943,
+          "pace": -0.2458333333333229,
+          "net_rating": -7.541666666666657
+        },
+        "last10": {
+          "off_rating": -4.329999999999998,
+          "def_rating": 2.7700000000000102,
+          "pace": -3.1470000000000056,
+          "net_rating": -7.1000000000000085
+        }
+      },
+      "findings": [
+        "Saison: CHI minus MIA: Offensivrating -4.567, Defensivrating +2.975, Nettorating -7.542, Pace -0.246. Beim Defensivrating ist niedriger guenstiger.",
+        "letzte Spiele: CHI minus MIA: Offensivrating -4.330, Defensivrating +2.770, Nettorating -7.100, Pace -3.147. Beim Defensivrating ist niedriger guenstiger.",
+        "CHI: letzte 10 gegen Saison (24 Spiele): Offensivrating +0.992, Defensivrating -2.602; Ruhetage 0.",
+        "MIA: letzte 10 gegen Saison (24 Spiele): Offensivrating +0.755, Defensivrating -2.397; Ruhetage 1.",
+        "Mindestens ein Team spielt laut Quelldaten an aufeinanderfolgenden Tagen; kein erfundener Punkteabschlag."
+      ],
+      "market_implications": {
+        "moneyline": "Deskriptiver Teamvergleich vorhanden; keine unabhaengige Siegchance nachgewiesen.",
+        "spread": "Nettorating-Differenz ist weder erwartete Siegmarge noch Handicap-Wahrscheinlichkeit.",
+        "total": "Pace und Effizienz getrennt ausgewiesen; kein Total oder Ueber/Unter-p aus Mittelwerten erfunden."
+      },
+      "missing": [
+        "current_personnel_and_replacement_roles",
+        "opponent_adjustment_and_schedule_strength",
+        "travel_and_home_away_splits",
+        "independent_line_probabilities",
+        "offer_bound_rules_and_price_assessment"
+      ],
+      "model_input_approved": false,
+      "betting_release": false,
+      "recommendation": null,
+      "context_path": "reports/chat/0022600359.json",
+      "context_sha256": "d8da7fa1c057f6f9645c85dbb0adc2721b6939db2234a6c3fc7de334858eb5bc"
+    },
+    {
+      "game_id": "0022600360",
+      "home": "DAL",
+      "away": "MIL",
+      "start_time_utc": "2026-12-15T01:00:00+00:00",
+      "status": "descriptive_team_analysis_only",
+      "teams": {
+        "home": {
+          "team": "DAL",
+          "team_id": "1610612742",
+          "season_games": 23,
+          "last10_games": 10,
+          "latest_game_date": "2026-12-10",
+          "rest_days": 3,
+          "means": {
+            "season": {
+              "off_rating": 112.9,
+              "def_rating": 112.3695652173913,
+              "pace": 99.73913043478261,
+              "net_rating": 0.5304347826087081
+            },
+            "last10": {
+              "off_rating": 112.96999999999998,
+              "def_rating": 111.86999999999998,
+              "pace": 98.7,
+              "net_rating": 1.1000000000000085
+            }
+          },
+          "last10_minus_season": {
+            "off_rating": 0.06999999999997897,
+            "def_rating": -0.4995652173913214,
+            "pace": -1.0391304347826065,
+            "net_rating": 0.5695652173913004
+          }
+        },
+        "away": {
+          "team": "MIL",
+          "team_id": "1610612749",
+          "season_games": 26,
+          "last10_games": 10,
+          "latest_game_date": "2026-12-12",
+          "rest_days": 1,
+          "means": {
+            "season": {
+              "off_rating": 109.58846153846154,
+              "def_rating": 120.22307692307693,
+              "pace": 100.48076923076923,
+              "net_rating": -10.634615384615387
+            },
+            "last10": {
+              "off_rating": 114.19999999999997,
+              "def_rating": 120.95,
+              "pace": 99.35,
+              "net_rating": -6.750000000000028
+            }
+          },
+          "last10_minus_season": {
+            "off_rating": 4.61153846153843,
+            "def_rating": 0.7269230769230717,
+            "pace": -1.130769230769232,
+            "net_rating": 3.8846153846153584
+          }
+        }
+      },
+      "home_minus_away": {
+        "season": {
+          "off_rating": 3.3115384615384613,
+          "def_rating": -7.853511705685634,
+          "pace": -0.7416387959866171,
+          "net_rating": 11.165050167224095
+        },
+        "last10": {
+          "off_rating": -1.2299999999999898,
+          "def_rating": -9.080000000000027,
+          "pace": -0.6499999999999915,
+          "net_rating": 7.850000000000037
+        }
+      },
+      "findings": [
+        "Saison: DAL minus MIL: Offensivrating +3.312, Defensivrating -7.854, Nettorating +11.165, Pace -0.742. Beim Defensivrating ist niedriger guenstiger.",
+        "letzte Spiele: DAL minus MIL: Offensivrating -1.230, Defensivrating -9.080, Nettorating +7.850, Pace -0.650. Beim Defensivrating ist niedriger guenstiger.",
+        "DAL: letzte 10 gegen Saison (23 Spiele): Offensivrating +0.070, Defensivrating -0.500; Ruhetage 3.",
+        "MIL: letzte 10 gegen Saison (26 Spiele): Offensivrating +4.612, Defensivrating +0.727; Ruhetage 1."
+      ],
+      "market_implications": {
+        "moneyline": "Deskriptiver Teamvergleich vorhanden; keine unabhaengige Siegchance nachgewiesen.",
+        "spread": "Nettorating-Differenz ist weder erwartete Siegmarge noch Handicap-Wahrscheinlichkeit.",
+        "total": "Pace und Effizienz getrennt ausgewiesen; kein Total oder Ueber/Unter-p aus Mittelwerten erfunden."
+      },
+      "missing": [
+        "current_personnel_and_replacement_roles",
+        "opponent_adjustment_and_schedule_strength",
+        "travel_and_home_away_splits",
+        "independent_line_probabilities",
+        "offer_bound_rules_and_price_assessment"
+      ],
+      "model_input_approved": false,
+      "betting_release": false,
+      "recommendation": null,
+      "context_path": "reports/chat/0022600360.json",
+      "context_sha256": "b81f7b7bd6473eed996b9e75d213c204bff9a5956e1b9df7920af0de67fcf6a2"
+    },
+    {
+      "game_id": "0022600361",
+      "home": "MEM",
+      "away": "GSW",
+      "start_time_utc": "2026-12-15T01:00:00+00:00",
+      "status": "descriptive_team_analysis_only",
+      "teams": {
+        "home": {
+          "team": "MEM",
+          "team_id": "1610612763",
+          "season_games": 26,
+          "last10_games": 10,
+          "latest_game_date": "2026-12-12",
+          "rest_days": 1,
+          "means": {
+            "season": {
+              "off_rating": 116.6846153846154,
+              "def_rating": 109.57307692307691,
+              "pace": 98.51,
+              "net_rating": 7.111538461538487
+            },
+            "last10": {
+              "off_rating": 109.22,
+              "def_rating": 106.55999999999999,
+              "pace": 96.1,
+              "net_rating": 2.660000000000011
+            }
+          },
+          "last10_minus_season": {
+            "off_rating": -7.464615384615399,
+            "def_rating": -3.013076923076923,
+            "pace": -2.410000000000011,
+            "net_rating": -4.451538461538476
+          }
+        },
+        "away": {
+          "team": "GSW",
+          "team_id": "1610612744",
+          "season_games": 24,
+          "last10_games": 10,
+          "latest_game_date": "2026-12-12",
+          "rest_days": 1,
+          "means": {
+            "season": {
+              "off_rating": 113.17916666666667,
+              "def_rating": 112.59166666666664,
+              "pace": 99.15291666666667,
+              "net_rating": 0.5875000000000341
+            },
+            "last10": {
+              "off_rating": 111.05999999999999,
+              "def_rating": 112.94000000000001,
+              "pace": 98.55,
+              "net_rating": -1.8800000000000239
+            }
+          },
+          "last10_minus_season": {
+            "off_rating": -2.119166666666686,
+            "def_rating": 0.3483333333333718,
+            "pace": -0.6029166666666725,
+            "net_rating": -2.467500000000058
+          }
+        }
+      },
+      "home_minus_away": {
+        "season": {
+          "off_rating": 3.505448717948724,
+          "def_rating": -3.018589743589729,
+          "pace": -0.6429166666666646,
+          "net_rating": 6.524038461538453
+        },
+        "last10": {
+          "off_rating": -1.8399999999999892,
+          "def_rating": -6.380000000000024,
+          "pace": -2.450000000000003,
+          "net_rating": 4.540000000000035
+        }
+      },
+      "findings": [
+        "Saison: MEM minus GSW: Offensivrating +3.505, Defensivrating -3.019, Nettorating +6.524, Pace -0.643. Beim Defensivrating ist niedriger guenstiger.",
+        "letzte Spiele: MEM minus GSW: Offensivrating -1.840, Defensivrating -6.380, Nettorating +4.540, Pace -2.450. Beim Defensivrating ist niedriger guenstiger.",
+        "MEM: letzte 10 gegen Saison (26 Spiele): Offensivrating -7.465, Defensivrating -3.013; Ruhetage 1.",
+        "GSW: letzte 10 gegen Saison (24 Spiele): Offensivrating -2.119, Defensivrating +0.348; Ruhetage 1."
+      ],
+      "market_implications": {
+        "moneyline": "Deskriptiver Teamvergleich vorhanden; keine unabhaengige Siegchance nachgewiesen.",
+        "spread": "Nettorating-Differenz ist weder erwartete Siegmarge noch Handicap-Wahrscheinlichkeit.",
+        "total": "Pace und Effizienz getrennt ausgewiesen; kein Total oder Ueber/Unter-p aus Mittelwerten erfunden."
+      },
+      "missing": [
+        "current_personnel_and_replacement_roles",
+        "opponent_adjustment_and_schedule_strength",
+        "travel_and_home_away_splits",
+        "independent_line_probabilities",
+        "offer_bound_rules_and_price_assessment"
+      ],
+      "model_input_approved": false,
+      "betting_release": false,
+      "recommendation": null,
+      "context_path": "reports/chat/0022600361.json",
+      "context_sha256": "b8f318b1d92944be46fd2f6df26e57e939bb9813e0eb6509e01c05cf504a9e45"
+    },
+    {
+      "game_id": "0022600362",
+      "home": "HOU",
+      "away": "NYK",
+      "start_time_utc": "2026-12-15T01:30:00+00:00",
+      "status": "descriptive_team_analysis_only",
+      "teams": {
+        "home": {
+          "team": "HOU",
+          "team_id": "1610612745",
+          "season_games": 25,
+          "last10_games": 10,
+          "latest_game_date": "2026-12-13",
+          "rest_days": 0,
+          "means": {
+            "season": {
+              "off_rating": 121.71199999999999,
+              "def_rating": 112.572,
+              "pace": 97.2,
+              "net_rating": 9.139999999999986
+            },
+            "last10": {
+              "off_rating": 123.1,
+              "def_rating": 112.97,
+              "pace": 96.75,
+              "net_rating": 10.129999999999995
+            }
+          },
+          "last10_minus_season": {
+            "off_rating": 1.3880000000000052,
+            "def_rating": 0.39799999999999613,
+            "pace": -0.45000000000000284,
+            "net_rating": 0.9900000000000091
+          }
+        },
+        "away": {
+          "team": "NYK",
+          "team_id": "1610612752",
+          "season_games": 25,
+          "last10_games": 10,
+          "latest_game_date": "2026-12-12",
+          "rest_days": 1,
+          "means": {
+            "season": {
+              "off_rating": 114.16799999999999,
+              "def_rating": 111.10400000000003,
+              "pace": 95.34,
+              "net_rating": 3.0639999999999645
+            },
+            "last10": {
+              "off_rating": 113.81999999999998,
+              "def_rating": 114.72999999999999,
+              "pace": 95.9,
+              "net_rating": -0.9100000000000108
+            }
+          },
+          "last10_minus_season": {
+            "off_rating": -0.3480000000000132,
+            "def_rating": 3.625999999999962,
+            "pace": 0.5600000000000023,
+            "net_rating": -3.9739999999999753
+          }
+        }
+      },
+      "home_minus_away": {
+        "season": {
+          "off_rating": 7.543999999999997,
+          "def_rating": 1.467999999999975,
+          "pace": 1.8599999999999994,
+          "net_rating": 6.076000000000022
+        },
+        "last10": {
+          "off_rating": 9.280000000000015,
+          "def_rating": -1.759999999999991,
+          "pace": 0.8499999999999943,
+          "net_rating": 11.040000000000006
+        }
+      },
+      "findings": [
+        "Saison: HOU minus NYK: Offensivrating +7.544, Defensivrating +1.468, Nettorating +6.076, Pace +1.860. Beim Defensivrating ist niedriger guenstiger.",
+        "letzte Spiele: HOU minus NYK: Offensivrating +9.280, Defensivrating -1.760, Nettorating +11.040, Pace +0.850. Beim Defensivrating ist niedriger guenstiger.",
+        "HOU: letzte 10 gegen Saison (25 Spiele): Offensivrating +1.388, Defensivrating +0.398; Ruhetage 0.",
+        "NYK: letzte 10 gegen Saison (25 Spiele): Offensivrating -0.348, Defensivrating +3.626; Ruhetage 1.",
+        "Mindestens ein Team spielt laut Quelldaten an aufeinanderfolgenden Tagen; kein erfundener Punkteabschlag."
+      ],
+      "market_implications": {
+        "moneyline": "Deskriptiver Teamvergleich vorhanden; keine unabhaengige Siegchance nachgewiesen.",
+        "spread": "Nettorating-Differenz ist weder erwartete Siegmarge noch Handicap-Wahrscheinlichkeit.",
+        "total": "Pace und Effizienz getrennt ausgewiesen; kein Total oder Ueber/Unter-p aus Mittelwerten erfunden."
+      },
+      "missing": [
+        "current_personnel_and_replacement_roles",
+        "opponent_adjustment_and_schedule_strength",
+        "travel_and_home_away_splits",
+        "independent_line_probabilities",
+        "offer_bound_rules_and_price_assessment"
+      ],
+      "model_input_approved": false,
+      "betting_release": false,
+      "recommendation": null,
+      "context_path": "reports/chat/0022600362.json",
+      "context_sha256": "206b12f67f2c9ccd0f64b7a64695dbb639a7c0a58094f5e3efc59720b0d8a599"
+    },
+    {
+      "game_id": "0022600363",
+      "home": "PHX",
+      "away": "ATL",
+      "start_time_utc": "2026-12-15T02:00:00+00:00",
+      "status": "descriptive_team_analysis_only",
+      "teams": {
+        "home": {
+          "team": "PHX",
+          "team_id": "1610612756",
+          "season_games": 24,
+          "last10_games": 10,
+          "latest_game_date": "2026-12-12",
+          "rest_days": 1,
+          "means": {
+            "season": {
+              "off_rating": 114.375,
+              "def_rating": 117.075,
+              "pace": 97.71333333333332,
+              "net_rating": -2.700000000000003
+            },
+            "last10": {
+              "off_rating": 113.0,
+              "def_rating": 117.50000000000003,
+              "pace": 96.062,
+              "net_rating": -4.500000000000028
+            }
+          },
+          "last10_minus_season": {
+            "off_rating": -1.375,
+            "def_rating": 0.4250000000000256,
+            "pace": -1.6513333333333264,
+            "net_rating": -1.8000000000000256
+          }
+        },
+        "away": {
+          "team": "ATL",
+          "team_id": "1610612737",
+          "season_games": 24,
+          "last10_games": 10,
+          "latest_game_date": "2026-12-12",
+          "rest_days": 1,
+          "means": {
+            "season": {
+              "off_rating": 112.05,
+              "def_rating": 109.24999999999999,
+              "pace": 101.64999999999999,
+              "net_rating": 2.8000000000000114
+            },
+            "last10": {
+              "off_rating": 110.84,
+              "def_rating": 106.83,
+              "pace": 98.8,
+              "net_rating": 4.010000000000005
+            }
+          },
+          "last10_minus_season": {
+            "off_rating": -1.2099999999999937,
+            "def_rating": -2.4199999999999875,
+            "pace": -2.8499999999999943,
+            "net_rating": 1.2099999999999937
+          }
+        }
+      },
+      "home_minus_away": {
+        "season": {
+          "off_rating": 2.325000000000003,
+          "def_rating": 7.825000000000017,
+          "pace": -3.9366666666666674,
+          "net_rating": -5.500000000000014
+        },
+        "last10": {
+          "off_rating": 2.1599999999999966,
+          "def_rating": 10.67000000000003,
+          "pace": -2.7379999999999995,
+          "net_rating": -8.510000000000034
+        }
+      },
+      "findings": [
+        "Saison: PHX minus ATL: Offensivrating +2.325, Defensivrating +7.825, Nettorating -5.500, Pace -3.937. Beim Defensivrating ist niedriger guenstiger.",
+        "letzte Spiele: PHX minus ATL: Offensivrating +2.160, Defensivrating +10.670, Nettorating -8.510, Pace -2.738. Beim Defensivrating ist niedriger guenstiger.",
+        "PHX: letzte 10 gegen Saison (24 Spiele): Offensivrating -1.375, Defensivrating +0.425; Ruhetage 1.",
+        "ATL: letzte 10 gegen Saison (24 Spiele): Offensivrating -1.210, Defensivrating -2.420; Ruhetage 1."
+      ],
+      "market_implications": {
+        "moneyline": "Deskriptiver Teamvergleich vorhanden; keine unabhaengige Siegchance nachgewiesen.",
+        "spread": "Nettorating-Differenz ist weder erwartete Siegmarge noch Handicap-Wahrscheinlichkeit.",
+        "total": "Pace und Effizienz getrennt ausgewiesen; kein Total oder Ueber/Unter-p aus Mittelwerten erfunden."
+      },
+      "missing": [
+        "current_personnel_and_replacement_roles",
+        "opponent_adjustment_and_schedule_strength",
+        "travel_and_home_away_splits",
+        "independent_line_probabilities",
+        "offer_bound_rules_and_price_assessment"
+      ],
+      "model_input_approved": false,
+      "betting_release": false,
+      "recommendation": null,
+      "context_path": "reports/chat/0022600363.json",
+      "context_sha256": "d558bdde50a9dd62f1a0c30bf36dfe31cb78cfe3a9e4329354f42371e6000648"
+    },
+    {
+      "game_id": "0022600364",
+      "home": "UTA",
+      "away": "MIN",
+      "start_time_utc": "2026-12-15T02:00:00+00:00",
+      "status": "descriptive_team_analysis_only",
+      "teams": {
+        "home": {
+          "team": "UTA",
+          "team_id": "1610612762",
+          "season_games": 26,
+          "last10_games": 10,
+          "latest_game_date": "2026-12-12",
+          "rest_days": 1,
+          "means": {
+            "season": {
+              "off_rating": 109.05769230769232,
+              "def_rating": 114.61538461538466,
+              "pace": 100.40499999999999,
+              "net_rating": -5.557692307692335
+            },
+            "last10": {
+              "off_rating": 112.03999999999999,
+              "def_rating": 114.59,
+              "pace": 100.75,
+              "net_rating": -2.5500000000000114
+            }
+          },
+          "last10_minus_season": {
+            "off_rating": 2.9823076923076712,
+            "def_rating": -0.02538461538465242,
+            "pace": 0.3450000000000131,
+            "net_rating": 3.0076923076923237
+          }
+        },
+        "away": {
+          "team": "MIN",
+          "team_id": "1610612750",
+          "season_games": 26,
+          "last10_games": 10,
+          "latest_game_date": "2026-12-12",
+          "rest_days": 1,
+          "means": {
+            "season": {
+              "off_rating": 115.06923076923076,
+              "def_rating": 106.25769230769232,
+              "pace": 100.26846153846154,
+              "net_rating": 8.811538461538433
+            },
+            "last10": {
+              "off_rating": 116.85,
+              "def_rating": 109.63,
+              "pace": 99.35,
+              "net_rating": 7.219999999999999
+            }
+          },
+          "last10_minus_season": {
+            "off_rating": 1.7807692307692378,
+            "def_rating": 3.372307692307672,
+            "pace": -0.9184615384615427,
+            "net_rating": -1.591538461538434
+          }
+        }
+      },
+      "home_minus_away": {
+        "season": {
+          "off_rating": -6.011538461538436,
+          "def_rating": 8.357692307692332,
+          "pace": 0.13653846153844995,
+          "net_rating": -14.369230769230768
+        },
+        "last10": {
+          "off_rating": -4.810000000000002,
+          "def_rating": 4.960000000000008,
+          "pace": 1.4000000000000057,
+          "net_rating": -9.77000000000001
+        }
+      },
+      "findings": [
+        "Saison: UTA minus MIN: Offensivrating -6.012, Defensivrating +8.358, Nettorating -14.369, Pace +0.137. Beim Defensivrating ist niedriger guenstiger.",
+        "letzte Spiele: UTA minus MIN: Offensivrating -4.810, Defensivrating +4.960, Nettorating -9.770, Pace +1.400. Beim Defensivrating ist niedriger guenstiger.",
+        "UTA: letzte 10 gegen Saison (26 Spiele): Offensivrating +2.982, Defensivrating -0.025; Ruhetage 1.",
+        "MIN: letzte 10 gegen Saison (26 Spiele): Offensivrating +1.781, Defensivrating +3.372; Ruhetage 1."
+      ],
+      "market_implications": {
+        "moneyline": "Deskriptiver Teamvergleich vorhanden; keine unabhaengige Siegchance nachgewiesen.",
+        "spread": "Nettorating-Differenz ist weder erwartete Siegmarge noch Handicap-Wahrscheinlichkeit.",
+        "total": "Pace und Effizienz getrennt ausgewiesen; kein Total oder Ueber/Unter-p aus Mittelwerten erfunden."
+      },
+      "missing": [
+        "current_personnel_and_replacement_roles",
+        "opponent_adjustment_and_schedule_strength",
+        "travel_and_home_away_splits",
+        "independent_line_probabilities",
+        "offer_bound_rules_and_price_assessment"
+      ],
+      "model_input_approved": false,
+      "betting_release": false,
+      "recommendation": null,
+      "context_path": "reports/chat/0022600364.json",
+      "context_sha256": "45ad3b265420bcfb6b9e0d8b90695cdcde2c40595dd8f98d28734810acb48e49"
+    },
+    {
+      "game_id": "0022600365",
+      "home": "LAL",
+      "away": "NOP",
+      "start_time_utc": "2026-12-15T03:00:00+00:00",
+      "status": "descriptive_team_analysis_only",
+      "teams": {
+        "home": {
+          "team": "LAL",
+          "team_id": "1610612747",
+          "season_games": 24,
+          "last10_games": 10,
+          "latest_game_date": "2026-12-10",
+          "rest_days": 3,
+          "means": {
+            "season": {
+              "off_rating": 117.63333333333337,
+              "def_rating": 112.10833333333335,
+              "pace": 99.38499999999999,
+              "net_rating": 5.52500000000002
+            },
+            "last10": {
+              "off_rating": 111.60999999999999,
+              "def_rating": 109.49000000000001,
+              "pace": 97.624,
+              "net_rating": 2.119999999999976
+            }
+          },
+          "last10_minus_season": {
+            "off_rating": -6.023333333333383,
+            "def_rating": -2.6183333333333394,
+            "pace": -1.7609999999999957,
+            "net_rating": -3.4050000000000438
+          }
+        },
+        "away": {
+          "team": "NOP",
+          "team_id": "1610612740",
+          "season_games": 26,
+          "last10_games": 10,
+          "latest_game_date": "2026-12-13",
+          "rest_days": 0,
+          "means": {
+            "season": {
+              "off_rating": 111.43846153846155,
+              "def_rating": 117.05384615384614,
+              "pace": 100.88884615384616,
+              "net_rating": -5.615384615384585
+            },
+            "last10": {
+              "off_rating": 111.24000000000001,
+              "def_rating": 113.77000000000001,
+              "pace": 100.217,
+              "net_rating": -2.530000000000001
+            }
+          },
+          "last10_minus_season": {
+            "off_rating": -0.1984615384615438,
+            "def_rating": -3.2838461538461274,
+            "pace": -0.6718461538461611,
+            "net_rating": 3.0853846153845836
+          }
+        }
+      },
+      "home_minus_away": {
+        "season": {
+          "off_rating": 6.1948717948718155,
+          "def_rating": -4.945512820512789,
+          "pace": -1.503846153846169,
+          "net_rating": 11.140384615384605
+        },
+        "last10": {
+          "off_rating": 0.3699999999999761,
+          "def_rating": -4.280000000000001,
+          "pace": -2.5930000000000035,
+          "net_rating": 4.649999999999977
+        }
+      },
+      "findings": [
+        "Saison: LAL minus NOP: Offensivrating +6.195, Defensivrating -4.946, Nettorating +11.140, Pace -1.504. Beim Defensivrating ist niedriger guenstiger.",
+        "letzte Spiele: LAL minus NOP: Offensivrating +0.370, Defensivrating -4.280, Nettorating +4.650, Pace -2.593. Beim Defensivrating ist niedriger guenstiger.",
+        "LAL: letzte 10 gegen Saison (24 Spiele): Offensivrating -6.023, Defensivrating -2.618; Ruhetage 3.",
+        "NOP: letzte 10 gegen Saison (26 Spiele): Offensivrating -0.198, Defensivrating -3.284; Ruhetage 0.",
+        "Mindestens ein Team spielt laut Quelldaten an aufeinanderfolgenden Tagen; kein erfundener Punkteabschlag."
+      ],
+      "market_implications": {
+        "moneyline": "Deskriptiver Teamvergleich vorhanden; keine unabhaengige Siegchance nachgewiesen.",
+        "spread": "Nettorating-Differenz ist weder erwartete Siegmarge noch Handicap-Wahrscheinlichkeit.",
+        "total": "Pace und Effizienz getrennt ausgewiesen; kein Total oder Ueber/Unter-p aus Mittelwerten erfunden."
+      },
+      "missing": [
+        "current_personnel_and_replacement_roles",
+        "opponent_adjustment_and_schedule_strength",
+        "travel_and_home_away_splits",
+        "independent_line_probabilities",
+        "offer_bound_rules_and_price_assessment"
+      ],
+      "model_input_approved": false,
+      "betting_release": false,
+      "recommendation": null,
+      "context_path": "reports/chat/0022600365.json",
+      "context_sha256": "ca91161bad897392fa4a60e377e20a11f1396a0a7e3472d39c2abe1927cd6862"
+    }
+  ],
+  "analysis_complete": false,
+  "betting_release": false,
+  "run_id": "49323015015",
+  "source_commit_sha": "d1afbfbb0c8b1fc84a3879030dc2f48f07f172e9",
+  "personnel_evidence": {
+    "status": "unavailable_or_invalid",
+    "error": "Source time stale, future or inconsistent",
+    "role_assessment_complete": false
+  },
+  "role_profiles": {
+    "status": "blocked",
+    "source": "https://basketball-data.billmill.org/nba/nba.duckdb",
+    "read_only": true,
+    "source_read_attempted": false,
+    "role_assessment_complete": false,
+    "limitations": [
+      "Last ten source-known completed regular-season team games; no independent completion or publication verification.",
+      "Means use returned player records, not assumed appearances. Missing rows are not zero-filled or labelled injured.",
+      "Attempts, assists and rebounds describe recorded contributions, not causal impact or complete basketball roles.",
+      "Recent teammates are not verified current roster members, available replacements or lineup-compatible substitutes.",
+      "No minutes conversion, scenario weights, point adjustments or probability changes."
+    ],
+    "error": "Bound personnel snapshot required"
+  },
+  "replacement_review": {
+    "status": "blocked",
+    "source": "https://basketball-data.billmill.org/nba/nba.duckdb",
+    "read_only": true,
+    "source_read_attempted": false,
+    "role_assessment_complete": false,
+    "historical_publication_verified": false,
+    "team_reviews": 0,
+    "errors": []
+  },
+  "offer_bridge": {
+    "status": "blocked",
+    "errors": [
+      {
+        "game_id": null,
+        "error": "Replacement evidence screen unavailable"
+      }
+    ],
+    "games_bound": 0,
+    "selection_count": 0,
+    "analysis_complete": false
+  }
+}
