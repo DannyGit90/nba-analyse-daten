@@ -1,11 +1,11 @@
 # Strukturierte Spielerstatus-Daten
 
-Verarbeitungszeit UTC: 2026-12-14T21:44:03.884064+00:00
+Verarbeitungszeit UTC: 2026-12-14T22:55:01.446857+00:00
 Ausfuehrung erfolgreich: True
 Namenskandidaten ohne verifizierte Spieler-ID. Keine Rollenbewertung oder Wettfreigabe.
 
-Quellenzeit UTC: 2026-12-14T21:30:00+00:00
-Datensaetze: 110; ungeklaerte Abschnitte: 1
+Quellenzeit UTC: 2026-12-14T22:45:00+00:00
+Datensaetze: 118; ungeklaerte Abschnitte: 1
 [Vollstaendige Datensaetze und Originaltext](players_latest.json) | [Quellbericht](latest.json)
 
 ## 2026-12-14 BKN DET BKN
@@ -28,7 +28,7 @@ Offene Parserbefunde: status_without_unique_name, unparsed_name_or_comma
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
 | Cunningham, Cade | Out | Injury/Illness -Right Knee Tendinopathy |
-| Duren, Jalen | Doubtful | Injury/Illness -Right Hamstring Strain, Left Ankle Sprain Green, Javonte Out Injury/Illness -Left Adductor Strain |
+| Duren, Jalen | Out | Injury/Illness -Right Hamstring Strain, Left Ankle Sprain Green, Javonte Out Injury/Illness -Left Adductor Strain |
 | Onyenso, Ugonna | Out | G League -Two-Way |
 | Prince, Taurean | Out | Injury/Illness -Right Knee Arthroscopy |
 | Reed, Paul | Out | Injury/Illness -Right Ankle Sprain |
@@ -68,7 +68,7 @@ Offene Parserbefunde: keine
 | Jackson-Davis, Trayce | Out | Injury/Illness -Left Ankle Sprain |
 | Leonard, Kawhi | Out | G League -On Assignment |
 | McCullar Jr., Kevin | Out | G League -Two-Way |
-| Murray-Boyles, Collin | Questionable | Injury/Illness -Left Shin / Tibia Contusion |
+| Murray-Boyles, Collin | Out | Injury/Illness -Left Shin / Tibia Contusion |
 
 ## 2026-12-14 TOR CHA CHA
 Quellenstatus: reported_raw; Parser vollstaendig: True
@@ -273,18 +273,26 @@ Offene Parserbefunde: keine
 | James, Bronny | Out | Injury/Illness -Illness |
 
 ## 2026-12-15 SAS CLE SAS
-Quellenstatus: not_submitted; Parser vollstaendig: True
+Quellenstatus: reported_raw; Parser vollstaendig: True
 Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Fox, De&#x27;Aaron | Out | Injury/Illness -Right Hamstring Strain |
+| Harper, Dylan | Questionable | Injury/Illness -Right Ankle Soreness |
+| Johnson, Keldon | Out | Injury/Illness -Right Hamstring Strain |
+| Kornet, Luke | Out | Personal Reasons |
+| Quaintance, Jayden | Out | Injury/Illness -Right Knee Surgery |
 
 ## 2026-12-15 SAS CLE CLE
-Quellenstatus: not_submitted; Parser vollstaendig: True
+Quellenstatus: reported_raw; Parser vollstaendig: True
 Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Diop, Khalifa | Out | G League -On Assignment |
+| Tomlin, Nae&#x27;Qwan | Out | Injury/Illness -Low Back Stress Reaction |
+| Udeh Jr., Ernest | Out | G League -Two-Way |
 
 ## 2026-12-15 DEN POR DEN
 Quellenstatus: not_submitted; Parser vollstaendig: True

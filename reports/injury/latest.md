@@ -1,6 +1,6 @@
 # Automatischer offizieller Personalstand
 
-Pruefzeit UTC: 2026-12-14T21:44:03.176161+00:00
+Pruefzeit UTC: 2026-12-14T22:55:00.447983+00:00
 Erfassung: captured_raw
 Keine Personalkorrektur, Empfehlung oder Wettfreigabe.
 
@@ -8,8 +8,8 @@ Tagesbericht ergaenzt: True
 
 [Letzter gesicherter Stand, nicht als neuer Abruf zu verstehen](last_good.json)
 
-Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_04_30PM.pdf
-Berichtszeit UTC: 2026-12-14T21:30:00+00:00
+Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_05_45PM.pdf
+Berichtszeit UTC: 2026-12-14T22:45:00+00:00
 
 ## 2026-12-14 BKN@DET BKN
 Quellenstatus: reported_raw
@@ -80,7 +80,7 @@ Knee
 Tendinopathy
 Duren,
 Jalen
-Doubtful
+Out
 Injury/Illness
 -
 Right
@@ -272,7 +272,7 @@ Way
 Murray-
 Boyles,
 Collin
-Questionable
+Out
 Injury/Illness
 -
 Left
@@ -1035,14 +1035,78 @@ Injury/Illness
 Illness</pre>
 
 ## 2026-12-15 SAS@CLE SAS
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Fox,
+De&#x27;Aaron
+Out
+Injury/Illness
+-
+Right
+Hamstring
+Strain
+Harper,
+Dylan
+Questionable
+Injury/Illness
+-
+Right
+Ankle
+Soreness
+Johnson,
+Keldon
+Out
+Injury/Illness
+-
+Right
+Hamstring
+Strain
+Kornet,
+Luke
+Out
+Personal
+Reasons
+
+
+
+Quaintance,
+Jayden
+Out
+Injury/Illness
+-
+Right
+Knee
+Surgery</pre>
 
 ## 2026-12-15 SAS@CLE CLE
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Diop,
+Khalifa
+Out
+G
+League
+-
+On
+Assignment
+Tomlin,
+Nae&#x27;Qwan
+Out
+Injury/Illness
+-
+Low
+Back
+Stress
+Reaction
+Udeh
+Jr.,
+Ernest
+Out
+G
+League
+-
+Two-
+Way</pre>
 
 ## 2026-12-15 DEN@POR DEN
 Quellenstatus: not_submitted

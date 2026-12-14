@@ -1,12 +1,12 @@
 {
   "schema": "personnel-records-v1",
-  "generated_at_utc": "2026-12-14T21:44:03.884064+00:00",
+  "generated_at_utc": "2026-12-14T22:55:01.446857+00:00",
   "execution_ok": true,
-  "source": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_04_30PM.pdf",
-  "source_checked_at_utc": "2026-12-14T21:44:03.176161+00:00",
-  "source_published_at_utc": "2026-12-14T21:30:00+00:00",
-  "source_retrieved_at_utc": "2026-12-14T21:44:03.176161+00:00",
-  "source_pdf_sha256": "1fc7ac673bd0f09c4b7078216e3a9e66c799e693a09fdc4d59ddfc1389a585ff",
+  "source": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_05_45PM.pdf",
+  "source_checked_at_utc": "2026-12-14T22:55:00.447983+00:00",
+  "source_published_at_utc": "2026-12-14T22:45:00+00:00",
+  "source_retrieved_at_utc": "2026-12-14T22:55:00.447983+00:00",
+  "source_pdf_sha256": "29a63155833e93eb83e5c50a278cae8b90e54c803ca4d5e20a110c7f4d3a08e6",
   "sections": [
     {
       "game_date_et": "2026-12-14",
@@ -111,7 +111,7 @@
       "home": "DET",
       "team": "DET",
       "status": "reported_raw",
-      "raw_text": "Cunningham,\nCade\nOut\nInjury/Illness\n-\nRight\nKnee\nTendinopathy\nDuren,\nJalen\nDoubtful\nInjury/Illness\n-\nRight\nHamstring\nStrain,\nLeft\nAnkle\nSprain\nGreen,\nJavonte\nOut\nInjury/Illness\n-\nLeft\nAdductor\nStrain\nOnyenso,\nUgonna\nOut\nG\nLeague\n-\nTwo-\nWay\nPrince,\nTaurean\nOut\nInjury/Illness\n-\nRight\nKnee\nArthroscopy\nReed,\nPaul\nOut\nInjury/Illness\n-\nRight\nAnkle\nSprain",
+      "raw_text": "Cunningham,\nCade\nOut\nInjury/Illness\n-\nRight\nKnee\nTendinopathy\nDuren,\nJalen\nOut\nInjury/Illness\n-\nRight\nHamstring\nStrain,\nLeft\nAnkle\nSprain\nGreen,\nJavonte\nOut\nInjury/Illness\n-\nLeft\nAdductor\nStrain\nOnyenso,\nUgonna\nOut\nG\nLeague\n-\nTwo-\nWay\nPrince,\nTaurean\nOut\nInjury/Illness\n-\nRight\nKnee\nArthroscopy\nReed,\nPaul\nOut\nInjury/Illness\n-\nRight\nAnkle\nSprain",
       "players": [
         {
           "name_candidate": "Cunningham, Cade",
@@ -129,8 +129,8 @@
         },
         {
           "name_candidate": "Duren, Jalen",
-          "status": "Doubtful",
-          "status_raw": "Doubtful",
+          "status": "Out",
+          "status_raw": "Out",
           "reason_text": "Injury/Illness -Right Hamstring Strain, Left Ankle Sprain Green, Javonte Out Injury/Illness -Left Adductor Strain",
           "source_line_start": 9,
           "source_status_line": 11,
@@ -377,7 +377,7 @@
       "home": "CHA",
       "team": "TOR",
       "status": "reported_raw",
-      "raw_text": "Barrett,\nRJ\nOut\nInjury/Illness\n-\nRight\nHamstring\nInjury\nManagement\nJackson-\nDavis,\nTrayce\nOut\nInjury/Illness\n-\nLeft\nAnkle\nSprain\nLeonard,\nKawhi\nOut\nG\nLeague\n-\nOn\nAssignment\nMcCullar\nJr.,\nKevin\nOut\nG\nLeague\n-\nTwo-\nWay\nMurray-\nBoyles,\nCollin\nQuestionable\nInjury/Illness\n-\nLeft\nShin\n/\nTibia\nContusion",
+      "raw_text": "Barrett,\nRJ\nOut\nInjury/Illness\n-\nRight\nHamstring\nInjury\nManagement\nJackson-\nDavis,\nTrayce\nOut\nInjury/Illness\n-\nLeft\nAnkle\nSprain\nLeonard,\nKawhi\nOut\nG\nLeague\n-\nOn\nAssignment\nMcCullar\nJr.,\nKevin\nOut\nG\nLeague\n-\nTwo-\nWay\nMurray-\nBoyles,\nCollin\nOut\nInjury/Illness\n-\nLeft\nShin\n/\nTibia\nContusion",
       "players": [
         {
           "name_candidate": "Barrett, RJ",
@@ -437,8 +437,8 @@
         },
         {
           "name_candidate": "Murray-Boyles, Collin",
-          "status": "Questionable",
-          "status_raw": "Questionable",
+          "status": "Out",
+          "status_raw": "Out",
           "reason_text": "Injury/Illness -Left Shin / Tibia Contusion",
           "source_line_start": 36,
           "source_status_line": 39,
@@ -1842,9 +1842,80 @@
       "away": "SAS",
       "home": "CLE",
       "team": "SAS",
-      "status": "not_submitted",
-      "raw_text": "NOT YET SUBMITTED",
-      "players": [],
+      "status": "reported_raw",
+      "raw_text": "Fox,\nDe'Aaron\nOut\nInjury/Illness\n-\nRight\nHamstring\nStrain\nHarper,\nDylan\nQuestionable\nInjury/Illness\n-\nRight\nAnkle\nSoreness\nJohnson,\nKeldon\nOut\nInjury/Illness\n-\nRight\nHamstring\nStrain\nKornet,\nLuke\nOut\nPersonal\nReasons\n\n\n\nQuaintance,\nJayden\nOut\nInjury/Illness\n-\nRight\nKnee\nSurgery",
+      "players": [
+        {
+          "name_candidate": "Fox, De'Aaron",
+          "status": "Out",
+          "status_raw": "Out",
+          "reason_text": "Injury/Illness -Right Hamstring Strain",
+          "source_line_start": 1,
+          "source_status_line": 3,
+          "source_line_end": 8,
+          "raw_name_text": "Fox,\nDe'Aaron",
+          "raw_reason_text": "Injury/Illness\n-\nRight\nHamstring\nStrain",
+          "player_id": null,
+          "identity_verified": false,
+          "usable_for_identity_lookup": true
+        },
+        {
+          "name_candidate": "Harper, Dylan",
+          "status": "Questionable",
+          "status_raw": "Questionable",
+          "reason_text": "Injury/Illness -Right Ankle Soreness",
+          "source_line_start": 9,
+          "source_status_line": 11,
+          "source_line_end": 16,
+          "raw_name_text": "Harper,\nDylan",
+          "raw_reason_text": "Injury/Illness\n-\nRight\nAnkle\nSoreness",
+          "player_id": null,
+          "identity_verified": false,
+          "usable_for_identity_lookup": true
+        },
+        {
+          "name_candidate": "Johnson, Keldon",
+          "status": "Out",
+          "status_raw": "Out",
+          "reason_text": "Injury/Illness -Right Hamstring Strain",
+          "source_line_start": 17,
+          "source_status_line": 19,
+          "source_line_end": 24,
+          "raw_name_text": "Johnson,\nKeldon",
+          "raw_reason_text": "Injury/Illness\n-\nRight\nHamstring\nStrain",
+          "player_id": null,
+          "identity_verified": false,
+          "usable_for_identity_lookup": true
+        },
+        {
+          "name_candidate": "Kornet, Luke",
+          "status": "Out",
+          "status_raw": "Out",
+          "reason_text": "Personal Reasons",
+          "source_line_start": 25,
+          "source_status_line": 27,
+          "source_line_end": 29,
+          "raw_name_text": "Kornet,\nLuke",
+          "raw_reason_text": "Personal\nReasons",
+          "player_id": null,
+          "identity_verified": false,
+          "usable_for_identity_lookup": true
+        },
+        {
+          "name_candidate": "Quaintance, Jayden",
+          "status": "Out",
+          "status_raw": "Out",
+          "reason_text": "Injury/Illness -Right Knee Surgery",
+          "source_line_start": 33,
+          "source_status_line": 35,
+          "source_line_end": 40,
+          "raw_name_text": "Quaintance,\nJayden",
+          "raw_reason_text": "Injury/Illness\n-\nRight\nKnee\nSurgery",
+          "player_id": null,
+          "identity_verified": false,
+          "usable_for_identity_lookup": true
+        }
+      ],
       "errors": [],
       "parsing_complete": true,
       "player_level_assessment_complete": false
@@ -1854,9 +1925,52 @@
       "away": "SAS",
       "home": "CLE",
       "team": "CLE",
-      "status": "not_submitted",
-      "raw_text": "NOT YET SUBMITTED",
-      "players": [],
+      "status": "reported_raw",
+      "raw_text": "Diop,\nKhalifa\nOut\nG\nLeague\n-\nOn\nAssignment\nTomlin,\nNae'Qwan\nOut\nInjury/Illness\n-\nLow\nBack\nStress\nReaction\nUdeh\nJr.,\nErnest\nOut\nG\nLeague\n-\nTwo-\nWay",
+      "players": [
+        {
+          "name_candidate": "Diop, Khalifa",
+          "status": "Out",
+          "status_raw": "Out",
+          "reason_text": "G League -On Assignment",
+          "source_line_start": 1,
+          "source_status_line": 3,
+          "source_line_end": 8,
+          "raw_name_text": "Diop,\nKhalifa",
+          "raw_reason_text": "G\nLeague\n-\nOn\nAssignment",
+          "player_id": null,
+          "identity_verified": false,
+          "usable_for_identity_lookup": true
+        },
+        {
+          "name_candidate": "Tomlin, Nae'Qwan",
+          "status": "Out",
+          "status_raw": "Out",
+          "reason_text": "Injury/Illness -Low Back Stress Reaction",
+          "source_line_start": 9,
+          "source_status_line": 11,
+          "source_line_end": 17,
+          "raw_name_text": "Tomlin,\nNae'Qwan",
+          "raw_reason_text": "Injury/Illness\n-\nLow\nBack\nStress\nReaction",
+          "player_id": null,
+          "identity_verified": false,
+          "usable_for_identity_lookup": true
+        },
+        {
+          "name_candidate": "Udeh Jr., Ernest",
+          "status": "Out",
+          "status_raw": "Out",
+          "reason_text": "G League -Two-Way",
+          "source_line_start": 18,
+          "source_status_line": 21,
+          "source_line_end": 26,
+          "raw_name_text": "Udeh\nJr.,\nErnest",
+          "raw_reason_text": "G\nLeague\n-\nTwo-\nWay",
+          "player_id": null,
+          "identity_verified": false,
+          "usable_for_identity_lookup": true
+        }
+      ],
       "errors": [],
       "parsing_complete": true,
       "player_level_assessment_complete": false
@@ -1887,9 +2001,9 @@
     }
   ],
   "section_count": 26,
-  "player_record_count": 110,
+  "player_record_count": 118,
   "unresolved_section_count": 1,
-  "not_submitted_section_count": 4,
+  "not_submitted_section_count": 2,
   "parsing_complete": false,
   "identity_resolution_complete": false,
   "player_level_assessment_complete": false,
@@ -1899,6 +2013,6 @@
     "Parsing completeness is not roster coverage, verified identity, personal impact assessment or recommendation.",
     "Only statuses explicitly present in the official source are represented. An omitted player is not inferred healthy."
   ],
-  "source_snapshot_sha256": "3cb74d4e4caa46388efc1984c350b26d737c5a610e7f3ccb2eabbf3e0d5555c1",
+  "source_snapshot_sha256": "cc147f4befeb71ba789c7a2b40dc265e830e032af271349631ac46884e68a73c",
   "raw_report_linked": true
 }
