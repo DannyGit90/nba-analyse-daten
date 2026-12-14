@@ -45,3 +45,28 @@ Detaildaten: [Marktindex](../chat_index.json), [Pruefstand](../pipeline_readines
 
 Der Tagesbericht dokumentiert den gespeicherten Lauf, nicht die erfolgreiche Ausfuehrung noch fehlender Analyseschritte.
 Ein fehlerhafter Lauf bleibt fehlerhaft; die Veroeffentlichung setzt seinen Status nicht auf erfolgreich.
+
+## Automatischer Personalstand
+
+Separater Abruf UTC: 2026-12-14T18:58:47.792509+00:00; Quellenstatus: captured_raw.
+Berichtszeit UTC: 2026-12-14T18:45:00+00:00.
+Ergaenzt den bestehenden Berichtsstand; keine neue Prognose- oder Preispruefung.
+Berichtsabschnitte eingelesen; Teamzuordnung siehe Tabelle. Spielerbezogene Bewertung offen.
+[Personalbelege und Quellzeit](../injury/latest.md) | [Maschinenlesbare Belege](../injury/latest.json)
+
+| Begegnung | Auswaertsteam | Heimteam |
+|---|---|---|
+| TOR bei CHA | reported_raw | reported_raw |
+| BKN bei DET | reported_raw | reported_raw |
+| PHI bei ORL | reported_raw | reported_raw |
+| WAS bei BOS | reported_raw | reported_raw |
+| MIA bei CHI | reported_raw | reported_raw |
+| MIL bei DAL | reported_raw | reported_raw |
+| GSW bei MEM | reported_raw | reported_raw |
+| NYK bei HOU | reported_raw | not_submitted |
+| ATL bei PHX | reported_raw | reported_raw |
+| MIN bei UTA | reported_raw | reported_raw |
+| NOP bei LAL | not_submitted | reported_raw |
+
+not_submitted bedeutet nicht eingereicht, nicht gesund. reported_raw bedeutet nur Quelltext zugeordnet.
+Fehlende, alte oder nicht eindeutig zuordenbare Personalbelege sperren keine unabhaengige Quotenfassung.

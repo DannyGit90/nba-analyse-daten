@@ -1,15 +1,26 @@
 # Spieler-ID-Zuordnungen
 
-Verarbeitungszeit UTC: 2026-12-14T17:47:15.930697+00:00
+Verarbeitungszeit UTC: 2026-12-14T18:58:51.334407+00:00
 Ausfuehrung erfolgreich: True
 Datenbankabgleich, keine sportliche Bewertung und keine Wettfreigabe.
 
-Datensaetze: 87; zugeordnet: 80; offen: 7
-Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 8
+Datensaetze: 98; zugeordnet: 84; offen: 14
+Ungeklaerte Quellabschnitte: 1; nicht eingereicht: 6
 [Quellen und Abgleichdetails](identities_latest.json) | [Spielerstatus](players_latest.md)
 
 | Spieltag ET / Partie / Team | Namenskandidat | Datenbankname | Spieler-ID (DB) | Abgleichstatus | Kaderdatum |
 |---|---|---|---|---|---|
+| 2026-12-14 BKN DET BKN | Jefferson, Joshua | Joshua Jefferson | 1643538 | unique_exact_name_and_prior_team_reference | 2026-12-13 |
+| 2026-12-14 BKN DET BKN | Murphy III, Trey | Trey Murphy III | 1630530 | unique_exact_name_and_prior_team_reference | 2026-12-13 |
+| 2026-12-14 BKN DET BKN | Powell, Drake | Drake Powell | 1642962 | unique_exact_name_and_prior_team_reference | 2026-12-13 |
+| 2026-12-14 BKN DET BKN | Saraf, Ben | - | - | ambiguous_name | - |
+| 2026-12-14 BKN DET BKN | Traore, Nolan | Nolan Traore | 1642849 | unique_exact_name_and_prior_team_reference | 2026-12-13 |
+| 2026-12-14 BKN DET BKN | Wagner, Moritz | - | - | ambiguous_name | - |
+| 2026-12-14 BKN DET DET | Cunningham, Cade | - | - | parser_unresolved | - |
+| 2026-12-14 BKN DET DET | Duren, Jalen | - | - | parser_unresolved | - |
+| 2026-12-14 BKN DET DET | Onyenso, Ugonna | - | - | parser_unresolved | - |
+| 2026-12-14 BKN DET DET | Prince, Taurean | - | - | parser_unresolved | - |
+| 2026-12-14 BKN DET DET | Reed, Paul | - | - | parser_unresolved | - |
 | 2026-12-14 PHI ORL PHI | Barlow, Dominick | Dominick Barlow | 1631230 | unique_exact_name_and_prior_team_reference | 2026-12-13 |
 | 2026-12-14 PHI ORL PHI | Brown, Jaylen | Jaylen Brown | 1627759 | unique_exact_name_and_prior_team_reference | 2026-12-13 |
 | 2026-12-14 PHI ORL PHI | Embiid, Joel | Joel Embiid | 203954 | unique_exact_name_and_prior_team_reference | 2026-12-13 |

@@ -1,6 +1,6 @@
 # Automatischer offizieller Personalstand
 
-Pruefzeit UTC: 2026-12-14T17:47:12.599081+00:00
+Pruefzeit UTC: 2026-12-14T18:58:47.792509+00:00
 Erfassung: captured_raw
 Keine Personalkorrektur, Empfehlung oder Wettfreigabe.
 
@@ -8,18 +8,119 @@ Tagesbericht ergaenzt: True
 
 [Letzter gesicherter Stand, nicht als neuer Abruf zu verstehen](last_good.json)
 
-Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_12_45PM.pdf
-Berichtszeit UTC: 2026-12-14T17:45:00+00:00
+Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_01_45PM.pdf
+Berichtszeit UTC: 2026-12-14T18:45:00+00:00
 
 ## 2026-12-14 BKN@DET BKN
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Jefferson,
+Joshua
+Out
+G
+League
+-
+On
+Assignment
+Murphy
+III,
+Trey
+Out
+Injury/Illness
+-
+Bilateral
+Patellar
+Tendinopathy
+Injury
+Management
+Powell,
+Drake
+Out
+G
+League
+-
+On
+Assignment
+Saraf,
+Ben
+Out
+G
+League
+-
+Two-
+Way
+Traore,
+Nolan
+Out
+Injury/Illness
+-
+Right
+Hamstring
+Strain
+Wagner,
+Moritz
+Out
+Injury/Illness
+-
+Left
+Knee
+Injury
+Management</pre>
 
 ## 2026-12-14 BKN@DET DET
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Cunningham,
+Cade
+Out
+Injury/Illness
+-
+Right
+Knee
+Tendinopathy
+Duren,
+Jalen
+Doubtful
+Injury/Illness
+-
+Right
+Hamstring
+Strain,
+Left
+Ankle
+Sprain
+Green,
+Javonte
+Out
+Injury/Illness
+-
+Left
+Adductor
+Strain
+Onyenso,
+Ugonna
+Out
+G
+League
+-
+Two-
+Way
+Prince,
+Taurean
+Out
+Injury/Illness
+-
+Right
+Knee
+Arthroscopy
+Reed,
+Paul
+Out
+Injury/Illness
+-
+Right
+Ankle
+Sprain</pre>
 
 ## 2026-12-14 PHI@ORL PHI
 Quellenstatus: reported_raw
@@ -41,6 +142,9 @@ Left
 Hamstring
 Injury
 Management
+
+
+
 Embiid,
 Joel
 Probable
@@ -118,9 +222,6 @@ Right
 Partially
 torn
 hamstring
-
-
-
 Wagner,
 Franz
 Out
@@ -282,9 +383,6 @@ Robinson,
 Mitchell
 Out
 Rest
-
-
-
 Tatum,
 Jayson
 Out
@@ -333,6 +431,9 @@ Left
 Knee
 Effusion
 /
+
+
+
 Swelling
 Porzingis,
 Kristaps
@@ -432,9 +533,6 @@ League
 -
 Two-
 Way
-
-
-
 Wilson,
 Caleb
 Out
@@ -479,6 +577,9 @@ League
 -
 On
 Assignment
+
+
+
 Trent
 Jr.,
 Gary
@@ -593,9 +694,6 @@ Questionable
 Injury/Illness
 -
 Illness
-
-
-
 McBride,
 Miles
 Out
@@ -639,6 +737,9 @@ Injury/Illness
 Left
 Foot
 Fracture
+
+
+
 Johnson,
 Jalen
 Out
@@ -724,7 +825,7 @@ Knee
 Sprain
 Clark,
 Jaylen
-Questionable
+Out
 Injury/Illness
 -
 Right
@@ -748,14 +849,11 @@ Injury/Illness
 -
 Right
 Knee
-
-
-
 Arthroscopy
 Shannon
 Jr,
 Terrence
-Questionable
+Out
 Injury/Illness
 -
 Left
@@ -797,6 +895,9 @@ Injury/Illness
 Right
 Ankle
 Sprain
+
+
+
 Ingram,
 Harrison
 Out

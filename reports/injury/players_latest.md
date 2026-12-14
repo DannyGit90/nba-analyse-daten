@@ -1,26 +1,37 @@
 # Strukturierte Spielerstatus-Daten
 
-Verarbeitungszeit UTC: 2026-12-14T17:47:13.454272+00:00
+Verarbeitungszeit UTC: 2026-12-14T18:58:49.405414+00:00
 Ausfuehrung erfolgreich: True
 Namenskandidaten ohne verifizierte Spieler-ID. Keine Rollenbewertung oder Wettfreigabe.
 
-Quellenzeit UTC: 2026-12-14T17:45:00+00:00
-Datensaetze: 87; ungeklaerte Abschnitte: 0
+Quellenzeit UTC: 2026-12-14T18:45:00+00:00
+Datensaetze: 98; ungeklaerte Abschnitte: 1
 [Vollstaendige Datensaetze und Originaltext](players_latest.json) | [Quellbericht](latest.json)
 
 ## 2026-12-14 BKN DET BKN
-Quellenstatus: not_submitted; Parser vollstaendig: True
+Quellenstatus: reported_raw; Parser vollstaendig: True
 Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Jefferson, Joshua | Out | G League -On Assignment |
+| Murphy III, Trey | Out | Injury/Illness -Bilateral Patellar Tendinopathy Injury Management |
+| Powell, Drake | Out | G League -On Assignment |
+| Saraf, Ben | Out | G League -Two-Way |
+| Traore, Nolan | Out | Injury/Illness -Right Hamstring Strain |
+| Wagner, Moritz | Out | Injury/Illness -Left Knee Injury Management |
 
 ## 2026-12-14 BKN DET DET
-Quellenstatus: not_submitted; Parser vollstaendig: True
-Offene Parserbefunde: keine
+Quellenstatus: reported_raw; Parser vollstaendig: False
+Offene Parserbefunde: status_without_unique_name, unparsed_name_or_comma
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Cunningham, Cade | Out | Injury/Illness -Right Knee Tendinopathy |
+| Duren, Jalen | Doubtful | Injury/Illness -Right Hamstring Strain, Left Ankle Sprain Green, Javonte Out Injury/Illness -Left Adductor Strain |
+| Onyenso, Ugonna | Out | G League -Two-Way |
+| Prince, Taurean | Out | Injury/Illness -Right Knee Arthroscopy |
+| Reed, Paul | Out | Injury/Illness -Right Ankle Sprain |
 
 ## 2026-12-14 PHI ORL PHI
 Quellenstatus: reported_raw; Parser vollstaendig: True
@@ -215,10 +226,10 @@ Offene Parserbefunde: keine
 |---|---|---|
 | Ball, LaMelo | Questionable | Injury/Illness -Left Ankle Sprain |
 | Beringer, Joan | Questionable | Injury/Illness -Left Knee Sprain |
-| Clark, Jaylen | Questionable | Injury/Illness -Right Hamstring Strain |
+| Clark, Jaylen | Out | Injury/Illness -Right Hamstring Strain |
 | DiVincenzo, Donte | Out | Injury/Illness -Right Achilles Tendon Repair / Surgery |
 | Edwards, Anthony | Out | Injury/Illness -Right Knee Arthroscopy |
-| Shannon Jr, Terrence | Questionable | Injury/Illness -Left Wrist Contusion |
+| Shannon Jr, Terrence | Out | Injury/Illness -Left Wrist Contusion |
 | Zikarsky, Rocco | Out | G League -Two-Way |
 
 ## 2026-12-14 MIN UTA UTA
