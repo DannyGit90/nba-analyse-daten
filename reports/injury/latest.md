@@ -1,6 +1,6 @@
 # Automatischer offizieller Personalstand
 
-Pruefzeit UTC: 2026-12-13T23:38:32.909396+00:00
+Pruefzeit UTC: 2026-12-14T00:45:53.161755+00:00
 Erfassung: captured_raw
 Keine Personalkorrektur, Empfehlung oder Wettfreigabe.
 
@@ -8,8 +8,8 @@ Tagesbericht ergaenzt: True
 
 [Letzter gesicherter Stand, nicht als neuer Abruf zu verstehen](last_good.json)
 
-Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-13_06_30PM.pdf
-Berichtszeit UTC: 2026-12-13T23:30:00+00:00
+Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-13_07_45PM.pdf
+Berichtszeit UTC: 2026-12-14T00:45:00+00:00
 
 ## 2026-12-13 BOS@BKN BOS
 Quellenstatus: reported_raw
@@ -1032,24 +1032,209 @@ Quellenstatus: not_submitted
 <pre>NOT YET SUBMITTED</pre>
 
 ## 2026-12-14 ATL@PHX ATL
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Castro,
+Rafael
+Doubtful
+G
+League
+-
+Two-
+Way
+Dort,
+Luguentz
+Questionable
+Injury/Illness
+-
+Left
+Shoulder
+AC
+joint
+sprain
+Gueye,
+Mouhamed
+Out
+Injury/Illness
+-
+Left
+Foot
+Fracture
+Johnson,
+Jalen
+Out
+Injury/Illness
+-
+Left
+Ankle
+Sprain
+McCollum,
+CJ
+Out
+Injury/Illness
+-
+Left
+Calf
+Strain
+Newell,
+Asa
+Out
+Injury/Illness
+-
+Left
+Great
+Toe
+Surgery
+Veesaar,
+Henri
+Out
+Injury/Illness
+-
+Right
+ACL
+Repair
+/
+Surgery</pre>
 
 ## 2026-12-14 ATL@PHX PHX
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Kennard,
+Luke
+Out
+Injury/Illness
+-
+Cervical
+Thoracic
+Sprain
+Maluach,
+Khaman
+Questionable
+Injury/Illness
+-
+Left
+Ankle
+Sprain
+Williams,
+Mark
+Out
+Injury/Illness
+-
+Left
+Shoulder
+Surgery</pre>
 
 ## 2026-12-14 MIN@UTA MIN
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Ball,
+LaMelo
+Questionable
+Injury/Illness
+-
+Left
+Ankle
+Sprain
+Beringer,
+Joan
+Questionable
+Injury/Illness
+-
+Left
+Knee
+Sprain
+Clark,
+Jaylen
+Questionable
+Injury/Illness
+-
+Right
+Hamstring
+Strain
+DiVincenzo,
+Donte
+Out
+Injury/Illness
+-
+Right
+Achilles
+Tendon
+Repair
+/
+Surgery
+Edwards,
+Anthony
+Out
+Injury/Illness
+-
+Right
+Knee
+Arthroscopy
+Shannon
+Jr,
+Terrence
+Questionable
+Injury/Illness
+-
+Left
+Wrist
+Contusion
+
+
+
+Zikarsky,
+Rocco
+Out
+G
+League
+-
+Two-
+Way</pre>
 
 ## 2026-12-14 MIN@UTA UTA
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Aidoo,
+Jonas
+Out
+G
+League
+-
+Two-
+Way
+Bufkin,
+Kobe
+Out
+G
+League
+-
+Two-
+Way
+Green,
+Josh
+Out
+Injury/Illness
+-
+Right
+Ankle
+Sprain
+Ingram,
+Harrison
+Out
+G
+League
+-
+Two-
+Way
+Jackson
+Jr.,
+Jaren
+Questionable
+Injury/Illness
+-
+Right
+MCL
+Tear</pre>
 
 ## 2026-12-14 NOP@LAL NOP
 Quellenstatus: not_submitted

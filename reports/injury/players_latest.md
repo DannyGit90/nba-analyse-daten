@@ -1,11 +1,11 @@
 # Strukturierte Spielerstatus-Daten
 
-Verarbeitungszeit UTC: 2026-12-13T23:38:33.531033+00:00
+Verarbeitungszeit UTC: 2026-12-14T00:45:54.548129+00:00
 Ausfuehrung erfolgreich: True
 Namenskandidaten ohne verifizierte Spieler-ID. Keine Rollenbewertung oder Wettfreigabe.
 
-Quellenzeit UTC: 2026-12-13T23:30:00+00:00
-Datensaetze: 108; ungeklaerte Abschnitte: 1
+Quellenzeit UTC: 2026-12-14T00:45:00+00:00
+Datensaetze: 130; ungeklaerte Abschnitte: 1
 [Vollstaendige Datensaetze und Originaltext](players_latest.json) | [Quellbericht](latest.json)
 
 ## 2026-12-13 BOS BKN BOS
@@ -306,32 +306,54 @@ Offene Parserbefunde: keine
 |---|---|---|
 
 ## 2026-12-14 ATL PHX ATL
-Quellenstatus: not_submitted; Parser vollstaendig: True
+Quellenstatus: reported_raw; Parser vollstaendig: True
 Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Castro, Rafael | Doubtful | G League -Two-Way |
+| Dort, Luguentz | Questionable | Injury/Illness -Left Shoulder AC joint sprain |
+| Gueye, Mouhamed | Out | Injury/Illness -Left Foot Fracture |
+| Johnson, Jalen | Out | Injury/Illness -Left Ankle Sprain |
+| McCollum, CJ | Out | Injury/Illness -Left Calf Strain |
+| Newell, Asa | Out | Injury/Illness -Left Great Toe Surgery |
+| Veesaar, Henri | Out | Injury/Illness -Right ACL Repair / Surgery |
 
 ## 2026-12-14 ATL PHX PHX
-Quellenstatus: not_submitted; Parser vollstaendig: True
+Quellenstatus: reported_raw; Parser vollstaendig: True
 Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Kennard, Luke | Out | Injury/Illness -Cervical Thoracic Sprain |
+| Maluach, Khaman | Questionable | Injury/Illness -Left Ankle Sprain |
+| Williams, Mark | Out | Injury/Illness -Left Shoulder Surgery |
 
 ## 2026-12-14 MIN UTA MIN
-Quellenstatus: not_submitted; Parser vollstaendig: True
+Quellenstatus: reported_raw; Parser vollstaendig: True
 Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Ball, LaMelo | Questionable | Injury/Illness -Left Ankle Sprain |
+| Beringer, Joan | Questionable | Injury/Illness -Left Knee Sprain |
+| Clark, Jaylen | Questionable | Injury/Illness -Right Hamstring Strain |
+| DiVincenzo, Donte | Out | Injury/Illness -Right Achilles Tendon Repair / Surgery |
+| Edwards, Anthony | Out | Injury/Illness -Right Knee Arthroscopy |
+| Shannon Jr, Terrence | Questionable | Injury/Illness -Left Wrist Contusion |
+| Zikarsky, Rocco | Out | G League -Two-Way |
 
 ## 2026-12-14 MIN UTA UTA
-Quellenstatus: not_submitted; Parser vollstaendig: True
+Quellenstatus: reported_raw; Parser vollstaendig: True
 Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Aidoo, Jonas | Out | G League -Two-Way |
+| Bufkin, Kobe | Out | G League -Two-Way |
+| Green, Josh | Out | Injury/Illness -Right Ankle Sprain |
+| Ingram, Harrison | Out | G League -Two-Way |
+| Jackson Jr., Jaren | Questionable | Injury/Illness -Right MCL Tear |
 
 ## 2026-12-14 NOP LAL NOP
 Quellenstatus: not_submitted; Parser vollstaendig: True

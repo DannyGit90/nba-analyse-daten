@@ -1,11 +1,11 @@
 # Spieler-ID-Zuordnungen
 
-Verarbeitungszeit UTC: 2026-12-13T23:38:35.721861+00:00
+Verarbeitungszeit UTC: 2026-12-14T00:45:56.399228+00:00
 Ausfuehrung erfolgreich: True
 Datenbankabgleich, keine sportliche Bewertung und keine Wettfreigabe.
 
-Datensaetze: 108; zugeordnet: 93; offen: 15
-Ungeklaerte Quellabschnitte: 1; nicht eingereicht: 12
+Datensaetze: 130; zugeordnet: 115; offen: 15
+Ungeklaerte Quellabschnitte: 1; nicht eingereicht: 8
 [Quellen und Abgleichdetails](identities_latest.json) | [Spielerstatus](players_latest.md)
 
 | Spieltag ET / Partie / Team | Namenskandidat | Datenbankname | Spieler-ID (DB) | Abgleichstatus | Kaderdatum |
@@ -118,6 +118,28 @@ Ungeklaerte Quellabschnitte: 1; nicht eingereicht: 12
 | 2026-12-14 MIL DAL DAL | Martin, Caleb | Caleb Martin | 1628997 | unique_exact_name_and_prior_team_reference | 2026-12-12 |
 | 2026-12-14 NYK HOU NYK | Clarkson, Jordan | Jordan Clarkson | 203903 | unique_exact_name_and_prior_team_reference | 2026-12-12 |
 | 2026-12-14 NYK HOU NYK | McBride, Miles | Miles McBride | 1630540 | unique_exact_name_and_prior_team_reference | 2026-12-12 |
+| 2026-12-14 ATL PHX ATL | Castro, Rafael | Rafael Castro | 1643572 | unique_exact_name_and_prior_team_reference | 2026-12-12 |
+| 2026-12-14 ATL PHX ATL | Dort, Luguentz | Luguentz Dort | 1629652 | unique_exact_name_and_prior_team_reference | 2026-12-12 |
+| 2026-12-14 ATL PHX ATL | Gueye, Mouhamed | Mouhamed Gueye | 1631243 | unique_exact_name_and_prior_team_reference | 2026-12-12 |
+| 2026-12-14 ATL PHX ATL | Johnson, Jalen | Jalen Johnson | 1630552 | unique_exact_name_and_prior_team_reference | 2026-12-12 |
+| 2026-12-14 ATL PHX ATL | McCollum, CJ | CJ McCollum | 203468 | unique_exact_name_and_prior_team_reference | 2026-12-12 |
+| 2026-12-14 ATL PHX ATL | Newell, Asa | Asa Newell | 1642854 | unique_exact_name_and_prior_team_reference | 2026-12-12 |
+| 2026-12-14 ATL PHX ATL | Veesaar, Henri | Henri Veesaar | 1643539 | unique_exact_name_and_prior_team_reference | 2026-12-12 |
+| 2026-12-14 ATL PHX PHX | Kennard, Luke | Luke Kennard | 1628379 | unique_exact_name_and_prior_team_reference | 2026-12-12 |
+| 2026-12-14 ATL PHX PHX | Maluach, Khaman | Khaman Maluach | 1642863 | unique_exact_name_and_prior_team_reference | 2026-12-12 |
+| 2026-12-14 ATL PHX PHX | Williams, Mark | Mark Williams | 1631109 | unique_exact_name_and_prior_team_reference | 2026-12-12 |
+| 2026-12-14 MIN UTA MIN | Ball, LaMelo | LaMelo Ball | 1630163 | unique_exact_name_and_prior_team_reference | 2026-12-12 |
+| 2026-12-14 MIN UTA MIN | Beringer, Joan | Joan Beringer | 1642866 | unique_exact_name_and_prior_team_reference | 2026-12-12 |
+| 2026-12-14 MIN UTA MIN | Clark, Jaylen | Jaylen Clark | 1641740 | unique_exact_name_and_prior_team_reference | 2026-12-12 |
+| 2026-12-14 MIN UTA MIN | DiVincenzo, Donte | Donte DiVincenzo | 1628978 | unique_exact_name_and_prior_team_reference | 2026-12-12 |
+| 2026-12-14 MIN UTA MIN | Edwards, Anthony | Anthony Edwards | 1630162 | unique_exact_name_and_prior_team_reference | 2026-12-12 |
+| 2026-12-14 MIN UTA MIN | Shannon Jr, Terrence | Terrence Shannon Jr | 1630545 | unique_exact_name_and_prior_team_reference | 2026-12-12 |
+| 2026-12-14 MIN UTA MIN | Zikarsky, Rocco | Rocco Zikarsky | 1642911 | unique_exact_name_and_prior_team_reference | 2026-12-12 |
+| 2026-12-14 MIN UTA UTA | Aidoo, Jonas | Jonas Aidoo | 1643265 | unique_exact_name_and_prior_team_reference | 2026-12-12 |
+| 2026-12-14 MIN UTA UTA | Bufkin, Kobe | Kobe Bufkin | 1641723 | unique_exact_name_and_prior_team_reference | 2026-12-12 |
+| 2026-12-14 MIN UTA UTA | Green, Josh | Josh Green | 1630182 | unique_exact_name_and_prior_team_reference | 2026-12-12 |
+| 2026-12-14 MIN UTA UTA | Ingram, Harrison | Harrison Ingram | 1631127 | unique_exact_name_and_prior_team_reference | 2026-12-12 |
+| 2026-12-14 MIN UTA UTA | Jackson Jr., Jaren | Jaren Jackson Jr. | 1628991 | unique_exact_name_and_prior_team_reference | 2026-12-12 |
 
 Only named source records are matched, not all roster players. Missing source entries do not mean healthy.
 Database matches use the exact policy from 5a and earlier dated team references; not independent identity-registry or historical publication verification.
