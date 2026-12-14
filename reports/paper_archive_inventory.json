@@ -1468,18 +1468,42 @@
       "generated_at_utc": "2026-12-14T11:32:55.624319+00:00",
       "forecast_count": 11,
       "errors": []
+    },
+    {
+      "path": "paper_log/20261214T153204168815Z.json",
+      "status": "metadata_ok",
+      "protocol": "season-prior10-paper-v1",
+      "generated_at_utc": "2026-12-14T15:32:04.168815+00:00",
+      "forecast_count": 11,
+      "errors": []
+    },
+    {
+      "path": "paper_log/20261214T185803076463Z.json",
+      "status": "metadata_ok",
+      "protocol": "season-prior10-paper-v1",
+      "generated_at_utc": "2026-12-14T18:58:03.076463+00:00",
+      "forecast_count": 11,
+      "errors": []
+    },
+    {
+      "path": "paper_log/20261214T224919467205Z.json",
+      "status": "metadata_ok",
+      "protocol": "season-prior10-paper-v1",
+      "generated_at_utc": "2026-12-14T22:49:19.467205+00:00",
+      "forecast_count": 11,
+      "errors": []
     }
   ],
-  "file_count": 183,
-  "metadata_ok_count": 183,
+  "file_count": 186,
+  "metadata_ok_count": 186,
   "invalid_file_count": 0,
   "errors": [],
   "forecast_validation": "not_assessed",
   "betting_release": false,
-  "source_commit": "c6875abab779cdcb7c38b564ec0c387040496fa7",
-  "workflow_run_id": "49276717807",
+  "source_commit": "cf9d339eae5c1680c0caec88ff2e6c2d9ca7fc50",
+  "workflow_run_id": "49412858034",
   "trigger_event": "workflow_run",
   "tests_status": "success",
-  "independent_json_file_count": 183,
+  "independent_json_file_count": 186,
   "acceptance_passed": true
 }
