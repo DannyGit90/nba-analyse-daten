@@ -1,17 +1,18 @@
 # Spieler-ID-Zuordnungen
 
-Verarbeitungszeit UTC: 2026-12-14T15:33:09.740253+00:00
+Verarbeitungszeit UTC: 2026-12-14T17:47:15.930697+00:00
 Ausfuehrung erfolgreich: True
 Datenbankabgleich, keine sportliche Bewertung und keine Wettfreigabe.
 
-Datensaetze: 73; zugeordnet: 66; offen: 7
-Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 11
+Datensaetze: 87; zugeordnet: 80; offen: 7
+Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 8
 [Quellen und Abgleichdetails](identities_latest.json) | [Spielerstatus](players_latest.md)
 
 | Spieltag ET / Partie / Team | Namenskandidat | Datenbankname | Spieler-ID (DB) | Abgleichstatus | Kaderdatum |
 |---|---|---|---|---|---|
 | 2026-12-14 PHI ORL PHI | Barlow, Dominick | Dominick Barlow | 1631230 | unique_exact_name_and_prior_team_reference | 2026-12-13 |
 | 2026-12-14 PHI ORL PHI | Brown, Jaylen | Jaylen Brown | 1627759 | unique_exact_name_and_prior_team_reference | 2026-12-13 |
+| 2026-12-14 PHI ORL PHI | Embiid, Joel | Joel Embiid | 203954 | unique_exact_name_and_prior_team_reference | 2026-12-13 |
 | 2026-12-14 PHI ORL PHI | Hukporti, Ariel | Ariel Hukporti | 1630574 | unique_exact_name_and_prior_team_reference | 2026-12-13 |
 | 2026-12-14 PHI ORL PHI | Wade, Dean | Dean Wade | 1629731 | unique_exact_name_and_prior_team_reference | 2026-12-13 |
 | 2026-12-14 PHI ORL ORL | Banchero, Paolo | Paolo Banchero | 1631094 | unique_exact_name_and_prior_team_reference | 2026-12-13 |
@@ -20,6 +21,11 @@ Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 11
 | 2026-12-14 PHI ORL ORL | Nelson, Izaiyah | Izaiyah Nelson | 1643593 | unique_exact_name_and_prior_team_reference | 2026-12-13 |
 | 2026-12-14 PHI ORL ORL | Penda, Noah | Noah Penda | 1642869 | unique_exact_name_and_prior_team_reference | 2026-12-13 |
 | 2026-12-14 PHI ORL ORL | Wagner, Franz | Franz Wagner | 1630532 | unique_exact_name_and_prior_team_reference | 2026-12-13 |
+| 2026-12-14 TOR CHA TOR | Barrett, RJ | RJ Barrett | 1629628 | unique_exact_name_and_prior_team_reference | 2026-12-13 |
+| 2026-12-14 TOR CHA TOR | Jackson-Davis, Trayce | Trayce Jackson-Davis | 1631218 | unique_exact_name_and_prior_team_reference | 2026-12-13 |
+| 2026-12-14 TOR CHA TOR | Leonard, Kawhi | Kawhi Leonard | 202695 | unique_exact_name_and_prior_team_reference | 2026-12-13 |
+| 2026-12-14 TOR CHA TOR | McCullar Jr., Kevin | Kevin McCullar Jr. | 1641755 | unique_exact_name_and_prior_team_reference | 2026-12-13 |
+| 2026-12-14 TOR CHA TOR | Murray-Boyles, Collin | Collin Murray-Boyles | 1642867 | unique_exact_name_and_prior_team_reference | 2026-12-13 |
 | 2026-12-14 TOR CHA CHA | Ajayi, Michael | Michael Ajayi | 1642369 | unique_exact_name_and_prior_team_reference | 2026-12-13 |
 | 2026-12-14 TOR CHA CHA | Boswell, Kylan | Kylan Boswell | 1643573 | unique_exact_name_and_prior_team_reference | 2026-12-13 |
 | 2026-12-14 TOR CHA CHA | Hall, PJ | PJ Hall | 1641790 | unique_exact_name_and_prior_team_reference | 2026-12-13 |
@@ -30,6 +36,9 @@ Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 11
 | 2026-12-14 WAS BOS WAS | George, Kyshawn | Kyshawn George | 1642273 | unique_exact_name_and_prior_team_reference | 2026-12-13 |
 | 2026-12-14 WAS BOS WAS | Vukcevic, Tristan | - | - | name_not_found | - |
 | 2026-12-14 WAS BOS WAS | Watkins, Jamir | Jamir Watkins | 1642364 | unique_exact_name_and_prior_team_reference | 2026-12-13 |
+| 2026-12-14 WAS BOS BOS | Pritchard, Payton | Payton Pritchard | 1630202 | unique_exact_name_and_prior_team_reference | 2026-12-13 |
+| 2026-12-14 WAS BOS BOS | Robinson, Mitchell | Mitchell Robinson | 1629011 | unique_exact_name_and_prior_team_reference | 2026-12-13 |
+| 2026-12-14 WAS BOS BOS | Tatum, Jayson | Jayson Tatum | 1628369 | unique_exact_name_and_prior_team_reference | 2026-12-13 |
 | 2026-12-14 GSW MEM GSW | Butler III, Jimmy | Jimmy Butler III | 202710 | unique_exact_name_and_prior_team_reference | 2026-12-13 |
 | 2026-12-14 GSW MEM GSW | Green, Draymond | Draymond Green | 203110 | unique_exact_name_and_prior_team_reference | 2026-12-13 |
 | 2026-12-14 GSW MEM GSW | Moody, Moses | Moses Moody | 1630541 | unique_exact_name_and_prior_team_reference | 2026-12-13 |
@@ -42,6 +51,10 @@ Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 11
 | 2026-12-14 GSW MEM MEM | Saunders, Richie | Richie Saunders | 1643563 | unique_exact_name_and_prior_team_reference | 2026-12-13 |
 | 2026-12-14 MIA CHI MIA | Antetokounmpo, Giannis | Giannis Antetokounmpo | 203507 | unique_exact_name_and_prior_team_reference | 2026-12-13 |
 | 2026-12-14 MIA CHI MIA | Larsson, Pelle | Pelle Larsson | 1641796 | unique_exact_name_and_prior_team_reference | 2026-12-13 |
+| 2026-12-14 MIA CHI CHI | Awaka, Tobe | Tobe Awaka | 1643591 | unique_exact_name_and_prior_team_reference | 2026-12-13 |
+| 2026-12-14 MIA CHI CHI | Miller, Leonard | Leonard Miller | 1631159 | unique_exact_name_and_prior_team_reference | 2026-12-13 |
+| 2026-12-14 MIA CHI CHI | Sellers, Jaylin | Jaylin Sellers | 1643637 | unique_exact_name_and_prior_team_reference | 2026-12-13 |
+| 2026-12-14 MIA CHI CHI | Wilson, Caleb | Caleb Wilson | 1643410 | unique_exact_name_and_prior_team_reference | 2026-12-13 |
 | 2026-12-14 MIL DAL MIL | Jakucionis, Kasparas | - | - | name_not_found | - |
 | 2026-12-14 MIL DAL MIL | Jones, Kam | Kam Jones | 1642880 | unique_exact_name_and_prior_team_reference | 2026-12-13 |
 | 2026-12-14 MIL DAL MIL | Kuzma, Kyle | Kyle Kuzma | 1628398 | unique_exact_name_and_prior_team_reference | 2026-12-13 |
@@ -58,6 +71,7 @@ Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 11
 | 2026-12-14 MIL DAL DAL | Martin, Caleb | Caleb Martin | 1628997 | unique_exact_name_and_prior_team_reference | 2026-12-13 |
 | 2026-12-14 NYK HOU NYK | Brunson, Jalen | Jalen Brunson | 1628973 | unique_exact_name_and_prior_team_reference | 2026-12-13 |
 | 2026-12-14 NYK HOU NYK | Clarkson, Jordan | Jordan Clarkson | 203903 | unique_exact_name_and_prior_team_reference | 2026-12-13 |
+| 2026-12-14 NYK HOU NYK | Drummond, Andre | Andre Drummond | 203083 | unique_exact_name_and_prior_team_reference | 2026-12-13 |
 | 2026-12-14 NYK HOU NYK | McBride, Miles | Miles McBride | 1630540 | unique_exact_name_and_prior_team_reference | 2026-12-13 |
 | 2026-12-14 ATL PHX ATL | Castro, Rafael | Rafael Castro | 1643572 | unique_exact_name_and_prior_team_reference | 2026-12-13 |
 | 2026-12-14 ATL PHX ATL | Dort, Luguentz | Luguentz Dort | 1629652 | unique_exact_name_and_prior_team_reference | 2026-12-13 |

@@ -1,6 +1,6 @@
 # Automatischer offizieller Personalstand
 
-Pruefzeit UTC: 2026-12-14T15:33:06.304573+00:00
+Pruefzeit UTC: 2026-12-14T17:47:12.599081+00:00
 Erfassung: captured_raw
 Keine Personalkorrektur, Empfehlung oder Wettfreigabe.
 
@@ -8,8 +8,8 @@ Tagesbericht ergaenzt: True
 
 [Letzter gesicherter Stand, nicht als neuer Abruf zu verstehen](last_good.json)
 
-Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_10_30AM.pdf
-Berichtszeit UTC: 2026-12-14T15:30:00+00:00
+Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_12_45PM.pdf
+Berichtszeit UTC: 2026-12-14T17:45:00+00:00
 
 ## 2026-12-14 BKN@DET BKN
 Quellenstatus: not_submitted
@@ -41,6 +41,16 @@ Left
 Hamstring
 Injury
 Management
+Embiid,
+Joel
+Probable
+Injury/Illness
+-
+Left
+Hip
+Soreness
+/
+Tightness
 Hukporti,
 Ariel
 Out
@@ -108,6 +118,9 @@ Right
 Partially
 torn
 hamstring
+
+
+
 Wagner,
 Franz
 Out
@@ -118,9 +131,54 @@ Ankle
 Sprain</pre>
 
 ## 2026-12-14 TOR@CHA TOR
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Barrett,
+RJ
+Out
+Injury/Illness
+-
+Right
+Hamstring
+Injury
+Management
+Jackson-
+Davis,
+Trayce
+Out
+Injury/Illness
+-
+Left
+Ankle
+Sprain
+Leonard,
+Kawhi
+Out
+G
+League
+-
+On
+Assignment
+McCullar
+Jr.,
+Kevin
+Out
+G
+League
+-
+Two-
+Way
+Murray-
+Boyles,
+Collin
+Questionable
+Injury/Illness
+-
+Left
+Shin
+/
+Tibia
+Contusion</pre>
 
 ## 2026-12-14 TOR@CHA CHA
 Quellenstatus: reported_raw
@@ -213,9 +271,24 @@ Repair
 Surgery</pre>
 
 ## 2026-12-14 WAS@BOS BOS
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Pritchard,
+Payton
+Out
+Personal
+Reasons
+Robinson,
+Mitchell
+Out
+Rest
+
+
+
+Tatum,
+Jayson
+Out
+Rest</pre>
 
 ## 2026-12-14 GSW@MEM GSW
 Quellenstatus: reported_raw
@@ -327,7 +400,7 @@ Toe
 soreness
 Larsson,
 Pelle
-Questionable
+Available
 Injury/Illness
 -
 Left
@@ -335,9 +408,41 @@ Ankle
 Sprain</pre>
 
 ## 2026-12-14 MIA@CHI CHI
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Awaka,
+Tobe
+Out
+G
+League
+-
+Two-
+Way
+Miller,
+Leonard
+Doubtful
+Injury/Illness
+-
+Illness
+Sellers,
+Jaylin
+Out
+G
+League
+-
+Two-
+Way
+
+
+
+Wilson,
+Caleb
+Out
+Injury/Illness
+-
+Right
+Metacarpal
+Fracture</pre>
 
 ## 2026-12-14 MIL@DAL MIL
 Quellenstatus: reported_raw
@@ -421,9 +526,6 @@ Injury/Illness
 Right
 Knee
 Sprain
-
-
-
 Howard,
 Jett
 Questionable
@@ -485,6 +587,15 @@ Injury/Illness
 Right
 Plantar
 Fasciitis
+Drummond,
+Andre
+Questionable
+Injury/Illness
+-
+Illness
+
+
+
 McBride,
 Miles
 Out
@@ -583,9 +694,6 @@ Injury/Illness
 Left
 Ankle
 Sprain
-
-
-
 Williams,
 Mark
 Out
@@ -640,6 +748,9 @@ Injury/Illness
 -
 Right
 Knee
+
+
+
 Arthroscopy
 Shannon
 Jr,
