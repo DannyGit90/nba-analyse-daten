@@ -1,6 +1,6 @@
 {
   "schema": "personnel-identities-v1",
-  "generated_at_utc": "2026-12-14T19:02:14.794298+00:00",
+  "generated_at_utc": "2026-12-14T20:34:46.266498+00:00",
   "execution_ok": true,
   "database_source": "https://basketball-data.billmill.org/nba/nba.duckdb",
   "database_read_only": true,
@@ -1633,7 +1633,7 @@
       "section_index": 11,
       "source_record_index": 1,
       "name_candidate": "Miller, Leonard",
-      "status": "Doubtful",
+      "status": "Out",
       "match": {
         "player_id": "1631159",
         "match_verified": true,
@@ -3237,8 +3237,8 @@
   },
   "unresolved_source_sections": 1,
   "not_submitted_source_sections": 5,
-  "source_published_at_utc": "2026-12-14T19:00:00+00:00",
-  "parser_generated_at_utc": "2026-12-14T19:02:13.204576+00:00",
+  "source_published_at_utc": "2026-12-14T20:30:00+00:00",
+  "parser_generated_at_utc": "2026-12-14T20:34:43.949797+00:00",
   "historical_publication_verified": false,
   "player_level_assessment_complete": false,
   "model_input_approved": false,
@@ -3248,10 +3248,10 @@
     "Database matches use the exact policy from 5a and earlier dated team references; not independent identity-registry or historical publication verification.",
     "Resource limits reject the lookup instead of silently omitting records. No probabilities, injury weights or recommendations."
   ],
-  "source": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_02_00PM.pdf",
-  "source_pdf_sha256": "75b09120145ff1d654ba96934f6d378be0c987d703a7cdc059e18c3ff48dd5e0",
-  "source_checked_at_utc": "2026-12-14T19:02:11.601571+00:00",
-  "raw_snapshot_sha256": "cd77e757e4263c0af85addd51b72ef4e63dd1708718f09287272a0be05d8db2e",
-  "player_snapshot_sha256": "a09a735d23723cac098bd625d773c5594ca7e91ee4b482019181c28fb38e5270",
+  "source": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_03_30PM.pdf",
+  "source_pdf_sha256": "108073d2e221da1e7c650bf9aac1540c2a1c4bcf2e3e684fbba5e8947efb5615",
+  "source_checked_at_utc": "2026-12-14T20:34:43.239904+00:00",
+  "raw_snapshot_sha256": "218bf404106627191632bf8886a773cf756294d5020fb9988109b2f817dfe40a",
+  "player_snapshot_sha256": "9254474bd9b154e612c593cb60fcf9ec9b8d20aedaf5faa28fe51990d058a0cf",
   "player_report_linked": true
 }
