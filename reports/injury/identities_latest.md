@@ -1,11 +1,11 @@
 # Spieler-ID-Zuordnungen
 
-Verarbeitungszeit UTC: 2026-12-14T00:45:56.399228+00:00
+Verarbeitungszeit UTC: 2026-12-14T02:39:01.079256+00:00
 Ausfuehrung erfolgreich: True
 Datenbankabgleich, keine sportliche Bewertung und keine Wettfreigabe.
 
-Datensaetze: 130; zugeordnet: 115; offen: 15
-Ungeklaerte Quellabschnitte: 1; nicht eingereicht: 8
+Datensaetze: 132; zugeordnet: 116; offen: 16
+Ungeklaerte Quellabschnitte: 1; nicht eingereicht: 7
 [Quellen und Abgleichdetails](identities_latest.json) | [Spielerstatus](players_latest.md)
 
 | Spieltag ET / Partie / Team | Namenskandidat | Datenbankname | Spieler-ID (DB) | Abgleichstatus | Kaderdatum |
@@ -140,6 +140,8 @@ Ungeklaerte Quellabschnitte: 1; nicht eingereicht: 8
 | 2026-12-14 MIN UTA UTA | Green, Josh | Josh Green | 1630182 | unique_exact_name_and_prior_team_reference | 2026-12-12 |
 | 2026-12-14 MIN UTA UTA | Ingram, Harrison | Harrison Ingram | 1631127 | unique_exact_name_and_prior_team_reference | 2026-12-12 |
 | 2026-12-14 MIN UTA UTA | Jackson Jr., Jaren | Jaren Jackson Jr. | 1628991 | unique_exact_name_and_prior_team_reference | 2026-12-12 |
+| 2026-12-14 NOP LAL LAL | Doncic, Luka | - | - | ambiguous_name | - |
+| 2026-12-14 NOP LAL LAL | Grimes, Quentin | Quentin Grimes | 1629656 | unique_exact_name_and_prior_team_reference | 2026-12-12 |
 
 Only named source records are matched, not all roster players. Missing source entries do not mean healthy.
 Database matches use the exact policy from 5a and earlier dated team references; not independent identity-registry or historical publication verification.

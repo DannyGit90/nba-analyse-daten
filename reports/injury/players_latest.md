@@ -1,11 +1,11 @@
 # Strukturierte Spielerstatus-Daten
 
-Verarbeitungszeit UTC: 2026-12-14T00:45:54.548129+00:00
+Verarbeitungszeit UTC: 2026-12-14T02:38:58.964542+00:00
 Ausfuehrung erfolgreich: True
 Namenskandidaten ohne verifizierte Spieler-ID. Keine Rollenbewertung oder Wettfreigabe.
 
-Quellenzeit UTC: 2026-12-14T00:45:00+00:00
-Datensaetze: 130; ungeklaerte Abschnitte: 1
+Quellenzeit UTC: 2026-12-14T02:30:00+00:00
+Datensaetze: 132; ungeklaerte Abschnitte: 1
 [Vollstaendige Datensaetze und Originaltext](players_latest.json) | [Quellbericht](latest.json)
 
 ## 2026-12-13 BOS BKN BOS
@@ -129,8 +129,8 @@ Offene Parserbefunde: keine
 |---|---|---|
 | Dia, Malik | Out | G League -Two-Way |
 | Johnson, AJ | Out | G League -On Assignment |
-| Mathurin, Bennedict | Questionable | Injury/Illness -Left Plantar Fasciitis |
-| Matkovic, Karlo | Probable | Injury/Illness -Left Achilles Tendinitis |
+| Mathurin, Bennedict | Out | Injury/Illness -Left Plantar Fasciitis |
+| Matkovic, Karlo | Out | Injury/Illness -Left Achilles Tendinitis |
 | Pierre Jr., Jaron | Out | G League -Two-Way |
 | Reese, Julian | Out | G League -Two-Way |
 
@@ -363,11 +363,13 @@ Offene Parserbefunde: keine
 |---|---|---|
 
 ## 2026-12-14 NOP LAL LAL
-Quellenstatus: not_submitted; Parser vollstaendig: True
+Quellenstatus: reported_raw; Parser vollstaendig: True
 Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Doncic, Luka | Out | Injury/Illness -Right Calf Contusion |
+| Grimes, Quentin | Available | Injury/Illness -Right Finger Splint |
 ## Spieler-ID-Abgleich
 
 [Zuordnungsbericht](identities_latest.md) | [Abgleichdaten](identities_latest.json)

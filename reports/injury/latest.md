@@ -1,6 +1,6 @@
 # Automatischer offizieller Personalstand
 
-Pruefzeit UTC: 2026-12-14T00:45:53.161755+00:00
+Pruefzeit UTC: 2026-12-14T02:38:57.939750+00:00
 Erfassung: captured_raw
 Keine Personalkorrektur, Empfehlung oder Wettfreigabe.
 
@@ -8,8 +8,8 @@ Tagesbericht ergaenzt: True
 
 [Letzter gesicherter Stand, nicht als neuer Abruf zu verstehen](last_good.json)
 
-Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-13_07_45PM.pdf
-Berichtszeit UTC: 2026-12-14T00:45:00+00:00
+Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-13_09_30PM.pdf
+Berichtszeit UTC: 2026-12-14T02:30:00+00:00
 
 ## 2026-12-13 BOS@BKN BOS
 Quellenstatus: reported_raw
@@ -478,7 +478,7 @@ On
 Assignment
 Mathurin,
 Bennedict
-Questionable
+Out
 Injury/Illness
 -
 Left
@@ -486,7 +486,7 @@ Plantar
 Fasciitis
 Matkovic,
 Karlo
-Probable
+Out
 Injury/Illness
 -
 Left
@@ -1242,9 +1242,24 @@ Quellenstatus: not_submitted
 <pre>NOT YET SUBMITTED</pre>
 
 ## 2026-12-14 NOP@LAL LAL
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Doncic,
+Luka
+Out
+Injury/Illness
+-
+Right
+Calf
+Contusion
+Grimes,
+Quentin
+Available
+Injury/Illness
+-
+Right
+Finger
+Splint</pre>
 ## Strukturierte Spielerstatus-Daten
 
 [Spielerstatus-Bericht](players_latest.md) | [Datensaetze](players_latest.json)
