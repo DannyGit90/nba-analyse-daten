@@ -1,6 +1,6 @@
 # Automatischer offizieller Personalstand
 
-Pruefzeit UTC: 2026-12-15T00:23:31.408635+00:00
+Pruefzeit UTC: 2026-12-15T02:22:11.193199+00:00
 Erfassung: captured_raw
 Keine Personalkorrektur, Empfehlung oder Wettfreigabe.
 
@@ -8,8 +8,8 @@ Tagesbericht ergaenzt: True
 
 [Letzter gesicherter Stand, nicht als neuer Abruf zu verstehen](last_good.json)
 
-Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_07_15PM.pdf
-Berichtszeit UTC: 2026-12-15T00:15:00+00:00
+Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_09_15PM.pdf
+Berichtszeit UTC: 2026-12-15T02:15:00+00:00
 
 ## 2026-12-14 BKN@DET BKN
 Quellenstatus: reported_raw
@@ -404,7 +404,7 @@ Repair
 Surgery
 Green,
 Draymond
-Questionable
+Available
 Injury/Illness
 -
 Right
@@ -733,7 +733,7 @@ Two-
 Way
 Sengun,
 Alperen
-Questionable
+Out
 Injury/Illness
 -
 Illness
@@ -763,7 +763,7 @@ Two-
 Way
 Dort,
 Luguentz
-Questionable
+Available
 Injury/Illness
 -
 Left
@@ -828,7 +828,7 @@ Thoracic
 Sprain
 Maluach,
 Khaman
-Questionable
+Available
 Injury/Illness
 -
 Left
@@ -836,12 +836,28 @@ Ankle
 Sprain
 Peat,
 Koa
-Questionable
+Out
 Injury/Illness
 -
 Left
 Ankle
 Soreness
+Reath,
+Duop
+Out
+G
+League
+-
+Two-
+Way
+Spencer,
+Pat
+Out
+G
+League
+-
+Two-
+Way
 Williams,
 Mark
 Out
@@ -856,7 +872,7 @@ Quellenstatus: reported_raw
 
 <pre>Ball,
 LaMelo
-Questionable
+Available
 Injury/Illness
 -
 Left
@@ -864,7 +880,7 @@ Ankle
 Sprain
 Beringer,
 Joan
-Questionable
+Available
 Injury/Illness
 -
 Left
@@ -878,6 +894,9 @@ Injury/Illness
 Right
 Hamstring
 Strain
+
+
+
 DiVincenzo,
 Donte
 Out
@@ -889,9 +908,6 @@ Tendon
 Repair
 /
 Surgery
-
-
-
 Edwards,
 Anthony
 Out
@@ -956,7 +972,7 @@ Way
 Jackson
 Jr.,
 Jaren
-Questionable
+Available
 Injury/Illness
 -
 Right
@@ -1061,9 +1077,6 @@ Injury/Illness
 Right
 Ankle
 Soreness
-
-
-
 Johnson,
 Keldon
 Out
@@ -1117,14 +1130,92 @@ Two-
 Way</pre>
 
 ## 2026-12-15 DEN@POR DEN
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Holmes
+II,
+DaRon
+Out
+G
+League
+-
+On
+Assignment
+Hopkins,
+Bryce
+Out
+G
+League
+-
+Two-
+Way
+Jones,
+Spencer
+Out
+Injury/Illness
+-
+Left
+Thumb
+Sprain
+Whitmore,
+Cam
+Out
+G
+League
+-
+Two-
+Way</pre>
 
 ## 2026-12-15 DEN@POR POR
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Camara,
+Toumani
+Questionable
+Injury/Illness
+-
+Illness
+Holiday,
+Jrue
+Out
+Injury/Illness
+-
+Left
+Shoulder
+Strain
+Krejci,
+Vit
+Out
+Injury/Illness
+-
+Left
+Ankle
+Fracture
+Lillard,
+Damian
+Doubtful
+Injury/Illness
+-
+Right
+Calf
+Injury
+Management
+Sharpe,
+Shaedon
+Out
+Injury/Illness
+-
+Right
+Meniscus
+Surgery
+Yang,
+Hansen
+Out
+Injury/Illness
+-
+Left
+Ankle
+Sprain</pre>
 ## Strukturierte Spielerstatus-Daten
 
 [Spielerstatus-Bericht](players_latest.md) | [Datensaetze](players_latest.json)

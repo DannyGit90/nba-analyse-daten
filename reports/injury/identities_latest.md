@@ -1,11 +1,11 @@
 # Spieler-ID-Zuordnungen
 
-Verarbeitungszeit UTC: 2026-12-15T00:23:34.610756+00:00
+Verarbeitungszeit UTC: 2026-12-15T02:22:13.999142+00:00
 Ausfuehrung erfolgreich: True
 Datenbankabgleich, keine sportliche Bewertung und keine Wettfreigabe.
 
-Datensaetze: 119; zugeordnet: 104; offen: 15
-Ungeklaerte Quellabschnitte: 1; nicht eingereicht: 2
+Datensaetze: 131; zugeordnet: 115; offen: 16
+Ungeklaerte Quellabschnitte: 1; nicht eingereicht: 0
 [Quellen und Abgleichdetails](identities_latest.json) | [Spielerstatus](players_latest.md)
 
 | Spieltag ET / Partie / Team | Namenskandidat | Datenbankname | Spieler-ID (DB) | Abgleichstatus | Kaderdatum |
@@ -99,6 +99,8 @@ Ungeklaerte Quellabschnitte: 1; nicht eingereicht: 2
 | 2026-12-14 ATL PHX PHX | Kennard, Luke | Luke Kennard | 1628379 | unique_exact_name_and_prior_team_reference | 2026-12-13 |
 | 2026-12-14 ATL PHX PHX | Maluach, Khaman | Khaman Maluach | 1642863 | unique_exact_name_and_prior_team_reference | 2026-12-13 |
 | 2026-12-14 ATL PHX PHX | Peat, Koa | Koa Peat | 1643520 | unique_exact_name_and_prior_team_reference | 2026-12-13 |
+| 2026-12-14 ATL PHX PHX | Reath, Duop | Duop Reath | 1641871 | unique_exact_name_and_prior_team_reference | 2026-12-13 |
+| 2026-12-14 ATL PHX PHX | Spencer, Pat | Pat Spencer | 1630311 | unique_exact_name_and_prior_team_reference | 2026-12-13 |
 | 2026-12-14 ATL PHX PHX | Williams, Mark | Mark Williams | 1631109 | unique_exact_name_and_prior_team_reference | 2026-12-13 |
 | 2026-12-14 MIN UTA MIN | Ball, LaMelo | LaMelo Ball | 1630163 | unique_exact_name_and_prior_team_reference | 2026-12-13 |
 | 2026-12-14 MIN UTA MIN | Beringer, Joan | Joan Beringer | 1642866 | unique_exact_name_and_prior_team_reference | 2026-12-13 |
@@ -129,6 +131,16 @@ Ungeklaerte Quellabschnitte: 1; nicht eingereicht: 2
 | 2026-12-15 SAS CLE CLE | Diop, Khalifa | Khalifa Diop | 1631215 | unique_exact_name_and_prior_team_reference | 2026-12-13 |
 | 2026-12-15 SAS CLE CLE | Tomlin, Nae&#x27;Qwan | Nae&#x27;Qwan Tomlin | 1641772 | unique_exact_name_and_prior_team_reference | 2026-12-13 |
 | 2026-12-15 SAS CLE CLE | Udeh Jr., Ernest | Ernest Udeh Jr. | 1643640 | unique_exact_name_and_prior_team_reference | 2026-12-13 |
+| 2026-12-15 DEN POR DEN | Holmes II, DaRon | DaRon Holmes II | 1641747 | unique_exact_name_and_prior_team_reference | 2026-12-13 |
+| 2026-12-15 DEN POR DEN | Hopkins, Bryce | Bryce Hopkins | 1643624 | unique_exact_name_and_prior_team_reference | 2026-12-13 |
+| 2026-12-15 DEN POR DEN | Jones, Spencer | Spencer Jones | 1642461 | unique_exact_name_and_prior_team_reference | 2026-12-13 |
+| 2026-12-15 DEN POR DEN | Whitmore, Cam | Cam Whitmore | 1641715 | unique_exact_name_and_prior_team_reference | 2026-12-13 |
+| 2026-12-15 DEN POR POR | Camara, Toumani | Toumani Camara | 1641739 | unique_exact_name_and_prior_team_reference | 2026-12-13 |
+| 2026-12-15 DEN POR POR | Holiday, Jrue | Jrue Holiday | 201950 | unique_exact_name_and_prior_team_reference | 2026-12-13 |
+| 2026-12-15 DEN POR POR | Krejci, Vit | Vít Krejčí | 1630249 | unique_explicit_alias_and_prior_team_reference | 2026-12-13 |
+| 2026-12-15 DEN POR POR | Lillard, Damian | Damian Lillard | 203081 | unique_exact_name_and_prior_team_reference | 2026-12-13 |
+| 2026-12-15 DEN POR POR | Sharpe, Shaedon | Shaedon Sharpe | 1631101 | unique_exact_name_and_prior_team_reference | 2026-12-13 |
+| 2026-12-15 DEN POR POR | Yang, Hansen | - | - | name_not_found | - |
 
 Only named source records are matched, not all roster players. Missing source entries do not mean healthy.
 Database matches use the exact policy from 5a and earlier dated team references; not independent identity-registry or historical publication verification.
