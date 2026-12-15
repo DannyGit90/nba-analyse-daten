@@ -1,11 +1,11 @@
 # Strukturierte Spielerstatus-Daten
 
-Verarbeitungszeit UTC: 2026-12-15T20:33:08.383784+00:00
+Verarbeitungszeit UTC: 2026-12-15T21:51:42.581903+00:00
 Ausfuehrung erfolgreich: True
 Namenskandidaten ohne verifizierte Spieler-ID. Keine Rollenbewertung oder Wettfreigabe.
 
-Quellenzeit UTC: 2026-12-15T20:30:00+00:00
-Datensaetze: 27; ungeklaerte Abschnitte: 0
+Quellenzeit UTC: 2026-12-15T21:45:00+00:00
+Datensaetze: 50; ungeklaerte Abschnitte: 0
 [Vollstaendige Datensaetze und Originaltext](players_latest.json) | [Quellbericht](latest.json)
 
 ## 2026-12-15 SAS CLE SAS
@@ -91,11 +91,17 @@ Offene Parserbefunde: keine
 |---|---|---|
 
 ## 2026-12-16 LAC CHA CHA
-Quellenstatus: not_submitted; Parser vollstaendig: True
+Quellenstatus: reported_raw; Parser vollstaendig: True
 Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Ajayi, Michael | Out | G League -Two-Way |
+| Boswell, Kylan | Out | G League -Two-Way |
+| Hall, PJ | Out | G League -Two-Way |
+| Knueppel, Kon | Out | Injury/Illness -Left Hamstring Strain |
+| McNeeley, Liam | Out | G League -On Assignment |
+| Steinbach, Hannes | Out | G League -On Assignment |
 
 ## 2026-12-16 PHX DET PHX
 Quellenstatus: not_submitted; Parser vollstaendig: True
@@ -112,11 +118,15 @@ Offene Parserbefunde: keine
 |---|---|---|
 
 ## 2026-12-16 WAS BOS WAS
-Quellenstatus: not_submitted; Parser vollstaendig: True
+Quellenstatus: reported_raw; Parser vollstaendig: True
 Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Champagnie, Justin | Out | Injury/Illness -Right Foot Surgery |
+| Sarr, Alex | Questionable | Injury/Illness -Left Foot Inflammation / Soreness |
+| Vukcevic, Tristan | Out | Injury/Illness -Left Hip Impingement |
+| Watkins, Jamir | Out | Injury/Illness -Left ACL Repair / Surgery |
 
 ## 2026-12-16 WAS BOS BOS
 Quellenstatus: reported_raw; Parser vollstaendig: True
@@ -130,11 +140,18 @@ Offene Parserbefunde: keine
 | Williams, Amari | Out | G League -Two-Way |
 
 ## 2026-12-16 DAL BKN DAL
-Quellenstatus: not_submitted; Parser vollstaendig: True
+Quellenstatus: reported_raw; Parser vollstaendig: True
 Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Biberovic, Tarik | Out | Injury/Illness -Right Heel Bursitis |
+| de Larrea, Sergio | Doubtful | Injury/Illness -Right Knee Sprain |
+| Howard, Jett | Questionable | Injury/Illness -Right Knee Sprain |
+| Irving, Kyrie | Questionable | Injury/Illness -Left Thumb Splint |
+| Lively II, Dereck | Out | Injury/Illness -Right Foot Surgery |
+| Martin, Caleb | Available | Injury/Illness -Right Thumb Splint |
+| Washington, P.J. | Doubtful | Injury/Illness -Left Fourth Finger Sprain |
 
 ## 2026-12-16 DAL BKN BKN
 Quellenstatus: not_submitted; Parser vollstaendig: True
@@ -151,11 +168,17 @@ Offene Parserbefunde: keine
 |---|---|---|
 
 ## 2026-12-16 SAS TOR TOR
-Quellenstatus: not_submitted; Parser vollstaendig: True
+Quellenstatus: reported_raw; Parser vollstaendig: True
 Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Bradley, Jaden | Out | G League -On Assignment |
+| Jackson-Davis, Trayce | Out | Injury/Illness -Left Ankle Sprain |
+| Leonard, Kawhi | Out | Injury/Illness -Left Knee Injury Management |
+| McCullar Jr., Kevin | Out | G League -Two-Way |
+| Murray-Boyles, Collin | Questionable | Injury/Illness -Left Shin / Tibia Contusion |
+| Smith, Malachi | Out | G League -Two-Way |
 
 ## 2026-12-16 MIA MEM MIA
 Quellenstatus: not_submitted; Parser vollstaendig: True

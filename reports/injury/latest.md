@@ -1,6 +1,6 @@
 # Automatischer offizieller Personalstand
 
-Pruefzeit UTC: 2026-12-15T20:33:07.108026+00:00
+Pruefzeit UTC: 2026-12-15T21:51:41.672676+00:00
 Erfassung: captured_raw
 Keine Personalkorrektur, Empfehlung oder Wettfreigabe.
 
@@ -8,8 +8,8 @@ Tagesbericht ergaenzt: True
 
 [Letzter gesicherter Stand, nicht als neuer Abruf zu verstehen](last_good.json)
 
-Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-15_03_30PM.pdf
-Berichtszeit UTC: 2026-12-15T20:30:00+00:00
+Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-15_04_45PM.pdf
+Berichtszeit UTC: 2026-12-15T21:45:00+00:00
 
 ## 2026-12-15 SAS@CLE SAS
 Quellenstatus: reported_raw
@@ -205,9 +205,56 @@ Quellenstatus: not_submitted
 <pre>NOT YET SUBMITTED</pre>
 
 ## 2026-12-16 LAC@CHA CHA
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Ajayi,
+Michael
+Out
+G
+League
+-
+Two-
+Way
+Boswell,
+Kylan
+Out
+G
+League
+-
+Two-
+Way
+Hall,
+PJ
+Out
+G
+League
+-
+Two-
+Way
+Knueppel,
+Kon
+Out
+Injury/Illness
+-
+Left
+Hamstring
+Strain
+McNeeley,
+Liam
+Out
+G
+League
+-
+On
+Assignment
+Steinbach,
+Hannes
+Out
+G
+League
+-
+On
+Assignment</pre>
 
 ## 2026-12-16 PHX@DET PHX
 Quellenstatus: not_submitted
@@ -220,9 +267,47 @@ Quellenstatus: not_submitted
 <pre>NOT YET SUBMITTED</pre>
 
 ## 2026-12-16 WAS@BOS WAS
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Champagnie,
+Justin
+Out
+Injury/Illness
+-
+Right
+Foot
+Surgery
+Sarr,
+Alex
+Questionable
+Injury/Illness
+-
+Left
+Foot
+Inflammation
+/
+Soreness
+
+
+
+Vukcevic,
+Tristan
+Out
+Injury/Illness
+-
+Left
+Hip
+Impingement
+Watkins,
+Jamir
+Out
+Injury/Illness
+-
+Left
+ACL
+Repair
+/
+Surgery</pre>
 
 ## 2026-12-16 WAS@BOS BOS
 Quellenstatus: reported_raw
@@ -254,9 +339,67 @@ Two-
 Way</pre>
 
 ## 2026-12-16 DAL@BKN DAL
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Biberovic,
+Tarik
+Out
+Injury/Illness
+-
+Right
+Heel
+Bursitis
+de
+Larrea,
+Sergio
+Doubtful
+Injury/Illness
+-
+Right
+Knee
+Sprain
+Howard,
+Jett
+Questionable
+Injury/Illness
+-
+Right
+Knee
+Sprain
+Irving,
+Kyrie
+Questionable
+Injury/Illness
+-
+Left
+Thumb
+Splint
+Lively
+II,
+Dereck
+Out
+Injury/Illness
+-
+Right
+Foot
+Surgery
+Martin,
+Caleb
+Available
+Injury/Illness
+-
+Right
+Thumb
+Splint
+Washington,
+P.J.
+Doubtful
+Injury/Illness
+-
+Left
+Fourth
+Finger
+Sprain</pre>
 
 ## 2026-12-16 DAL@BKN BKN
 Quellenstatus: not_submitted
@@ -269,9 +412,65 @@ Quellenstatus: not_submitted
 <pre>NOT YET SUBMITTED</pre>
 
 ## 2026-12-16 SAS@TOR TOR
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Bradley,
+Jaden
+Out
+G
+League
+-
+On
+Assignment
+Jackson-
+Davis,
+Trayce
+Out
+Injury/Illness
+-
+Left
+Ankle
+Sprain
+Leonard,
+Kawhi
+Out
+Injury/Illness
+-
+Left
+Knee
+Injury
+Management
+
+
+
+McCullar
+Jr.,
+Kevin
+Out
+G
+League
+-
+Two-
+Way
+Murray-
+Boyles,
+Collin
+Questionable
+Injury/Illness
+-
+Left
+Shin
+/
+Tibia
+Contusion
+Smith,
+Malachi
+Out
+G
+League
+-
+Two-
+Way</pre>
 
 ## 2026-12-16 MIA@MEM MIA
 Quellenstatus: not_submitted

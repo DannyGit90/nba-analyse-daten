@@ -1,11 +1,11 @@
 # Spieler-ID-Zuordnungen
 
-Verarbeitungszeit UTC: 2026-12-15T20:33:10.493257+00:00
+Verarbeitungszeit UTC: 2026-12-15T21:51:44.774800+00:00
 Ausfuehrung erfolgreich: True
 Datenbankabgleich, keine sportliche Bewertung und keine Wettfreigabe.
 
-Datensaetze: 27; zugeordnet: 26; offen: 1
-Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 24
+Datensaetze: 50; zugeordnet: 47; offen: 3
+Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 20
 [Quellen und Abgleichdetails](identities_latest.json) | [Spielerstatus](players_latest.md)
 
 | Spieltag ET / Partie / Team | Namenskandidat | Datenbankname | Spieler-ID (DB) | Abgleichstatus | Kaderdatum |
@@ -29,10 +29,33 @@ Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 24
 | 2026-12-15 DEN POR POR | Lillard, Damian | Damian Lillard | 203081 | unique_exact_name_and_prior_team_reference | 2026-12-14 |
 | 2026-12-15 DEN POR POR | Sharpe, Shaedon | Shaedon Sharpe | 1631101 | unique_exact_name_and_prior_team_reference | 2026-12-14 |
 | 2026-12-15 DEN POR POR | Yang, Hansen | - | - | name_not_found | - |
+| 2026-12-16 LAC CHA CHA | Ajayi, Michael | Michael Ajayi | 1642369 | unique_exact_name_and_prior_team_reference | 2026-12-14 |
+| 2026-12-16 LAC CHA CHA | Boswell, Kylan | Kylan Boswell | 1643573 | unique_exact_name_and_prior_team_reference | 2026-12-14 |
+| 2026-12-16 LAC CHA CHA | Hall, PJ | PJ Hall | 1641790 | unique_exact_name_and_prior_team_reference | 2026-12-14 |
+| 2026-12-16 LAC CHA CHA | Knueppel, Kon | Kon Knueppel | 1642851 | unique_exact_name_and_prior_team_reference | 2026-12-14 |
+| 2026-12-16 LAC CHA CHA | McNeeley, Liam | Liam McNeeley | 1642862 | unique_exact_name_and_prior_team_reference | 2026-12-14 |
+| 2026-12-16 LAC CHA CHA | Steinbach, Hannes | Hannes Steinbach | 1643419 | unique_exact_name_and_prior_team_reference | 2026-12-14 |
+| 2026-12-16 WAS BOS WAS | Champagnie, Justin | Justin Champagnie | 1630551 | unique_exact_name_and_prior_team_reference | 2026-12-14 |
+| 2026-12-16 WAS BOS WAS | Sarr, Alex | Alex Sarr | 1642259 | unique_exact_name_and_prior_team_reference | 2026-12-14 |
+| 2026-12-16 WAS BOS WAS | Vukcevic, Tristan | - | - | name_not_found | - |
+| 2026-12-16 WAS BOS WAS | Watkins, Jamir | Jamir Watkins | 1642364 | unique_exact_name_and_prior_team_reference | 2026-12-14 |
 | 2026-12-16 WAS BOS BOS | Mitchell, Dillon | Dillon Mitchell | 1641759 | unique_exact_name_and_prior_team_reference | 2026-12-14 |
 | 2026-12-16 WAS BOS BOS | Pritchard, Payton | Payton Pritchard | 1630202 | unique_exact_name_and_prior_team_reference | 2026-12-14 |
 | 2026-12-16 WAS BOS BOS | White, Derrick | Derrick White | 1628401 | unique_exact_name_and_prior_team_reference | 2026-12-14 |
 | 2026-12-16 WAS BOS BOS | Williams, Amari | Amari Williams | 1642873 | unique_exact_name_and_prior_team_reference | 2026-12-14 |
+| 2026-12-16 DAL BKN DAL | Biberovic, Tarik | - | - | name_not_found | - |
+| 2026-12-16 DAL BKN DAL | de Larrea, Sergio | Sergio de Larrea | 1643547 | unique_exact_name_and_prior_team_reference | 2026-12-14 |
+| 2026-12-16 DAL BKN DAL | Howard, Jett | Jett Howard | 1641724 | unique_exact_name_and_prior_team_reference | 2026-12-14 |
+| 2026-12-16 DAL BKN DAL | Irving, Kyrie | Kyrie Irving | 202681 | unique_exact_name_and_prior_team_reference | 2026-12-14 |
+| 2026-12-16 DAL BKN DAL | Lively II, Dereck | Dereck Lively II | 1641726 | unique_exact_name_and_prior_team_reference | 2026-12-14 |
+| 2026-12-16 DAL BKN DAL | Martin, Caleb | Caleb Martin | 1628997 | unique_exact_name_and_prior_team_reference | 2026-12-14 |
+| 2026-12-16 DAL BKN DAL | Washington, P.J. | P.J. Washington | 1629023 | unique_exact_name_and_prior_team_reference | 2026-12-14 |
+| 2026-12-16 SAS TOR TOR | Bradley, Jaden | Jaden Bradley | 1643558 | unique_exact_name_and_prior_team_reference | 2026-12-14 |
+| 2026-12-16 SAS TOR TOR | Jackson-Davis, Trayce | Trayce Jackson-Davis | 1631218 | unique_exact_name_and_prior_team_reference | 2026-12-14 |
+| 2026-12-16 SAS TOR TOR | Leonard, Kawhi | Kawhi Leonard | 202695 | unique_exact_name_and_prior_team_reference | 2026-12-14 |
+| 2026-12-16 SAS TOR TOR | McCullar Jr., Kevin | Kevin McCullar Jr. | 1641755 | unique_exact_name_and_prior_team_reference | 2026-12-14 |
+| 2026-12-16 SAS TOR TOR | Murray-Boyles, Collin | Collin Murray-Boyles | 1642867 | unique_exact_name_and_prior_team_reference | 2026-12-14 |
+| 2026-12-16 SAS TOR TOR | Smith, Malachi | Malachi Smith | 1641869 | unique_exact_name_and_prior_team_reference | 2026-12-14 |
 | 2026-12-16 UTA CHI CHI | Awaka, Tobe | Tobe Awaka | 1643591 | unique_exact_name_and_prior_team_reference | 2026-12-14 |
 | 2026-12-16 UTA CHI CHI | Miller, Leonard | Leonard Miller | 1631159 | unique_exact_name_and_prior_team_reference | 2026-12-14 |
 | 2026-12-16 UTA CHI CHI | Sellers, Jaylin | Jaylin Sellers | 1643637 | unique_exact_name_and_prior_team_reference | 2026-12-14 |
