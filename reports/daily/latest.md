@@ -1,72 +1,26 @@
-# NBA-Tagesbericht 2026-12-14
+# NBA-Tagesbericht 2026-12-15
 
-Bericht erstellt: 2026-12-14T23:49:38+01:00 (Europe/Berlin).
-Laufbeginn UTC: 2026-12-14T22:49:02+00:00.
+Bericht erstellt: 2026-12-15T04:14:56+01:00 (Europe/Berlin).
+Laufbeginn UTC: 2026-12-15T03:14:36+00:00.
 
 ## Betriebsstand
 
-Workflow vor Veroeffentlichung: success.
-Quellstand UTC: 2026-12-14T22:49:19.467205+00:00.
-Health-Status: ready_paper_only.
+Workflow vor Veroeffentlichung: failure.
+Quellstand UTC: 2026-12-15T03:14:49.337971+00:00.
+Health-Status: execution_error.
 
 Keine Echtgeldfreigabe. Papierberechnung ist keine abgeschlossene fachliche Bewertung.
 
-## Erfassung und Berechnung
+## Fehler / eingeschraenkter Lauf
 
-Anstehende Spiele laut Quelle: 11.
-Prognosen: 11; uebersprungen: 0.
-Referenzangebote: 585; experimentell berechnet: 573.
+- Zeitstempel oder Protokolle der Teilberichte passen nicht zusammen
+- Mindestens ein Teilbericht meldet Ausfuehrungsfehler
+- Keine lesbare Begegnungsliste
+- Workflow vor Veroeffentlichung nicht erfolgreich: failure
 
-Der Umfang folgt dem gespeicherten Lauf; der Bericht erfindet keine vollstaendige Alternativmarktabdeckung.
-
-## Begegnungen
-
-| Beginn Berlin | Begegnung | Angebote | Sieger | Handicap | Gesamtpunkte |
-|---|---|---:|---|---|---|
-| 15.12. 01:00 | TOR bei CHA | 53 | 18/18 Papierberechnungen; Bewertung: nicht dokumentiert | 18/18 Papierberechnungen; Bewertung: nicht dokumentiert | 15/17 Papierberechnungen; Bewertung: nicht dokumentiert |
-| 15.12. 01:00 | BKN bei DET | 53 | 18/18 Papierberechnungen; Bewertung: nicht dokumentiert | 18/18 Papierberechnungen; Bewertung: nicht dokumentiert | 17/17 Papierberechnungen; Bewertung: nicht dokumentiert |
-| 15.12. 01:00 | PHI bei ORL | 53 | 18/18 Papierberechnungen; Bewertung: nicht dokumentiert | 18/18 Papierberechnungen; Bewertung: nicht dokumentiert | 15/17 Papierberechnungen; Bewertung: nicht dokumentiert |
-| 15.12. 01:30 | WAS bei BOS | 53 | 18/18 Papierberechnungen; Bewertung: nicht dokumentiert | 18/18 Papierberechnungen; Bewertung: nicht dokumentiert | 15/17 Papierberechnungen; Bewertung: nicht dokumentiert |
-| 15.12. 02:00 | MIA bei CHI | 52 | 18/18 Papierberechnungen; Bewertung: nicht dokumentiert | 18/18 Papierberechnungen; Bewertung: nicht dokumentiert | 14/16 Papierberechnungen; Bewertung: nicht dokumentiert |
-| 15.12. 02:00 | MIL bei DAL | 54 | 18/18 Papierberechnungen; Bewertung: nicht dokumentiert | 18/18 Papierberechnungen; Bewertung: nicht dokumentiert | 18/18 Papierberechnungen; Bewertung: nicht dokumentiert |
-| 15.12. 02:00 | GSW bei MEM | 53 | 18/18 Papierberechnungen; Bewertung: nicht dokumentiert | 18/18 Papierberechnungen; Bewertung: nicht dokumentiert | 15/17 Papierberechnungen; Bewertung: nicht dokumentiert |
-| 15.12. 02:30 | NYK bei HOU | 52 | 18/18 Papierberechnungen; Bewertung: nicht dokumentiert | 18/18 Papierberechnungen; Bewertung: nicht dokumentiert | 16/16 Papierberechnungen; Bewertung: nicht dokumentiert |
-| 15.12. 03:00 | ATL bei PHX | 54 | 18/18 Papierberechnungen; Bewertung: nicht dokumentiert | 18/18 Papierberechnungen; Bewertung: nicht dokumentiert | 18/18 Papierberechnungen; Bewertung: nicht dokumentiert |
-| 15.12. 03:00 | MIN bei UTA | 54 | 18/18 Papierberechnungen; Bewertung: nicht dokumentiert | 18/18 Papierberechnungen; Bewertung: nicht dokumentiert | 16/18 Papierberechnungen; Bewertung: nicht dokumentiert |
-| 15.12. 04:00 | NOP bei LAL | 54 | 18/18 Papierberechnungen; Bewertung: nicht dokumentiert | 18/18 Papierberechnungen; Bewertung: nicht dokumentiert | 18/18 Papierberechnungen; Bewertung: nicht dokumentiert |
-
-## Fachlicher Abschluss
-
-Dieser Renderer fuehrt keine Personalrecherche durch und erzeugt keine unabhaengigen Linienwahrscheinlichkeiten oder Empfehlungen.
-Fehlende Bewertungen werden nicht in AUSLASSEN oder BEOBACHTEN umbenannt. Keine Freigabe aus unvalidierten Papierwerten.
-Detaildaten: [Marktindex](../chat_index.json), [Pruefstand](../pipeline_readiness.json), [Papierauswertung](../paper_evaluation.json).
+Fehlerstatus bleibt sichtbar; nur zeitlich und strukturell passende Teilberichte erscheinen unten.
 
 ## Abnahmegrenze
 
 Der Tagesbericht dokumentiert den gespeicherten Lauf, nicht die erfolgreiche Ausfuehrung noch fehlender Analyseschritte.
 Ein fehlerhafter Lauf bleibt fehlerhaft; die Veroeffentlichung setzt seinen Status nicht auf erfolgreich.
-
-## Automatischer Personalstand
-
-Separater Abruf UTC: 2026-12-15T02:22:11.193199+00:00; Quellenstatus: captured_raw.
-Berichtszeit UTC: 2026-12-15T02:15:00+00:00.
-Ergaenzt den bestehenden Berichtsstand; keine neue Prognose- oder Preispruefung.
-Berichtsabschnitte eingelesen; Teamzuordnung siehe Tabelle. Spielerbezogene Bewertung offen.
-[Personalbelege und Quellzeit](../injury/latest.md) | [Maschinenlesbare Belege](../injury/latest.json)
-
-| Begegnung | Auswaertsteam | Heimteam |
-|---|---|---|
-| TOR bei CHA | reported_raw | reported_raw |
-| BKN bei DET | reported_raw | reported_raw |
-| PHI bei ORL | reported_raw | reported_raw |
-| WAS bei BOS | reported_raw | reported_raw |
-| MIA bei CHI | reported_raw | reported_raw |
-| MIL bei DAL | reported_raw | reported_raw |
-| GSW bei MEM | reported_raw | reported_raw |
-| NYK bei HOU | reported_raw | reported_raw |
-| ATL bei PHX | reported_raw | reported_raw |
-| MIN bei UTA | reported_raw | reported_raw |
-| NOP bei LAL | reported_raw | reported_raw |
-
-not_submitted bedeutet nicht eingereicht, nicht gesund. reported_raw bedeutet nur Quelltext zugeordnet.
-Fehlende, alte oder nicht eindeutig zuordenbare Personalbelege sperren keine unabhaengige Quotenfassung.
