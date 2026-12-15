@@ -1,10 +1,10 @@
 # Spieler-ID-Zuordnungen
 
-Verarbeitungszeit UTC: 2026-12-15T17:40:33.040604+00:00
+Verarbeitungszeit UTC: 2026-12-15T18:47:24.929643+00:00
 Ausfuehrung erfolgreich: True
 Datenbankabgleich, keine sportliche Bewertung und keine Wettfreigabe.
 
-Datensaetze: 18; zugeordnet: 17; offen: 1
+Datensaetze: 19; zugeordnet: 18; offen: 1
 Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 26
 [Quellen und Abgleichdetails](identities_latest.json) | [Spielerstatus](players_latest.md)
 
@@ -16,6 +16,7 @@ Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 26
 | 2026-12-15 SAS CLE SAS | Kornet, Luke | Luke Kornet | 1628436 | unique_exact_name_and_prior_team_reference | 2026-12-14 |
 | 2026-12-15 SAS CLE SAS | Quaintance, Jayden | Jayden Quaintance | 1643519 | unique_exact_name_and_prior_team_reference | 2026-12-14 |
 | 2026-12-15 SAS CLE CLE | Diop, Khalifa | Khalifa Diop | 1631215 | unique_exact_name_and_prior_team_reference | 2026-12-14 |
+| 2026-12-15 SAS CLE CLE | Mobley, Evan | Evan Mobley | 1630596 | unique_exact_name_and_prior_team_reference | 2026-12-14 |
 | 2026-12-15 SAS CLE CLE | Tomlin, Nae&#x27;Qwan | Nae&#x27;Qwan Tomlin | 1641772 | unique_exact_name_and_prior_team_reference | 2026-12-14 |
 | 2026-12-15 SAS CLE CLE | Udeh Jr., Ernest | Ernest Udeh Jr. | 1643640 | unique_exact_name_and_prior_team_reference | 2026-12-14 |
 | 2026-12-15 DEN POR DEN | Holmes II, DaRon | DaRon Holmes II | 1641747 | unique_exact_name_and_prior_team_reference | 2026-12-14 |

@@ -1,6 +1,6 @@
 {
   "schema": "personnel-identities-v1",
-  "generated_at_utc": "2026-12-15T17:40:33.040604+00:00",
+  "generated_at_utc": "2026-12-15T18:47:24.929643+00:00",
   "execution_ok": true,
   "database_source": "https://basketball-data.billmill.org/nba/nba.duckdb",
   "database_read_only": true,
@@ -10,9 +10,9 @@
     {
       "season": 2027,
       "cutoff_exclusive": "2026-12-15",
-      "player_ids_requested": 17,
-      "rows_read": 17,
-      "rows_sha256": "4477c3180c4d3cdab8eb28cb74c703462d6976ab2be2e91c11f0d5c3c5abad9d"
+      "player_ids_requested": 18,
+      "rows_read": 18,
+      "rows_sha256": "99c6ddd0aa37abaed8e2a2622d7ac6166e4f0e12d50463f89f098a41057e4128"
     }
   ],
   "records": [
@@ -215,6 +215,38 @@
       "team": "CLE",
       "section_index": 1,
       "source_record_index": 1,
+      "name_candidate": "Mobley, Evan",
+      "status": "Questionable",
+      "match": {
+        "player_id": "1630596",
+        "match_verified": true,
+        "match_status": "unique_exact_name_and_prior_team_reference",
+        "lookup_name": "evan mobley",
+        "database_name": "Evan Mobley",
+        "name_match_count": 1,
+        "candidate_player_ids": [
+          "1630596"
+        ],
+        "roster_as_of_date": "2026-12-14",
+        "roster_team_id": "1610612739",
+        "roster_cutoff_date_exclusive": "2026-12-15",
+        "normalization_policy": "NFKC; casefold; whitespace; typographic apostrophe/hyphen equivalents; periods removed. No accents, suffixes or name components removed; no fuzzy or nickname matching.",
+        "match_scope": "Supplied complete database catalog and supplied dated team references only.",
+        "reference_provenance_verified": false,
+        "historical_publication_verified": false,
+        "model_input_approved": false,
+        "betting_release": false
+      },
+      "team_mapping_status": "unique",
+      "expected_team_id": "1610612739"
+    },
+    {
+      "game_date_et": "2026-12-15",
+      "away": "SAS",
+      "home": "CLE",
+      "team": "CLE",
+      "section_index": 1,
+      "source_record_index": 2,
       "name_candidate": "Tomlin, Nae'Qwan",
       "status": "Out",
       "match": {
@@ -246,7 +278,7 @@
       "home": "CLE",
       "team": "CLE",
       "section_index": 1,
-      "source_record_index": 2,
+      "source_record_index": 3,
       "name_candidate": "Udeh Jr., Ernest",
       "status": "Out",
       "match": {
@@ -593,19 +625,19 @@
       "expected_team_id": "1610612757"
     }
   ],
-  "record_count": 18,
-  "matched_records": 17,
+  "record_count": 19,
+  "matched_records": 18,
   "unmatched_records": 1,
   "all_reported_records_matched": false,
   "match_status_counts": {
-    "unique_exact_name_and_prior_team_reference": 16,
+    "unique_exact_name_and_prior_team_reference": 17,
     "unique_explicit_alias_and_prior_team_reference": 1,
     "name_not_found": 1
   },
   "unresolved_source_sections": 0,
   "not_submitted_source_sections": 26,
-  "source_published_at_utc": "2026-12-15T17:30:00+00:00",
-  "parser_generated_at_utc": "2026-12-15T17:40:30.888311+00:00",
+  "source_published_at_utc": "2026-12-15T18:45:00+00:00",
+  "parser_generated_at_utc": "2026-12-15T18:47:23.091571+00:00",
   "historical_publication_verified": false,
   "player_level_assessment_complete": false,
   "model_input_approved": false,
@@ -615,10 +647,10 @@
     "Database matches use the exact policy from 5a and earlier dated team references; not independent identity-registry or historical publication verification.",
     "Resource limits reject the lookup instead of silently omitting records. No probabilities, injury weights or recommendations."
   ],
-  "source": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-15_12_30PM.pdf",
-  "source_pdf_sha256": "a93e102062e636a226c13f158966954380b93c68b6daf62d0bf0e5204458d52f",
-  "source_checked_at_utc": "2026-12-15T17:40:29.627891+00:00",
-  "raw_snapshot_sha256": "14f5d28145674ddc535c4394f63414b8bde43fbd0207b2ddf534799f7915b1ee",
-  "player_snapshot_sha256": "bfb11b2bdfbec55509bb3f331f2062d4358380083a6ac62ea825e83146efc122",
+  "source": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-15_01_45PM.pdf",
+  "source_pdf_sha256": "ffd0c69397ebb9ab1fe06d0e177ea82437c577ab5fe5cbb3d29527bba7836c77",
+  "source_checked_at_utc": "2026-12-15T18:47:21.632438+00:00",
+  "raw_snapshot_sha256": "315c0cf385dfb812d17381fd0959fef5bcd1bf492b278076aa5804d388a96fa7",
+  "player_snapshot_sha256": "40750ddfaca0121ae62090ff3b6865e50792c41eb50c53ad3fbd083203870fbc",
   "player_report_linked": true
 }
