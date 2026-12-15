@@ -1,12 +1,12 @@
 # NBA-Tagesbericht 2026-12-15
 
-Bericht erstellt: 2026-12-15T08:16:03+01:00 (Europe/Berlin).
-Laufbeginn UTC: 2026-12-15T07:15:23+00:00.
+Bericht erstellt: 2026-12-15T12:10:24+01:00 (Europe/Berlin).
+Laufbeginn UTC: 2026-12-15T11:09:42+00:00.
 
 ## Betriebsstand
 
 Workflow vor Veroeffentlichung: success.
-Quellstand UTC: 2026-12-15T07:15:43.010462+00:00.
+Quellstand UTC: 2026-12-15T11:10:00.872394+00:00.
 Health-Status: ready_paper_only.
 
 Keine Echtgeldfreigabe. Papierberechnung ist keine abgeschlossene fachliche Bewertung.
@@ -15,7 +15,7 @@ Keine Echtgeldfreigabe. Papierberechnung ist keine abgeschlossene fachliche Bewe
 
 Anstehende Spiele laut Quelle: 2.
 Prognosen: 2; uebersprungen: 0.
-Referenzangebote: 108; experimentell berechnet: 106.
+Referenzangebote: 12; experimentell berechnet: 12.
 
 Der Umfang folgt dem gespeicherten Lauf; der Bericht erfindet keine vollstaendige Alternativmarktabdeckung.
 
@@ -23,8 +23,8 @@ Der Umfang folgt dem gespeicherten Lauf; der Bericht erfindet keine vollstaendig
 
 | Beginn Berlin | Begegnung | Angebote | Sieger | Handicap | Gesamtpunkte |
 |---|---|---:|---|---|---|
-| 16.12. 02:00 | SAS bei CLE | 54 | 18/18 Papierberechnungen; Bewertung: nicht dokumentiert | 18/18 Papierberechnungen; Bewertung: nicht dokumentiert | 18/18 Papierberechnungen; Bewertung: nicht dokumentiert |
-| 16.12. 05:00 | DEN bei POR | 54 | 18/18 Papierberechnungen; Bewertung: nicht dokumentiert | 18/18 Papierberechnungen; Bewertung: nicht dokumentiert | 16/18 Papierberechnungen; Bewertung: nicht dokumentiert |
+| 16.12. 02:00 | SAS bei CLE | 6 | 2/2 Papierberechnungen; Bewertung: nicht dokumentiert | 2/2 Papierberechnungen; Bewertung: nicht dokumentiert | 2/2 Papierberechnungen; Bewertung: nicht dokumentiert |
+| 16.12. 05:00 | DEN bei POR | 6 | 2/2 Papierberechnungen; Bewertung: nicht dokumentiert | 2/2 Papierberechnungen; Bewertung: nicht dokumentiert | 2/2 Papierberechnungen; Bewertung: nicht dokumentiert |
 
 ## Fachlicher Abschluss
 
