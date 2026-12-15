@@ -1,11 +1,11 @@
 # Spieler-ID-Zuordnungen
 
-Verarbeitungszeit UTC: 2026-12-15T18:47:24.929643+00:00
+Verarbeitungszeit UTC: 2026-12-15T20:33:10.493257+00:00
 Ausfuehrung erfolgreich: True
 Datenbankabgleich, keine sportliche Bewertung und keine Wettfreigabe.
 
-Datensaetze: 19; zugeordnet: 18; offen: 1
-Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 26
+Datensaetze: 27; zugeordnet: 26; offen: 1
+Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 24
 [Quellen und Abgleichdetails](identities_latest.json) | [Spielerstatus](players_latest.md)
 
 | Spieltag ET / Partie / Team | Namenskandidat | Datenbankname | Spieler-ID (DB) | Abgleichstatus | Kaderdatum |
@@ -29,6 +29,14 @@ Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 26
 | 2026-12-15 DEN POR POR | Lillard, Damian | Damian Lillard | 203081 | unique_exact_name_and_prior_team_reference | 2026-12-14 |
 | 2026-12-15 DEN POR POR | Sharpe, Shaedon | Shaedon Sharpe | 1631101 | unique_exact_name_and_prior_team_reference | 2026-12-14 |
 | 2026-12-15 DEN POR POR | Yang, Hansen | - | - | name_not_found | - |
+| 2026-12-16 WAS BOS BOS | Mitchell, Dillon | Dillon Mitchell | 1641759 | unique_exact_name_and_prior_team_reference | 2026-12-14 |
+| 2026-12-16 WAS BOS BOS | Pritchard, Payton | Payton Pritchard | 1630202 | unique_exact_name_and_prior_team_reference | 2026-12-14 |
+| 2026-12-16 WAS BOS BOS | White, Derrick | Derrick White | 1628401 | unique_exact_name_and_prior_team_reference | 2026-12-14 |
+| 2026-12-16 WAS BOS BOS | Williams, Amari | Amari Williams | 1642873 | unique_exact_name_and_prior_team_reference | 2026-12-14 |
+| 2026-12-16 UTA CHI CHI | Awaka, Tobe | Tobe Awaka | 1643591 | unique_exact_name_and_prior_team_reference | 2026-12-14 |
+| 2026-12-16 UTA CHI CHI | Miller, Leonard | Leonard Miller | 1631159 | unique_exact_name_and_prior_team_reference | 2026-12-14 |
+| 2026-12-16 UTA CHI CHI | Sellers, Jaylin | Jaylin Sellers | 1643637 | unique_exact_name_and_prior_team_reference | 2026-12-14 |
+| 2026-12-16 UTA CHI CHI | Wilson, Caleb | Caleb Wilson | 1643410 | unique_exact_name_and_prior_team_reference | 2026-12-14 |
 
 Only named source records are matched, not all roster players. Missing source entries do not mean healthy.
 Database matches use the exact policy from 5a and earlier dated team references; not independent identity-registry or historical publication verification.

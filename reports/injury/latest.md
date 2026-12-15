@@ -1,6 +1,6 @@
 # Automatischer offizieller Personalstand
 
-Pruefzeit UTC: 2026-12-15T18:47:21.632438+00:00
+Pruefzeit UTC: 2026-12-15T20:33:07.108026+00:00
 Erfassung: captured_raw
 Keine Personalkorrektur, Empfehlung oder Wettfreigabe.
 
@@ -8,8 +8,8 @@ Tagesbericht ergaenzt: True
 
 [Letzter gesicherter Stand, nicht als neuer Abruf zu verstehen](last_good.json)
 
-Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-15_01_45PM.pdf
-Berichtszeit UTC: 2026-12-15T18:45:00+00:00
+Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-15_03_30PM.pdf
+Berichtszeit UTC: 2026-12-15T20:30:00+00:00
 
 ## 2026-12-15 SAS@CLE SAS
 Quellenstatus: reported_raw
@@ -225,9 +225,33 @@ Quellenstatus: not_submitted
 <pre>NOT YET SUBMITTED</pre>
 
 ## 2026-12-16 WAS@BOS BOS
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Mitchell,
+Dillon
+Out
+G
+League
+-
+Two-
+Way
+Pritchard,
+Payton
+Probable
+Personal
+Reasons
+White,
+Derrick
+Doubtful
+Rest
+Williams,
+Amari
+Out
+G
+League
+-
+Two-
+Way</pre>
 
 ## 2026-12-16 DAL@BKN DAL
 Quellenstatus: not_submitted
@@ -285,9 +309,38 @@ Quellenstatus: not_submitted
 <pre>NOT YET SUBMITTED</pre>
 
 ## 2026-12-16 UTA@CHI CHI
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Awaka,
+Tobe
+Out
+G
+League
+-
+Two-
+Way
+Miller,
+Leonard
+Questionable
+Injury/Illness
+-
+Illness
+Sellers,
+Jaylin
+Out
+G
+League
+-
+Two-
+Way
+Wilson,
+Caleb
+Out
+Injury/Illness
+-
+Right
+Metacarpal
+Fracture</pre>
 
 ## 2026-12-16 MIL@HOU MIL
 Quellenstatus: not_submitted

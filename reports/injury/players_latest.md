@@ -1,11 +1,11 @@
 # Strukturierte Spielerstatus-Daten
 
-Verarbeitungszeit UTC: 2026-12-15T18:47:23.091571+00:00
+Verarbeitungszeit UTC: 2026-12-15T20:33:08.383784+00:00
 Ausfuehrung erfolgreich: True
 Namenskandidaten ohne verifizierte Spieler-ID. Keine Rollenbewertung oder Wettfreigabe.
 
-Quellenzeit UTC: 2026-12-15T18:45:00+00:00
-Datensaetze: 19; ungeklaerte Abschnitte: 0
+Quellenzeit UTC: 2026-12-15T20:30:00+00:00
+Datensaetze: 27; ungeklaerte Abschnitte: 0
 [Vollstaendige Datensaetze und Originaltext](players_latest.json) | [Quellbericht](latest.json)
 
 ## 2026-12-15 SAS CLE SAS
@@ -119,11 +119,15 @@ Offene Parserbefunde: keine
 |---|---|---|
 
 ## 2026-12-16 WAS BOS BOS
-Quellenstatus: not_submitted; Parser vollstaendig: True
+Quellenstatus: reported_raw; Parser vollstaendig: True
 Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Mitchell, Dillon | Out | G League -Two-Way |
+| Pritchard, Payton | Probable | Personal Reasons |
+| White, Derrick | Doubtful | Rest |
+| Williams, Amari | Out | G League -Two-Way |
 
 ## 2026-12-16 DAL BKN DAL
 Quellenstatus: not_submitted; Parser vollstaendig: True
@@ -203,11 +207,15 @@ Offene Parserbefunde: keine
 |---|---|---|
 
 ## 2026-12-16 UTA CHI CHI
-Quellenstatus: not_submitted; Parser vollstaendig: True
+Quellenstatus: reported_raw; Parser vollstaendig: True
 Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Awaka, Tobe | Out | G League -Two-Way |
+| Miller, Leonard | Questionable | Injury/Illness -Illness |
+| Sellers, Jaylin | Out | G League -Two-Way |
+| Wilson, Caleb | Out | Injury/Illness -Right Metacarpal Fracture |
 
 ## 2026-12-16 MIL HOU MIL
 Quellenstatus: not_submitted; Parser vollstaendig: True
