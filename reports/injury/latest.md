@@ -1,6 +1,6 @@
 # Automatischer offizieller Personalstand
 
-Pruefzeit UTC: 2026-12-14T22:55:00.447983+00:00
+Pruefzeit UTC: 2026-12-15T00:23:31.408635+00:00
 Erfassung: captured_raw
 Keine Personalkorrektur, Empfehlung oder Wettfreigabe.
 
@@ -8,8 +8,8 @@ Tagesbericht ergaenzt: True
 
 [Letzter gesicherter Stand, nicht als neuer Abruf zu verstehen](last_good.json)
 
-Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_05_45PM.pdf
-Berichtszeit UTC: 2026-12-14T22:45:00+00:00
+Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_07_15PM.pdf
+Berichtszeit UTC: 2026-12-15T00:15:00+00:00
 
 ## 2026-12-14 BKN@DET BKN
 Quellenstatus: reported_raw
@@ -127,7 +127,7 @@ Quellenstatus: reported_raw
 
 <pre>Barlow,
 Dominick
-Probable
+Available
 Injury/Illness
 -
 Right
@@ -147,7 +147,7 @@ Management
 
 Embiid,
 Joel
-Probable
+Available
 Injury/Illness
 -
 Left
@@ -346,7 +346,7 @@ Foot
 Surgery
 George,
 Kyshawn
-Questionable
+Available
 Injury/Illness
 -
 Left
@@ -424,7 +424,7 @@ Surgery
 Payton
 II,
 Gary
-Questionable
+Available
 Injury/Illness
 -
 Left
@@ -621,7 +621,7 @@ Heel
 Bursitis
 Cisse,
 Moussa
-Probable
+Available
 Injury/Illness
 -
 Right
@@ -638,7 +638,7 @@ Knee
 Sprain
 Howard,
 Jett
-Doubtful
+Out
 G
 League
 -
@@ -646,7 +646,7 @@ Two-
 Way
 Irving,
 Kyrie
-Doubtful
+Out
 Injury/Illness
 -
 Left
@@ -654,7 +654,7 @@ Thumb
 Splint
 Lawal,
 Tobi
-Doubtful
+Out
 G
 League
 -
@@ -683,7 +683,7 @@ Quellenstatus: reported_raw
 
 <pre>Brunson,
 Jalen
-Questionable
+Available
 Injury/Illness
 -
 Left
@@ -699,7 +699,7 @@ Plantar
 Fasciitis
 Drummond,
 Andre
-Questionable
+Available
 Injury/Illness
 -
 Illness
@@ -755,7 +755,7 @@ Quellenstatus: reported_raw
 
 <pre>Castro,
 Rafael
-Doubtful
+Out
 G
 League
 -
@@ -834,6 +834,14 @@ Injury/Illness
 Left
 Ankle
 Sprain
+Peat,
+Koa
+Questionable
+Injury/Illness
+-
+Left
+Ankle
+Soreness
 Williams,
 Mark
 Out
@@ -881,6 +889,9 @@ Tendon
 Repair
 /
 Surgery
+
+
+
 Edwards,
 Anthony
 Out
@@ -889,9 +900,6 @@ Injury/Illness
 Right
 Knee
 Arthroscopy
-
-
-
 Shannon
 Jr,
 Terrence
@@ -1053,6 +1061,9 @@ Injury/Illness
 Right
 Ankle
 Soreness
+
+
+
 Johnson,
 Keldon
 Out
@@ -1066,9 +1077,6 @@ Luke
 Out
 Personal
 Reasons
-
-
-
 Quaintance,
 Jayden
 Out

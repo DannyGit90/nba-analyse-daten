@@ -1,10 +1,10 @@
 # Spieler-ID-Zuordnungen
 
-Verarbeitungszeit UTC: 2026-12-14T22:55:03.614331+00:00
+Verarbeitungszeit UTC: 2026-12-15T00:23:34.610756+00:00
 Ausfuehrung erfolgreich: True
 Datenbankabgleich, keine sportliche Bewertung und keine Wettfreigabe.
 
-Datensaetze: 118; zugeordnet: 103; offen: 15
+Datensaetze: 119; zugeordnet: 104; offen: 15
 Ungeklaerte Quellabschnitte: 1; nicht eingereicht: 2
 [Quellen und Abgleichdetails](identities_latest.json) | [Spielerstatus](players_latest.md)
 
@@ -98,6 +98,7 @@ Ungeklaerte Quellabschnitte: 1; nicht eingereicht: 2
 | 2026-12-14 ATL PHX ATL | Veesaar, Henri | Henri Veesaar | 1643539 | unique_exact_name_and_prior_team_reference | 2026-12-13 |
 | 2026-12-14 ATL PHX PHX | Kennard, Luke | Luke Kennard | 1628379 | unique_exact_name_and_prior_team_reference | 2026-12-13 |
 | 2026-12-14 ATL PHX PHX | Maluach, Khaman | Khaman Maluach | 1642863 | unique_exact_name_and_prior_team_reference | 2026-12-13 |
+| 2026-12-14 ATL PHX PHX | Peat, Koa | Koa Peat | 1643520 | unique_exact_name_and_prior_team_reference | 2026-12-13 |
 | 2026-12-14 ATL PHX PHX | Williams, Mark | Mark Williams | 1631109 | unique_exact_name_and_prior_team_reference | 2026-12-13 |
 | 2026-12-14 MIN UTA MIN | Ball, LaMelo | LaMelo Ball | 1630163 | unique_exact_name_and_prior_team_reference | 2026-12-13 |
 | 2026-12-14 MIN UTA MIN | Beringer, Joan | Joan Beringer | 1642866 | unique_exact_name_and_prior_team_reference | 2026-12-13 |

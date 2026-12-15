@@ -1,12 +1,12 @@
 {
   "schema": "personnel-records-v1",
-  "generated_at_utc": "2026-12-14T22:55:01.446857+00:00",
+  "generated_at_utc": "2026-12-15T00:23:32.252026+00:00",
   "execution_ok": true,
-  "source": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_05_45PM.pdf",
-  "source_checked_at_utc": "2026-12-14T22:55:00.447983+00:00",
-  "source_published_at_utc": "2026-12-14T22:45:00+00:00",
-  "source_retrieved_at_utc": "2026-12-14T22:55:00.447983+00:00",
-  "source_pdf_sha256": "29a63155833e93eb83e5c50a278cae8b90e54c803ca4d5e20a110c7f4d3a08e6",
+  "source": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_07_15PM.pdf",
+  "source_checked_at_utc": "2026-12-15T00:23:31.408635+00:00",
+  "source_published_at_utc": "2026-12-15T00:15:00+00:00",
+  "source_retrieved_at_utc": "2026-12-15T00:23:31.408635+00:00",
+  "source_pdf_sha256": "0b3bdab4de7a8a043a60afec4e1fc5e600bdd8eaf438d192eea40574e55aef3c",
   "sections": [
     {
       "game_date_et": "2026-12-14",
@@ -197,12 +197,12 @@
       "home": "ORL",
       "team": "PHI",
       "status": "reported_raw",
-      "raw_text": "Barlow,\nDominick\nProbable\nInjury/Illness\n-\nRight\nKnee\nSprain\nBrown,\nJaylen\nOut\nInjury/Illness\n-\nLeft\nHamstring\nInjury\nManagement\n\n\n\nEmbiid,\nJoel\nProbable\nInjury/Illness\n-\nLeft\nHip\nSoreness\n/\nTightness\nHukporti,\nAriel\nOut\nInjury/Illness\n-\nRight\nAchilles\nTendon\nRupture\n/\nTear\nWade,\nDean\nOut\nInjury/Illness\n-\nLeft\nHamstring\nInjury\nManagement",
+      "raw_text": "Barlow,\nDominick\nAvailable\nInjury/Illness\n-\nRight\nKnee\nSprain\nBrown,\nJaylen\nOut\nInjury/Illness\n-\nLeft\nHamstring\nInjury\nManagement\n\n\n\nEmbiid,\nJoel\nAvailable\nInjury/Illness\n-\nLeft\nHip\nSoreness\n/\nTightness\nHukporti,\nAriel\nOut\nInjury/Illness\n-\nRight\nAchilles\nTendon\nRupture\n/\nTear\nWade,\nDean\nOut\nInjury/Illness\n-\nLeft\nHamstring\nInjury\nManagement",
       "players": [
         {
           "name_candidate": "Barlow, Dominick",
-          "status": "Probable",
-          "status_raw": "Probable",
+          "status": "Available",
+          "status_raw": "Available",
           "reason_text": "Injury/Illness -Right Knee Sprain",
           "source_line_start": 1,
           "source_status_line": 3,
@@ -229,8 +229,8 @@
         },
         {
           "name_candidate": "Embiid, Joel",
-          "status": "Probable",
-          "status_raw": "Probable",
+          "status": "Available",
+          "status_raw": "Available",
           "reason_text": "Injury/Illness -Left Hip Soreness / Tightness",
           "source_line_start": 21,
           "source_status_line": 23,
@@ -557,7 +557,7 @@
       "home": "BOS",
       "team": "WAS",
       "status": "reported_raw",
-      "raw_text": "Champagnie,\nJustin\nOut\nInjury/Illness\n-\nRight\nFoot\nSurgery\nGeorge,\nKyshawn\nQuestionable\nInjury/Illness\n-\nLeft\nWrist\nContusion\nVukcevic,\nTristan\nOut\nInjury/Illness\n-\nLeft\nHip\nImpingement\nWatkins,\nJamir\nOut\nInjury/Illness\n-\nLeft\nACL\nRepair\n/\nSurgery",
+      "raw_text": "Champagnie,\nJustin\nOut\nInjury/Illness\n-\nRight\nFoot\nSurgery\nGeorge,\nKyshawn\nAvailable\nInjury/Illness\n-\nLeft\nWrist\nContusion\nVukcevic,\nTristan\nOut\nInjury/Illness\n-\nLeft\nHip\nImpingement\nWatkins,\nJamir\nOut\nInjury/Illness\n-\nLeft\nACL\nRepair\n/\nSurgery",
       "players": [
         {
           "name_candidate": "Champagnie, Justin",
@@ -575,8 +575,8 @@
         },
         {
           "name_candidate": "George, Kyshawn",
-          "status": "Questionable",
-          "status_raw": "Questionable",
+          "status": "Available",
+          "status_raw": "Available",
           "reason_text": "Injury/Illness -Left Wrist Contusion",
           "source_line_start": 9,
           "source_status_line": 11,
@@ -681,7 +681,7 @@
       "home": "MEM",
       "team": "GSW",
       "status": "reported_raw",
-      "raw_text": "Butler\nIII,\nJimmy\nOut\nInjury/Illness\n-\nRight\nACL\nRepair\n/\nSurgery\nGreen,\nDraymond\nQuestionable\nInjury/Illness\n-\nRight\nShoulder\nImpingement\nMoody,\nMoses\nOut\nInjury/Illness\n-\nLeft\nPatellar\nTendon\nRepair\n/\nSurgery\nPayton\nII,\nGary\nQuestionable\nInjury/Illness\n-\nLeft\nKnee\nEffusion\n/\n\n\n\nSwelling\nPorzingis,\nKristaps\nOut\nNot\nWith\nTeam",
+      "raw_text": "Butler\nIII,\nJimmy\nOut\nInjury/Illness\n-\nRight\nACL\nRepair\n/\nSurgery\nGreen,\nDraymond\nQuestionable\nInjury/Illness\n-\nRight\nShoulder\nImpingement\nMoody,\nMoses\nOut\nInjury/Illness\n-\nLeft\nPatellar\nTendon\nRepair\n/\nSurgery\nPayton\nII,\nGary\nAvailable\nInjury/Illness\n-\nLeft\nKnee\nEffusion\n/\n\n\n\nSwelling\nPorzingis,\nKristaps\nOut\nNot\nWith\nTeam",
       "players": [
         {
           "name_candidate": "Butler III, Jimmy",
@@ -727,8 +727,8 @@
         },
         {
           "name_candidate": "Payton II, Gary",
-          "status": "Questionable",
-          "status_raw": "Questionable",
+          "status": "Available",
+          "status_raw": "Available",
           "reason_text": "Injury/Illness -Left Knee Effusion / Swelling",
           "source_line_start": 31,
           "source_status_line": 34,
@@ -1068,7 +1068,7 @@
       "home": "DAL",
       "team": "DAL",
       "status": "reported_raw",
-      "raw_text": "Biberovic,\nTarik\nOut\nInjury/Illness\n-\nRight\nHeel\nBursitis\nCisse,\nMoussa\nProbable\nInjury/Illness\n-\nRight\nShoulder\nSprain\nde\nLarrea,\nSergio\nOut\nInjury/Illness\n-\nRight\nKnee\nSprain\nHoward,\nJett\nDoubtful\nG\nLeague\n-\nTwo-\nWay\nIrving,\nKyrie\nDoubtful\nInjury/Illness\n-\nLeft\nThumb\nSplint\nLawal,\nTobi\nDoubtful\nG\nLeague\n-\nTwo-\nWay\nLively\nII,\nDereck\nOut\nInjury/Illness\n-\nRight\nFoot\nSurgery\nMartin,\nCaleb\nAvailable\nInjury/Illness\n-\nRight\nThumb\nSplint",
+      "raw_text": "Biberovic,\nTarik\nOut\nInjury/Illness\n-\nRight\nHeel\nBursitis\nCisse,\nMoussa\nAvailable\nInjury/Illness\n-\nRight\nShoulder\nSprain\nde\nLarrea,\nSergio\nOut\nInjury/Illness\n-\nRight\nKnee\nSprain\nHoward,\nJett\nOut\nG\nLeague\n-\nTwo-\nWay\nIrving,\nKyrie\nOut\nInjury/Illness\n-\nLeft\nThumb\nSplint\nLawal,\nTobi\nOut\nG\nLeague\n-\nTwo-\nWay\nLively\nII,\nDereck\nOut\nInjury/Illness\n-\nRight\nFoot\nSurgery\nMartin,\nCaleb\nAvailable\nInjury/Illness\n-\nRight\nThumb\nSplint",
       "players": [
         {
           "name_candidate": "Biberovic, Tarik",
@@ -1086,8 +1086,8 @@
         },
         {
           "name_candidate": "Cisse, Moussa",
-          "status": "Probable",
-          "status_raw": "Probable",
+          "status": "Available",
+          "status_raw": "Available",
           "reason_text": "Injury/Illness -Right Shoulder Sprain",
           "source_line_start": 9,
           "source_status_line": 11,
@@ -1114,8 +1114,8 @@
         },
         {
           "name_candidate": "Howard, Jett",
-          "status": "Doubtful",
-          "status_raw": "Doubtful",
+          "status": "Out",
+          "status_raw": "Out",
           "reason_text": "G League -Two-Way",
           "source_line_start": 26,
           "source_status_line": 28,
@@ -1128,8 +1128,8 @@
         },
         {
           "name_candidate": "Irving, Kyrie",
-          "status": "Doubtful",
-          "status_raw": "Doubtful",
+          "status": "Out",
+          "status_raw": "Out",
           "reason_text": "Injury/Illness -Left Thumb Splint",
           "source_line_start": 34,
           "source_status_line": 36,
@@ -1142,8 +1142,8 @@
         },
         {
           "name_candidate": "Lawal, Tobi",
-          "status": "Doubtful",
-          "status_raw": "Doubtful",
+          "status": "Out",
+          "status_raw": "Out",
           "reason_text": "G League -Two-Way",
           "source_line_start": 42,
           "source_status_line": 44,
@@ -1193,12 +1193,12 @@
       "home": "HOU",
       "team": "NYK",
       "status": "reported_raw",
-      "raw_text": "Brunson,\nJalen\nQuestionable\nInjury/Illness\n-\nLeft\nWrist\nSoreness\nClarkson,\nJordan\nOut\nInjury/Illness\n-\nRight\nPlantar\nFasciitis\nDrummond,\nAndre\nQuestionable\nInjury/Illness\n-\nIllness\nMcBride,\nMiles\nOut\nInjury/Illness\n-\nLeft\nAthletic\nPubalgia",
+      "raw_text": "Brunson,\nJalen\nAvailable\nInjury/Illness\n-\nLeft\nWrist\nSoreness\nClarkson,\nJordan\nOut\nInjury/Illness\n-\nRight\nPlantar\nFasciitis\nDrummond,\nAndre\nAvailable\nInjury/Illness\n-\nIllness\nMcBride,\nMiles\nOut\nInjury/Illness\n-\nLeft\nAthletic\nPubalgia",
       "players": [
         {
           "name_candidate": "Brunson, Jalen",
-          "status": "Questionable",
-          "status_raw": "Questionable",
+          "status": "Available",
+          "status_raw": "Available",
           "reason_text": "Injury/Illness -Left Wrist Soreness",
           "source_line_start": 1,
           "source_status_line": 3,
@@ -1225,8 +1225,8 @@
         },
         {
           "name_candidate": "Drummond, Andre",
-          "status": "Questionable",
-          "status_raw": "Questionable",
+          "status": "Available",
+          "status_raw": "Available",
           "reason_text": "Injury/Illness -Illness",
           "source_line_start": 17,
           "source_status_line": 19,
@@ -1331,12 +1331,12 @@
       "home": "PHX",
       "team": "ATL",
       "status": "reported_raw",
-      "raw_text": "Castro,\nRafael\nDoubtful\nG\nLeague\n-\nTwo-\nWay\nDort,\nLuguentz\nQuestionable\nInjury/Illness\n-\nLeft\nShoulder\nAC\njoint\nsprain\nGueye,\nMouhamed\nOut\nInjury/Illness\n-\nLeft\nFoot\nFracture\nJohnson,\nJalen\nOut\nInjury/Illness\n-\nLeft\nAnkle\nSprain\nMcCollum,\nCJ\nOut\nInjury/Illness\n-\nLeft\nCalf\nStrain\nNewell,\nAsa\nOut\nInjury/Illness\n-\nLeft\nGreat\nToe\nSurgery\nVeesaar,\nHenri\nOut\nInjury/Illness\n-\nRight\nACL\nRepair\n/\nSurgery",
+      "raw_text": "Castro,\nRafael\nOut\nG\nLeague\n-\nTwo-\nWay\nDort,\nLuguentz\nQuestionable\nInjury/Illness\n-\nLeft\nShoulder\nAC\njoint\nsprain\nGueye,\nMouhamed\nOut\nInjury/Illness\n-\nLeft\nFoot\nFracture\nJohnson,\nJalen\nOut\nInjury/Illness\n-\nLeft\nAnkle\nSprain\nMcCollum,\nCJ\nOut\nInjury/Illness\n-\nLeft\nCalf\nStrain\nNewell,\nAsa\nOut\nInjury/Illness\n-\nLeft\nGreat\nToe\nSurgery\nVeesaar,\nHenri\nOut\nInjury/Illness\n-\nRight\nACL\nRepair\n/\nSurgery",
       "players": [
         {
           "name_candidate": "Castro, Rafael",
-          "status": "Doubtful",
-          "status_raw": "Doubtful",
+          "status": "Out",
+          "status_raw": "Out",
           "reason_text": "G League -Two-Way",
           "source_line_start": 1,
           "source_status_line": 3,
@@ -1442,7 +1442,7 @@
       "home": "PHX",
       "team": "PHX",
       "status": "reported_raw",
-      "raw_text": "Kennard,\nLuke\nOut\nInjury/Illness\n-\nCervical\nThoracic\nSprain\nMaluach,\nKhaman\nQuestionable\nInjury/Illness\n-\nLeft\nAnkle\nSprain\nWilliams,\nMark\nOut\nInjury/Illness\n-\nLeft\nShoulder\nSurgery",
+      "raw_text": "Kennard,\nLuke\nOut\nInjury/Illness\n-\nCervical\nThoracic\nSprain\nMaluach,\nKhaman\nQuestionable\nInjury/Illness\n-\nLeft\nAnkle\nSprain\nPeat,\nKoa\nQuestionable\nInjury/Illness\n-\nLeft\nAnkle\nSoreness\nWilliams,\nMark\nOut\nInjury/Illness\n-\nLeft\nShoulder\nSurgery",
       "players": [
         {
           "name_candidate": "Kennard, Luke",
@@ -1473,13 +1473,27 @@
           "usable_for_identity_lookup": true
         },
         {
+          "name_candidate": "Peat, Koa",
+          "status": "Questionable",
+          "status_raw": "Questionable",
+          "reason_text": "Injury/Illness -Left Ankle Soreness",
+          "source_line_start": 17,
+          "source_status_line": 19,
+          "source_line_end": 24,
+          "raw_name_text": "Peat,\nKoa",
+          "raw_reason_text": "Injury/Illness\n-\nLeft\nAnkle\nSoreness",
+          "player_id": null,
+          "identity_verified": false,
+          "usable_for_identity_lookup": true
+        },
+        {
           "name_candidate": "Williams, Mark",
           "status": "Out",
           "status_raw": "Out",
           "reason_text": "Injury/Illness -Left Shoulder Surgery",
-          "source_line_start": 17,
-          "source_status_line": 19,
-          "source_line_end": 24,
+          "source_line_start": 25,
+          "source_status_line": 27,
+          "source_line_end": 32,
           "raw_name_text": "Williams,\nMark",
           "raw_reason_text": "Injury/Illness\n-\nLeft\nShoulder\nSurgery",
           "player_id": null,
@@ -1497,7 +1511,7 @@
       "home": "UTA",
       "team": "MIN",
       "status": "reported_raw",
-      "raw_text": "Ball,\nLaMelo\nQuestionable\nInjury/Illness\n-\nLeft\nAnkle\nSprain\nBeringer,\nJoan\nQuestionable\nInjury/Illness\n-\nLeft\nKnee\nSprain\nClark,\nJaylen\nOut\nInjury/Illness\n-\nRight\nHamstring\nStrain\nDiVincenzo,\nDonte\nOut\nInjury/Illness\n-\nRight\nAchilles\nTendon\nRepair\n/\nSurgery\nEdwards,\nAnthony\nOut\nInjury/Illness\n-\nRight\nKnee\nArthroscopy\n\n\n\nShannon\nJr,\nTerrence\nOut\nInjury/Illness\n-\nLeft\nWrist\nContusion\nZikarsky,\nRocco\nOut\nG\nLeague\n-\nTwo-\nWay",
+      "raw_text": "Ball,\nLaMelo\nQuestionable\nInjury/Illness\n-\nLeft\nAnkle\nSprain\nBeringer,\nJoan\nQuestionable\nInjury/Illness\n-\nLeft\nKnee\nSprain\nClark,\nJaylen\nOut\nInjury/Illness\n-\nRight\nHamstring\nStrain\nDiVincenzo,\nDonte\nOut\nInjury/Illness\n-\nRight\nAchilles\nTendon\nRepair\n/\nSurgery\n\n\n\nEdwards,\nAnthony\nOut\nInjury/Illness\n-\nRight\nKnee\nArthroscopy\nShannon\nJr,\nTerrence\nOut\nInjury/Illness\n-\nLeft\nWrist\nContusion\nZikarsky,\nRocco\nOut\nG\nLeague\n-\nTwo-\nWay",
       "players": [
         {
           "name_candidate": "Ball, LaMelo",
@@ -1560,9 +1574,9 @@
           "status": "Out",
           "status_raw": "Out",
           "reason_text": "Injury/Illness -Right Knee Arthroscopy",
-          "source_line_start": 36,
-          "source_status_line": 38,
-          "source_line_end": 43,
+          "source_line_start": 39,
+          "source_status_line": 41,
+          "source_line_end": 46,
           "raw_name_text": "Edwards,\nAnthony",
           "raw_reason_text": "Injury/Illness\n-\nRight\nKnee\nArthroscopy",
           "player_id": null,
@@ -1843,7 +1857,7 @@
       "home": "CLE",
       "team": "SAS",
       "status": "reported_raw",
-      "raw_text": "Fox,\nDe'Aaron\nOut\nInjury/Illness\n-\nRight\nHamstring\nStrain\nHarper,\nDylan\nQuestionable\nInjury/Illness\n-\nRight\nAnkle\nSoreness\nJohnson,\nKeldon\nOut\nInjury/Illness\n-\nRight\nHamstring\nStrain\nKornet,\nLuke\nOut\nPersonal\nReasons\n\n\n\nQuaintance,\nJayden\nOut\nInjury/Illness\n-\nRight\nKnee\nSurgery",
+      "raw_text": "Fox,\nDe'Aaron\nOut\nInjury/Illness\n-\nRight\nHamstring\nStrain\nHarper,\nDylan\nQuestionable\nInjury/Illness\n-\nRight\nAnkle\nSoreness\n\n\n\nJohnson,\nKeldon\nOut\nInjury/Illness\n-\nRight\nHamstring\nStrain\nKornet,\nLuke\nOut\nPersonal\nReasons\nQuaintance,\nJayden\nOut\nInjury/Illness\n-\nRight\nKnee\nSurgery",
       "players": [
         {
           "name_candidate": "Fox, De'Aaron",
@@ -1878,9 +1892,9 @@
           "status": "Out",
           "status_raw": "Out",
           "reason_text": "Injury/Illness -Right Hamstring Strain",
-          "source_line_start": 17,
-          "source_status_line": 19,
-          "source_line_end": 24,
+          "source_line_start": 20,
+          "source_status_line": 22,
+          "source_line_end": 27,
           "raw_name_text": "Johnson,\nKeldon",
           "raw_reason_text": "Injury/Illness\n-\nRight\nHamstring\nStrain",
           "player_id": null,
@@ -1892,9 +1906,9 @@
           "status": "Out",
           "status_raw": "Out",
           "reason_text": "Personal Reasons",
-          "source_line_start": 25,
-          "source_status_line": 27,
-          "source_line_end": 29,
+          "source_line_start": 28,
+          "source_status_line": 30,
+          "source_line_end": 32,
           "raw_name_text": "Kornet,\nLuke",
           "raw_reason_text": "Personal\nReasons",
           "player_id": null,
@@ -2001,7 +2015,7 @@
     }
   ],
   "section_count": 26,
-  "player_record_count": 118,
+  "player_record_count": 119,
   "unresolved_section_count": 1,
   "not_submitted_section_count": 2,
   "parsing_complete": false,
@@ -2013,6 +2027,6 @@
     "Parsing completeness is not roster coverage, verified identity, personal impact assessment or recommendation.",
     "Only statuses explicitly present in the official source are represented. An omitted player is not inferred healthy."
   ],
-  "source_snapshot_sha256": "cc147f4befeb71ba789c7a2b40dc265e830e032af271349631ac46884e68a73c",
+  "source_snapshot_sha256": "ef66e22b0bd184f4f6c3f5e1b08b32399309ff5107bfc8a06dc317c6c0696571",
   "raw_report_linked": true
 }

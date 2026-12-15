@@ -1,11 +1,11 @@
 # Strukturierte Spielerstatus-Daten
 
-Verarbeitungszeit UTC: 2026-12-14T22:55:01.446857+00:00
+Verarbeitungszeit UTC: 2026-12-15T00:23:32.252026+00:00
 Ausfuehrung erfolgreich: True
 Namenskandidaten ohne verifizierte Spieler-ID. Keine Rollenbewertung oder Wettfreigabe.
 
-Quellenzeit UTC: 2026-12-14T22:45:00+00:00
-Datensaetze: 118; ungeklaerte Abschnitte: 1
+Quellenzeit UTC: 2026-12-15T00:15:00+00:00
+Datensaetze: 119; ungeklaerte Abschnitte: 1
 [Vollstaendige Datensaetze und Originaltext](players_latest.json) | [Quellbericht](latest.json)
 
 ## 2026-12-14 BKN DET BKN
@@ -39,9 +39,9 @@ Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
-| Barlow, Dominick | Probable | Injury/Illness -Right Knee Sprain |
+| Barlow, Dominick | Available | Injury/Illness -Right Knee Sprain |
 | Brown, Jaylen | Out | Injury/Illness -Left Hamstring Injury Management |
-| Embiid, Joel | Probable | Injury/Illness -Left Hip Soreness / Tightness |
+| Embiid, Joel | Available | Injury/Illness -Left Hip Soreness / Tightness |
 | Hukporti, Ariel | Out | Injury/Illness -Right Achilles Tendon Rupture / Tear |
 | Wade, Dean | Out | Injury/Illness -Left Hamstring Injury Management |
 
@@ -90,7 +90,7 @@ Offene Parserbefunde: keine
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
 | Champagnie, Justin | Out | Injury/Illness -Right Foot Surgery |
-| George, Kyshawn | Questionable | Injury/Illness -Left Wrist Contusion |
+| George, Kyshawn | Available | Injury/Illness -Left Wrist Contusion |
 | Vukcevic, Tristan | Out | Injury/Illness -Left Hip Impingement |
 | Watkins, Jamir | Out | Injury/Illness -Left ACL Repair / Surgery |
 
@@ -113,7 +113,7 @@ Offene Parserbefunde: keine
 | Butler III, Jimmy | Out | Injury/Illness -Right ACL Repair / Surgery |
 | Green, Draymond | Questionable | Injury/Illness -Right Shoulder Impingement |
 | Moody, Moses | Out | Injury/Illness -Left Patellar Tendon Repair / Surgery |
-| Payton II, Gary | Questionable | Injury/Illness -Left Knee Effusion / Swelling |
+| Payton II, Gary | Available | Injury/Illness -Left Knee Effusion / Swelling |
 | Porzingis, Kristaps | Out | Not With Team |
 
 ## 2026-12-14 GSW MEM MEM
@@ -169,11 +169,11 @@ Offene Parserbefunde: keine
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
 | Biberovic, Tarik | Out | Injury/Illness -Right Heel Bursitis |
-| Cisse, Moussa | Probable | Injury/Illness -Right Shoulder Sprain |
+| Cisse, Moussa | Available | Injury/Illness -Right Shoulder Sprain |
 | de Larrea, Sergio | Out | Injury/Illness -Right Knee Sprain |
-| Howard, Jett | Doubtful | G League -Two-Way |
-| Irving, Kyrie | Doubtful | Injury/Illness -Left Thumb Splint |
-| Lawal, Tobi | Doubtful | G League -Two-Way |
+| Howard, Jett | Out | G League -Two-Way |
+| Irving, Kyrie | Out | Injury/Illness -Left Thumb Splint |
+| Lawal, Tobi | Out | G League -Two-Way |
 | Lively II, Dereck | Out | Injury/Illness -Right Foot Surgery |
 | Martin, Caleb | Available | Injury/Illness -Right Thumb Splint |
 
@@ -183,9 +183,9 @@ Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
-| Brunson, Jalen | Questionable | Injury/Illness -Left Wrist Soreness |
+| Brunson, Jalen | Available | Injury/Illness -Left Wrist Soreness |
 | Clarkson, Jordan | Out | Injury/Illness -Right Plantar Fasciitis |
-| Drummond, Andre | Questionable | Injury/Illness -Illness |
+| Drummond, Andre | Available | Injury/Illness -Illness |
 | McBride, Miles | Out | Injury/Illness -Left Athletic Pubalgia |
 
 ## 2026-12-14 NYK HOU HOU
@@ -205,7 +205,7 @@ Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
-| Castro, Rafael | Doubtful | G League -Two-Way |
+| Castro, Rafael | Out | G League -Two-Way |
 | Dort, Luguentz | Questionable | Injury/Illness -Left Shoulder AC joint sprain |
 | Gueye, Mouhamed | Out | Injury/Illness -Left Foot Fracture |
 | Johnson, Jalen | Out | Injury/Illness -Left Ankle Sprain |
@@ -221,6 +221,7 @@ Offene Parserbefunde: keine
 |---|---|---|
 | Kennard, Luke | Out | Injury/Illness -Cervical Thoracic Sprain |
 | Maluach, Khaman | Questionable | Injury/Illness -Left Ankle Sprain |
+| Peat, Koa | Questionable | Injury/Illness -Left Ankle Soreness |
 | Williams, Mark | Out | Injury/Illness -Left Shoulder Surgery |
 
 ## 2026-12-14 MIN UTA MIN
