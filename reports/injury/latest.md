@@ -1,6 +1,6 @@
 # Automatischer offizieller Personalstand
 
-Pruefzeit UTC: 2026-12-15T22:49:18.569995+00:00
+Pruefzeit UTC: 2026-12-15T23:29:06.055351+00:00
 Erfassung: captured_raw
 Keine Personalkorrektur, Empfehlung oder Wettfreigabe.
 
@@ -8,8 +8,8 @@ Tagesbericht ergaenzt: True
 
 [Letzter gesicherter Stand, nicht als neuer Abruf zu verstehen](last_good.json)
 
-Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-15_05_45PM.pdf
-Berichtszeit UTC: 2026-12-15T22:45:00+00:00
+Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-15_06_15PM.pdf
+Berichtszeit UTC: 2026-12-15T23:15:00+00:00
 
 ## 2026-12-15 SAS@CLE SAS
 Quellenstatus: reported_raw
@@ -754,14 +754,72 @@ Two-
 Way</pre>
 
 ## 2026-12-16 MIA@MEM MIA
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Jovic,
+Nikola
+Questionable
+Injury/Illness
+-
+Left
+Elbow
+Inflammation
+/
+Soreness
+Larsson,
+Pelle
+Available
+Injury/Illness
+-
+Left
+Ankle
+Sprain</pre>
 
 ## 2026-12-16 MIA@MEM MEM
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Boozer,
+Cameron
+Out
+Injury/Illness
+-
+Right
+Medial
+Ankle
+Sprain
+Jackson,
+GG
+Out
+Injury/Illness
+-
+Left
+5th
+Metatarsal
+Fracture
+Jerome,
+Ty
+Out
+Injury/Illness
+-
+Right
+Hamstring
+Strain
+Lopez,
+Karim
+Out
+Injury/Illness
+-
+Right
+Hamstring
+Strain
+Saunders,
+Richie
+Out
+Injury/Illness
+-
+Right
+Knee
+Surgery</pre>
 
 ## 2026-12-16 NYK@NOP NYK
 Quellenstatus: reported_raw
@@ -792,9 +850,57 @@ Athletic
 Pubalgia</pre>
 
 ## 2026-12-16 NYK@NOP NOP
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Dia,
+Malik
+Out
+G
+League
+-
+Two-
+Way
+Johnson,
+AJ
+Out
+G
+League
+-
+On
+Assignment
+Mathurin,
+Bennedict
+Out
+Injury/Illness
+-
+Left
+Plantar
+Fasciitis
+Matkovic,
+Karlo
+Out
+Injury/Illness
+-
+Left
+Achilles
+Tendinitis
+Pierre
+Jr.,
+Jaron
+Out
+G
+League
+-
+Two-
+Way
+Reese,
+Julian
+Out
+G
+League
+-
+Two-
+Way</pre>
 
 ## 2026-12-16 SAC@OKC SAC
 Quellenstatus: reported_raw
@@ -837,14 +943,93 @@ Repair
 Surgery</pre>
 
 ## 2026-12-16 SAC@OKC OKC
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Hartenstein,
+Isaiah
+Questionable
+Injury/Illness
+-
+Low
+Back
+Spasms
+Holmgren,
+Chet
+Out
+Injury/Illness
+-
+Right
+Knee/
+Injury
+Recovery
+Sorber,
+Thomas
+Out
+Injury/Illness
+-
+Right
+Knee
+Surgery
+Wallace,
+Cason
+Out
+Injury/Illness
+-
+Left
+Shoulder
+Surgery
+Williams,
+Jalen
+Out
+Injury/Illness
+-
+Left
+Ankle
+Surgery</pre>
 
 ## 2026-12-16 UTA@CHI UTA
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Aidoo,
+Jonas
+Out
+G
+League
+-
+Two-
+Way
+Bufkin,
+Kobe
+Out
+G
+League
+-
+Two-
+Way
+Green,
+Josh
+Out
+Injury/Illness
+-
+Right
+Ankle
+Sprain
+Ingram,
+Harrison
+Out
+G
+League
+-
+Two-
+Way
+Peterson,
+Darryn
+Out
+Injury/Illness
+-
+Right
+Adductor
+Strain</pre>
 
 ## 2026-12-16 UTA@CHI CHI
 Quellenstatus: reported_raw
@@ -878,6 +1063,9 @@ Injury/Illness
 -
 Right
 Metacarpal
+
+
+
 Fracture</pre>
 
 ## 2026-12-16 MIL@HOU MIL
@@ -943,19 +1131,115 @@ MCL
 Sprain</pre>
 
 ## 2026-12-16 MIL@HOU HOU
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Copeland,
+Quadir
+Out
+G
+League
+-
+Two-
+Way
+Phillips,
+Julian
+Out
+G
+League
+-
+Two-
+Way
+Sengun,
+Alperen
+Questionable
+Injury/Illness
+-
+Illness</pre>
 
 ## 2026-12-16 LAL@MIN LAL
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Doncic,
+Luka
+Questionable
+Injury/Illness
+-
+Right
+Calf
+Contusion
+Grimes,
+Quentin
+Available
+Injury/Illness
+-
+Right
+Finger
+Splint
+James,
+Bronny
+Out
+Injury/Illness
+-
+Illness</pre>
 
 ## 2026-12-16 LAL@MIN MIN
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Beringer,
+Joan
+Questionable
+Injury/Illness
+-
+Left
+Knee
+Sprain
+Clark,
+Jaylen
+Questionable
+Injury/Illness
+-
+Right
+Hamstring
+Strain
+DiVincenzo,
+Donte
+Out
+Injury/Illness
+-
+Right
+Achilles
+Tendon
+Repair
+/
+Surgery
+Edwards,
+Anthony
+Out
+Injury/Illness
+-
+Right
+Knee
+
+
+
+Arthroscopy
+Shannon
+Jr,
+Terrence
+Questionable
+Injury/Illness
+-
+Left
+Wrist
+Contusion
+Zikarsky,
+Rocco
+Out
+G
+League
+-
+Two-
+Way</pre>
 ## Strukturierte Spielerstatus-Daten
 
 [Spielerstatus-Bericht](players_latest.md) | [Datensaetze](players_latest.json)
