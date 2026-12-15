@@ -1,16 +1,16 @@
 {
   "schema": "nba-store-status-v1",
   "execution_ok": true,
-  "run_id": "49526156689-1",
-  "observed_at_utc": "2026-12-15T11:09:21.393146+00:00",
-  "code_sha": "e351537d5fbb4265860b915691aacc62a4a19a19",
-  "previous_manifest_sha256": "88a1b2d98f2aef419b10b94e912fd9f14a244dbe67f90422f343bbe6a9e3a9b0",
+  "run_id": "49572976049-1",
+  "observed_at_utc": "2026-12-15T15:13:41.138586+00:00",
+  "code_sha": "72f5972d14999e12dfc7a1a016fd388840f657dc",
+  "previous_manifest_sha256": "50a2c530604818d039da1ac745fedbb76dc73f028d8f4a6bb3fd4e8af37fb4f4",
   "table_count": 24,
   "table_rows": {
     "player_game_logs/season=2026.jsonl": 26651,
     "player_game_logs/season=2027.jsonl": 8394,
     "players.jsonl": 4483,
-    "rosters_daily/season=2027.jsonl": 21002,
+    "rosters_daily/season=2027.jsonl": 21528,
     "schedule/season=2027.jsonl": 1298,
     "team_game_logs/season=2010.jsonl": 2460,
     "team_game_logs/season=2011.jsonl": 2460,
@@ -52,7 +52,7 @@
     2026,
     2027
   ],
-  "roster_date": "2026-12-14",
+  "roster_date": "2026-12-15",
   "roster_team_count": 30,
   "roster_player_count": 526,
   "catalog_rows": 4483,
@@ -63,27 +63,27 @@
     {
       "dataset": "player_game_logs",
       "source": "stats",
-      "updated": "2026-12-15T06:36:57.074000+00:00"
+      "updated": "2026-12-15T12:46:03.371000+00:00"
     },
     {
       "dataset": "rosters_daily",
       "source": "stats",
-      "updated": "2026-12-15T06:36:56.944000+00:00"
+      "updated": "2026-12-15T12:46:03.400000+00:00"
     },
     {
       "dataset": "schedule",
       "source": "stats",
-      "updated": "2026-12-15T06:36:56.949000+00:00"
+      "updated": "2026-12-15T12:46:03.403000+00:00"
     },
     {
       "dataset": "team_game_logs",
       "source": "stats",
-      "updated": "2026-12-15T06:36:56.983000+00:00"
+      "updated": "2026-12-15T12:46:03.438000+00:00"
     },
     {
       "dataset": "team_seasons",
       "source": "stats",
-      "updated": "2026-12-15T06:36:56.996000+00:00"
+      "updated": "2026-12-15T12:46:03.465000+00:00"
     }
   ],
   "error": null,
