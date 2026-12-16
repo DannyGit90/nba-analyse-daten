@@ -1,12 +1,12 @@
 {
   "schema": "personnel-records-v1",
-  "generated_at_utc": "2026-12-16T18:06:40.297233+00:00",
+  "generated_at_utc": "2026-12-16T18:16:58.345081+00:00",
   "execution_ok": true,
-  "source": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_01_00PM.pdf",
-  "source_checked_at_utc": "2026-12-16T18:06:38.515300+00:00",
-  "source_published_at_utc": "2026-12-16T18:00:00+00:00",
-  "source_retrieved_at_utc": "2026-12-16T18:06:38.515300+00:00",
-  "source_pdf_sha256": "20f0a5a842f2f265b74854d1d7e84249e278752124bcd0b417e8525b8d7ac429",
+  "source": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_01_15PM.pdf",
+  "source_checked_at_utc": "2026-12-16T18:16:56.927364+00:00",
+  "source_published_at_utc": "2026-12-16T18:15:00+00:00",
+  "source_retrieved_at_utc": "2026-12-16T18:16:56.927364+00:00",
+  "source_pdf_sha256": "80879b6d699ab2f851f4fc035e56b350df46436c77c261e2299dee45c08b57a1",
   "sections": [
     {
       "game_date_et": "2026-12-16",
@@ -916,7 +916,7 @@
       "home": "BKN",
       "team": "BKN",
       "status": "reported_raw",
-      "raw_text": "Jefferson,\nJoshua\nOut\nG\nLeague\n-\nOn\nAssignment\nPowell,\nDrake\nOut\nG\nLeague\n-\nOn\nAssignment\nSaraf,\nBen\nOut\nG\nLeague\n-\nOn\nAssignment\nSharpe,\nDay'Ron\nProbable\nInjury/Illness\n-\nLeft\nKnee\nSoreness\nTraore,\nNolan\nOut\nInjury/Illness\n-\nRight\nHamstring\nStrain\nWagner,\nMoritz\nOut\nInjury/Illness\n-\nLeft\nKnee\nInjury\nManagement",
+      "raw_text": "Jefferson,\nJoshua\nOut\nG\nLeague\n-\nOn\nAssignment\nPowell,\nDrake\nOut\nG\nLeague\n-\nOn\nAssignment\nSaraf,\nBen\nOut\nG\nLeague\n-\nOn\nAssignment\nSharpe,\nDay'Ron\nAvailable\nInjury/Illness\n-\nLeft\nKnee\nSoreness\nTraore,\nNolan\nOut\nInjury/Illness\n-\nRight\nHamstring\nStrain\nWagner,\nMoritz\nOut\nInjury/Illness\n-\nLeft\nKnee\nInjury\nManagement",
       "players": [
         {
           "name_candidate": "Jefferson, Joshua",
@@ -962,8 +962,8 @@
         },
         {
           "name_candidate": "Sharpe, Day'Ron",
-          "status": "Probable",
-          "status_raw": "Probable",
+          "status": "Available",
+          "status_raw": "Available",
           "reason_text": "Injury/Illness -Left Knee Soreness",
           "source_line_start": 25,
           "source_status_line": 27,
@@ -1716,12 +1716,12 @@
       "home": "HOU",
       "team": "MIL",
       "status": "reported_raw",
-      "raw_text": "Ament,\nNate\nQuestionable\nInjury/Illness\n-\nLumbar\nSpine\nSpasm\nJakucionis,\nKasparas\nOut\nG\nLeague\n-\nOn\nAssignment\nJaquez\nJr.,\nJaime\nOut\nInjury/Illness\n-\nLeft\nAnkle\nInflammation\nJones,\nKam\nOut\nG\nLeague\n-\nTwo-\nWay\nKuzma,\nKyle\nProbable\nInjury/Illness\n-\nRight\nAdductor\nInjury\nManagement\nMarkovic,\nBogoljub\nOut\nG\nLeague\n-\nOn\nAssignment\nTurner,\nMyles\nOut\nInjury/Illness\n-\nRight\nMCL\nSprain",
+      "raw_text": "Ament,\nNate\nOut\nInjury/Illness\n-\nLumbar\nSpine\nSpasm\nJakucionis,\nKasparas\nOut\nG\nLeague\n-\nOn\nAssignment\nJaquez\nJr.,\nJaime\nOut\nInjury/Illness\n-\nLeft\nAnkle\nInflammation\nJones,\nKam\nOut\nG\nLeague\n-\nTwo-\nWay\nKuzma,\nKyle\nQuestionable\nInjury/Illness\n-\nRight\nAdductor\nInjury\nManagement\nMarkovic,\nBogoljub\nOut\nG\nLeague\n-\nOn\nAssignment\nTurner,\nMyles\nOut\nInjury/Illness\n-\nRight\nMCL\nSprain",
       "players": [
         {
           "name_candidate": "Ament, Nate",
-          "status": "Questionable",
-          "status_raw": "Questionable",
+          "status": "Out",
+          "status_raw": "Out",
           "reason_text": "Injury/Illness -Lumbar Spine Spasm",
           "source_line_start": 1,
           "source_status_line": 3,
@@ -1776,8 +1776,8 @@
         },
         {
           "name_candidate": "Kuzma, Kyle",
-          "status": "Probable",
-          "status_raw": "Probable",
+          "status": "Questionable",
+          "status_raw": "Questionable",
           "reason_text": "Injury/Illness -Right Adductor Injury Management",
           "source_line_start": 34,
           "source_status_line": 36,
@@ -2114,6 +2114,6 @@
     "Parsing completeness is not roster coverage, verified identity, personal impact assessment or recommendation.",
     "Only statuses explicitly present in the official source are represented. An omitted player is not inferred healthy."
   ],
-  "source_snapshot_sha256": "7dad320371713f5998ca27f98e1601796d926a10f55eb376481ddad149558962",
+  "source_snapshot_sha256": "62ba75f0b410a82f12d9c939220be601082d96e21bd180162fde9b59114cffd4",
   "raw_report_linked": true
 }

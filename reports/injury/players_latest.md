@@ -1,10 +1,10 @@
 # Strukturierte Spielerstatus-Daten
 
-Verarbeitungszeit UTC: 2026-12-16T18:06:40.297233+00:00
+Verarbeitungszeit UTC: 2026-12-16T18:16:58.345081+00:00
 Ausfuehrung erfolgreich: True
 Namenskandidaten ohne verifizierte Spieler-ID. Keine Rollenbewertung oder Wettfreigabe.
 
-Quellenzeit UTC: 2026-12-16T18:00:00+00:00
+Quellenzeit UTC: 2026-12-16T18:15:00+00:00
 Datensaetze: 120; ungeklaerte Abschnitte: 1
 [Vollstaendige Datensaetze und Originaltext](players_latest.json) | [Quellbericht](latest.json)
 
@@ -148,7 +148,7 @@ Offene Parserbefunde: keine
 | Jefferson, Joshua | Out | G League -On Assignment |
 | Powell, Drake | Out | G League -On Assignment |
 | Saraf, Ben | Out | G League -On Assignment |
-| Sharpe, Day&#x27;Ron | Probable | Injury/Illness -Left Knee Soreness |
+| Sharpe, Day&#x27;Ron | Available | Injury/Illness -Left Knee Soreness |
 | Traore, Nolan | Out | Injury/Illness -Right Hamstring Strain |
 | Wagner, Moritz | Out | Injury/Illness -Left Knee Injury Management |
 
@@ -269,11 +269,11 @@ Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
-| Ament, Nate | Questionable | Injury/Illness -Lumbar Spine Spasm |
+| Ament, Nate | Out | Injury/Illness -Lumbar Spine Spasm |
 | Jakucionis, Kasparas | Out | G League -On Assignment |
 | Jaquez Jr., Jaime | Out | Injury/Illness -Left Ankle Inflammation |
 | Jones, Kam | Out | G League -Two-Way |
-| Kuzma, Kyle | Probable | Injury/Illness -Right Adductor Injury Management |
+| Kuzma, Kyle | Questionable | Injury/Illness -Right Adductor Injury Management |
 | Markovic, Bogoljub | Out | G League -On Assignment |
 | Turner, Myles | Out | Injury/Illness -Right MCL Sprain |
 

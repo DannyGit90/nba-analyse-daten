@@ -1,6 +1,6 @@
 # Automatischer offizieller Personalstand
 
-Pruefzeit UTC: 2026-12-16T18:06:38.515300+00:00
+Pruefzeit UTC: 2026-12-16T18:16:56.927364+00:00
 Erfassung: captured_raw
 Keine Personalkorrektur, Empfehlung oder Wettfreigabe.
 
@@ -8,8 +8,8 @@ Tagesbericht ergaenzt: True
 
 [Letzter gesicherter Stand, nicht als neuer Abruf zu verstehen](last_good.json)
 
-Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_01_00PM.pdf
-Berichtszeit UTC: 2026-12-16T18:00:00+00:00
+Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_01_15PM.pdf
+Berichtszeit UTC: 2026-12-16T18:15:00+00:00
 
 ## 2026-12-16 CLE@ORL CLE
 Quellenstatus: reported_raw
@@ -555,7 +555,7 @@ On
 Assignment
 Sharpe,
 Day&#x27;Ron
-Probable
+Available
 Injury/Illness
 -
 Left
@@ -971,7 +971,7 @@ Quellenstatus: reported_raw
 
 <pre>Ament,
 Nate
-Questionable
+Out
 Injury/Illness
 -
 Lumbar
@@ -1004,7 +1004,7 @@ Two-
 Way
 Kuzma,
 Kyle
-Probable
+Questionable
 Injury/Illness
 -
 Right
