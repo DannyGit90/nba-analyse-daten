@@ -1,10 +1,10 @@
 # Spieler-ID-Zuordnungen
 
-Verarbeitungszeit UTC: 2026-12-16T22:20:36.521882+00:00
+Verarbeitungszeit UTC: 2026-12-16T23:13:00.772018+00:00
 Ausfuehrung erfolgreich: True
 Datenbankabgleich, keine sportliche Bewertung und keine Wettfreigabe.
 
-Datensaetze: 139; zugeordnet: 121; offen: 18
+Datensaetze: 140; zugeordnet: 122; offen: 18
 Ungeklaerte Quellabschnitte: 1; nicht eingereicht: 4
 [Quellen und Abgleichdetails](identities_latest.json) | [Spielerstatus](players_latest.md)
 
@@ -42,6 +42,7 @@ Ungeklaerte Quellabschnitte: 1; nicht eingereicht: 4
 | 2026-12-16 PHX DET PHX | Gillespie, Collin | Collin Gillespie | 1631221 | unique_exact_name_and_prior_team_reference | 2026-12-15 |
 | 2026-12-16 PHX DET PHX | Kennard, Luke | Luke Kennard | 1628379 | unique_exact_name_and_prior_team_reference | 2026-12-15 |
 | 2026-12-16 PHX DET PHX | Peat, Koa | Koa Peat | 1643520 | unique_exact_name_and_prior_team_reference | 2026-12-15 |
+| 2026-12-16 PHX DET PHX | Timme, Drew | Drew Timme | 1631166 | unique_exact_name_and_prior_team_reference | 2026-12-15 |
 | 2026-12-16 PHX DET PHX | Williams, Mark | Mark Williams | 1631109 | unique_exact_name_and_prior_team_reference | 2026-12-15 |
 | 2026-12-16 PHX DET DET | Cunningham, Cade | - | - | parser_unresolved | - |
 | 2026-12-16 PHX DET DET | Duren, Jalen | - | - | parser_unresolved | - |

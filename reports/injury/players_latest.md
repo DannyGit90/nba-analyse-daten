@@ -1,11 +1,11 @@
 # Strukturierte Spielerstatus-Daten
 
-Verarbeitungszeit UTC: 2026-12-16T22:20:34.692168+00:00
+Verarbeitungszeit UTC: 2026-12-16T23:12:58.466660+00:00
 Ausfuehrung erfolgreich: True
 Namenskandidaten ohne verifizierte Spieler-ID. Keine Rollenbewertung oder Wettfreigabe.
 
-Quellenzeit UTC: 2026-12-16T22:15:00+00:00
-Datensaetze: 139; ungeklaerte Abschnitte: 1
+Quellenzeit UTC: 2026-12-16T23:00:00+00:00
+Datensaetze: 140; ungeklaerte Abschnitte: 1
 [Vollstaendige Datensaetze und Originaltext](players_latest.json) | [Quellbericht](latest.json)
 
 ## 2026-12-16 CLE ORL CLE
@@ -61,8 +61,8 @@ Offene Parserbefunde: keine
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
 | Beal, Bradley | Out | Injury/Illness -Right Knee Injury Management |
-| Christie, Cam | Out | G League -Two-Way |
-| Martinelli, Nick | Out | G League -Two-Way |
+| Christie, Cam | Available | G League -Two-Way |
+| Martinelli, Nick | Available | G League -Two-Way |
 | Miller, Jordan | Out | Injury/Illness -Left Rotator Cuff Surgery |
 | Niederhauser, Yanic Konan | Out | Injury/Illness -Right Toe Injury Management |
 
@@ -86,8 +86,9 @@ Offene Parserbefunde: keine
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
 | Gillespie, Collin | Out | Injury/Illness -Right Ankle Sprain |
-| Kennard, Luke | Doubtful | Injury/Illness -Cervical Thoracic Sprain |
+| Kennard, Luke | Out | Injury/Illness -Cervical Thoracic Sprain |
 | Peat, Koa | Out | Injury/Illness -Left Ankle Boney Edema |
+| Timme, Drew | Out | G League -Two-Way |
 | Williams, Mark | Out | Injury/Illness -Left Shoulder Surgery |
 
 ## 2026-12-16 PHX DET DET
@@ -97,8 +98,8 @@ Offene Parserbefunde: status_without_unique_name, unparsed_name_or_comma
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
 | Cunningham, Cade | Out | Injury/Illness -Right Knee Tendinopathy |
-| Duren, Jalen | Questionable | Injury/Illness -Right Hamstring Strain, Left Ankle Sprain Green, Javonte Out Injury/Illness -Left Adductor Strain |
-| Joe, Isaiah | Questionable | Injury/Illness -Illness |
+| Duren, Jalen | Available | Injury/Illness -Right Hamstring Strain, Left Ankle Sprain Green, Javonte Out Injury/Illness -Left Adductor Strain |
+| Joe, Isaiah | Out | Injury/Illness -Illness |
 | Onyenso, Ugonna | Out | G League -Two-Way |
 | Prince, Taurean | Out | Injury/Illness -Right Knee Arthroscopy |
 | Reed, Paul | Out | Injury/Illness -Right Ankle Sprain |

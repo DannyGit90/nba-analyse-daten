@@ -1,6 +1,6 @@
 # Automatischer offizieller Personalstand
 
-Pruefzeit UTC: 2026-12-16T22:20:33.954878+00:00
+Pruefzeit UTC: 2026-12-16T23:12:57.345191+00:00
 Erfassung: captured_raw
 Keine Personalkorrektur, Empfehlung oder Wettfreigabe.
 
@@ -8,8 +8,8 @@ Tagesbericht ergaenzt: True
 
 [Letzter gesicherter Stand, nicht als neuer Abruf zu verstehen](last_good.json)
 
-Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_05_15PM.pdf
-Berichtszeit UTC: 2026-12-16T22:15:00+00:00
+Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_06_00PM.pdf
+Berichtszeit UTC: 2026-12-16T23:00:00+00:00
 
 ## 2026-12-16 CLE@ORL CLE
 Quellenstatus: reported_raw
@@ -204,7 +204,7 @@ Injury
 Management
 Christie,
 Cam
-Out
+Available
 G
 League
 -
@@ -212,7 +212,7 @@ Two-
 Way
 Martinelli,
 Nick
-Out
+Available
 G
 League
 -
@@ -306,7 +306,7 @@ Ankle
 Sprain
 Kennard,
 Luke
-Doubtful
+Out
 Injury/Illness
 -
 Cervical
@@ -321,6 +321,14 @@ Left
 Ankle
 Boney
 Edema
+Timme,
+Drew
+Out
+G
+League
+-
+Two-
+Way
 Williams,
 Mark
 Out
@@ -343,7 +351,7 @@ Knee
 Tendinopathy
 Duren,
 Jalen
-Questionable
+Available
 Injury/Illness
 -
 Right
@@ -362,7 +370,7 @@ Adductor
 Strain
 Joe,
 Isaiah
-Questionable
+Out
 Injury/Illness
 -
 Illness
@@ -412,6 +420,9 @@ Foot
 Inflammation
 /
 Soreness
+
+
+
 Vukcevic,
 Tristan
 Out
@@ -420,9 +431,6 @@ Injury/Illness
 Left
 Hip
 Impingement
-
-
-
 Watkins,
 Jamir
 Out
@@ -569,6 +577,9 @@ Injury/Illness
 Left
 Knee
 Soreness
+
+
+
 Traore,
 Nolan
 Out
@@ -577,9 +588,6 @@ Injury/Illness
 Right
 Hamstring
 Strain
-
-
-
 Wagner,
 Moritz
 Out
@@ -724,12 +732,12 @@ Injury/Illness
 -
 Left
 Elbow
+
+
+
 Inflammation
 /
 Soreness
-
-
-
 Larsson,
 Pelle
 Available
@@ -885,13 +893,13 @@ League
 -
 Two-
 Way
+
+
+
 Murray,
 Keegan
 Available
 -
-
-
-
 Pedulla,
 Sean
 Out
@@ -1044,6 +1052,9 @@ Injury/Illness
 Lumbar
 Spine
 Spasm
+
+
+
 Jakucionis,
 Kasparas
 Out
@@ -1052,9 +1063,6 @@ League
 -
 On
 Assignment
-
-
-
 Jaquez
 Jr.,
 Jaime
@@ -1197,10 +1205,10 @@ Right
 Shin
 /
 Tibia
+
+
+
 Contusion
-
-
-
 Shannon
 Jr,
 Terrence
