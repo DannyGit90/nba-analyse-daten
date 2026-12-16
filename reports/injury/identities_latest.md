@@ -1,10 +1,10 @@
 # Spieler-ID-Zuordnungen
 
-Verarbeitungszeit UTC: 2026-12-16T18:57:58.277513+00:00
+Verarbeitungszeit UTC: 2026-12-16T19:48:32.175647+00:00
 Ausfuehrung erfolgreich: True
 Datenbankabgleich, keine sportliche Bewertung und keine Wettfreigabe.
 
-Datensaetze: 128; zugeordnet: 111; offen: 17
+Datensaetze: 129; zugeordnet: 112; offen: 17
 Ungeklaerte Quellabschnitte: 1; nicht eingereicht: 6
 [Quellen und Abgleichdetails](identities_latest.json) | [Spielerstatus](players_latest.md)
 
@@ -136,6 +136,7 @@ Ungeklaerte Quellabschnitte: 1; nicht eingereicht: 6
 | 2026-12-16 LAL MIN MIN | Clark, Jaylen | Jaylen Clark | 1641740 | unique_exact_name_and_prior_team_reference | 2026-12-15 |
 | 2026-12-16 LAL MIN MIN | DiVincenzo, Donte | Donte DiVincenzo | 1628978 | unique_exact_name_and_prior_team_reference | 2026-12-15 |
 | 2026-12-16 LAL MIN MIN | Edwards, Anthony | Anthony Edwards | 1630162 | unique_exact_name_and_prior_team_reference | 2026-12-15 |
+| 2026-12-16 LAL MIN MIN | Hyland, Bones | Bones Hyland | 1630538 | unique_exact_name_and_prior_team_reference | 2026-12-15 |
 | 2026-12-16 LAL MIN MIN | Shannon Jr, Terrence | Terrence Shannon Jr | 1630545 | unique_exact_name_and_prior_team_reference | 2026-12-15 |
 | 2026-12-16 LAL MIN MIN | Zikarsky, Rocco | Rocco Zikarsky | 1642911 | unique_exact_name_and_prior_team_reference | 2026-12-15 |
 

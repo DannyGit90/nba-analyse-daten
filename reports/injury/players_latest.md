@@ -1,11 +1,11 @@
 # Strukturierte Spielerstatus-Daten
 
-Verarbeitungszeit UTC: 2026-12-16T18:57:56.472650+00:00
+Verarbeitungszeit UTC: 2026-12-16T19:48:30.340587+00:00
 Ausfuehrung erfolgreich: True
 Namenskandidaten ohne verifizierte Spieler-ID. Keine Rollenbewertung oder Wettfreigabe.
 
-Quellenzeit UTC: 2026-12-16T18:45:00+00:00
-Datensaetze: 128; ungeklaerte Abschnitte: 1
+Quellenzeit UTC: 2026-12-16T19:45:00+00:00
+Datensaetze: 129; ungeklaerte Abschnitte: 1
 [Vollstaendige Datensaetze und Originaltext](players_latest.json) | [Quellbericht](latest.json)
 
 ## 2026-12-16 CLE ORL CLE
@@ -315,8 +315,9 @@ Offene Parserbefunde: keine
 | Clark, Jaylen | Questionable | Injury/Illness -Right Hamstring Strain |
 | DiVincenzo, Donte | Out | Injury/Illness -Right Achilles Tendon Repair / Surgery |
 | Edwards, Anthony | Out | Injury/Illness -Right Knee Arthroscopy |
-| Shannon Jr, Terrence | Questionable | Injury/Illness -Left Wrist Contusion |
-| Zikarsky, Rocco | Out | G League -Two-Way |
+| Hyland, Bones | Questionable | Injury/Illness -Right Shin / Tibia Contusion |
+| Shannon Jr, Terrence | Out | Injury/Illness -Left Wrist Contusion |
+| Zikarsky, Rocco | Available | G League -Two-Way |
 
 ## 2026-12-17 DAL PHI DAL
 Quellenstatus: not_submitted; Parser vollstaendig: True

@@ -1,6 +1,6 @@
 {
   "schema": "personnel-identities-v1",
-  "generated_at_utc": "2026-12-16T18:57:58.277513+00:00",
+  "generated_at_utc": "2026-12-16T19:48:32.175647+00:00",
   "execution_ok": true,
   "database_source": "https://basketball-data.billmill.org/nba/nba.duckdb",
   "database_read_only": true,
@@ -10,9 +10,9 @@
     {
       "season": 2027,
       "cutoff_exclusive": "2026-12-16",
-      "player_ids_requested": 112,
-      "rows_read": 111,
-      "rows_sha256": "39bc49523e0567b905db5a3c9976276e08a7c0f069b2d870b7cb050824ab3106"
+      "player_ids_requested": 113,
+      "rows_read": 112,
+      "rows_sha256": "9567cf32be7daa300164624c3ec51d60bc81b10973c7705d8b82376b391b1df7"
     }
   ],
   "records": [
@@ -3944,8 +3944,40 @@
       "team": "MIN",
       "section_index": 25,
       "source_record_index": 4,
-      "name_candidate": "Shannon Jr, Terrence",
+      "name_candidate": "Hyland, Bones",
       "status": "Questionable",
+      "match": {
+        "player_id": "1630538",
+        "match_verified": true,
+        "match_status": "unique_exact_name_and_prior_team_reference",
+        "lookup_name": "bones hyland",
+        "database_name": "Bones Hyland",
+        "name_match_count": 1,
+        "candidate_player_ids": [
+          "1630538"
+        ],
+        "roster_as_of_date": "2026-12-15",
+        "roster_team_id": "1610612750",
+        "roster_cutoff_date_exclusive": "2026-12-16",
+        "normalization_policy": "NFKC; casefold; whitespace; typographic apostrophe/hyphen equivalents; periods removed. No accents, suffixes or name components removed; no fuzzy or nickname matching.",
+        "match_scope": "Supplied complete database catalog and supplied dated team references only.",
+        "reference_provenance_verified": false,
+        "historical_publication_verified": false,
+        "model_input_approved": false,
+        "betting_release": false
+      },
+      "team_mapping_status": "unique",
+      "expected_team_id": "1610612750"
+    },
+    {
+      "game_date_et": "2026-12-16",
+      "away": "LAL",
+      "home": "MIN",
+      "team": "MIN",
+      "section_index": 25,
+      "source_record_index": 5,
+      "name_candidate": "Shannon Jr, Terrence",
+      "status": "Out",
       "match": {
         "player_id": "1630545",
         "match_verified": true,
@@ -3975,9 +4007,9 @@
       "home": "MIN",
       "team": "MIN",
       "section_index": 25,
-      "source_record_index": 5,
+      "source_record_index": 6,
       "name_candidate": "Zikarsky, Rocco",
-      "status": "Out",
+      "status": "Available",
       "match": {
         "player_id": "1642911",
         "match_verified": true,
@@ -4002,12 +4034,12 @@
       "expected_team_id": "1610612750"
     }
   ],
-  "record_count": 128,
-  "matched_records": 111,
+  "record_count": 129,
+  "matched_records": 112,
   "unmatched_records": 17,
   "all_reported_records_matched": false,
   "match_status_counts": {
-    "unique_exact_name_and_prior_team_reference": 110,
+    "unique_exact_name_and_prior_team_reference": 111,
     "name_not_found": 7,
     "parser_unresolved": 6,
     "ambiguous_name": 3,
@@ -4016,8 +4048,8 @@
   },
   "unresolved_source_sections": 1,
   "not_submitted_source_sections": 6,
-  "source_published_at_utc": "2026-12-16T18:45:00+00:00",
-  "parser_generated_at_utc": "2026-12-16T18:57:56.472650+00:00",
+  "source_published_at_utc": "2026-12-16T19:45:00+00:00",
+  "parser_generated_at_utc": "2026-12-16T19:48:30.340587+00:00",
   "historical_publication_verified": false,
   "player_level_assessment_complete": false,
   "model_input_approved": false,
@@ -4027,10 +4059,10 @@
     "Database matches use the exact policy from 5a and earlier dated team references; not independent identity-registry or historical publication verification.",
     "Resource limits reject the lookup instead of silently omitting records. No probabilities, injury weights or recommendations."
   ],
-  "source": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_01_45PM.pdf",
-  "source_pdf_sha256": "2cc37add82d0358b2453a93eaf7f18942acdc43f19b4c64691c9cd86651122a1",
-  "source_checked_at_utc": "2026-12-16T18:57:55.691890+00:00",
-  "raw_snapshot_sha256": "4aa3fc205f84502995f7bb0a3d82c3cb63531c39ccbae60195dd8db08dbe9291",
-  "player_snapshot_sha256": "efa0f72a44da94eb784db7fc30e5344f6f3f2b5fe7a78dedbe3a529a8cce0bda",
+  "source": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_02_45PM.pdf",
+  "source_pdf_sha256": "7cd35728d7dbb4144c85771bd70d12bcb313705a31cbe2d810d1e81388b32c94",
+  "source_checked_at_utc": "2026-12-16T19:48:29.356531+00:00",
+  "raw_snapshot_sha256": "2c98ba9b9ff2d3a2a9c9c5df7ecab29fb00dfeae6f37e3c96ec785409cfdb24b",
+  "player_snapshot_sha256": "9671c24190bc579fd78986dfb380f7f88e6cddec6ddb348f1674ac06828451ec",
   "player_report_linked": true
 }

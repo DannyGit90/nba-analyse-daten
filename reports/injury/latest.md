@@ -1,6 +1,6 @@
 # Automatischer offizieller Personalstand
 
-Pruefzeit UTC: 2026-12-16T18:57:55.691890+00:00
+Pruefzeit UTC: 2026-12-16T19:48:29.356531+00:00
 Erfassung: captured_raw
 Keine Personalkorrektur, Empfehlung oder Wettfreigabe.
 
@@ -8,8 +8,8 @@ Tagesbericht ergaenzt: True
 
 [Letzter gesicherter Stand, nicht als neuer Abruf zu verstehen](last_good.json)
 
-Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_01_45PM.pdf
-Berichtszeit UTC: 2026-12-16T18:45:00+00:00
+Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_02_45PM.pdf
+Berichtszeit UTC: 2026-12-16T19:45:00+00:00
 
 ## 2026-12-16 CLE@ORL CLE
 Quellenstatus: reported_raw
@@ -1180,18 +1180,31 @@ Injury/Illness
 Right
 Knee
 Arthroscopy
+Hyland,
+Bones
+Questionable
+Injury/Illness
+-
+Right
+Shin
+/
+Tibia
+Contusion
 Shannon
 Jr,
 Terrence
-Questionable
+Out
 Injury/Illness
 -
 Left
 Wrist
 Contusion
+
+
+
 Zikarsky,
 Rocco
-Out
+Available
 G
 League
 -

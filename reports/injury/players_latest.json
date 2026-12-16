@@ -1,12 +1,12 @@
 {
   "schema": "personnel-records-v1",
-  "generated_at_utc": "2026-12-16T18:57:56.472650+00:00",
+  "generated_at_utc": "2026-12-16T19:48:30.340587+00:00",
   "execution_ok": true,
-  "source": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_01_45PM.pdf",
-  "source_checked_at_utc": "2026-12-16T18:57:55.691890+00:00",
-  "source_published_at_utc": "2026-12-16T18:45:00+00:00",
-  "source_retrieved_at_utc": "2026-12-16T18:57:55.691890+00:00",
-  "source_pdf_sha256": "2cc37add82d0358b2453a93eaf7f18942acdc43f19b4c64691c9cd86651122a1",
+  "source": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_02_45PM.pdf",
+  "source_checked_at_utc": "2026-12-16T19:48:29.356531+00:00",
+  "source_published_at_utc": "2026-12-16T19:45:00+00:00",
+  "source_retrieved_at_utc": "2026-12-16T19:48:29.356531+00:00",
+  "source_pdf_sha256": "7cd35728d7dbb4144c85771bd70d12bcb313705a31cbe2d810d1e81388b32c94",
   "sections": [
     {
       "game_date_et": "2026-12-16",
@@ -2050,7 +2050,7 @@
       "home": "MIN",
       "team": "MIN",
       "status": "reported_raw",
-      "raw_text": "Beringer,\nJoan\nOut\nInjury/Illness\n-\nLeft\nKnee\nSprain\nClark,\nJaylen\nQuestionable\nInjury/Illness\n-\nRight\nHamstring\nStrain\nDiVincenzo,\nDonte\nOut\nInjury/Illness\n-\nRight\nAchilles\nTendon\nRepair\n/\nSurgery\nEdwards,\nAnthony\nOut\nInjury/Illness\n-\nRight\nKnee\nArthroscopy\nShannon\nJr,\nTerrence\nQuestionable\nInjury/Illness\n-\nLeft\nWrist\nContusion\nZikarsky,\nRocco\nOut\nG\nLeague\n-\nTwo-\nWay",
+      "raw_text": "Beringer,\nJoan\nOut\nInjury/Illness\n-\nLeft\nKnee\nSprain\nClark,\nJaylen\nQuestionable\nInjury/Illness\n-\nRight\nHamstring\nStrain\nDiVincenzo,\nDonte\nOut\nInjury/Illness\n-\nRight\nAchilles\nTendon\nRepair\n/\nSurgery\nEdwards,\nAnthony\nOut\nInjury/Illness\n-\nRight\nKnee\nArthroscopy\nHyland,\nBones\nQuestionable\nInjury/Illness\n-\nRight\nShin\n/\nTibia\nContusion\nShannon\nJr,\nTerrence\nOut\nInjury/Illness\n-\nLeft\nWrist\nContusion\n\n\n\nZikarsky,\nRocco\nAvailable\nG\nLeague\n-\nTwo-\nWay",
       "players": [
         {
           "name_candidate": "Beringer, Joan",
@@ -2109,13 +2109,27 @@
           "usable_for_identity_lookup": true
         },
         {
-          "name_candidate": "Shannon Jr, Terrence",
+          "name_candidate": "Hyland, Bones",
           "status": "Questionable",
           "status_raw": "Questionable",
-          "reason_text": "Injury/Illness -Left Wrist Contusion",
+          "reason_text": "Injury/Illness -Right Shin / Tibia Contusion",
           "source_line_start": 36,
-          "source_status_line": 39,
-          "source_line_end": 44,
+          "source_status_line": 38,
+          "source_line_end": 45,
+          "raw_name_text": "Hyland,\nBones",
+          "raw_reason_text": "Injury/Illness\n-\nRight\nShin\n/\nTibia\nContusion",
+          "player_id": null,
+          "identity_verified": false,
+          "usable_for_identity_lookup": true
+        },
+        {
+          "name_candidate": "Shannon Jr, Terrence",
+          "status": "Out",
+          "status_raw": "Out",
+          "reason_text": "Injury/Illness -Left Wrist Contusion",
+          "source_line_start": 46,
+          "source_status_line": 49,
+          "source_line_end": 54,
           "raw_name_text": "Shannon\nJr,\nTerrence",
           "raw_reason_text": "Injury/Illness\n-\nLeft\nWrist\nContusion",
           "player_id": null,
@@ -2124,12 +2138,12 @@
         },
         {
           "name_candidate": "Zikarsky, Rocco",
-          "status": "Out",
-          "status_raw": "Out",
+          "status": "Available",
+          "status_raw": "Available",
           "reason_text": "G League -Two-Way",
-          "source_line_start": 45,
-          "source_status_line": 47,
-          "source_line_end": 52,
+          "source_line_start": 58,
+          "source_status_line": 60,
+          "source_line_end": 65,
           "raw_name_text": "Zikarsky,\nRocco",
           "raw_reason_text": "G\nLeague\n-\nTwo-\nWay",
           "player_id": null,
@@ -2215,7 +2229,7 @@
     }
   ],
   "section_count": 32,
-  "player_record_count": 128,
+  "player_record_count": 129,
   "unresolved_section_count": 1,
   "not_submitted_section_count": 6,
   "parsing_complete": false,
@@ -2227,6 +2241,6 @@
     "Parsing completeness is not roster coverage, verified identity, personal impact assessment or recommendation.",
     "Only statuses explicitly present in the official source are represented. An omitted player is not inferred healthy."
   ],
-  "source_snapshot_sha256": "4aa3fc205f84502995f7bb0a3d82c3cb63531c39ccbae60195dd8db08dbe9291",
+  "source_snapshot_sha256": "2c98ba9b9ff2d3a2a9c9c5df7ecab29fb00dfeae6f37e3c96ec785409cfdb24b",
   "raw_report_linked": true
 }
