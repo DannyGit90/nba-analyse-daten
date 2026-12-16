@@ -1,10 +1,10 @@
 # Strukturierte Spielerstatus-Daten
 
-Verarbeitungszeit UTC: 2026-12-16T16:53:35.055225+00:00
+Verarbeitungszeit UTC: 2026-12-16T17:45:30.681970+00:00
 Ausfuehrung erfolgreich: True
 Namenskandidaten ohne verifizierte Spieler-ID. Keine Rollenbewertung oder Wettfreigabe.
 
-Quellenzeit UTC: 2026-12-16T16:45:00+00:00
+Quellenzeit UTC: 2026-12-16T17:45:00+00:00
 Datensaetze: 114; ungeklaerte Abschnitte: 1
 [Vollstaendige Datensaetze und Originaltext](players_latest.json) | [Quellbericht](latest.json)
 
@@ -105,7 +105,7 @@ Offene Parserbefunde: keine
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
 | Champagnie, Justin | Out | Injury/Illness -Right Foot Surgery |
-| Sarr, Alex | Questionable | Injury/Illness -Left Foot Inflammation / Soreness |
+| Sarr, Alex | Available | Injury/Illness -Left Foot Inflammation / Soreness |
 | Vukcevic, Tristan | Out | Injury/Illness -Left Hip Impingement |
 | Watkins, Jamir | Out | Injury/Illness -Left ACL Repair / Surgery |
 
@@ -127,12 +127,12 @@ Offene Parserbefunde: keine
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
 | Biberovic, Tarik | Out | Injury/Illness -Right Heel Bursitis |
-| de Larrea, Sergio | Doubtful | Injury/Illness -Right Knee Sprain |
-| Howard, Jett | Questionable | Injury/Illness -Right Knee Sprain |
-| Irving, Kyrie | Questionable | Injury/Illness -Left Thumb Splint |
+| de Larrea, Sergio | Out | Injury/Illness -Right Knee Sprain |
+| Howard, Jett | Out | Injury/Illness -Right Knee Sprain |
+| Irving, Kyrie | Available | Injury/Illness -Left Thumb Splint |
 | Lively II, Dereck | Out | Injury/Illness -Right Foot Surgery |
 | Martin, Caleb | Available | Injury/Illness -Right Thumb Splint |
-| Washington, P.J. | Doubtful | Injury/Illness -Left Fourth Finger Sprain |
+| Washington, P.J. | Out | Injury/Illness -Left Fourth Finger Sprain |
 
 ## 2026-12-16 DAL BKN BKN
 Quellenstatus: reported_raw; Parser vollstaendig: True
@@ -173,7 +173,7 @@ Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
-| Jovic, Nikola | Questionable | Injury/Illness -Left Elbow Inflammation / Soreness |
+| Jovic, Nikola | Available | Injury/Illness -Left Elbow Inflammation / Soreness |
 | Larsson, Pelle | Available | Injury/Illness -Left Ankle Sprain |
 
 ## 2026-12-16 MIA MEM MEM
@@ -253,7 +253,7 @@ Offene Parserbefunde: keine
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
 | Awaka, Tobe | Out | G League -Two-Way |
-| Miller, Leonard | Questionable | Injury/Illness -Illness |
+| Miller, Leonard | Available | - |
 | Sellers, Jaylin | Out | G League -Two-Way |
 | Wilson, Caleb | Out | Injury/Illness -Right Metacarpal Fracture |
 
@@ -297,7 +297,7 @@ Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
-| Beringer, Joan | Questionable | Injury/Illness -Left Knee Sprain |
+| Beringer, Joan | Out | Injury/Illness -Left Knee Sprain |
 | Clark, Jaylen | Questionable | Injury/Illness -Right Hamstring Strain |
 | DiVincenzo, Donte | Out | Injury/Illness -Right Achilles Tendon Repair / Surgery |
 | Edwards, Anthony | Out | Injury/Illness -Right Knee Arthroscopy |

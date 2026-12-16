@@ -1,6 +1,6 @@
 # Automatischer offizieller Personalstand
 
-Pruefzeit UTC: 2026-12-16T16:53:34.505388+00:00
+Pruefzeit UTC: 2026-12-16T17:45:29.926622+00:00
 Erfassung: captured_raw
 Keine Personalkorrektur, Empfehlung oder Wettfreigabe.
 
@@ -8,8 +8,8 @@ Tagesbericht ergaenzt: True
 
 [Letzter gesicherter Stand, nicht als neuer Abruf zu verstehen](last_good.json)
 
-Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_11_45AM.pdf
-Berichtszeit UTC: 2026-12-16T16:45:00+00:00
+Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_12_45PM.pdf
+Berichtszeit UTC: 2026-12-16T17:45:00+00:00
 
 ## 2026-12-16 CLE@ORL CLE
 Quellenstatus: not_submitted
@@ -365,7 +365,7 @@ Foot
 Surgery
 Sarr,
 Alex
-Questionable
+Available
 Injury/Illness
 -
 Left
@@ -435,7 +435,7 @@ Bursitis
 de
 Larrea,
 Sergio
-Doubtful
+Out
 Injury/Illness
 -
 Right
@@ -443,7 +443,7 @@ Knee
 Sprain
 Howard,
 Jett
-Questionable
+Out
 Injury/Illness
 -
 Right
@@ -451,7 +451,7 @@ Knee
 Sprain
 Irving,
 Kyrie
-Questionable
+Available
 Injury/Illness
 -
 Left
@@ -476,7 +476,7 @@ Thumb
 Splint
 Washington,
 P.J.
-Doubtful
+Out
 Injury/Illness
 -
 Left
@@ -608,7 +608,7 @@ Quellenstatus: reported_raw
 
 <pre>Jovic,
 Nikola
-Questionable
+Available
 Injury/Illness
 -
 Left
@@ -897,10 +897,8 @@ Two-
 Way
 Miller,
 Leonard
-Questionable
-Injury/Illness
+Available
 -
-Illness
 Sellers,
 Jaylin
 Out
@@ -1040,7 +1038,7 @@ Quellenstatus: reported_raw
 
 <pre>Beringer,
 Joan
-Questionable
+Out
 Injury/Illness
 -
 Left
