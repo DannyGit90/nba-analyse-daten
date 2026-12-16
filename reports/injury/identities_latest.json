@@ -1,6 +1,6 @@
 {
   "schema": "personnel-identities-v1",
-  "generated_at_utc": "2026-12-16T00:42:44.538796+00:00",
+  "generated_at_utc": "2026-12-16T01:47:17.052800+00:00",
   "execution_ok": true,
   "database_source": "https://basketball-data.billmill.org/nba/nba.duckdb",
   "database_read_only": true,
@@ -248,7 +248,7 @@
       "section_index": 1,
       "source_record_index": 2,
       "name_candidate": "Mobley, Evan",
-      "status": "Questionable",
+      "status": "Available",
       "match": {
         "player_id": "1630596",
         "match_verified": true,
@@ -4193,8 +4193,8 @@
   },
   "unresolved_source_sections": 1,
   "not_submitted_source_sections": 2,
-  "source_published_at_utc": "2026-12-16T00:30:00+00:00",
-  "parser_generated_at_utc": "2026-12-16T00:42:42.522073+00:00",
+  "source_published_at_utc": "2026-12-16T01:45:00+00:00",
+  "parser_generated_at_utc": "2026-12-16T01:47:15.266058+00:00",
   "historical_publication_verified": false,
   "player_level_assessment_complete": false,
   "model_input_approved": false,
@@ -4204,10 +4204,10 @@
     "Database matches use the exact policy from 5a and earlier dated team references; not independent identity-registry or historical publication verification.",
     "Resource limits reject the lookup instead of silently omitting records. No probabilities, injury weights or recommendations."
   ],
-  "source": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-15_07_30PM.pdf",
-  "source_pdf_sha256": "179388809587cba1368ab2d99c69cbabdef24a0bf7a565d5c5fc0e15f9543945",
-  "source_checked_at_utc": "2026-12-16T00:42:41.201249+00:00",
-  "raw_snapshot_sha256": "5fd97322967d119119de6211810a7ce37fc0d3737e00a7773154c5f07bf3fecb",
-  "player_snapshot_sha256": "621945d4556a164007512fce5e31aaf93ab49da7c9dbee5ba792232602995814",
+  "source": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-15_08_45PM.pdf",
+  "source_pdf_sha256": "a8fa43898ccfbd25f04567ff4365d9a5146c98f947cf95c3a47e14e9fa1c5716",
+  "source_checked_at_utc": "2026-12-16T01:47:14.205703+00:00",
+  "raw_snapshot_sha256": "7d87f022c60e4aa2dda6c8367f21837cace3eee1ff0d485b58833808500f6789",
+  "player_snapshot_sha256": "96b41b84ea7de4ac53a132fca86295fa8cbf1be5dcf3e9d0e2e35c7648d5f623",
   "player_report_linked": true
 }

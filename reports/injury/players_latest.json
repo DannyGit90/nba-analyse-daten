@@ -1,12 +1,12 @@
 {
   "schema": "personnel-records-v1",
-  "generated_at_utc": "2026-12-16T00:42:42.522073+00:00",
+  "generated_at_utc": "2026-12-16T01:47:15.266058+00:00",
   "execution_ok": true,
-  "source": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-15_07_30PM.pdf",
-  "source_checked_at_utc": "2026-12-16T00:42:41.201249+00:00",
-  "source_published_at_utc": "2026-12-16T00:30:00+00:00",
-  "source_retrieved_at_utc": "2026-12-16T00:42:41.201249+00:00",
-  "source_pdf_sha256": "179388809587cba1368ab2d99c69cbabdef24a0bf7a565d5c5fc0e15f9543945",
+  "source": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-15_08_45PM.pdf",
+  "source_checked_at_utc": "2026-12-16T01:47:14.205703+00:00",
+  "source_published_at_utc": "2026-12-16T01:45:00+00:00",
+  "source_retrieved_at_utc": "2026-12-16T01:47:14.205703+00:00",
+  "source_pdf_sha256": "a8fa43898ccfbd25f04567ff4365d9a5146c98f947cf95c3a47e14e9fa1c5716",
   "sections": [
     {
       "game_date_et": "2026-12-15",
@@ -97,7 +97,7 @@
       "home": "CLE",
       "team": "CLE",
       "status": "reported_raw",
-      "raw_text": "Austin,\nZack\nOut\nG\nLeague\n-\nTwo-\nWay\nDiop,\nKhalifa\nOut\nG\nLeague\n-\nOn\nAssignment\nMobley,\nEvan\nQuestionable\nInjury/Illness\n-\nIllness\nTomlin,\nNae'Qwan\nOut\nInjury/Illness\n-\nLow\nBack\nStress\nReaction\nUdeh\nJr.,\nErnest\nOut\nG\nLeague\n-\nTwo-\nWay",
+      "raw_text": "Austin,\nZack\nOut\nG\nLeague\n-\nTwo-\nWay\nDiop,\nKhalifa\nOut\nG\nLeague\n-\nOn\nAssignment\nMobley,\nEvan\nAvailable\nInjury/Illness\n-\nIllness\nTomlin,\nNae'Qwan\nOut\nInjury/Illness\n-\nLow\nBack\nStress\nReaction\nUdeh\nJr.,\nErnest\nOut\nG\nLeague\n-\nTwo-\nWay",
       "players": [
         {
           "name_candidate": "Austin, Zack",
@@ -129,8 +129,8 @@
         },
         {
           "name_candidate": "Mobley, Evan",
-          "status": "Questionable",
-          "status_raw": "Questionable",
+          "status": "Available",
+          "status_raw": "Available",
           "reason_text": "Injury/Illness -Illness",
           "source_line_start": 17,
           "source_status_line": 19,
@@ -2275,6 +2275,6 @@
     "Parsing completeness is not roster coverage, verified identity, personal impact assessment or recommendation.",
     "Only statuses explicitly present in the official source are represented. An omitted player is not inferred healthy."
   ],
-  "source_snapshot_sha256": "5fd97322967d119119de6211810a7ce37fc0d3737e00a7773154c5f07bf3fecb",
+  "source_snapshot_sha256": "7d87f022c60e4aa2dda6c8367f21837cace3eee1ff0d485b58833808500f6789",
   "raw_report_linked": true
 }

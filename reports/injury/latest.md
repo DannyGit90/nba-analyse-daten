@@ -1,6 +1,6 @@
 # Automatischer offizieller Personalstand
 
-Pruefzeit UTC: 2026-12-16T00:42:41.201249+00:00
+Pruefzeit UTC: 2026-12-16T01:47:14.205703+00:00
 Erfassung: captured_raw
 Keine Personalkorrektur, Empfehlung oder Wettfreigabe.
 
@@ -8,8 +8,8 @@ Tagesbericht ergaenzt: True
 
 [Letzter gesicherter Stand, nicht als neuer Abruf zu verstehen](last_good.json)
 
-Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-15_07_30PM.pdf
-Berichtszeit UTC: 2026-12-16T00:30:00+00:00
+Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-15_08_45PM.pdf
+Berichtszeit UTC: 2026-12-16T01:45:00+00:00
 
 ## 2026-12-15 SAS@CLE SAS
 Quellenstatus: reported_raw
@@ -73,7 +73,7 @@ On
 Assignment
 Mobley,
 Evan
-Questionable
+Available
 Injury/Illness
 -
 Illness
