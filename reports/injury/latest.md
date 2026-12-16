@@ -1,6 +1,6 @@
 # Automatischer offizieller Personalstand
 
-Pruefzeit UTC: 2026-12-16T03:23:48.711876+00:00
+Pruefzeit UTC: 2026-12-16T04:24:37.306293+00:00
 Erfassung: captured_raw
 Keine Personalkorrektur, Empfehlung oder Wettfreigabe.
 
@@ -8,8 +8,8 @@ Tagesbericht ergaenzt: True
 
 [Letzter gesicherter Stand, nicht als neuer Abruf zu verstehen](last_good.json)
 
-Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-15_10_15PM.pdf
-Berichtszeit UTC: 2026-12-16T03:15:00+00:00
+Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-15_11_15PM.pdf
+Berichtszeit UTC: 2026-12-16T04:15:00+00:00
 
 ## 2026-12-15 SAS@CLE SAS
 Quellenstatus: reported_raw
@@ -138,7 +138,7 @@ Quellenstatus: reported_raw
 
 <pre>Camara,
 Toumani
-Questionable
+Available
 Injury/Illness
 -
 Illness
@@ -163,7 +163,7 @@ Fracture
 
 Lillard,
 Damian
-Doubtful
+Out
 Injury/Illness
 -
 Right

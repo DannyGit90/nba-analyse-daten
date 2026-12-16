@@ -1,10 +1,10 @@
 # Strukturierte Spielerstatus-Daten
 
-Verarbeitungszeit UTC: 2026-12-16T03:23:49.704523+00:00
+Verarbeitungszeit UTC: 2026-12-16T04:24:38.054833+00:00
 Ausfuehrung erfolgreich: True
 Namenskandidaten ohne verifizierte Spieler-ID. Keine Rollenbewertung oder Wettfreigabe.
 
-Quellenzeit UTC: 2026-12-16T03:15:00+00:00
+Quellenzeit UTC: 2026-12-16T04:15:00+00:00
 Datensaetze: 133; ungeklaerte Abschnitte: 1
 [Vollstaendige Datensaetze und Originaltext](players_latest.json) | [Quellbericht](latest.json)
 
@@ -49,10 +49,10 @@ Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
-| Camara, Toumani | Questionable | Injury/Illness -Illness |
+| Camara, Toumani | Available | Injury/Illness -Illness |
 | Holiday, Jrue | Out | Injury/Illness -Left Shoulder Strain |
 | Krejci, Vit | Out | Injury/Illness -Left Ankle Fracture |
-| Lillard, Damian | Doubtful | Injury/Illness -Right Calf Injury Management |
+| Lillard, Damian | Out | Injury/Illness -Right Calf Injury Management |
 | Sharpe, Shaedon | Out | Injury/Illness -Right Meniscus Surgery |
 | Yang, Hansen | Out | Injury/Illness -Left Ankle Sprain |
 

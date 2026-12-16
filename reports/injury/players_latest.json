@@ -1,12 +1,12 @@
 {
   "schema": "personnel-records-v1",
-  "generated_at_utc": "2026-12-16T03:23:49.704523+00:00",
+  "generated_at_utc": "2026-12-16T04:24:38.054833+00:00",
   "execution_ok": true,
-  "source": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-15_10_15PM.pdf",
-  "source_checked_at_utc": "2026-12-16T03:23:48.711876+00:00",
-  "source_published_at_utc": "2026-12-16T03:15:00+00:00",
-  "source_retrieved_at_utc": "2026-12-16T03:23:48.711876+00:00",
-  "source_pdf_sha256": "ef81f357253557c78ed93ce80242808cc2ea867456f564dee08207b35b5e2a94",
+  "source": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-15_11_15PM.pdf",
+  "source_checked_at_utc": "2026-12-16T04:24:37.306293+00:00",
+  "source_published_at_utc": "2026-12-16T04:15:00+00:00",
+  "source_retrieved_at_utc": "2026-12-16T04:24:37.306293+00:00",
+  "source_pdf_sha256": "01027b4bf18528852ba8b52a1c9930148ce0af386c29df40dccc0d2019a1745e",
   "sections": [
     {
       "game_date_et": "2026-12-15",
@@ -249,12 +249,12 @@
       "home": "POR",
       "team": "POR",
       "status": "reported_raw",
-      "raw_text": "Camara,\nToumani\nQuestionable\nInjury/Illness\n-\nIllness\nHoliday,\nJrue\nOut\nInjury/Illness\n-\nLeft\nShoulder\nStrain\nKrejci,\nVit\nOut\nInjury/Illness\n-\nLeft\nAnkle\nFracture\n\n\n\nLillard,\nDamian\nDoubtful\nInjury/Illness\n-\nRight\nCalf\nInjury\nManagement\nSharpe,\nShaedon\nOut\nInjury/Illness\n-\nRight\nMeniscus\nSurgery\nYang,\nHansen\nOut\nInjury/Illness\n-\nLeft\nAnkle\nSprain",
+      "raw_text": "Camara,\nToumani\nAvailable\nInjury/Illness\n-\nIllness\nHoliday,\nJrue\nOut\nInjury/Illness\n-\nLeft\nShoulder\nStrain\nKrejci,\nVit\nOut\nInjury/Illness\n-\nLeft\nAnkle\nFracture\n\n\n\nLillard,\nDamian\nOut\nInjury/Illness\n-\nRight\nCalf\nInjury\nManagement\nSharpe,\nShaedon\nOut\nInjury/Illness\n-\nRight\nMeniscus\nSurgery\nYang,\nHansen\nOut\nInjury/Illness\n-\nLeft\nAnkle\nSprain",
       "players": [
         {
           "name_candidate": "Camara, Toumani",
-          "status": "Questionable",
-          "status_raw": "Questionable",
+          "status": "Available",
+          "status_raw": "Available",
           "reason_text": "Injury/Illness -Illness",
           "source_line_start": 1,
           "source_status_line": 3,
@@ -295,8 +295,8 @@
         },
         {
           "name_candidate": "Lillard, Damian",
-          "status": "Doubtful",
-          "status_raw": "Doubtful",
+          "status": "Out",
+          "status_raw": "Out",
           "reason_text": "Injury/Illness -Right Calf Injury Management",
           "source_line_start": 26,
           "source_status_line": 28,
@@ -2275,6 +2275,6 @@
     "Parsing completeness is not roster coverage, verified identity, personal impact assessment or recommendation.",
     "Only statuses explicitly present in the official source are represented. An omitted player is not inferred healthy."
   ],
-  "source_snapshot_sha256": "6bfb5090806347b60a3fd175f869cd7cbfb4c32cc979bec6fce6350c192d730d",
+  "source_snapshot_sha256": "d09354343ce16a619002081ae4da0097c09032f561859aed9067c524784c5369",
   "raw_report_linked": true
 }
