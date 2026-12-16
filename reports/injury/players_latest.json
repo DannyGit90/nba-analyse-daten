@@ -1,12 +1,12 @@
 {
   "schema": "personnel-records-v1",
-  "generated_at_utc": "2026-12-16T20:57:05.413259+00:00",
+  "generated_at_utc": "2026-12-16T21:50:22.157160+00:00",
   "execution_ok": true,
-  "source": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_03_45PM.pdf",
-  "source_checked_at_utc": "2026-12-16T20:57:04.662176+00:00",
-  "source_published_at_utc": "2026-12-16T20:45:00+00:00",
-  "source_retrieved_at_utc": "2026-12-16T20:57:04.662176+00:00",
-  "source_pdf_sha256": "33c6fff0dac7e75094a4cc7452b5393cef21fdf096fa37a46963fcc134b128fb",
+  "source": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_04_45PM.pdf",
+  "source_checked_at_utc": "2026-12-16T21:50:20.962127+00:00",
+  "source_published_at_utc": "2026-12-16T21:45:00+00:00",
+  "source_retrieved_at_utc": "2026-12-16T21:50:20.962127+00:00",
+  "source_pdf_sha256": "e144be52c17e41f7ebedeb2a8eee05a4c87b2d07008741894edc2897fe84156b",
   "sections": [
     {
       "game_date_et": "2026-12-16",
@@ -166,7 +166,7 @@
       "home": "IND",
       "team": "GSW",
       "status": "reported_raw",
-      "raw_text": "Butler\nIII,\nJimmy\nOut\nInjury/Illness\n-\nRight\nACL\nRepair\n/\nSurgery\nCurry,\nStephen\nQuestionable\nInjury/Illness\n-\nRight\nElbow\nInflammation\n/\nSoreness\nGreen,\nDraymond\nQuestionable\nInjury/Illness\n-\nRight\nShoulder\nImpingement\n\n\n\nMoody,\nMoses\nOut\nInjury/Illness\n-\nLeft\nPatellar\nTendon\nRepair\n/\nSurgery\nPorzingis,\nKristaps\nOut\nNot\nWith\nTeam",
+      "raw_text": "Butler\nIII,\nJimmy\nOut\nInjury/Illness\n-\nRight\nACL\nRepair\n/\nSurgery\nCurry,\nStephen\nOut\nInjury/Illness\n-\nRight\nElbow\nInflammation\n/\nSoreness\nGreen,\nDraymond\nQuestionable\nInjury/Illness\n-\nRight\nShoulder\nImpingement\n\n\n\nMoody,\nMoses\nOut\nInjury/Illness\n-\nLeft\nPatellar\nTendon\nRepair\n/\nSurgery\nPorzingis,\nKristaps\nOut\nNot\nWith\nTeam",
       "players": [
         {
           "name_candidate": "Butler III, Jimmy",
@@ -184,8 +184,8 @@
         },
         {
           "name_candidate": "Curry, Stephen",
-          "status": "Questionable",
-          "status_raw": "Questionable",
+          "status": "Out",
+          "status_raw": "Out",
           "reason_text": "Injury/Illness -Right Elbow Inflammation / Soreness",
           "source_line_start": 12,
           "source_status_line": 14,
@@ -567,7 +567,7 @@
       "home": "DET",
       "team": "DET",
       "status": "reported_raw",
-      "raw_text": "Cunningham,\nCade\nOut\nInjury/Illness\n-\nRight\nKnee\nTendinopathy\nDuren,\nJalen\nQuestionable\nInjury/Illness\n-\nRight\nHamstring\nStrain,\nLeft\nAnkle\nSprain\nGreen,\nJavonte\nOut\nInjury/Illness\n-\nLeft\nAdductor\nStrain\nJoe,\nIsaiah\nProbable\nInjury/Illness\n-\nIllness\nOnyenso,\nUgonna\nOut\nG\nLeague\n-\nTwo-\nWay\nPrince,\nTaurean\nOut\nInjury/Illness\n-\nRight\nKnee\nArthroscopy\nReed,\nPaul\nOut\nInjury/Illness\n-\nRight\nAnkle\nSprain",
+      "raw_text": "Cunningham,\nCade\nOut\nInjury/Illness\n-\nRight\nKnee\nTendinopathy\nDuren,\nJalen\nQuestionable\nInjury/Illness\n-\nRight\nHamstring\nStrain,\nLeft\nAnkle\nSprain\nGreen,\nJavonte\nOut\nInjury/Illness\n-\nLeft\nAdductor\nStrain\nJoe,\nIsaiah\nQuestionable\nInjury/Illness\n-\nIllness\nOnyenso,\nUgonna\nOut\nG\nLeague\n-\nTwo-\nWay\nPrince,\nTaurean\nOut\nInjury/Illness\n-\nRight\nKnee\nArthroscopy\nReed,\nPaul\nOut\nInjury/Illness\n-\nRight\nAnkle\nSprain",
       "players": [
         {
           "name_candidate": "Cunningham, Cade",
@@ -599,8 +599,8 @@
         },
         {
           "name_candidate": "Joe, Isaiah",
-          "status": "Probable",
-          "status_raw": "Probable",
+          "status": "Questionable",
+          "status_raw": "Questionable",
           "reason_text": "Injury/Illness -Illness",
           "source_line_start": 28,
           "source_status_line": 30,
@@ -2184,9 +2184,80 @@
       "away": "POR",
       "home": "IND",
       "team": "POR",
-      "status": "not_submitted",
-      "raw_text": "NOT YET SUBMITTED",
-      "players": [],
+      "status": "reported_raw",
+      "raw_text": "Holiday,\nJrue\nDoubtful\nInjury/Illness\n-\nLeft\nShoulder\nStrain\nKrejci,\nVit\nOut\nInjury/Illness\n-\nLeft\nAnkle\nFracture\nLillard,\nDamian\nOut\nInjury/Illness\n-\nRight\nCalf\nInjury\nManagement\nSharpe,\nShaedon\nOut\nInjury/Illness\n-\nRight\nMeniscus\nSurgery\nYang,\nHansen\nOut\nInjury/Illness\n-\nLeft\nAnkle\nSprain",
+      "players": [
+        {
+          "name_candidate": "Holiday, Jrue",
+          "status": "Doubtful",
+          "status_raw": "Doubtful",
+          "reason_text": "Injury/Illness -Left Shoulder Strain",
+          "source_line_start": 1,
+          "source_status_line": 3,
+          "source_line_end": 8,
+          "raw_name_text": "Holiday,\nJrue",
+          "raw_reason_text": "Injury/Illness\n-\nLeft\nShoulder\nStrain",
+          "player_id": null,
+          "identity_verified": false,
+          "usable_for_identity_lookup": true
+        },
+        {
+          "name_candidate": "Krejci, Vit",
+          "status": "Out",
+          "status_raw": "Out",
+          "reason_text": "Injury/Illness -Left Ankle Fracture",
+          "source_line_start": 9,
+          "source_status_line": 11,
+          "source_line_end": 16,
+          "raw_name_text": "Krejci,\nVit",
+          "raw_reason_text": "Injury/Illness\n-\nLeft\nAnkle\nFracture",
+          "player_id": null,
+          "identity_verified": false,
+          "usable_for_identity_lookup": true
+        },
+        {
+          "name_candidate": "Lillard, Damian",
+          "status": "Out",
+          "status_raw": "Out",
+          "reason_text": "Injury/Illness -Right Calf Injury Management",
+          "source_line_start": 17,
+          "source_status_line": 19,
+          "source_line_end": 25,
+          "raw_name_text": "Lillard,\nDamian",
+          "raw_reason_text": "Injury/Illness\n-\nRight\nCalf\nInjury\nManagement",
+          "player_id": null,
+          "identity_verified": false,
+          "usable_for_identity_lookup": true
+        },
+        {
+          "name_candidate": "Sharpe, Shaedon",
+          "status": "Out",
+          "status_raw": "Out",
+          "reason_text": "Injury/Illness -Right Meniscus Surgery",
+          "source_line_start": 26,
+          "source_status_line": 28,
+          "source_line_end": 33,
+          "raw_name_text": "Sharpe,\nShaedon",
+          "raw_reason_text": "Injury/Illness\n-\nRight\nMeniscus\nSurgery",
+          "player_id": null,
+          "identity_verified": false,
+          "usable_for_identity_lookup": true
+        },
+        {
+          "name_candidate": "Yang, Hansen",
+          "status": "Out",
+          "status_raw": "Out",
+          "reason_text": "Injury/Illness -Left Ankle Sprain",
+          "source_line_start": 34,
+          "source_status_line": 36,
+          "source_line_end": 41,
+          "raw_name_text": "Yang,\nHansen",
+          "raw_reason_text": "Injury/Illness\n-\nLeft\nAnkle\nSprain",
+          "player_id": null,
+          "identity_verified": false,
+          "usable_for_identity_lookup": true
+        }
+      ],
       "errors": [],
       "parsing_complete": true,
       "player_level_assessment_complete": false
@@ -2229,9 +2300,9 @@
     }
   ],
   "section_count": 32,
-  "player_record_count": 129,
+  "player_record_count": 134,
   "unresolved_section_count": 1,
-  "not_submitted_section_count": 6,
+  "not_submitted_section_count": 5,
   "parsing_complete": false,
   "identity_resolution_complete": false,
   "player_level_assessment_complete": false,
@@ -2241,6 +2312,6 @@
     "Parsing completeness is not roster coverage, verified identity, personal impact assessment or recommendation.",
     "Only statuses explicitly present in the official source are represented. An omitted player is not inferred healthy."
   ],
-  "source_snapshot_sha256": "ae69b2774abe82a43bc76856216ee21d17d8fcaca04f47f8b20c42788a9e197f",
+  "source_snapshot_sha256": "eda2bda3a37e77d4b14e23a95984462e43d957674fe252ba10654e3879524990",
   "raw_report_linked": true
 }

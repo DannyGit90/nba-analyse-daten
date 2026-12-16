@@ -1,11 +1,11 @@
 # Spieler-ID-Zuordnungen
 
-Verarbeitungszeit UTC: 2026-12-16T20:57:07.972096+00:00
+Verarbeitungszeit UTC: 2026-12-16T21:50:24.401274+00:00
 Ausfuehrung erfolgreich: True
 Datenbankabgleich, keine sportliche Bewertung und keine Wettfreigabe.
 
-Datensaetze: 129; zugeordnet: 112; offen: 17
-Ungeklaerte Quellabschnitte: 1; nicht eingereicht: 6
+Datensaetze: 134; zugeordnet: 116; offen: 18
+Ungeklaerte Quellabschnitte: 1; nicht eingereicht: 5
 [Quellen und Abgleichdetails](identities_latest.json) | [Spielerstatus](players_latest.md)
 
 | Spieltag ET / Partie / Team | Namenskandidat | Datenbankname | Spieler-ID (DB) | Abgleichstatus | Kaderdatum |
@@ -139,6 +139,11 @@ Ungeklaerte Quellabschnitte: 1; nicht eingereicht: 6
 | 2026-12-16 LAL MIN MIN | Hyland, Bones | Bones Hyland | 1630538 | unique_exact_name_and_prior_team_reference | 2026-12-15 |
 | 2026-12-16 LAL MIN MIN | Shannon Jr, Terrence | Terrence Shannon Jr | 1630545 | unique_exact_name_and_prior_team_reference | 2026-12-15 |
 | 2026-12-16 LAL MIN MIN | Zikarsky, Rocco | Rocco Zikarsky | 1642911 | unique_exact_name_and_prior_team_reference | 2026-12-15 |
+| 2026-12-17 POR IND POR | Holiday, Jrue | Jrue Holiday | 201950 | unique_exact_name_and_prior_team_reference | 2026-12-15 |
+| 2026-12-17 POR IND POR | Krejci, Vit | Vít Krejčí | 1630249 | unique_explicit_alias_and_prior_team_reference | 2026-12-15 |
+| 2026-12-17 POR IND POR | Lillard, Damian | Damian Lillard | 203081 | unique_exact_name_and_prior_team_reference | 2026-12-15 |
+| 2026-12-17 POR IND POR | Sharpe, Shaedon | Shaedon Sharpe | 1631101 | unique_exact_name_and_prior_team_reference | 2026-12-15 |
+| 2026-12-17 POR IND POR | Yang, Hansen | - | - | name_not_found | - |
 
 Only named source records are matched, not all roster players. Missing source entries do not mean healthy.
 Database matches use the exact policy from 5a and earlier dated team references; not independent identity-registry or historical publication verification.

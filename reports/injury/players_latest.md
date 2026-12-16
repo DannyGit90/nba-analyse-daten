@@ -1,11 +1,11 @@
 # Strukturierte Spielerstatus-Daten
 
-Verarbeitungszeit UTC: 2026-12-16T20:57:05.413259+00:00
+Verarbeitungszeit UTC: 2026-12-16T21:50:22.157160+00:00
 Ausfuehrung erfolgreich: True
 Namenskandidaten ohne verifizierte Spieler-ID. Keine Rollenbewertung oder Wettfreigabe.
 
-Quellenzeit UTC: 2026-12-16T20:45:00+00:00
-Datensaetze: 129; ungeklaerte Abschnitte: 1
+Quellenzeit UTC: 2026-12-16T21:45:00+00:00
+Datensaetze: 134; ungeklaerte Abschnitte: 1
 [Vollstaendige Datensaetze und Originaltext](players_latest.json) | [Quellbericht](latest.json)
 
 ## 2026-12-16 CLE ORL CLE
@@ -38,7 +38,7 @@ Offene Parserbefunde: keine
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
 | Butler III, Jimmy | Out | Injury/Illness -Right ACL Repair / Surgery |
-| Curry, Stephen | Questionable | Injury/Illness -Right Elbow Inflammation / Soreness |
+| Curry, Stephen | Out | Injury/Illness -Right Elbow Inflammation / Soreness |
 | Green, Draymond | Questionable | Injury/Illness -Right Shoulder Impingement |
 | Moody, Moses | Out | Injury/Illness -Left Patellar Tendon Repair / Surgery |
 | Porzingis, Kristaps | Out | Not With Team |
@@ -98,7 +98,7 @@ Offene Parserbefunde: status_without_unique_name, unparsed_name_or_comma
 |---|---|---|
 | Cunningham, Cade | Out | Injury/Illness -Right Knee Tendinopathy |
 | Duren, Jalen | Questionable | Injury/Illness -Right Hamstring Strain, Left Ankle Sprain Green, Javonte Out Injury/Illness -Left Adductor Strain |
-| Joe, Isaiah | Probable | Injury/Illness -Illness |
+| Joe, Isaiah | Questionable | Injury/Illness -Illness |
 | Onyenso, Ugonna | Out | G League -Two-Way |
 | Prince, Taurean | Out | Injury/Illness -Right Knee Arthroscopy |
 | Reed, Paul | Out | Injury/Illness -Right Ankle Sprain |
@@ -334,11 +334,16 @@ Offene Parserbefunde: keine
 |---|---|---|
 
 ## 2026-12-17 POR IND POR
-Quellenstatus: not_submitted; Parser vollstaendig: True
+Quellenstatus: reported_raw; Parser vollstaendig: True
 Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Holiday, Jrue | Doubtful | Injury/Illness -Left Shoulder Strain |
+| Krejci, Vit | Out | Injury/Illness -Left Ankle Fracture |
+| Lillard, Damian | Out | Injury/Illness -Right Calf Injury Management |
+| Sharpe, Shaedon | Out | Injury/Illness -Right Meniscus Surgery |
+| Yang, Hansen | Out | Injury/Illness -Left Ankle Sprain |
 
 ## 2026-12-17 POR IND IND
 Quellenstatus: not_submitted; Parser vollstaendig: True

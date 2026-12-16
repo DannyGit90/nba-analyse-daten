@@ -1,6 +1,6 @@
 # Automatischer offizieller Personalstand
 
-Pruefzeit UTC: 2026-12-16T20:57:04.662176+00:00
+Pruefzeit UTC: 2026-12-16T21:50:20.962127+00:00
 Erfassung: captured_raw
 Keine Personalkorrektur, Empfehlung oder Wettfreigabe.
 
@@ -8,8 +8,8 @@ Tagesbericht ergaenzt: True
 
 [Letzter gesicherter Stand, nicht als neuer Abruf zu verstehen](last_good.json)
 
-Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_03_45PM.pdf
-Berichtszeit UTC: 2026-12-16T20:45:00+00:00
+Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_04_45PM.pdf
+Berichtszeit UTC: 2026-12-16T21:45:00+00:00
 
 ## 2026-12-16 CLE@ORL CLE
 Quellenstatus: reported_raw
@@ -113,7 +113,7 @@ Repair
 Surgery
 Curry,
 Stephen
-Questionable
+Out
 Injury/Illness
 -
 Right
@@ -362,7 +362,7 @@ Adductor
 Strain
 Joe,
 Isaiah
-Probable
+Questionable
 Injury/Illness
 -
 Illness
@@ -1222,9 +1222,49 @@ Quellenstatus: not_submitted
 <pre>NOT YET SUBMITTED</pre>
 
 ## 2026-12-17 POR@IND POR
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Holiday,
+Jrue
+Doubtful
+Injury/Illness
+-
+Left
+Shoulder
+Strain
+Krejci,
+Vit
+Out
+Injury/Illness
+-
+Left
+Ankle
+Fracture
+Lillard,
+Damian
+Out
+Injury/Illness
+-
+Right
+Calf
+Injury
+Management
+Sharpe,
+Shaedon
+Out
+Injury/Illness
+-
+Right
+Meniscus
+Surgery
+Yang,
+Hansen
+Out
+Injury/Illness
+-
+Left
+Ankle
+Sprain</pre>
 
 ## 2026-12-17 POR@IND IND
 Quellenstatus: not_submitted
