@@ -1,6 +1,6 @@
 {
   "schema": "personnel-identities-v1",
-  "generated_at_utc": "2026-12-16T22:13:37.190356+00:00",
+  "generated_at_utc": "2026-12-16T22:20:36.521882+00:00",
   "execution_ok": true,
   "database_source": "https://basketball-data.billmill.org/nba/nba.duckdb",
   "database_read_only": true,
@@ -10,9 +10,9 @@
     {
       "season": 2027,
       "cutoff_exclusive": "2026-12-16",
-      "player_ids_requested": 118,
-      "rows_read": 117,
-      "rows_sha256": "85f6114d68ce7cda1f51e30c295651511fa1b8d7c406350543f28c54b3d44252"
+      "player_ids_requested": 122,
+      "rows_read": 121,
+      "rows_sha256": "08bcf0742e099d05aa586e29f8baaac211486f94bc0a519ff917c628ed110e87"
     }
   ],
   "records": [
@@ -4067,6 +4067,134 @@
     },
     {
       "game_date_et": "2026-12-17",
+      "away": "DAL",
+      "home": "PHI",
+      "team": "PHI",
+      "section_index": 27,
+      "source_record_index": 0,
+      "name_candidate": "Brown, Jaylen",
+      "status": "Questionable",
+      "match": {
+        "player_id": "1627759",
+        "match_verified": true,
+        "match_status": "unique_exact_name_and_prior_team_reference",
+        "lookup_name": "jaylen brown",
+        "database_name": "Jaylen Brown",
+        "name_match_count": 1,
+        "candidate_player_ids": [
+          "1627759"
+        ],
+        "roster_as_of_date": "2026-12-15",
+        "roster_team_id": "1610612755",
+        "roster_cutoff_date_exclusive": "2026-12-16",
+        "normalization_policy": "NFKC; casefold; whitespace; typographic apostrophe/hyphen equivalents; periods removed. No accents, suffixes or name components removed; no fuzzy or nickname matching.",
+        "match_scope": "Supplied complete database catalog and supplied dated team references only.",
+        "reference_provenance_verified": false,
+        "historical_publication_verified": false,
+        "model_input_approved": false,
+        "betting_release": false
+      },
+      "team_mapping_status": "unique",
+      "expected_team_id": "1610612755"
+    },
+    {
+      "game_date_et": "2026-12-17",
+      "away": "DAL",
+      "home": "PHI",
+      "team": "PHI",
+      "section_index": 27,
+      "source_record_index": 1,
+      "name_candidate": "Hukporti, Ariel",
+      "status": "Out",
+      "match": {
+        "player_id": "1630574",
+        "match_verified": true,
+        "match_status": "unique_exact_name_and_prior_team_reference",
+        "lookup_name": "ariel hukporti",
+        "database_name": "Ariel Hukporti",
+        "name_match_count": 1,
+        "candidate_player_ids": [
+          "1630574"
+        ],
+        "roster_as_of_date": "2026-12-15",
+        "roster_team_id": "1610612755",
+        "roster_cutoff_date_exclusive": "2026-12-16",
+        "normalization_policy": "NFKC; casefold; whitespace; typographic apostrophe/hyphen equivalents; periods removed. No accents, suffixes or name components removed; no fuzzy or nickname matching.",
+        "match_scope": "Supplied complete database catalog and supplied dated team references only.",
+        "reference_provenance_verified": false,
+        "historical_publication_verified": false,
+        "model_input_approved": false,
+        "betting_release": false
+      },
+      "team_mapping_status": "unique",
+      "expected_team_id": "1610612755"
+    },
+    {
+      "game_date_et": "2026-12-17",
+      "away": "DAL",
+      "home": "PHI",
+      "team": "PHI",
+      "section_index": 27,
+      "source_record_index": 2,
+      "name_candidate": "Philon Jr., Labaron",
+      "status": "Questionable",
+      "match": {
+        "player_id": "1642889",
+        "match_verified": true,
+        "match_status": "unique_exact_name_and_prior_team_reference",
+        "lookup_name": "labaron philon jr",
+        "database_name": "Labaron Philon Jr.",
+        "name_match_count": 1,
+        "candidate_player_ids": [
+          "1642889"
+        ],
+        "roster_as_of_date": "2026-12-15",
+        "roster_team_id": "1610612755",
+        "roster_cutoff_date_exclusive": "2026-12-16",
+        "normalization_policy": "NFKC; casefold; whitespace; typographic apostrophe/hyphen equivalents; periods removed. No accents, suffixes or name components removed; no fuzzy or nickname matching.",
+        "match_scope": "Supplied complete database catalog and supplied dated team references only.",
+        "reference_provenance_verified": false,
+        "historical_publication_verified": false,
+        "model_input_approved": false,
+        "betting_release": false
+      },
+      "team_mapping_status": "unique",
+      "expected_team_id": "1610612755"
+    },
+    {
+      "game_date_et": "2026-12-17",
+      "away": "DAL",
+      "home": "PHI",
+      "team": "PHI",
+      "section_index": 27,
+      "source_record_index": 3,
+      "name_candidate": "Wade, Dean",
+      "status": "Questionable",
+      "match": {
+        "player_id": "1629731",
+        "match_verified": true,
+        "match_status": "unique_exact_name_and_prior_team_reference",
+        "lookup_name": "dean wade",
+        "database_name": "Dean Wade",
+        "name_match_count": 1,
+        "candidate_player_ids": [
+          "1629731"
+        ],
+        "roster_as_of_date": "2026-12-15",
+        "roster_team_id": "1610612755",
+        "roster_cutoff_date_exclusive": "2026-12-16",
+        "normalization_policy": "NFKC; casefold; whitespace; typographic apostrophe/hyphen equivalents; periods removed. No accents, suffixes or name components removed; no fuzzy or nickname matching.",
+        "match_scope": "Supplied complete database catalog and supplied dated team references only.",
+        "reference_provenance_verified": false,
+        "historical_publication_verified": false,
+        "model_input_approved": false,
+        "betting_release": false
+      },
+      "team_mapping_status": "unique",
+      "expected_team_id": "1610612755"
+    },
+    {
+      "game_date_et": "2026-12-17",
       "away": "POR",
       "home": "IND",
       "team": "POR",
@@ -4226,12 +4354,12 @@
       "expected_team_id": "1610612757"
     }
   ],
-  "record_count": 135,
-  "matched_records": 117,
+  "record_count": 139,
+  "matched_records": 121,
   "unmatched_records": 18,
   "all_reported_records_matched": false,
   "match_status_counts": {
-    "unique_exact_name_and_prior_team_reference": 115,
+    "unique_exact_name_and_prior_team_reference": 119,
     "name_not_found": 8,
     "parser_unresolved": 6,
     "ambiguous_name": 3,
@@ -4239,9 +4367,9 @@
     "unique_explicit_alias_and_prior_team_reference": 2
   },
   "unresolved_source_sections": 1,
-  "not_submitted_source_sections": 5,
-  "source_published_at_utc": "2026-12-16T22:00:00+00:00",
-  "parser_generated_at_utc": "2026-12-16T22:13:35.230564+00:00",
+  "not_submitted_source_sections": 4,
+  "source_published_at_utc": "2026-12-16T22:15:00+00:00",
+  "parser_generated_at_utc": "2026-12-16T22:20:34.692168+00:00",
   "historical_publication_verified": false,
   "player_level_assessment_complete": false,
   "model_input_approved": false,
@@ -4251,10 +4379,10 @@
     "Database matches use the exact policy from 5a and earlier dated team references; not independent identity-registry or historical publication verification.",
     "Resource limits reject the lookup instead of silently omitting records. No probabilities, injury weights or recommendations."
   ],
-  "source": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_05_00PM.pdf",
-  "source_pdf_sha256": "4e43103e1da8bc79d33fdc427fc5d083e23d0e6c6f58362b9323c14d34b12e65",
-  "source_checked_at_utc": "2026-12-16T22:13:34.431500+00:00",
-  "raw_snapshot_sha256": "6fdfa99111962e050c54b8e30135d12deb64b4d933cfab636ccebe5a240902bb",
-  "player_snapshot_sha256": "5609c651183314d28d88382ab31f569a893763d90b420e1c81ccde42b5d63ecb",
+  "source": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_05_15PM.pdf",
+  "source_pdf_sha256": "131b976a66c15703918eed4cef5b02c4ea54082dc8d2b365b8d6f7e99da79fb4",
+  "source_checked_at_utc": "2026-12-16T22:20:33.954878+00:00",
+  "raw_snapshot_sha256": "b9340d145cbb63837308a6aaabae20a8e438fc336dd436705051c677c534a4f4",
+  "player_snapshot_sha256": "56d7b8a6aa38c603efb773222f259aa234bf83953256bfa4887c0fc0df4d8fd5",
   "player_report_linked": true
 }

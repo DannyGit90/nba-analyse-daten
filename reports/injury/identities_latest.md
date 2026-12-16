@@ -1,11 +1,11 @@
 # Spieler-ID-Zuordnungen
 
-Verarbeitungszeit UTC: 2026-12-16T22:13:37.190356+00:00
+Verarbeitungszeit UTC: 2026-12-16T22:20:36.521882+00:00
 Ausfuehrung erfolgreich: True
 Datenbankabgleich, keine sportliche Bewertung und keine Wettfreigabe.
 
-Datensaetze: 135; zugeordnet: 117; offen: 18
-Ungeklaerte Quellabschnitte: 1; nicht eingereicht: 5
+Datensaetze: 139; zugeordnet: 121; offen: 18
+Ungeklaerte Quellabschnitte: 1; nicht eingereicht: 4
 [Quellen und Abgleichdetails](identities_latest.json) | [Spielerstatus](players_latest.md)
 
 | Spieltag ET / Partie / Team | Namenskandidat | Datenbankname | Spieler-ID (DB) | Abgleichstatus | Kaderdatum |
@@ -140,6 +140,10 @@ Ungeklaerte Quellabschnitte: 1; nicht eingereicht: 5
 | 2026-12-16 LAL MIN MIN | Hyland, Bones | Bones Hyland | 1630538 | unique_exact_name_and_prior_team_reference | 2026-12-15 |
 | 2026-12-16 LAL MIN MIN | Shannon Jr, Terrence | Terrence Shannon Jr | 1630545 | unique_exact_name_and_prior_team_reference | 2026-12-15 |
 | 2026-12-16 LAL MIN MIN | Zikarsky, Rocco | Rocco Zikarsky | 1642911 | unique_exact_name_and_prior_team_reference | 2026-12-15 |
+| 2026-12-17 DAL PHI PHI | Brown, Jaylen | Jaylen Brown | 1627759 | unique_exact_name_and_prior_team_reference | 2026-12-15 |
+| 2026-12-17 DAL PHI PHI | Hukporti, Ariel | Ariel Hukporti | 1630574 | unique_exact_name_and_prior_team_reference | 2026-12-15 |
+| 2026-12-17 DAL PHI PHI | Philon Jr., Labaron | Labaron Philon Jr. | 1642889 | unique_exact_name_and_prior_team_reference | 2026-12-15 |
+| 2026-12-17 DAL PHI PHI | Wade, Dean | Dean Wade | 1629731 | unique_exact_name_and_prior_team_reference | 2026-12-15 |
 | 2026-12-17 POR IND POR | Holiday, Jrue | Jrue Holiday | 201950 | unique_exact_name_and_prior_team_reference | 2026-12-15 |
 | 2026-12-17 POR IND POR | Krejci, Vit | Vít Krejčí | 1630249 | unique_explicit_alias_and_prior_team_reference | 2026-12-15 |
 | 2026-12-17 POR IND POR | Lillard, Damian | Damian Lillard | 203081 | unique_exact_name_and_prior_team_reference | 2026-12-15 |

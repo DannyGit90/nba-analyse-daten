@@ -1,12 +1,12 @@
 {
   "schema": "personnel-records-v1",
-  "generated_at_utc": "2026-12-16T22:13:35.230564+00:00",
+  "generated_at_utc": "2026-12-16T22:20:34.692168+00:00",
   "execution_ok": true,
-  "source": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_05_00PM.pdf",
-  "source_checked_at_utc": "2026-12-16T22:13:34.431500+00:00",
-  "source_published_at_utc": "2026-12-16T22:00:00+00:00",
-  "source_retrieved_at_utc": "2026-12-16T22:13:34.431500+00:00",
-  "source_pdf_sha256": "4e43103e1da8bc79d33fdc427fc5d083e23d0e6c6f58362b9323c14d34b12e65",
+  "source": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_05_15PM.pdf",
+  "source_checked_at_utc": "2026-12-16T22:20:33.954878+00:00",
+  "source_published_at_utc": "2026-12-16T22:15:00+00:00",
+  "source_retrieved_at_utc": "2026-12-16T22:20:33.954878+00:00",
+  "source_pdf_sha256": "131b976a66c15703918eed4cef5b02c4ea54082dc8d2b365b8d6f7e99da79fb4",
   "sections": [
     {
       "game_date_et": "2026-12-16",
@@ -2186,9 +2186,66 @@
       "away": "DAL",
       "home": "PHI",
       "team": "PHI",
-      "status": "not_submitted",
-      "raw_text": "NOT YET SUBMITTED",
-      "players": [],
+      "status": "reported_raw",
+      "raw_text": "Brown,\nJaylen\nQuestionable\nInjury/Illness\n-\nLeft\nHamstring\nInjury\nManagement\nHukporti,\nAriel\nOut\nInjury/Illness\n-\nRight\nAchilles\nTendon\nRupture\n/\nTear\nPhilon\nJr.,\nLabaron\nQuestionable\nInjury/Illness\n-\nIllness\nWade,\nDean\nQuestionable\nInjury/Illness\n-\nLeft\nHamstring\nInjury\nManagement",
+      "players": [
+        {
+          "name_candidate": "Brown, Jaylen",
+          "status": "Questionable",
+          "status_raw": "Questionable",
+          "reason_text": "Injury/Illness -Left Hamstring Injury Management",
+          "source_line_start": 1,
+          "source_status_line": 3,
+          "source_line_end": 9,
+          "raw_name_text": "Brown,\nJaylen",
+          "raw_reason_text": "Injury/Illness\n-\nLeft\nHamstring\nInjury\nManagement",
+          "player_id": null,
+          "identity_verified": false,
+          "usable_for_identity_lookup": true
+        },
+        {
+          "name_candidate": "Hukporti, Ariel",
+          "status": "Out",
+          "status_raw": "Out",
+          "reason_text": "Injury/Illness -Right Achilles Tendon Rupture / Tear",
+          "source_line_start": 10,
+          "source_status_line": 12,
+          "source_line_end": 20,
+          "raw_name_text": "Hukporti,\nAriel",
+          "raw_reason_text": "Injury/Illness\n-\nRight\nAchilles\nTendon\nRupture\n/\nTear",
+          "player_id": null,
+          "identity_verified": false,
+          "usable_for_identity_lookup": true
+        },
+        {
+          "name_candidate": "Philon Jr., Labaron",
+          "status": "Questionable",
+          "status_raw": "Questionable",
+          "reason_text": "Injury/Illness -Illness",
+          "source_line_start": 21,
+          "source_status_line": 24,
+          "source_line_end": 27,
+          "raw_name_text": "Philon\nJr.,\nLabaron",
+          "raw_reason_text": "Injury/Illness\n-\nIllness",
+          "player_id": null,
+          "identity_verified": false,
+          "usable_for_identity_lookup": true
+        },
+        {
+          "name_candidate": "Wade, Dean",
+          "status": "Questionable",
+          "status_raw": "Questionable",
+          "reason_text": "Injury/Illness -Left Hamstring Injury Management",
+          "source_line_start": 28,
+          "source_status_line": 30,
+          "source_line_end": 36,
+          "raw_name_text": "Wade,\nDean",
+          "raw_reason_text": "Injury/Illness\n-\nLeft\nHamstring\nInjury\nManagement",
+          "player_id": null,
+          "identity_verified": false,
+          "usable_for_identity_lookup": true
+        }
+      ],
       "errors": [],
       "parsing_complete": true,
       "player_level_assessment_complete": false
@@ -2314,9 +2371,9 @@
     }
   ],
   "section_count": 32,
-  "player_record_count": 135,
+  "player_record_count": 139,
   "unresolved_section_count": 1,
-  "not_submitted_section_count": 5,
+  "not_submitted_section_count": 4,
   "parsing_complete": false,
   "identity_resolution_complete": false,
   "player_level_assessment_complete": false,
@@ -2326,6 +2383,6 @@
     "Parsing completeness is not roster coverage, verified identity, personal impact assessment or recommendation.",
     "Only statuses explicitly present in the official source are represented. An omitted player is not inferred healthy."
   ],
-  "source_snapshot_sha256": "6fdfa99111962e050c54b8e30135d12deb64b4d933cfab636ccebe5a240902bb",
+  "source_snapshot_sha256": "b9340d145cbb63837308a6aaabae20a8e438fc336dd436705051c677c534a4f4",
   "raw_report_linked": true
 }

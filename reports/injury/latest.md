@@ -1,6 +1,6 @@
 # Automatischer offizieller Personalstand
 
-Pruefzeit UTC: 2026-12-16T22:13:34.431500+00:00
+Pruefzeit UTC: 2026-12-16T22:20:33.954878+00:00
 Erfassung: captured_raw
 Keine Personalkorrektur, Empfehlung oder Wettfreigabe.
 
@@ -8,8 +8,8 @@ Tagesbericht ergaenzt: True
 
 [Letzter gesicherter Stand, nicht als neuer Abruf zu verstehen](last_good.json)
 
-Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_05_00PM.pdf
-Berichtszeit UTC: 2026-12-16T22:00:00+00:00
+Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_05_15PM.pdf
+Berichtszeit UTC: 2026-12-16T22:15:00+00:00
 
 ## 2026-12-16 CLE@ORL CLE
 Quellenstatus: reported_raw
@@ -1225,9 +1225,44 @@ Quellenstatus: not_submitted
 <pre>NOT YET SUBMITTED</pre>
 
 ## 2026-12-17 DAL@PHI PHI
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Brown,
+Jaylen
+Questionable
+Injury/Illness
+-
+Left
+Hamstring
+Injury
+Management
+Hukporti,
+Ariel
+Out
+Injury/Illness
+-
+Right
+Achilles
+Tendon
+Rupture
+/
+Tear
+Philon
+Jr.,
+Labaron
+Questionable
+Injury/Illness
+-
+Illness
+Wade,
+Dean
+Questionable
+Injury/Illness
+-
+Left
+Hamstring
+Injury
+Management</pre>
 
 ## 2026-12-17 POR@IND POR
 Quellenstatus: reported_raw
