@@ -1,6 +1,6 @@
 {
   "protocol": "season-prior10-paper-v1",
-  "checked_at_utc": "2026-12-16T06:13:39.669165+00:00",
+  "checked_at_utc": "2026-12-16T10:24:26.568188+00:00",
   "execution_ok": true,
   "status": "prospective_paper_only",
   "betting_release": false,
@@ -16,17 +16,17 @@
   "results_source_files": [
     "data/nba/team_game_logs/season=2027.jsonl"
   ],
-  "results_rows_read": 762,
-  "games_scored": 176,
-  "games_waiting_for_results": 14,
+  "results_rows_read": 764,
+  "games_scored": 177,
+  "games_waiting_for_results": 13,
   "invalid_result_pairs": [],
   "metrics": {
-    "model_brier": 0.23670515334997552,
-    "baseline_brier": 0.25221119571276956,
-    "margin_abs_error": 10.794587555092077,
-    "total_abs_error": 14.879936873581567,
-    "margin_coverage80": 0.8352272727272727,
-    "total_coverage80": 0.8181818181818182
+    "model_brier": 0.23749965546249385,
+    "baseline_brier": 0.25247161943142055,
+    "margin_abs_error": 10.808279157695756,
+    "total_abs_error": 14.814701513956061,
+    "margin_coverage80": 0.8361581920903954,
+    "total_coverage80": 0.8192090395480226
   },
   "calibration_home": [
     {
@@ -69,15 +69,15 @@
       "hi": 0.6
     },
     {
-      "n": 63,
-      "mean_probability": 0.7003391717632265,
-      "observed_win_rate": 0.6031746031746031,
-      "mean_probability_minus_observed": 0.09716456858862332,
+      "n": 64,
+      "mean_probability": 0.6989943968433385,
+      "observed_win_rate": 0.59375,
+      "mean_probability_minus_observed": 0.10524439684333853,
       "observed_rate_wilson95": [
-        0.47980918511657444,
-        0.7146808848095354
+        0.4714520812860451,
+        0.7054309075028039
       ],
-      "brier": 0.24530167910973366,
+      "brier": 0.24736465329967106,
       "lo": 0.6,
       "hi": 0.8
     },
@@ -126,8 +126,8 @@
       0.7,
       0.75
     ],
-    "games_scored": 176,
-    "games_below_profile": 78,
+    "games_scored": 177,
+    "games_below_profile": 79,
     "selected": {
       "n": 98,
       "mean_probability": 0.7478668611341378,
