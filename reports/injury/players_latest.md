@@ -1,60 +1,12 @@
 # Strukturierte Spielerstatus-Daten
 
-Verarbeitungszeit UTC: 2026-12-16T04:24:38.054833+00:00
+Verarbeitungszeit UTC: 2026-12-16T10:24:46.408545+00:00
 Ausfuehrung erfolgreich: True
 Namenskandidaten ohne verifizierte Spieler-ID. Keine Rollenbewertung oder Wettfreigabe.
 
-Quellenzeit UTC: 2026-12-16T04:15:00+00:00
-Datensaetze: 133; ungeklaerte Abschnitte: 1
+Quellenzeit UTC: 2026-12-16T10:15:00+00:00
+Datensaetze: 113; ungeklaerte Abschnitte: 1
 [Vollstaendige Datensaetze und Originaltext](players_latest.json) | [Quellbericht](latest.json)
-
-## 2026-12-15 SAS CLE SAS
-Quellenstatus: reported_raw; Parser vollstaendig: True
-Offene Parserbefunde: keine
-
-| Namenskandidat | Gemeldeter Status | Quellgrund |
-|---|---|---|
-| Fox, De&#x27;Aaron | Out | Injury/Illness -Right Hamstring Strain |
-| Harper, Dylan | Out | Injury/Illness -Right Ankle Soreness |
-| Johnson, Keldon | Out | Injury/Illness -Right Hamstring Strain |
-| Kornet, Luke | Out | Personal Reasons |
-| Quaintance, Jayden | Out | Injury/Illness -Right Knee Surgery |
-
-## 2026-12-15 SAS CLE CLE
-Quellenstatus: reported_raw; Parser vollstaendig: True
-Offene Parserbefunde: keine
-
-| Namenskandidat | Gemeldeter Status | Quellgrund |
-|---|---|---|
-| Austin, Zack | Out | G League -Two-Way |
-| Diop, Khalifa | Out | G League -On Assignment |
-| Mobley, Evan | Available | Injury/Illness -Illness |
-| Tomlin, Nae&#x27;Qwan | Out | Injury/Illness -Low Back Stress Reaction |
-| Udeh Jr., Ernest | Out | G League -Two-Way |
-
-## 2026-12-15 DEN POR DEN
-Quellenstatus: reported_raw; Parser vollstaendig: True
-Offene Parserbefunde: keine
-
-| Namenskandidat | Gemeldeter Status | Quellgrund |
-|---|---|---|
-| Holmes II, DaRon | Out | G League -On Assignment |
-| Hopkins, Bryce | Out | G League -Two-Way |
-| Jones, Spencer | Out | Injury/Illness -Left Thumb Sprain |
-| Whitmore, Cam | Out | G League -Two-Way |
-
-## 2026-12-15 DEN POR POR
-Quellenstatus: reported_raw; Parser vollstaendig: True
-Offene Parserbefunde: keine
-
-| Namenskandidat | Gemeldeter Status | Quellgrund |
-|---|---|---|
-| Camara, Toumani | Available | Injury/Illness -Illness |
-| Holiday, Jrue | Out | Injury/Illness -Left Shoulder Strain |
-| Krejci, Vit | Out | Injury/Illness -Left Ankle Fracture |
-| Lillard, Damian | Out | Injury/Illness -Right Calf Injury Management |
-| Sharpe, Shaedon | Out | Injury/Illness -Right Meniscus Surgery |
-| Yang, Hansen | Out | Injury/Illness -Left Ankle Sprain |
 
 ## 2026-12-16 CLE ORL CLE
 Quellenstatus: not_submitted; Parser vollstaendig: True
@@ -350,6 +302,48 @@ Offene Parserbefunde: keine
 | Edwards, Anthony | Out | Injury/Illness -Right Knee Arthroscopy |
 | Shannon Jr, Terrence | Questionable | Injury/Illness -Left Wrist Contusion |
 | Zikarsky, Rocco | Out | G League -Two-Way |
+
+## 2026-12-17 DAL PHI DAL
+Quellenstatus: not_submitted; Parser vollstaendig: True
+Offene Parserbefunde: keine
+
+| Namenskandidat | Gemeldeter Status | Quellgrund |
+|---|---|---|
+
+## 2026-12-17 DAL PHI PHI
+Quellenstatus: not_submitted; Parser vollstaendig: True
+Offene Parserbefunde: keine
+
+| Namenskandidat | Gemeldeter Status | Quellgrund |
+|---|---|---|
+
+## 2026-12-17 POR IND POR
+Quellenstatus: not_submitted; Parser vollstaendig: True
+Offene Parserbefunde: keine
+
+| Namenskandidat | Gemeldeter Status | Quellgrund |
+|---|---|---|
+
+## 2026-12-17 POR IND IND
+Quellenstatus: not_submitted; Parser vollstaendig: True
+Offene Parserbefunde: keine
+
+| Namenskandidat | Gemeldeter Status | Quellgrund |
+|---|---|---|
+
+## 2026-12-17 ATL DEN ATL
+Quellenstatus: not_submitted; Parser vollstaendig: True
+Offene Parserbefunde: keine
+
+| Namenskandidat | Gemeldeter Status | Quellgrund |
+|---|---|---|
+
+## 2026-12-17 ATL DEN DEN
+Quellenstatus: not_submitted; Parser vollstaendig: True
+Offene Parserbefunde: keine
+
+| Namenskandidat | Gemeldeter Status | Quellgrund |
+|---|---|---|
 ## Spieler-ID-Abgleich
 
 [Zuordnungsbericht](identities_latest.md) | [Abgleichdaten](identities_latest.json)

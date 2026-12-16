@@ -1,6 +1,6 @@
 # Automatischer offizieller Personalstand
 
-Pruefzeit UTC: 2026-12-16T04:24:37.306293+00:00
+Pruefzeit UTC: 2026-12-16T10:24:45.716653+00:00
 Erfassung: captured_raw
 Keine Personalkorrektur, Empfehlung oder Wettfreigabe.
 
@@ -8,184 +8,8 @@ Tagesbericht ergaenzt: True
 
 [Letzter gesicherter Stand, nicht als neuer Abruf zu verstehen](last_good.json)
 
-Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-15_11_15PM.pdf
-Berichtszeit UTC: 2026-12-16T04:15:00+00:00
-
-## 2026-12-15 SAS@CLE SAS
-Quellenstatus: reported_raw
-
-<pre>Fox,
-De&#x27;Aaron
-Out
-Injury/Illness
--
-Right
-Hamstring
-Strain
-Harper,
-Dylan
-Out
-Injury/Illness
--
-Right
-Ankle
-Soreness
-Johnson,
-Keldon
-Out
-Injury/Illness
--
-Right
-Hamstring
-Strain
-Kornet,
-Luke
-Out
-Personal
-Reasons
-Quaintance,
-Jayden
-Out
-Injury/Illness
--
-Right
-Knee
-Surgery</pre>
-
-## 2026-12-15 SAS@CLE CLE
-Quellenstatus: reported_raw
-
-<pre>Austin,
-Zack
-Out
-G
-League
--
-Two-
-Way
-Diop,
-Khalifa
-Out
-G
-League
--
-On
-Assignment
-Mobley,
-Evan
-Available
-Injury/Illness
--
-Illness
-Tomlin,
-Nae&#x27;Qwan
-Out
-Injury/Illness
--
-Low
-Back
-Stress
-Reaction
-Udeh
-Jr.,
-Ernest
-Out
-G
-League
--
-Two-
-Way</pre>
-
-## 2026-12-15 DEN@POR DEN
-Quellenstatus: reported_raw
-
-<pre>Holmes
-II,
-DaRon
-Out
-G
-League
--
-On
-Assignment
-Hopkins,
-Bryce
-Out
-G
-League
--
-Two-
-Way
-Jones,
-Spencer
-Out
-Injury/Illness
--
-Left
-Thumb
-Sprain
-Whitmore,
-Cam
-Out
-G
-League
--
-Two-
-Way</pre>
-
-## 2026-12-15 DEN@POR POR
-Quellenstatus: reported_raw
-
-<pre>Camara,
-Toumani
-Available
-Injury/Illness
--
-Illness
-Holiday,
-Jrue
-Out
-Injury/Illness
--
-Left
-Shoulder
-Strain
-Krejci,
-Vit
-Out
-Injury/Illness
--
-Left
-Ankle
-Fracture
-
-
-
-Lillard,
-Damian
-Out
-Injury/Illness
--
-Right
-Calf
-Injury
-Management
-Sharpe,
-Shaedon
-Out
-Injury/Illness
--
-Right
-Meniscus
-Surgery
-Yang,
-Hansen
-Out
-Injury/Illness
--
-Left
-Ankle
-Sprain</pre>
+Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_05_15AM.pdf
+Berichtszeit UTC: 2026-12-16T10:15:00+00:00
 
 ## 2026-12-16 CLE@ORL CLE
 Quellenstatus: not_submitted
@@ -289,9 +113,6 @@ Out
 Return
 to
 Competition
-
-
-
 Reconditioning
 Haliburton,
 Tyrese
@@ -303,6 +124,9 @@ Calf
 Tightness
 /
 Soreness
+
+
+
 Jackson,
 Quenton
 Out
@@ -434,9 +258,6 @@ Injury/Illness
 Right
 Ankle
 Sprain
-
-
-
 Kennard,
 Luke
 Doubtful
@@ -454,6 +275,9 @@ Left
 Ankle
 Boney
 Edema
+
+
+
 Williams,
 Mark
 Out
@@ -574,9 +398,6 @@ Payton
 Probable
 Personal
 Reasons
-
-
-
 White,
 Derrick
 Doubtful
@@ -601,6 +422,9 @@ Injury/Illness
 Right
 Heel
 Bursitis
+
+
+
 de
 Larrea,
 Sergio
@@ -731,9 +555,6 @@ Injury/Illness
 Left
 Ankle
 Sprain
-
-
-
 Leonard,
 Kawhi
 Out
@@ -762,6 +583,9 @@ Left
 Shin
 /
 Tibia
+
+
+
 Contusion
 Smith,
 Malachi
@@ -887,9 +711,6 @@ League
 -
 On
 Assignment
-
-
-
 Mathurin,
 Bennedict
 Out
@@ -1085,6 +906,9 @@ Injury/Illness
 -
 Right
 Metacarpal
+
+
+
 Fracture</pre>
 
 ## 2026-12-16 MIL@HOU MIL
@@ -1212,9 +1036,6 @@ Injury/Illness
 Left
 Knee
 Sprain
-
-
-
 Clark,
 Jaylen
 Questionable
@@ -1241,6 +1062,9 @@ Injury/Illness
 -
 Right
 Knee
+
+
+
 Arthroscopy
 Shannon
 Jr,
@@ -1259,6 +1083,36 @@ League
 -
 Two-
 Way</pre>
+
+## 2026-12-17 DAL@PHI DAL
+Quellenstatus: not_submitted
+
+<pre>NOT YET SUBMITTED</pre>
+
+## 2026-12-17 DAL@PHI PHI
+Quellenstatus: not_submitted
+
+<pre>NOT YET SUBMITTED</pre>
+
+## 2026-12-17 POR@IND POR
+Quellenstatus: not_submitted
+
+<pre>NOT YET SUBMITTED</pre>
+
+## 2026-12-17 POR@IND IND
+Quellenstatus: not_submitted
+
+<pre>NOT YET SUBMITTED</pre>
+
+## 2026-12-17 ATL@DEN ATL
+Quellenstatus: not_submitted
+
+<pre>NOT YET SUBMITTED</pre>
+
+## 2026-12-17 ATL@DEN DEN
+Quellenstatus: not_submitted
+
+<pre>NOT YET SUBMITTED</pre>
 ## Strukturierte Spielerstatus-Daten
 
 [Spielerstatus-Bericht](players_latest.md) | [Datensaetze](players_latest.json)
