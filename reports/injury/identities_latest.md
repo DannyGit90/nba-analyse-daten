@@ -1,10 +1,10 @@
 # Spieler-ID-Zuordnungen
 
-Verarbeitungszeit UTC: 2026-12-16T14:24:29.820849+00:00
+Verarbeitungszeit UTC: 2026-12-16T16:53:37.263008+00:00
 Ausfuehrung erfolgreich: True
 Datenbankabgleich, keine sportliche Bewertung und keine Wettfreigabe.
 
-Datensaetze: 113; zugeordnet: 97; offen: 16
+Datensaetze: 114; zugeordnet: 98; offen: 16
 Ungeklaerte Quellabschnitte: 1; nicht eingereicht: 8
 [Quellen und Abgleichdetails](identities_latest.json) | [Spielerstatus](players_latest.md)
 
@@ -16,6 +16,7 @@ Ungeklaerte Quellabschnitte: 1; nicht eingereicht: 8
 | 2026-12-16 CLE ORL ORL | Penda, Noah | Noah Penda | 1642869 | unique_exact_name_and_prior_team_reference | 2026-12-15 |
 | 2026-12-16 CLE ORL ORL | Wagner, Franz | Franz Wagner | 1630532 | unique_exact_name_and_prior_team_reference | 2026-12-15 |
 | 2026-12-16 GSW IND GSW | Butler III, Jimmy | Jimmy Butler III | 202710 | unique_exact_name_and_prior_team_reference | 2026-12-15 |
+| 2026-12-16 GSW IND GSW | Curry, Stephen | Stephen Curry | 201939 | unique_exact_name_and_prior_team_reference | 2026-12-15 |
 | 2026-12-16 GSW IND GSW | Green, Draymond | Draymond Green | 203110 | unique_exact_name_and_prior_team_reference | 2026-12-15 |
 | 2026-12-16 GSW IND GSW | Moody, Moses | Moses Moody | 1630541 | unique_exact_name_and_prior_team_reference | 2026-12-15 |
 | 2026-12-16 GSW IND GSW | Porzingis, Kristaps | - | - | name_not_found | - |

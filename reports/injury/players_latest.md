@@ -1,11 +1,11 @@
 # Strukturierte Spielerstatus-Daten
 
-Verarbeitungszeit UTC: 2026-12-16T14:24:27.929507+00:00
+Verarbeitungszeit UTC: 2026-12-16T16:53:35.055225+00:00
 Ausfuehrung erfolgreich: True
 Namenskandidaten ohne verifizierte Spieler-ID. Keine Rollenbewertung oder Wettfreigabe.
 
-Quellenzeit UTC: 2026-12-16T14:15:00+00:00
-Datensaetze: 113; ungeklaerte Abschnitte: 1
+Quellenzeit UTC: 2026-12-16T16:45:00+00:00
+Datensaetze: 114; ungeklaerte Abschnitte: 1
 [Vollstaendige Datensaetze und Originaltext](players_latest.json) | [Quellbericht](latest.json)
 
 ## 2026-12-16 CLE ORL CLE
@@ -34,6 +34,7 @@ Offene Parserbefunde: keine
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
 | Butler III, Jimmy | Out | Injury/Illness -Right ACL Repair / Surgery |
+| Curry, Stephen | Questionable | Injury/Illness -Right Elbow Inflammation / Soreness |
 | Green, Draymond | Questionable | Injury/Illness -Right Shoulder Impingement |
 | Moody, Moses | Out | Injury/Illness -Left Patellar Tendon Repair / Surgery |
 | Porzingis, Kristaps | Out | Not With Team |

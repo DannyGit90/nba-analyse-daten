@@ -1,6 +1,6 @@
 # Automatischer offizieller Personalstand
 
-Pruefzeit UTC: 2026-12-16T14:24:26.911761+00:00
+Pruefzeit UTC: 2026-12-16T16:53:34.505388+00:00
 Erfassung: captured_raw
 Keine Personalkorrektur, Empfehlung oder Wettfreigabe.
 
@@ -8,8 +8,8 @@ Tagesbericht ergaenzt: True
 
 [Letzter gesicherter Stand, nicht als neuer Abruf zu verstehen](last_good.json)
 
-Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_09_15AM.pdf
-Berichtszeit UTC: 2026-12-16T14:15:00+00:00
+Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_11_45AM.pdf
+Berichtszeit UTC: 2026-12-16T16:45:00+00:00
 
 ## 2026-12-16 CLE@ORL CLE
 Quellenstatus: not_submitted
@@ -78,6 +78,16 @@ ACL
 Repair
 /
 Surgery
+Curry,
+Stephen
+Questionable
+Injury/Illness
+-
+Right
+Elbow
+Inflammation
+/
+Soreness
 Green,
 Draymond
 Questionable
@@ -114,6 +124,9 @@ Return
 to
 Competition
 Reconditioning
+
+
+
 Haliburton,
 Tyrese
 Questionable
@@ -124,9 +137,6 @@ Calf
 Tightness
 /
 Soreness
-
-
-
 Jackson,
 Quenton
 Out
@@ -266,6 +276,9 @@ Injury/Illness
 Cervical
 Thoracic
 Sprain
+
+
+
 Peat,
 Koa
 Out
@@ -275,9 +288,6 @@ Left
 Ankle
 Boney
 Edema
-
-
-
 Williams,
 Mark
 Out
@@ -422,9 +432,6 @@ Injury/Illness
 Right
 Heel
 Bursitis
-
-
-
 de
 Larrea,
 Sergio
@@ -573,6 +580,9 @@ League
 -
 Two-
 Way
+
+
+
 Murray-
 Boyles,
 Collin
@@ -583,9 +593,6 @@ Left
 Shin
 /
 Tibia
-
-
-
 Contusion
 Smith,
 Malachi
@@ -736,6 +743,9 @@ League
 -
 Two-
 Way
+
+
+
 Reese,
 Julian
 Out
@@ -899,6 +909,9 @@ League
 -
 Two-
 Way
+
+
+
 Wilson,
 Caleb
 Out
@@ -906,9 +919,6 @@ Injury/Illness
 -
 Right
 Metacarpal
-
-
-
 Fracture</pre>
 
 ## 2026-12-16 MIL@HOU MIL
@@ -1055,6 +1065,9 @@ Tendon
 Repair
 /
 Surgery
+
+
+
 Edwards,
 Anthony
 Out
@@ -1062,9 +1075,6 @@ Injury/Illness
 -
 Right
 Knee
-
-
-
 Arthroscopy
 Shannon
 Jr,
