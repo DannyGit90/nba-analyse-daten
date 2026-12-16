@@ -1,11 +1,11 @@
 # Strukturierte Spielerstatus-Daten
 
-Verarbeitungszeit UTC: 2026-12-16T23:12:58.466660+00:00
+Verarbeitungszeit UTC: 2026-12-16T23:43:06.000457+00:00
 Ausfuehrung erfolgreich: True
 Namenskandidaten ohne verifizierte Spieler-ID. Keine Rollenbewertung oder Wettfreigabe.
 
-Quellenzeit UTC: 2026-12-16T23:00:00+00:00
-Datensaetze: 140; ungeklaerte Abschnitte: 1
+Quellenzeit UTC: 2026-12-16T23:30:00+00:00
+Datensaetze: 143; ungeklaerte Abschnitte: 1
 [Vollstaendige Datensaetze und Originaltext](players_latest.json) | [Quellbericht](latest.json)
 
 ## 2026-12-16 CLE ORL CLE
@@ -39,7 +39,8 @@ Offene Parserbefunde: keine
 |---|---|---|
 | Butler III, Jimmy | Out | Injury/Illness -Right ACL Repair / Surgery |
 | Curry, Stephen | Out | Injury/Illness -Right Elbow Inflammation / Soreness |
-| Green, Draymond | Questionable | Injury/Illness -Right Shoulder Impingement |
+| Green, Draymond | Available | Injury/Illness -Right Shoulder Impingement |
+| Melton, De&#x27;Anthony | Out | Injury/Illness -Left Knee Soreness |
 | Moody, Moses | Out | Injury/Illness -Left Patellar Tendon Repair / Surgery |
 | Porzingis, Kristaps | Out | Not With Team |
 
@@ -49,10 +50,12 @@ Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Brown, Kobe | Out | G League -Two-Way |
 | Furphy, Johnny | Out | Return to Competition Reconditioning |
-| Haliburton, Tyrese | Questionable | Injury/Illness -Right Calf Tightness / Soreness |
+| Haliburton, Tyrese | Available | Injury/Illness -Right Calf Tightness / Soreness |
 | Jackson, Quenton | Out | Injury/Illness -Left 5th Metatarsal Fracture (Jones Fracture) |
 | Sheppard, Ben | Out | Injury/Illness -Left Meniscus Surgery |
+| Smith, Braden | Out | G League -Two-Way |
 
 ## 2026-12-16 LAC CHA LAC
 Quellenstatus: reported_raw; Parser vollstaendig: True
@@ -174,13 +177,13 @@ Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
-| Battle, Jamison | Questionable | Injury/Illness -Low Back Tightness |
+| Battle, Jamison | Out | Injury/Illness -Low Back Tightness |
 | Bradley, Jaden | Out | G League -On Assignment |
 | Jackson-Davis, Trayce | Out | Injury/Illness -Left Ankle Sprain |
 | Leonard, Kawhi | Out | Injury/Illness -Left Knee Injury Management |
 | McCullar Jr., Kevin | Out | G League -Two-Way |
-| Murray-Boyles, Collin | Questionable | Injury/Illness -Left Shin / Tibia Contusion |
-| Smith, Malachi | Questionable | G League -Two-Way |
+| Murray-Boyles, Collin | Out | Injury/Illness -Left Shin / Tibia Contusion |
+| Smith, Malachi | Probable | G League -Two-Way |
 
 ## 2026-12-16 MIA MEM MIA
 Quellenstatus: reported_raw; Parser vollstaendig: True

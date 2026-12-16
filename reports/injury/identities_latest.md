@@ -1,10 +1,10 @@
 # Spieler-ID-Zuordnungen
 
-Verarbeitungszeit UTC: 2026-12-16T23:13:00.772018+00:00
+Verarbeitungszeit UTC: 2026-12-16T23:43:08.032237+00:00
 Ausfuehrung erfolgreich: True
 Datenbankabgleich, keine sportliche Bewertung und keine Wettfreigabe.
 
-Datensaetze: 140; zugeordnet: 122; offen: 18
+Datensaetze: 143; zugeordnet: 125; offen: 18
 Ungeklaerte Quellabschnitte: 1; nicht eingereicht: 4
 [Quellen und Abgleichdetails](identities_latest.json) | [Spielerstatus](players_latest.md)
 
@@ -22,12 +22,15 @@ Ungeklaerte Quellabschnitte: 1; nicht eingereicht: 4
 | 2026-12-16 GSW IND GSW | Butler III, Jimmy | Jimmy Butler III | 202710 | unique_exact_name_and_prior_team_reference | 2026-12-15 |
 | 2026-12-16 GSW IND GSW | Curry, Stephen | Stephen Curry | 201939 | unique_exact_name_and_prior_team_reference | 2026-12-15 |
 | 2026-12-16 GSW IND GSW | Green, Draymond | Draymond Green | 203110 | unique_exact_name_and_prior_team_reference | 2026-12-15 |
+| 2026-12-16 GSW IND GSW | Melton, De&#x27;Anthony | De&#x27;Anthony Melton | 1629001 | unique_exact_name_and_prior_team_reference | 2026-12-15 |
 | 2026-12-16 GSW IND GSW | Moody, Moses | Moses Moody | 1630541 | unique_exact_name_and_prior_team_reference | 2026-12-15 |
 | 2026-12-16 GSW IND GSW | Porzingis, Kristaps | - | - | name_not_found | - |
+| 2026-12-16 GSW IND IND | Brown, Kobe | Kobe Brown | 1641738 | unique_exact_name_and_prior_team_reference | 2026-12-15 |
 | 2026-12-16 GSW IND IND | Furphy, Johnny | Johnny Furphy | 1642277 | unique_exact_name_and_prior_team_reference | 2026-12-15 |
 | 2026-12-16 GSW IND IND | Haliburton, Tyrese | Tyrese Haliburton | 1630169 | unique_exact_name_and_prior_team_reference | 2026-12-15 |
 | 2026-12-16 GSW IND IND | Jackson, Quenton | Quenton Jackson | 1631245 | unique_exact_name_and_prior_team_reference | 2026-12-15 |
 | 2026-12-16 GSW IND IND | Sheppard, Ben | Ben Sheppard | 1641767 | unique_exact_name_and_prior_team_reference | 2026-12-15 |
+| 2026-12-16 GSW IND IND | Smith, Braden | Braden Smith | 1643552 | unique_exact_name_and_prior_team_reference | 2026-12-15 |
 | 2026-12-16 LAC CHA LAC | Beal, Bradley | Bradley Beal | 203078 | unique_exact_name_and_prior_team_reference | 2026-12-15 |
 | 2026-12-16 LAC CHA LAC | Christie, Cam | Cam Christie | 1642353 | unique_exact_name_and_prior_team_reference | 2026-12-15 |
 | 2026-12-16 LAC CHA LAC | Martinelli, Nick | Nick Martinelli | 1643568 | unique_exact_name_and_prior_team_reference | 2026-12-15 |

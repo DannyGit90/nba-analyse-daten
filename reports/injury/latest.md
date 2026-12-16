@@ -1,6 +1,6 @@
 # Automatischer offizieller Personalstand
 
-Pruefzeit UTC: 2026-12-16T23:12:57.345191+00:00
+Pruefzeit UTC: 2026-12-16T23:43:05.224926+00:00
 Erfassung: captured_raw
 Keine Personalkorrektur, Empfehlung oder Wettfreigabe.
 
@@ -8,8 +8,8 @@ Tagesbericht ergaenzt: True
 
 [Letzter gesicherter Stand, nicht als neuer Abruf zu verstehen](last_good.json)
 
-Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_06_00PM.pdf
-Berichtszeit UTC: 2026-12-16T23:00:00+00:00
+Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_06_30PM.pdf
+Berichtszeit UTC: 2026-12-16T23:30:00+00:00
 
 ## 2026-12-16 CLE@ORL CLE
 Quellenstatus: reported_raw
@@ -123,7 +123,7 @@ Inflammation
 Soreness
 Green,
 Draymond
-Questionable
+Available
 Injury/Illness
 -
 Right
@@ -132,6 +132,14 @@ Impingement
 
 
 
+Melton,
+De&#x27;Anthony
+Out
+Injury/Illness
+-
+Left
+Knee
+Soreness
 Moody,
 Moses
 Out
@@ -153,7 +161,15 @@ Team</pre>
 ## 2026-12-16 GSW@IND IND
 Quellenstatus: reported_raw
 
-<pre>Furphy,
+<pre>Brown,
+Kobe
+Out
+G
+League
+-
+Two-
+Way
+Furphy,
 Johnny
 Out
 Return
@@ -162,7 +178,7 @@ Competition
 Reconditioning
 Haliburton,
 Tyrese
-Questionable
+Available
 Injury/Illness
 -
 Right
@@ -188,7 +204,15 @@ Injury/Illness
 -
 Left
 Meniscus
-Surgery</pre>
+Surgery
+Smith,
+Braden
+Out
+G
+League
+-
+Two-
+Way</pre>
 
 ## 2026-12-16 LAC@CHA LAC
 Quellenstatus: reported_raw
@@ -249,6 +273,9 @@ League
 -
 Two-
 Way
+
+
+
 Boswell,
 Kylan
 Out
@@ -273,9 +300,6 @@ Injury/Illness
 Left
 Hamstring
 Strain
-
-
-
 McNeeley,
 Liam
 Out
@@ -390,6 +414,9 @@ Injury/Illness
 Right
 Knee
 Arthroscopy
+
+
+
 Reed,
 Paul
 Out
@@ -420,9 +447,6 @@ Foot
 Inflammation
 /
 Soreness
-
-
-
 Vukcevic,
 Tristan
 Out
@@ -553,6 +577,9 @@ League
 -
 On
 Assignment
+
+
+
 Powell,
 Drake
 Out
@@ -577,9 +604,6 @@ Injury/Illness
 Left
 Knee
 Soreness
-
-
-
 Traore,
 Nolan
 Out
@@ -661,7 +685,7 @@ Quellenstatus: reported_raw
 
 <pre>Battle,
 Jamison
-Questionable
+Out
 Injury/Illness
 -
 Low
@@ -705,17 +729,20 @@ Way
 Murray-
 Boyles,
 Collin
-Questionable
+Out
 Injury/Illness
 -
 Left
 Shin
 /
 Tibia
+
+
+
 Contusion
 Smith,
 Malachi
-Questionable
+Probable
 G
 League
 -
@@ -732,9 +759,6 @@ Injury/Illness
 -
 Left
 Elbow
-
-
-
 Inflammation
 /
 Soreness
@@ -873,6 +897,9 @@ League
 -
 Two-
 Way
+
+
+
 Reese,
 Julian
 Out
@@ -893,9 +920,6 @@ League
 -
 Two-
 Way
-
-
-
 Murray,
 Keegan
 Available
@@ -1032,6 +1056,9 @@ League
 -
 Two-
 Way
+
+
+
 Wilson,
 Caleb
 Out
@@ -1052,9 +1079,6 @@ Injury/Illness
 Lumbar
 Spine
 Spasm
-
-
-
 Jakucionis,
 Kasparas
 Out
@@ -1188,6 +1212,9 @@ Tendon
 Repair
 /
 Surgery
+
+
+
 Edwards,
 Anthony
 Out
@@ -1205,9 +1232,6 @@ Right
 Shin
 /
 Tibia
-
-
-
 Contusion
 Shannon
 Jr,
