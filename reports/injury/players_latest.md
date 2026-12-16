@@ -1,19 +1,23 @@
 # Strukturierte Spielerstatus-Daten
 
-Verarbeitungszeit UTC: 2026-12-16T17:45:30.681970+00:00
+Verarbeitungszeit UTC: 2026-12-16T18:06:40.297233+00:00
 Ausfuehrung erfolgreich: True
 Namenskandidaten ohne verifizierte Spieler-ID. Keine Rollenbewertung oder Wettfreigabe.
 
-Quellenzeit UTC: 2026-12-16T17:45:00+00:00
-Datensaetze: 114; ungeklaerte Abschnitte: 1
+Quellenzeit UTC: 2026-12-16T18:00:00+00:00
+Datensaetze: 120; ungeklaerte Abschnitte: 1
 [Vollstaendige Datensaetze und Originaltext](players_latest.json) | [Quellbericht](latest.json)
 
 ## 2026-12-16 CLE ORL CLE
-Quellenstatus: not_submitted; Parser vollstaendig: True
+Quellenstatus: reported_raw; Parser vollstaendig: True
 Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Austin, Zack | Out | G League -Two-Way |
+| Diop, Khalifa | Out | G League -On Assignment |
+| Tomlin, Nae&#x27;Qwan | Out | Injury/Illness -Low Back Stress Reaction |
+| Udeh Jr., Ernest | Out | G League -Two-Way |
 
 ## 2026-12-16 CLE ORL ORL
 Quellenstatus: reported_raw; Parser vollstaendig: True
@@ -94,6 +98,7 @@ Offene Parserbefunde: status_without_unique_name, unparsed_name_or_comma
 |---|---|---|
 | Cunningham, Cade | Out | Injury/Illness -Right Knee Tendinopathy |
 | Duren, Jalen | Questionable | Injury/Illness -Right Hamstring Strain, Left Ankle Sprain Green, Javonte Out Injury/Illness -Left Adductor Strain |
+| Joe, Isaiah | Probable | Injury/Illness -Illness |
 | Onyenso, Ugonna | Out | G League -Two-Way |
 | Prince, Taurean | Out | Injury/Illness -Right Knee Arthroscopy |
 | Reed, Paul | Out | Injury/Illness -Right Ankle Sprain |
@@ -116,8 +121,8 @@ Offene Parserbefunde: keine
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
 | Mitchell, Dillon | Out | G League -Two-Way |
-| Pritchard, Payton | Probable | Personal Reasons |
-| White, Derrick | Doubtful | Rest |
+| Pritchard, Payton | Available | Personal Reasons |
+| White, Derrick | Out | Rest |
 | Williams, Amari | Out | G League -Two-Way |
 
 ## 2026-12-16 DAL BKN DAL
@@ -160,12 +165,13 @@ Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Battle, Jamison | Questionable | Injury/Illness -Low Back Tightness |
 | Bradley, Jaden | Out | G League -On Assignment |
 | Jackson-Davis, Trayce | Out | Injury/Illness -Left Ankle Sprain |
 | Leonard, Kawhi | Out | Injury/Illness -Left Knee Injury Management |
 | McCullar Jr., Kevin | Out | G League -Two-Way |
 | Murray-Boyles, Collin | Questionable | Injury/Illness -Left Shin / Tibia Contusion |
-| Smith, Malachi | Out | G League -Two-Way |
+| Smith, Malachi | Questionable | G League -Two-Way |
 
 ## 2026-12-16 MIA MEM MIA
 Quellenstatus: reported_raw; Parser vollstaendig: True

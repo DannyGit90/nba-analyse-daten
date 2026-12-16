@@ -1,15 +1,19 @@
 # Spieler-ID-Zuordnungen
 
-Verarbeitungszeit UTC: 2026-12-16T17:45:32.682704+00:00
+Verarbeitungszeit UTC: 2026-12-16T18:06:43.423904+00:00
 Ausfuehrung erfolgreich: True
 Datenbankabgleich, keine sportliche Bewertung und keine Wettfreigabe.
 
-Datensaetze: 114; zugeordnet: 98; offen: 16
-Ungeklaerte Quellabschnitte: 1; nicht eingereicht: 8
+Datensaetze: 120; zugeordnet: 103; offen: 17
+Ungeklaerte Quellabschnitte: 1; nicht eingereicht: 7
 [Quellen und Abgleichdetails](identities_latest.json) | [Spielerstatus](players_latest.md)
 
 | Spieltag ET / Partie / Team | Namenskandidat | Datenbankname | Spieler-ID (DB) | Abgleichstatus | Kaderdatum |
 |---|---|---|---|---|---|
+| 2026-12-16 CLE ORL CLE | Austin, Zack | Zack Austin | 1643113 | unique_exact_name_and_prior_team_reference | 2026-12-15 |
+| 2026-12-16 CLE ORL CLE | Diop, Khalifa | Khalifa Diop | 1631215 | unique_exact_name_and_prior_team_reference | 2026-12-15 |
+| 2026-12-16 CLE ORL CLE | Tomlin, Nae&#x27;Qwan | Nae&#x27;Qwan Tomlin | 1641772 | unique_exact_name_and_prior_team_reference | 2026-12-15 |
+| 2026-12-16 CLE ORL CLE | Udeh Jr., Ernest | Ernest Udeh Jr. | 1643640 | unique_exact_name_and_prior_team_reference | 2026-12-15 |
 | 2026-12-16 CLE ORL ORL | Banchero, Paolo | Paolo Banchero | 1631094 | unique_exact_name_and_prior_team_reference | 2026-12-15 |
 | 2026-12-16 CLE ORL ORL | Isaac, Jonathan | Jonathan Isaac | 1628371 | unique_exact_name_and_prior_team_reference | 2026-12-15 |
 | 2026-12-16 CLE ORL ORL | Nelson, Izaiyah | Izaiyah Nelson | 1643593 | unique_exact_name_and_prior_team_reference | 2026-12-15 |
@@ -41,6 +45,7 @@ Ungeklaerte Quellabschnitte: 1; nicht eingereicht: 8
 | 2026-12-16 PHX DET PHX | Williams, Mark | Mark Williams | 1631109 | unique_exact_name_and_prior_team_reference | 2026-12-15 |
 | 2026-12-16 PHX DET DET | Cunningham, Cade | - | - | parser_unresolved | - |
 | 2026-12-16 PHX DET DET | Duren, Jalen | - | - | parser_unresolved | - |
+| 2026-12-16 PHX DET DET | Joe, Isaiah | - | - | parser_unresolved | - |
 | 2026-12-16 PHX DET DET | Onyenso, Ugonna | - | - | parser_unresolved | - |
 | 2026-12-16 PHX DET DET | Prince, Taurean | - | - | parser_unresolved | - |
 | 2026-12-16 PHX DET DET | Reed, Paul | - | - | parser_unresolved | - |
@@ -65,6 +70,7 @@ Ungeklaerte Quellabschnitte: 1; nicht eingereicht: 8
 | 2026-12-16 DAL BKN BKN | Sharpe, Day&#x27;Ron | Day&#x27;Ron Sharpe | 1630549 | unique_exact_name_and_prior_team_reference | 2026-12-15 |
 | 2026-12-16 DAL BKN BKN | Traore, Nolan | Nolan Traore | 1642849 | unique_exact_name_and_prior_team_reference | 2026-12-15 |
 | 2026-12-16 DAL BKN BKN | Wagner, Moritz | - | - | ambiguous_name | - |
+| 2026-12-16 SAS TOR TOR | Battle, Jamison | Jamison Battle | 1642419 | unique_exact_name_and_prior_team_reference | 2026-12-15 |
 | 2026-12-16 SAS TOR TOR | Bradley, Jaden | Jaden Bradley | 1643558 | unique_exact_name_and_prior_team_reference | 2026-12-15 |
 | 2026-12-16 SAS TOR TOR | Jackson-Davis, Trayce | Trayce Jackson-Davis | 1631218 | unique_exact_name_and_prior_team_reference | 2026-12-15 |
 | 2026-12-16 SAS TOR TOR | Leonard, Kawhi | Kawhi Leonard | 202695 | unique_exact_name_and_prior_team_reference | 2026-12-15 |

@@ -1,6 +1,6 @@
 # Automatischer offizieller Personalstand
 
-Pruefzeit UTC: 2026-12-16T17:45:29.926622+00:00
+Pruefzeit UTC: 2026-12-16T18:06:38.515300+00:00
 Erfassung: captured_raw
 Keine Personalkorrektur, Empfehlung oder Wettfreigabe.
 
@@ -8,13 +8,46 @@ Tagesbericht ergaenzt: True
 
 [Letzter gesicherter Stand, nicht als neuer Abruf zu verstehen](last_good.json)
 
-Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_12_45PM.pdf
-Berichtszeit UTC: 2026-12-16T17:45:00+00:00
+Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_01_00PM.pdf
+Berichtszeit UTC: 2026-12-16T18:00:00+00:00
 
 ## 2026-12-16 CLE@ORL CLE
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Austin,
+Zack
+Out
+G
+League
+-
+Two-
+Way
+Diop,
+Khalifa
+Out
+G
+League
+-
+On
+Assignment
+Tomlin,
+Nae&#x27;Qwan
+Out
+Injury/Illness
+-
+Low
+Back
+Stress
+Reaction
+Udeh
+Jr.,
+Ernest
+Out
+G
+League
+-
+Two-
+Way</pre>
 
 ## 2026-12-16 CLE@ORL ORL
 Quellenstatus: reported_raw
@@ -96,6 +129,9 @@ Injury/Illness
 Right
 Shoulder
 Impingement
+
+
+
 Moody,
 Moses
 Out
@@ -124,9 +160,6 @@ Return
 to
 Competition
 Reconditioning
-
-
-
 Haliburton,
 Tyrese
 Questionable
@@ -240,6 +273,9 @@ Injury/Illness
 Left
 Hamstring
 Strain
+
+
+
 McNeeley,
 Liam
 Out
@@ -276,9 +312,6 @@ Injury/Illness
 Cervical
 Thoracic
 Sprain
-
-
-
 Peat,
 Koa
 Out
@@ -327,6 +360,12 @@ Injury/Illness
 Left
 Adductor
 Strain
+Joe,
+Isaiah
+Probable
+Injury/Illness
+-
+Illness
 Onyenso,
 Ugonna
 Out
@@ -381,6 +420,9 @@ Injury/Illness
 Left
 Hip
 Impingement
+
+
+
 Watkins,
 Jamir
 Out
@@ -405,12 +447,12 @@ Two-
 Way
 Pritchard,
 Payton
-Probable
+Available
 Personal
 Reasons
 White,
 Derrick
-Doubtful
+Out
 Rest
 Williams,
 Amari
@@ -545,7 +587,15 @@ Quellenstatus: not_submitted
 ## 2026-12-16 SAS@TOR TOR
 Quellenstatus: reported_raw
 
-<pre>Bradley,
+<pre>Battle,
+Jamison
+Questionable
+Injury/Illness
+-
+Low
+Back
+Tightness
+Bradley,
 Jaden
 Out
 G
@@ -580,9 +630,6 @@ League
 -
 Two-
 Way
-
-
-
 Murray-
 Boyles,
 Collin
@@ -596,7 +643,7 @@ Tibia
 Contusion
 Smith,
 Malachi
-Out
+Questionable
 G
 League
 -
@@ -682,6 +729,9 @@ Injury/Illness
 Right
 Plantar
 Fasciitis
+
+
+
 Diawara,
 Mohamed
 Out
@@ -743,9 +793,6 @@ League
 -
 Two-
 Way
-
-
-
 Reese,
 Julian
 Out
@@ -851,6 +898,9 @@ League
 -
 Two-
 Way
+
+
+
 Bufkin,
 Kobe
 Out
@@ -907,9 +957,6 @@ League
 -
 Two-
 Way
-
-
-
 Wilson,
 Caleb
 Out
@@ -1063,9 +1110,6 @@ Tendon
 Repair
 /
 Surgery
-
-
-
 Edwards,
 Anthony
 Out
