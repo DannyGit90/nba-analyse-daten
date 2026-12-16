@@ -1,6 +1,6 @@
 # Automatischer offizieller Personalstand
 
-Pruefzeit UTC: 2026-12-16T18:16:56.927364+00:00
+Pruefzeit UTC: 2026-12-16T18:57:55.691890+00:00
 Erfassung: captured_raw
 Keine Personalkorrektur, Empfehlung oder Wettfreigabe.
 
@@ -8,8 +8,8 @@ Tagesbericht ergaenzt: True
 
 [Letzter gesicherter Stand, nicht als neuer Abruf zu verstehen](last_good.json)
 
-Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_01_15PM.pdf
-Berichtszeit UTC: 2026-12-16T18:15:00+00:00
+Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_01_45PM.pdf
+Berichtszeit UTC: 2026-12-16T18:45:00+00:00
 
 ## 2026-12-16 CLE@ORL CLE
 Quellenstatus: reported_raw
@@ -499,6 +499,14 @@ Injury/Illness
 Left
 Thumb
 Splint
+Lawal,
+Tobi
+Out
+Injury/Illness
+-
+Left
+Ankle
+Sprain
 Lively
 II,
 Dereck
@@ -569,6 +577,9 @@ Injury/Illness
 Right
 Hamstring
 Strain
+
+
+
 Wagner,
 Moritz
 Out
@@ -580,9 +591,62 @@ Injury
 Management</pre>
 
 ## 2026-12-16 SAS@TOR SAS
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Fox,
+De&#x27;Aaron
+Out
+Injury/Illness
+-
+Right
+Hamstring
+Strain
+Harper,
+Dylan
+Questionable
+Injury/Illness
+-
+Right
+Ankle
+Sprain
+Harris,
+Tobias
+Out
+Injury/Illness
+-
+Left
+Calf
+Injury
+Management
+Johnson,
+Keldon
+Out
+Injury/Illness
+-
+Right
+Hamstring
+Strain
+Kornet,
+Luke
+Out
+Personal
+Reasons
+Quaintance,
+Jayden
+Out
+Injury/Illness
+-
+Right
+Knee
+Surgery
+Wembanyama,
+Victor
+Questionable
+Injury/Illness
+-
+Right
+Glute
+Contusion</pre>
 
 ## 2026-12-16 SAS@TOR TOR
 Quellenstatus: reported_raw
@@ -663,6 +727,9 @@ Elbow
 Inflammation
 /
 Soreness
+
+
+
 Larsson,
 Pelle
 Available
@@ -729,9 +796,6 @@ Injury/Illness
 Right
 Plantar
 Fasciitis
-
-
-
 Diawara,
 Mohamed
 Out
@@ -815,13 +879,8 @@ Two-
 Way
 Murray,
 Keegan
-Questionable
-Injury/Illness
+Available
 -
-Left
-Ankle
-Injury
-Management
 Pedulla,
 Sean
 Out
@@ -830,6 +889,9 @@ League
 -
 Two-
 Way
+
+
+
 Simmons,
 Ben
 Out
@@ -898,9 +960,6 @@ League
 -
 Two-
 Way
-
-
-
 Bufkin,
 Kobe
 Out
@@ -993,6 +1052,9 @@ Injury/Illness
 -
 Left
 Ankle
+
+
+
 Inflammation
 Jones,
 Kam

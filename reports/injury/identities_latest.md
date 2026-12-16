@@ -1,11 +1,11 @@
 # Spieler-ID-Zuordnungen
 
-Verarbeitungszeit UTC: 2026-12-16T18:17:00.442827+00:00
+Verarbeitungszeit UTC: 2026-12-16T18:57:58.277513+00:00
 Ausfuehrung erfolgreich: True
 Datenbankabgleich, keine sportliche Bewertung und keine Wettfreigabe.
 
-Datensaetze: 120; zugeordnet: 103; offen: 17
-Ungeklaerte Quellabschnitte: 1; nicht eingereicht: 7
+Datensaetze: 128; zugeordnet: 111; offen: 17
+Ungeklaerte Quellabschnitte: 1; nicht eingereicht: 6
 [Quellen und Abgleichdetails](identities_latest.json) | [Spielerstatus](players_latest.md)
 
 | Spieltag ET / Partie / Team | Namenskandidat | Datenbankname | Spieler-ID (DB) | Abgleichstatus | Kaderdatum |
@@ -61,6 +61,7 @@ Ungeklaerte Quellabschnitte: 1; nicht eingereicht: 7
 | 2026-12-16 DAL BKN DAL | de Larrea, Sergio | Sergio de Larrea | 1643547 | unique_exact_name_and_prior_team_reference | 2026-12-15 |
 | 2026-12-16 DAL BKN DAL | Howard, Jett | Jett Howard | 1641724 | unique_exact_name_and_prior_team_reference | 2026-12-15 |
 | 2026-12-16 DAL BKN DAL | Irving, Kyrie | Kyrie Irving | 202681 | unique_exact_name_and_prior_team_reference | 2026-12-15 |
+| 2026-12-16 DAL BKN DAL | Lawal, Tobi | Tobi Lawal | 1643588 | unique_exact_name_and_prior_team_reference | 2026-12-15 |
 | 2026-12-16 DAL BKN DAL | Lively II, Dereck | Dereck Lively II | 1641726 | unique_exact_name_and_prior_team_reference | 2026-12-15 |
 | 2026-12-16 DAL BKN DAL | Martin, Caleb | Caleb Martin | 1628997 | unique_exact_name_and_prior_team_reference | 2026-12-15 |
 | 2026-12-16 DAL BKN DAL | Washington, P.J. | P.J. Washington | 1629023 | unique_exact_name_and_prior_team_reference | 2026-12-15 |
@@ -70,6 +71,13 @@ Ungeklaerte Quellabschnitte: 1; nicht eingereicht: 7
 | 2026-12-16 DAL BKN BKN | Sharpe, Day&#x27;Ron | Day&#x27;Ron Sharpe | 1630549 | unique_exact_name_and_prior_team_reference | 2026-12-15 |
 | 2026-12-16 DAL BKN BKN | Traore, Nolan | Nolan Traore | 1642849 | unique_exact_name_and_prior_team_reference | 2026-12-15 |
 | 2026-12-16 DAL BKN BKN | Wagner, Moritz | - | - | ambiguous_name | - |
+| 2026-12-16 SAS TOR SAS | Fox, De&#x27;Aaron | De&#x27;Aaron Fox | 1628368 | unique_exact_name_and_prior_team_reference | 2026-12-15 |
+| 2026-12-16 SAS TOR SAS | Harper, Dylan | Dylan Harper | 1642844 | unique_exact_name_and_prior_team_reference | 2026-12-15 |
+| 2026-12-16 SAS TOR SAS | Harris, Tobias | Tobias Harris | 202699 | unique_exact_name_and_prior_team_reference | 2026-12-15 |
+| 2026-12-16 SAS TOR SAS | Johnson, Keldon | Keldon Johnson | 1629640 | unique_exact_name_and_prior_team_reference | 2026-12-15 |
+| 2026-12-16 SAS TOR SAS | Kornet, Luke | Luke Kornet | 1628436 | unique_exact_name_and_prior_team_reference | 2026-12-15 |
+| 2026-12-16 SAS TOR SAS | Quaintance, Jayden | Jayden Quaintance | 1643519 | unique_exact_name_and_prior_team_reference | 2026-12-15 |
+| 2026-12-16 SAS TOR SAS | Wembanyama, Victor | Victor Wembanyama | 1641705 | unique_exact_name_and_prior_team_reference | 2026-12-15 |
 | 2026-12-16 SAS TOR TOR | Battle, Jamison | Jamison Battle | 1642419 | unique_exact_name_and_prior_team_reference | 2026-12-15 |
 | 2026-12-16 SAS TOR TOR | Bradley, Jaden | Jaden Bradley | 1643558 | unique_exact_name_and_prior_team_reference | 2026-12-15 |
 | 2026-12-16 SAS TOR TOR | Jackson-Davis, Trayce | Trayce Jackson-Davis | 1631218 | unique_exact_name_and_prior_team_reference | 2026-12-15 |

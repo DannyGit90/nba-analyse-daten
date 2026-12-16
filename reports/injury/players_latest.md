@@ -1,11 +1,11 @@
 # Strukturierte Spielerstatus-Daten
 
-Verarbeitungszeit UTC: 2026-12-16T18:16:58.345081+00:00
+Verarbeitungszeit UTC: 2026-12-16T18:57:56.472650+00:00
 Ausfuehrung erfolgreich: True
 Namenskandidaten ohne verifizierte Spieler-ID. Keine Rollenbewertung oder Wettfreigabe.
 
-Quellenzeit UTC: 2026-12-16T18:15:00+00:00
-Datensaetze: 120; ungeklaerte Abschnitte: 1
+Quellenzeit UTC: 2026-12-16T18:45:00+00:00
+Datensaetze: 128; ungeklaerte Abschnitte: 1
 [Vollstaendige Datensaetze und Originaltext](players_latest.json) | [Quellbericht](latest.json)
 
 ## 2026-12-16 CLE ORL CLE
@@ -135,6 +135,7 @@ Offene Parserbefunde: keine
 | de Larrea, Sergio | Out | Injury/Illness -Right Knee Sprain |
 | Howard, Jett | Out | Injury/Illness -Right Knee Sprain |
 | Irving, Kyrie | Available | Injury/Illness -Left Thumb Splint |
+| Lawal, Tobi | Out | Injury/Illness -Left Ankle Sprain |
 | Lively II, Dereck | Out | Injury/Illness -Right Foot Surgery |
 | Martin, Caleb | Available | Injury/Illness -Right Thumb Splint |
 | Washington, P.J. | Out | Injury/Illness -Left Fourth Finger Sprain |
@@ -153,11 +154,18 @@ Offene Parserbefunde: keine
 | Wagner, Moritz | Out | Injury/Illness -Left Knee Injury Management |
 
 ## 2026-12-16 SAS TOR SAS
-Quellenstatus: not_submitted; Parser vollstaendig: True
+Quellenstatus: reported_raw; Parser vollstaendig: True
 Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Fox, De&#x27;Aaron | Out | Injury/Illness -Right Hamstring Strain |
+| Harper, Dylan | Questionable | Injury/Illness -Right Ankle Sprain |
+| Harris, Tobias | Out | Injury/Illness -Left Calf Injury Management |
+| Johnson, Keldon | Out | Injury/Illness -Right Hamstring Strain |
+| Kornet, Luke | Out | Personal Reasons |
+| Quaintance, Jayden | Out | Injury/Illness -Right Knee Surgery |
+| Wembanyama, Victor | Questionable | Injury/Illness -Right Glute Contusion |
 
 ## 2026-12-16 SAS TOR TOR
 Quellenstatus: reported_raw; Parser vollstaendig: True
@@ -224,7 +232,7 @@ Offene Parserbefunde: keine
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
 | Mogbo, Jonathan | Out | G League -Two-Way |
-| Murray, Keegan | Questionable | Injury/Illness -Left Ankle Injury Management |
+| Murray, Keegan | Available | - |
 | Pedulla, Sean | Out | G League -Two-Way |
 | Simmons, Ben | Out | Injury/Illness -Right Achilles Tendon Repair / Surgery |
 
