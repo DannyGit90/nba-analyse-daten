@@ -1,6 +1,6 @@
 # Automatischer offizieller Personalstand
 
-Pruefzeit UTC: 2026-12-15T23:29:06.055351+00:00
+Pruefzeit UTC: 2026-12-16T00:42:41.201249+00:00
 Erfassung: captured_raw
 Keine Personalkorrektur, Empfehlung oder Wettfreigabe.
 
@@ -8,8 +8,8 @@ Tagesbericht ergaenzt: True
 
 [Letzter gesicherter Stand, nicht als neuer Abruf zu verstehen](last_good.json)
 
-Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-15_06_15PM.pdf
-Berichtszeit UTC: 2026-12-15T23:15:00+00:00
+Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-15_07_30PM.pdf
+Berichtszeit UTC: 2026-12-16T00:30:00+00:00
 
 ## 2026-12-15 SAS@CLE SAS
 Quellenstatus: reported_raw
@@ -24,7 +24,7 @@ Hamstring
 Strain
 Harper,
 Dylan
-Questionable
+Out
 Injury/Illness
 -
 Right
@@ -55,7 +55,15 @@ Surgery</pre>
 ## 2026-12-15 SAS@CLE CLE
 Quellenstatus: reported_raw
 
-<pre>Diop,
+<pre>Austin,
+Zack
+Out
+G
+League
+-
+Two-
+Way
+Diop,
 Khalifa
 Out
 G
@@ -150,6 +158,9 @@ Injury/Illness
 Left
 Ankle
 Fracture
+
+
+
 Lillard,
 Damian
 Doubtful
@@ -158,9 +169,6 @@ Injury/Illness
 Right
 Calf
 Injury
-
-
-
 Management
 Sharpe,
 Shaedon
@@ -281,10 +289,10 @@ Out
 Return
 to
 Competition
+
+
+
 Reconditioning
-
-
-
 Haliburton,
 Tyrese
 Questionable
@@ -426,6 +434,9 @@ Injury/Illness
 Right
 Ankle
 Sprain
+
+
+
 Kennard,
 Luke
 Doubtful
@@ -434,9 +445,6 @@ Injury/Illness
 Cervical
 Thoracic
 Sprain
-
-
-
 Peat,
 Koa
 Out
@@ -566,6 +574,9 @@ Payton
 Probable
 Personal
 Reasons
+
+
+
 White,
 Derrick
 Doubtful
@@ -669,6 +680,14 @@ League
 -
 On
 Assignment
+Sharpe,
+Day&#x27;Ron
+Probable
+Injury/Illness
+-
+Left
+Knee
+Soreness
 Traore,
 Nolan
 Out
@@ -712,6 +731,9 @@ Injury/Illness
 Left
 Ankle
 Sprain
+
+
+
 Leonard,
 Kawhi
 Out
@@ -740,9 +762,6 @@ Left
 Shin
 /
 Tibia
-
-
-
 Contusion
 Smith,
 Malachi
@@ -868,6 +887,9 @@ League
 -
 On
 Assignment
+
+
+
 Mathurin,
 Bennedict
 Out
@@ -1063,9 +1085,6 @@ Injury/Illness
 -
 Right
 Metacarpal
-
-
-
 Fracture</pre>
 
 ## 2026-12-16 MIL@HOU MIL
@@ -1193,6 +1212,9 @@ Injury/Illness
 Left
 Knee
 Sprain
+
+
+
 Clark,
 Jaylen
 Questionable
@@ -1219,9 +1241,6 @@ Injury/Illness
 -
 Right
 Knee
-
-
-
 Arthroscopy
 Shannon
 Jr,

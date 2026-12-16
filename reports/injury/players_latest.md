@@ -1,11 +1,11 @@
 # Strukturierte Spielerstatus-Daten
 
-Verarbeitungszeit UTC: 2026-12-15T23:29:06.917292+00:00
+Verarbeitungszeit UTC: 2026-12-16T00:42:42.522073+00:00
 Ausfuehrung erfolgreich: True
 Namenskandidaten ohne verifizierte Spieler-ID. Keine Rollenbewertung oder Wettfreigabe.
 
-Quellenzeit UTC: 2026-12-15T23:15:00+00:00
-Datensaetze: 131; ungeklaerte Abschnitte: 1
+Quellenzeit UTC: 2026-12-16T00:30:00+00:00
+Datensaetze: 133; ungeklaerte Abschnitte: 1
 [Vollstaendige Datensaetze und Originaltext](players_latest.json) | [Quellbericht](latest.json)
 
 ## 2026-12-15 SAS CLE SAS
@@ -15,7 +15,7 @@ Offene Parserbefunde: keine
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
 | Fox, De&#x27;Aaron | Out | Injury/Illness -Right Hamstring Strain |
-| Harper, Dylan | Questionable | Injury/Illness -Right Ankle Soreness |
+| Harper, Dylan | Out | Injury/Illness -Right Ankle Soreness |
 | Johnson, Keldon | Out | Injury/Illness -Right Hamstring Strain |
 | Kornet, Luke | Out | Personal Reasons |
 | Quaintance, Jayden | Out | Injury/Illness -Right Knee Surgery |
@@ -26,6 +26,7 @@ Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Austin, Zack | Out | G League -Two-Way |
 | Diop, Khalifa | Out | G League -On Assignment |
 | Mobley, Evan | Questionable | Injury/Illness -Illness |
 | Tomlin, Nae&#x27;Qwan | Out | Injury/Illness -Low Back Stress Reaction |
@@ -189,6 +190,7 @@ Offene Parserbefunde: keine
 | Jefferson, Joshua | Out | G League -On Assignment |
 | Powell, Drake | Out | G League -On Assignment |
 | Saraf, Ben | Out | G League -On Assignment |
+| Sharpe, Day&#x27;Ron | Probable | Injury/Illness -Left Knee Soreness |
 | Traore, Nolan | Out | Injury/Illness -Right Hamstring Strain |
 | Wagner, Moritz | Out | Injury/Illness -Left Knee Injury Management |
 

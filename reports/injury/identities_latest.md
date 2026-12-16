@@ -1,10 +1,10 @@
 # Spieler-ID-Zuordnungen
 
-Verarbeitungszeit UTC: 2026-12-15T23:29:08.602799+00:00
+Verarbeitungszeit UTC: 2026-12-16T00:42:44.538796+00:00
 Ausfuehrung erfolgreich: True
 Datenbankabgleich, keine sportliche Bewertung und keine Wettfreigabe.
 
-Datensaetze: 131; zugeordnet: 114; offen: 17
+Datensaetze: 133; zugeordnet: 116; offen: 17
 Ungeklaerte Quellabschnitte: 1; nicht eingereicht: 2
 [Quellen und Abgleichdetails](identities_latest.json) | [Spielerstatus](players_latest.md)
 
@@ -15,6 +15,7 @@ Ungeklaerte Quellabschnitte: 1; nicht eingereicht: 2
 | 2026-12-15 SAS CLE SAS | Johnson, Keldon | Keldon Johnson | 1629640 | unique_exact_name_and_prior_team_reference | 2026-12-14 |
 | 2026-12-15 SAS CLE SAS | Kornet, Luke | Luke Kornet | 1628436 | unique_exact_name_and_prior_team_reference | 2026-12-14 |
 | 2026-12-15 SAS CLE SAS | Quaintance, Jayden | Jayden Quaintance | 1643519 | unique_exact_name_and_prior_team_reference | 2026-12-14 |
+| 2026-12-15 SAS CLE CLE | Austin, Zack | Zack Austin | 1643113 | unique_exact_name_and_prior_team_reference | 2026-12-14 |
 | 2026-12-15 SAS CLE CLE | Diop, Khalifa | Khalifa Diop | 1631215 | unique_exact_name_and_prior_team_reference | 2026-12-14 |
 | 2026-12-15 SAS CLE CLE | Mobley, Evan | Evan Mobley | 1630596 | unique_exact_name_and_prior_team_reference | 2026-12-14 |
 | 2026-12-15 SAS CLE CLE | Tomlin, Nae&#x27;Qwan | Nae&#x27;Qwan Tomlin | 1641772 | unique_exact_name_and_prior_team_reference | 2026-12-14 |
@@ -80,6 +81,7 @@ Ungeklaerte Quellabschnitte: 1; nicht eingereicht: 2
 | 2026-12-16 DAL BKN BKN | Jefferson, Joshua | Joshua Jefferson | 1643538 | unique_exact_name_and_prior_team_reference | 2026-12-14 |
 | 2026-12-16 DAL BKN BKN | Powell, Drake | Drake Powell | 1642962 | unique_exact_name_and_prior_team_reference | 2026-12-14 |
 | 2026-12-16 DAL BKN BKN | Saraf, Ben | - | - | ambiguous_name | - |
+| 2026-12-16 DAL BKN BKN | Sharpe, Day&#x27;Ron | Day&#x27;Ron Sharpe | 1630549 | unique_exact_name_and_prior_team_reference | 2026-12-14 |
 | 2026-12-16 DAL BKN BKN | Traore, Nolan | Nolan Traore | 1642849 | unique_exact_name_and_prior_team_reference | 2026-12-14 |
 | 2026-12-16 DAL BKN BKN | Wagner, Moritz | - | - | ambiguous_name | - |
 | 2026-12-16 SAS TOR TOR | Bradley, Jaden | Jaden Bradley | 1643558 | unique_exact_name_and_prior_team_reference | 2026-12-14 |
