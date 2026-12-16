@@ -1,6 +1,6 @@
 # Automatischer offizieller Personalstand
 
-Pruefzeit UTC: 2026-12-16T21:50:20.962127+00:00
+Pruefzeit UTC: 2026-12-16T22:13:34.431500+00:00
 Erfassung: captured_raw
 Keine Personalkorrektur, Empfehlung oder Wettfreigabe.
 
@@ -8,8 +8,8 @@ Tagesbericht ergaenzt: True
 
 [Letzter gesicherter Stand, nicht als neuer Abruf zu verstehen](last_good.json)
 
-Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_04_45PM.pdf
-Berichtszeit UTC: 2026-12-16T21:45:00+00:00
+Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_05_00PM.pdf
+Berichtszeit UTC: 2026-12-16T22:00:00+00:00
 
 ## 2026-12-16 CLE@ORL CLE
 Quellenstatus: reported_raw
@@ -776,6 +776,14 @@ Injury/Illness
 Right
 Hamstring
 Strain
+Post,
+Quinten
+Questionable
+Injury/Illness
+-
+Left
+Ankle
+Sprain
 Saunders,
 Richie
 Out
@@ -881,6 +889,9 @@ Murray,
 Keegan
 Available
 -
+
+
+
 Pedulla,
 Sean
 Out
@@ -889,9 +900,6 @@ League
 -
 Two-
 Way
-
-
-
 Simmons,
 Ben
 Out
@@ -1044,6 +1052,9 @@ League
 -
 On
 Assignment
+
+
+
 Jaquez
 Jr.,
 Jaime
@@ -1052,9 +1063,6 @@ Injury/Illness
 -
 Left
 Ankle
-
-
-
 Inflammation
 Jones,
 Kam
@@ -1190,6 +1198,9 @@ Shin
 /
 Tibia
 Contusion
+
+
+
 Shannon
 Jr,
 Terrence
@@ -1199,9 +1210,6 @@ Injury/Illness
 Left
 Wrist
 Contusion
-
-
-
 Zikarsky,
 Rocco
 Available

@@ -1,6 +1,6 @@
 {
   "schema": "personnel-identities-v1",
-  "generated_at_utc": "2026-12-16T21:50:24.401274+00:00",
+  "generated_at_utc": "2026-12-16T22:13:37.190356+00:00",
   "execution_ok": true,
   "database_source": "https://basketball-data.billmill.org/nba/nba.duckdb",
   "database_read_only": true,
@@ -10,9 +10,9 @@
     {
       "season": 2027,
       "cutoff_exclusive": "2026-12-16",
-      "player_ids_requested": 117,
-      "rows_read": 116,
-      "rows_sha256": "d35eaa9716a150f58fd6884a80b87eed3a400472310a0bffdfc0373ee757afdc"
+      "player_ids_requested": 118,
+      "rows_read": 117,
+      "rows_sha256": "85f6114d68ce7cda1f51e30c295651511fa1b8d7c406350543f28c54b3d44252"
     }
   ],
   "records": [
@@ -2505,6 +2505,38 @@
       "team": "MEM",
       "section_index": 15,
       "source_record_index": 4,
+      "name_candidate": "Post, Quinten",
+      "status": "Questionable",
+      "match": {
+        "player_id": "1642366",
+        "match_verified": true,
+        "match_status": "unique_exact_name_and_prior_team_reference",
+        "lookup_name": "quinten post",
+        "database_name": "Quinten Post",
+        "name_match_count": 1,
+        "candidate_player_ids": [
+          "1642366"
+        ],
+        "roster_as_of_date": "2026-12-15",
+        "roster_team_id": "1610612763",
+        "roster_cutoff_date_exclusive": "2026-12-16",
+        "normalization_policy": "NFKC; casefold; whitespace; typographic apostrophe/hyphen equivalents; periods removed. No accents, suffixes or name components removed; no fuzzy or nickname matching.",
+        "match_scope": "Supplied complete database catalog and supplied dated team references only.",
+        "reference_provenance_verified": false,
+        "historical_publication_verified": false,
+        "model_input_approved": false,
+        "betting_release": false
+      },
+      "team_mapping_status": "unique",
+      "expected_team_id": "1610612763"
+    },
+    {
+      "game_date_et": "2026-12-16",
+      "away": "MIA",
+      "home": "MEM",
+      "team": "MEM",
+      "section_index": 15,
+      "source_record_index": 5,
       "name_candidate": "Saunders, Richie",
       "status": "Out",
       "match": {
@@ -4194,12 +4226,12 @@
       "expected_team_id": "1610612757"
     }
   ],
-  "record_count": 134,
-  "matched_records": 116,
+  "record_count": 135,
+  "matched_records": 117,
   "unmatched_records": 18,
   "all_reported_records_matched": false,
   "match_status_counts": {
-    "unique_exact_name_and_prior_team_reference": 114,
+    "unique_exact_name_and_prior_team_reference": 115,
     "name_not_found": 8,
     "parser_unresolved": 6,
     "ambiguous_name": 3,
@@ -4208,8 +4240,8 @@
   },
   "unresolved_source_sections": 1,
   "not_submitted_source_sections": 5,
-  "source_published_at_utc": "2026-12-16T21:45:00+00:00",
-  "parser_generated_at_utc": "2026-12-16T21:50:22.157160+00:00",
+  "source_published_at_utc": "2026-12-16T22:00:00+00:00",
+  "parser_generated_at_utc": "2026-12-16T22:13:35.230564+00:00",
   "historical_publication_verified": false,
   "player_level_assessment_complete": false,
   "model_input_approved": false,
@@ -4219,10 +4251,10 @@
     "Database matches use the exact policy from 5a and earlier dated team references; not independent identity-registry or historical publication verification.",
     "Resource limits reject the lookup instead of silently omitting records. No probabilities, injury weights or recommendations."
   ],
-  "source": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_04_45PM.pdf",
-  "source_pdf_sha256": "e144be52c17e41f7ebedeb2a8eee05a4c87b2d07008741894edc2897fe84156b",
-  "source_checked_at_utc": "2026-12-16T21:50:20.962127+00:00",
-  "raw_snapshot_sha256": "eda2bda3a37e77d4b14e23a95984462e43d957674fe252ba10654e3879524990",
-  "player_snapshot_sha256": "675486786cd1953b72fb5c392edd9c1844c4578ac33313553dc82ada2a3efb74",
+  "source": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_05_00PM.pdf",
+  "source_pdf_sha256": "4e43103e1da8bc79d33fdc427fc5d083e23d0e6c6f58362b9323c14d34b12e65",
+  "source_checked_at_utc": "2026-12-16T22:13:34.431500+00:00",
+  "raw_snapshot_sha256": "6fdfa99111962e050c54b8e30135d12deb64b4d933cfab636ccebe5a240902bb",
+  "player_snapshot_sha256": "5609c651183314d28d88382ab31f569a893763d90b420e1c81ccde42b5d63ecb",
   "player_report_linked": true
 }

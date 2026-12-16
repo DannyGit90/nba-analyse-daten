@@ -1,10 +1,10 @@
 # Spieler-ID-Zuordnungen
 
-Verarbeitungszeit UTC: 2026-12-16T21:50:24.401274+00:00
+Verarbeitungszeit UTC: 2026-12-16T22:13:37.190356+00:00
 Ausfuehrung erfolgreich: True
 Datenbankabgleich, keine sportliche Bewertung und keine Wettfreigabe.
 
-Datensaetze: 134; zugeordnet: 116; offen: 18
+Datensaetze: 135; zugeordnet: 117; offen: 18
 Ungeklaerte Quellabschnitte: 1; nicht eingereicht: 5
 [Quellen und Abgleichdetails](identities_latest.json) | [Spielerstatus](players_latest.md)
 
@@ -91,6 +91,7 @@ Ungeklaerte Quellabschnitte: 1; nicht eingereicht: 5
 | 2026-12-16 MIA MEM MEM | Jackson, GG | GG Jackson | 1641713 | unique_exact_name_and_prior_team_reference | 2026-12-15 |
 | 2026-12-16 MIA MEM MEM | Jerome, Ty | Ty Jerome | 1629660 | unique_exact_name_and_prior_team_reference | 2026-12-15 |
 | 2026-12-16 MIA MEM MEM | Lopez, Karim | Karim Lopez | - | prior_roster_missing | - |
+| 2026-12-16 MIA MEM MEM | Post, Quinten | Quinten Post | 1642366 | unique_exact_name_and_prior_team_reference | 2026-12-15 |
 | 2026-12-16 MIA MEM MEM | Saunders, Richie | Richie Saunders | 1643563 | unique_exact_name_and_prior_team_reference | 2026-12-15 |
 | 2026-12-16 NYK NOP NYK | Clarkson, Jordan | Jordan Clarkson | 203903 | unique_exact_name_and_prior_team_reference | 2026-12-15 |
 | 2026-12-16 NYK NOP NYK | Diawara, Mohamed | Mohamed Diawara | 1642885 | unique_exact_name_and_prior_team_reference | 2026-12-15 |
