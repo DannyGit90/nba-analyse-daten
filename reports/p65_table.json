@@ -1,8 +1,8 @@
 {
-  "generated_at_utc": "2026-12-17T06:14:42.038136+00:00",
+  "generated_at_utc": "2026-12-17T18:05:21.417133+00:00",
   "protocol": "season-prior10-paper-v1",
   "schema": "p65-table-v1",
-  "created_at_utc": "2026-12-17T06:15:31.518628+00:00",
+  "created_at_utc": "2026-12-17T18:05:55.737248+00:00",
   "betting_release": false,
   "recommendation": null,
   "threshold": 0.65,
@@ -13,10 +13,10 @@
     "offers_not_computed": 0,
     "selections_at_or_above_threshold": 3,
     "highest_computed_p": {
-      "p": 0.6983993260320135,
+      "p": 0.7118786857624263,
       "game": "DAL@PHI",
       "market": "spread",
-      "selection": "DAL +7.5"
+      "selection": "DAL +8.5"
     }
   },
   "rows": [
@@ -26,44 +26,20 @@
       "started": false,
       "game": "DAL bei PHI",
       "market": "spread",
-      "selection": "DAL +7.5",
-      "line": 7.5,
-      "p_paper": 0.6983993260320135,
+      "selection": "DAL +8.5",
+      "line": 8.5,
+      "p_paper": 0.7118786857624263,
       "p_consistent": true,
-      "best_odds": 1.970873786407767,
+      "best_odds": 1.8928571428571428,
       "best_bookmakers": [
         "DraftKings"
       ],
       "providers": 1,
-      "odds_needed_ev_above_zero": 1.4318455971049457,
-      "odds_needed_ev_target": 1.4748009650180942,
-      "odds_minus_needed": 0.5390281893028213,
-      "ev_at_best_odds": 0.3764569241213469,
-      "price_age_minutes_max": 0.6701036499999999,
-      "price_time_known": false,
-      "rules_verified": false,
-      "integer_line": false
-    },
-    {
-      "game_id": "0022600383",
-      "start_berlin": "18.12. 03:00",
-      "started": false,
-      "game": "ATL bei DEN",
-      "market": "spread",
-      "selection": "ATL +5.5",
-      "line": 5.5,
-      "p_paper": 0.6967144060657119,
-      "p_consistent": true,
-      "best_odds": 1.8771929824561404,
-      "best_bookmakers": [
-        "DraftKings"
-      ],
-      "providers": 1,
-      "odds_needed_ev_above_zero": 1.4353083434099154,
-      "odds_needed_ev_target": 1.478367593712213,
-      "odds_minus_needed": 0.441884639046225,
-      "ev_at_best_odds": 0.30786739384265216,
-      "price_age_minutes_max": 0.6701036499999999,
+      "odds_needed_ev_above_zero": 1.4047337278106509,
+      "odds_needed_ev_target": 1.4468757396449705,
+      "odds_minus_needed": 0.4881234150464919,
+      "ev_at_best_odds": 0.34748465519316407,
+      "price_age_minutes_max": 0.3470001166666667,
       "price_time_known": false,
       "rules_verified": false,
       "integer_line": false
@@ -78,16 +54,40 @@
       "line": 233.5,
       "p_paper": 0.6756529064869419,
       "p_consistent": true,
-      "best_odds": 1.9345794392523366,
+      "best_odds": 1.9523809523809523,
       "best_bookmakers": [
         "DraftKings"
       ],
       "providers": 1,
       "odds_needed_ev_above_zero": 1.4800498753117206,
       "odds_needed_ev_target": 1.5244513715710724,
-      "odds_minus_needed": 0.45452956394061594,
-      "ev_at_best_odds": 0.3071042209607193,
-      "price_age_minutes_max": 0.6701036499999999,
+      "odds_minus_needed": 0.4723310770692317,
+      "ev_at_best_odds": 0.31913186504593405,
+      "price_age_minutes_max": 0.3470001166666667,
+      "price_time_known": false,
+      "rules_verified": false,
+      "integer_line": false
+    },
+    {
+      "game_id": "0022600383",
+      "start_berlin": "18.12. 03:00",
+      "started": false,
+      "game": "ATL bei DEN",
+      "market": "spread",
+      "selection": "ATL +4.5",
+      "line": 4.5,
+      "p_paper": 0.6689132266217355,
+      "p_consistent": true,
+      "best_odds": 1.8928571428571428,
+      "best_bookmakers": [
+        "DraftKings"
+      ],
+      "providers": 1,
+      "odds_needed_ev_above_zero": 1.4949622166246852,
+      "odds_needed_ev_target": 1.5398110831234257,
+      "odds_minus_needed": 0.3978949262324576,
+      "ev_at_best_odds": 0.26615717896257074,
+      "price_age_minutes_max": 0.3470001166666667,
       "price_time_known": false,
       "rules_verified": false,
       "integer_line": false
