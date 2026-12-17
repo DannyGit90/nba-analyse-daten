@@ -1,6 +1,6 @@
 # Automatischer offizieller Personalstand
 
-Pruefzeit UTC: 2026-12-17T00:13:31.837522+00:00
+Pruefzeit UTC: 2026-12-17T01:11:06.753755+00:00
 Erfassung: captured_raw
 Keine Personalkorrektur, Empfehlung oder Wettfreigabe.
 
@@ -8,8 +8,8 @@ Tagesbericht ergaenzt: True
 
 [Letzter gesicherter Stand, nicht als neuer Abruf zu verstehen](last_good.json)
 
-Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_07_00PM.pdf
-Berichtszeit UTC: 2026-12-17T00:00:00+00:00
+Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_08_00PM.pdf
+Berichtszeit UTC: 2026-12-17T01:00:00+00:00
 
 ## 2026-12-16 CLE@ORL CLE
 Quellenstatus: reported_raw
@@ -739,7 +739,7 @@ Tibia
 Contusion
 Smith,
 Malachi
-Probable
+Available
 G
 League
 -
@@ -946,7 +946,7 @@ Quellenstatus: reported_raw
 
 <pre>Hartenstein,
 Isaiah
-Questionable
+Out
 Injury/Illness
 -
 Low
@@ -1103,7 +1103,7 @@ Two-
 Way
 Kuzma,
 Kyle
-Questionable
+Out
 Injury/Illness
 -
 Right
@@ -1148,7 +1148,7 @@ Two-
 Way
 Sengun,
 Alperen
-Questionable
+Available
 Injury/Illness
 -
 Illness</pre>
@@ -1156,9 +1156,15 @@ Illness</pre>
 ## 2026-12-16 LAL@MIN LAL
 Quellenstatus: reported_raw
 
-<pre>Doncic,
+<pre>Carr,
+Cameron
+Out
+Injury/Illness
+-
+Illness
+Doncic,
 Luka
-Questionable
+Available
 Injury/Illness
 -
 Right
@@ -1192,12 +1198,15 @@ Knee
 Sprain
 Clark,
 Jaylen
-Questionable
+Available
 Injury/Illness
 -
 Right
 Hamstring
 Strain
+
+
+
 DiVincenzo,
 Donte
 Out
@@ -1206,9 +1215,6 @@ Injury/Illness
 Right
 Achilles
 Tendon
-
-
-
 Repair
 /
 Surgery
@@ -1329,6 +1335,9 @@ Injury/Illness
 Right
 Meniscus
 Surgery
+
+
+
 Yang,
 Hansen
 Out

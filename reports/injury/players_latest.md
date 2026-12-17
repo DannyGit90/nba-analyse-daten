@@ -1,11 +1,11 @@
 # Strukturierte Spielerstatus-Daten
 
-Verarbeitungszeit UTC: 2026-12-17T00:13:32.778738+00:00
+Verarbeitungszeit UTC: 2026-12-17T01:11:07.723865+00:00
 Ausfuehrung erfolgreich: True
 Namenskandidaten ohne verifizierte Spieler-ID. Keine Rollenbewertung oder Wettfreigabe.
 
-Quellenzeit UTC: 2026-12-17T00:00:00+00:00
-Datensaetze: 154; ungeklaerte Abschnitte: 1
+Quellenzeit UTC: 2026-12-17T01:00:00+00:00
+Datensaetze: 155; ungeklaerte Abschnitte: 1
 [Vollstaendige Datensaetze und Originaltext](players_latest.json) | [Quellbericht](latest.json)
 
 ## 2026-12-16 CLE ORL CLE
@@ -184,7 +184,7 @@ Offene Parserbefunde: keine
 | Leonard, Kawhi | Out | Injury/Illness -Left Knee Injury Management |
 | McCullar Jr., Kevin | Out | G League -Two-Way |
 | Murray-Boyles, Collin | Out | Injury/Illness -Left Shin / Tibia Contusion |
-| Smith, Malachi | Probable | G League -Two-Way |
+| Smith, Malachi | Available | G League -Two-Way |
 
 ## 2026-12-16 MIA MEM MIA
 Quellenstatus: reported_raw; Parser vollstaendig: True
@@ -248,7 +248,7 @@ Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
-| Hartenstein, Isaiah | Questionable | Injury/Illness -Low Back Spasms |
+| Hartenstein, Isaiah | Out | Injury/Illness -Low Back Spasms |
 | Holmgren, Chet | Out | Injury/Illness -Right Knee/ Injury Recovery |
 | Sorber, Thomas | Out | Injury/Illness -Right Knee Surgery |
 | Wallace, Cason | Out | Injury/Illness -Left Shoulder Surgery |
@@ -287,7 +287,7 @@ Offene Parserbefunde: keine
 | Jakucionis, Kasparas | Out | G League -On Assignment |
 | Jaquez Jr., Jaime | Out | Injury/Illness -Left Ankle Inflammation |
 | Jones, Kam | Out | G League -Two-Way |
-| Kuzma, Kyle | Questionable | Injury/Illness -Right Adductor Injury Management |
+| Kuzma, Kyle | Out | Injury/Illness -Right Adductor Injury Management |
 | Markovic, Bogoljub | Out | G League -On Assignment |
 | Turner, Myles | Out | Injury/Illness -Right MCL Sprain |
 
@@ -299,7 +299,7 @@ Offene Parserbefunde: keine
 |---|---|---|
 | Copeland, Quadir | Out | G League -Two-Way |
 | Phillips, Julian | Out | G League -Two-Way |
-| Sengun, Alperen | Questionable | Injury/Illness -Illness |
+| Sengun, Alperen | Available | Injury/Illness -Illness |
 
 ## 2026-12-16 LAL MIN LAL
 Quellenstatus: reported_raw; Parser vollstaendig: True
@@ -307,7 +307,8 @@ Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
-| Doncic, Luka | Questionable | Injury/Illness -Right Calf Contusion |
+| Carr, Cameron | Out | Injury/Illness -Illness |
+| Doncic, Luka | Available | Injury/Illness -Right Calf Contusion |
 | Grimes, Quentin | Available | Injury/Illness -Right Finger Splint |
 | James, Bronny | Out | Injury/Illness -Illness |
 
@@ -318,7 +319,7 @@ Offene Parserbefunde: keine
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
 | Beringer, Joan | Out | Injury/Illness -Left Knee Sprain |
-| Clark, Jaylen | Questionable | Injury/Illness -Right Hamstring Strain |
+| Clark, Jaylen | Available | Injury/Illness -Right Hamstring Strain |
 | DiVincenzo, Donte | Out | Injury/Illness -Right Achilles Tendon Repair / Surgery |
 | Edwards, Anthony | Out | Injury/Illness -Right Knee Arthroscopy |
 | Hyland, Bones | Questionable | Injury/Illness -Right Shin / Tibia Contusion |

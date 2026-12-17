@@ -1,10 +1,10 @@
 # Spieler-ID-Zuordnungen
 
-Verarbeitungszeit UTC: 2026-12-17T00:13:35.074828+00:00
+Verarbeitungszeit UTC: 2026-12-17T01:11:10.074592+00:00
 Ausfuehrung erfolgreich: True
 Datenbankabgleich, keine sportliche Bewertung und keine Wettfreigabe.
 
-Datensaetze: 154; zugeordnet: 136; offen: 18
+Datensaetze: 155; zugeordnet: 137; offen: 18
 Ungeklaerte Quellabschnitte: 1; nicht eingereicht: 2
 [Quellen und Abgleichdetails](identities_latest.json) | [Spielerstatus](players_latest.md)
 
@@ -135,6 +135,7 @@ Ungeklaerte Quellabschnitte: 1; nicht eingereicht: 2
 | 2026-12-16 MIL HOU HOU | Copeland, Quadir | Quadir Copeland | 1643595 | unique_exact_name_and_prior_team_reference | 2026-12-15 |
 | 2026-12-16 MIL HOU HOU | Phillips, Julian | Julian Phillips | 1641763 | unique_exact_name_and_prior_team_reference | 2026-12-15 |
 | 2026-12-16 MIL HOU HOU | Sengun, Alperen | Alperen Sengun | 1630578 | unique_exact_name_and_prior_team_reference | 2026-12-15 |
+| 2026-12-16 LAL MIN LAL | Carr, Cameron | Cameron Carr | 1643418 | unique_exact_name_and_prior_team_reference | 2026-12-15 |
 | 2026-12-16 LAL MIN LAL | Doncic, Luka | - | - | ambiguous_name | - |
 | 2026-12-16 LAL MIN LAL | Grimes, Quentin | Quentin Grimes | 1629656 | unique_exact_name_and_prior_team_reference | 2026-12-15 |
 | 2026-12-16 LAL MIN LAL | James, Bronny | Bronny James | 1642355 | unique_exact_name_and_prior_team_reference | 2026-12-15 |
