@@ -1,11 +1,11 @@
 # Spieler-ID-Zuordnungen
 
-Verarbeitungszeit UTC: 2026-12-17T20:18:52.381229+00:00
+Verarbeitungszeit UTC: 2026-12-17T20:55:29.381027+00:00
 Ausfuehrung erfolgreich: True
 Datenbankabgleich, keine sportliche Bewertung und keine Wettfreigabe.
 
-Datensaetze: 48; zugeordnet: 42; offen: 6
-Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 22
+Datensaetze: 55; zugeordnet: 48; offen: 7
+Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 21
 [Quellen und Abgleichdetails](identities_latest.json) | [Spielerstatus](players_latest.md)
 
 | Spieltag ET / Partie / Team | Namenskandidat | Datenbankname | Spieler-ID (DB) | Abgleichstatus | Kaderdatum |
@@ -58,6 +58,13 @@ Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 22
 | 2026-12-18 CHI SAS CHI | Sellers, Jaylin | Jaylin Sellers | 1643637 | unique_exact_name_and_prior_team_reference | 2026-12-16 |
 | 2026-12-18 CHI SAS CHI | Swain, Dailyn | Dailyn Swain | 1643517 | unique_exact_name_and_prior_team_reference | 2026-12-16 |
 | 2026-12-18 CHI SAS CHI | Wilson, Caleb | Caleb Wilson | 1643410 | unique_exact_name_and_prior_team_reference | 2026-12-16 |
+| 2026-12-18 SAC NOP NOP | Dia, Malik | Malik Dia | 1643738 | unique_exact_name_and_prior_team_reference | 2026-12-16 |
+| 2026-12-18 SAC NOP NOP | Johnson, AJ | AJ Johnson | 1642358 | unique_exact_name_and_prior_team_reference | 2026-12-16 |
+| 2026-12-18 SAC NOP NOP | Mathurin, Bennedict | Bennedict Mathurin | 1631097 | unique_exact_name_and_prior_team_reference | 2026-12-16 |
+| 2026-12-18 SAC NOP NOP | Matkovic, Karlo | - | - | name_not_found | - |
+| 2026-12-18 SAC NOP NOP | McGowens, Bryce | Bryce McGowens | 1631121 | unique_exact_name_and_prior_team_reference | 2026-12-16 |
+| 2026-12-18 SAC NOP NOP | Pierre Jr., Jaron | Jaron Pierre Jr. | 1643555 | unique_exact_name_and_prior_team_reference | 2026-12-16 |
+| 2026-12-18 SAC NOP NOP | Reese, Julian | Julian Reese | 1642882 | unique_exact_name_and_prior_team_reference | 2026-12-16 |
 
 Only named source records are matched, not all roster players. Missing source entries do not mean healthy.
 Database matches use the exact policy from 5a and earlier dated team references; not independent identity-registry or historical publication verification.
