@@ -1,6 +1,6 @@
 # Automatischer offizieller Personalstand
 
-Pruefzeit UTC: 2026-12-17T22:48:10.406618+00:00
+Pruefzeit UTC: 2026-12-17T23:14:26.269655+00:00
 Erfassung: captured_raw
 Keine Personalkorrektur, Empfehlung oder Wettfreigabe.
 
@@ -8,8 +8,8 @@ Tagesbericht ergaenzt: True
 
 [Letzter gesicherter Stand, nicht als neuer Abruf zu verstehen](last_good.json)
 
-Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-17_05_45PM.pdf
-Berichtszeit UTC: 2026-12-17T22:45:00+00:00
+Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-17_06_00PM.pdf
+Berichtszeit UTC: 2026-12-17T23:00:00+00:00
 
 ## 2026-12-17 DAL@PHI DAL
 Quellenstatus: reported_raw
@@ -991,9 +991,40 @@ Metacarpal
 Fracture</pre>
 
 ## 2026-12-18 CHI@SAS SAS
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Brown,
+Maliq
+Out
+G
+League
+-
+Two-
+Way
+Fox,
+De&#x27;Aaron
+Out
+Injury/Illness
+-
+Right
+Hamstring
+Strain
+Johnson,
+Keldon
+Out
+Injury/Illness
+-
+Right
+Hamstring
+Strain
+Quaintance,
+Jayden
+Out
+Injury/Illness
+-
+Right
+Knee
+Surgery</pre>
 
 ## 2026-12-18 HOU@MEM HOU
 Quellenstatus: reported_raw
@@ -1014,6 +1045,9 @@ League
 -
 Two-
 Way
+
+
+
 Phillips,
 Julian
 Out
@@ -1032,9 +1066,58 @@ On
 Assignment</pre>
 
 ## 2026-12-18 HOU@MEM MEM
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Boozer,
+Cameron
+Out
+Injury/Illness
+-
+Right
+Medial
+Ankle
+Sprain
+Jackson,
+GG
+Out
+Injury/Illness
+-
+Left
+5th
+Metatarsal
+Fracture
+Jerome,
+Ty
+Out
+Injury/Illness
+-
+Right
+Hamstring
+Strain
+Lopez,
+Karim
+Out
+Injury/Illness
+-
+Right
+Hamstring
+Strain
+Post,
+Quinten
+Doubtful
+Injury/Illness
+-
+Left
+Ankle
+Sprain
+Saunders,
+Richie
+Out
+Injury/Illness
+-
+Right
+Knee
+Surgery</pre>
 
 ## 2026-12-18 LAC@MIA LAC
 Quellenstatus: reported_raw
@@ -1083,19 +1166,136 @@ Ankle
 Sprain</pre>
 
 ## 2026-12-18 LAL@MIN LAL
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Doncic,
+Luka
+Questionable
+Injury/Illness
+-
+Right
+Calf
+Contusion
+Grimes,
+Quentin
+Available
+Injury/Illness
+-
+Right
+Finger
+Splint
+James,
+Bronny
+Out
+Injury/Illness
+-
+Illness</pre>
 
 ## 2026-12-18 LAL@MIN MIN
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Beringer,
+Joan
+Out
+Injury/Illness
+-
+Left
+Knee
+Sprain
+
+
+
+DiVincenzo,
+Donte
+Out
+Injury/Illness
+-
+Right
+Achilles
+Tendon
+Repair
+/
+Surgery
+Edwards,
+Anthony
+Out
+Injury/Illness
+-
+Right
+Knee
+Arthroscopy
+Evans,
+Isaiah
+Out
+G
+League
+-
+On
+Assignment
+Hyland,
+Bones
+Questionable
+Injury/Illness
+-
+Right
+Ankle
+Sprain
+Kuminga,
+Jonathan
+Questionable
+Injury/Illness
+-
+Right
+Foot
+Inflammation
+/
+Soreness
+Shannon
+Jr,
+Terrence
+Questionable
+Injury/Illness
+-
+Left
+Wrist
+Contusion</pre>
 
 ## 2026-12-18 PHX@MIL PHX
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Gillespie,
+Collin
+Out
+Injury/Illness
+-
+Right
+Ankle
+Sprain
+Kennard,
+Luke
+Questionable
+Injury/Illness
+-
+Cervical
+Thoracic
+Sprain
+Peat,
+Koa
+Out
+Injury/Illness
+-
+Left
+Ankle
+Boney
+Edema
+Williams,
+Mark
+Out
+Injury/Illness
+-
+Left
+Shoulder
+Surgery</pre>
 
 ## 2026-12-18 PHX@MIL MIL
 Quellenstatus: reported_raw
@@ -1142,6 +1342,9 @@ League
 -
 On
 Assignment
+
+
+
 Ryan,
 Cormac
 Out
@@ -1178,9 +1381,6 @@ League
 -
 Two-
 Way
-
-
-
 Murray,
 Keegan
 Out

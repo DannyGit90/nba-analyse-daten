@@ -1,11 +1,11 @@
 # Strukturierte Spielerstatus-Daten
 
-Verarbeitungszeit UTC: 2026-12-17T22:48:11.366928+00:00
+Verarbeitungszeit UTC: 2026-12-17T23:14:27.260691+00:00
 Ausfuehrung erfolgreich: True
 Namenskandidaten ohne verifizierte Spieler-ID. Keine Rollenbewertung oder Wettfreigabe.
 
-Quellenzeit UTC: 2026-12-17T22:45:00+00:00
-Datensaetze: 136; ungeklaerte Abschnitte: 0
+Quellenzeit UTC: 2026-12-17T23:00:00+00:00
+Datensaetze: 160; ungeklaerte Abschnitte: 0
 [Vollstaendige Datensaetze und Originaltext](players_latest.json) | [Quellbericht](latest.json)
 
 ## 2026-12-17 DAL PHI DAL
@@ -250,11 +250,15 @@ Offene Parserbefunde: keine
 | Wilson, Caleb | Out | Injury/Illness -Right Metacarpal Fracture |
 
 ## 2026-12-18 CHI SAS SAS
-Quellenstatus: not_submitted; Parser vollstaendig: True
+Quellenstatus: reported_raw; Parser vollstaendig: True
 Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Brown, Maliq | Out | G League -Two-Way |
+| Fox, De&#x27;Aaron | Out | Injury/Illness -Right Hamstring Strain |
+| Johnson, Keldon | Out | Injury/Illness -Right Hamstring Strain |
+| Quaintance, Jayden | Out | Injury/Illness -Right Knee Surgery |
 
 ## 2026-12-18 HOU MEM HOU
 Quellenstatus: reported_raw; Parser vollstaendig: True
@@ -268,11 +272,17 @@ Offene Parserbefunde: keine
 | Thornton, Bruce | Out | G League -On Assignment |
 
 ## 2026-12-18 HOU MEM MEM
-Quellenstatus: not_submitted; Parser vollstaendig: True
+Quellenstatus: reported_raw; Parser vollstaendig: True
 Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Boozer, Cameron | Out | Injury/Illness -Right Medial Ankle Sprain |
+| Jackson, GG | Out | Injury/Illness -Left 5th Metatarsal Fracture |
+| Jerome, Ty | Out | Injury/Illness -Right Hamstring Strain |
+| Lopez, Karim | Out | Injury/Illness -Right Hamstring Strain |
+| Post, Quinten | Doubtful | Injury/Illness -Left Ankle Sprain |
+| Saunders, Richie | Out | Injury/Illness -Right Knee Surgery |
 
 ## 2026-12-18 LAC MIA LAC
 Quellenstatus: reported_raw; Parser vollstaendig: True
@@ -294,25 +304,39 @@ Offene Parserbefunde: keine
 | Larsson, Pelle | Available | Injury/Illness -Left Ankle Sprain |
 
 ## 2026-12-18 LAL MIN LAL
-Quellenstatus: not_submitted; Parser vollstaendig: True
+Quellenstatus: reported_raw; Parser vollstaendig: True
 Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Doncic, Luka | Questionable | Injury/Illness -Right Calf Contusion |
+| Grimes, Quentin | Available | Injury/Illness -Right Finger Splint |
+| James, Bronny | Out | Injury/Illness -Illness |
 
 ## 2026-12-18 LAL MIN MIN
-Quellenstatus: not_submitted; Parser vollstaendig: True
+Quellenstatus: reported_raw; Parser vollstaendig: True
 Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Beringer, Joan | Out | Injury/Illness -Left Knee Sprain |
+| DiVincenzo, Donte | Out | Injury/Illness -Right Achilles Tendon Repair / Surgery |
+| Edwards, Anthony | Out | Injury/Illness -Right Knee Arthroscopy |
+| Evans, Isaiah | Out | G League -On Assignment |
+| Hyland, Bones | Questionable | Injury/Illness -Right Ankle Sprain |
+| Kuminga, Jonathan | Questionable | Injury/Illness -Right Foot Inflammation / Soreness |
+| Shannon Jr, Terrence | Questionable | Injury/Illness -Left Wrist Contusion |
 
 ## 2026-12-18 PHX MIL PHX
-Quellenstatus: not_submitted; Parser vollstaendig: True
+Quellenstatus: reported_raw; Parser vollstaendig: True
 Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Gillespie, Collin | Out | Injury/Illness -Right Ankle Sprain |
+| Kennard, Luke | Questionable | Injury/Illness -Cervical Thoracic Sprain |
+| Peat, Koa | Out | Injury/Illness -Left Ankle Boney Edema |
+| Williams, Mark | Out | Injury/Illness -Left Shoulder Surgery |
 
 ## 2026-12-18 PHX MIL MIL
 Quellenstatus: reported_raw; Parser vollstaendig: True

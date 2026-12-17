@@ -1,11 +1,11 @@
 # Spieler-ID-Zuordnungen
 
-Verarbeitungszeit UTC: 2026-12-17T22:48:13.521648+00:00
+Verarbeitungszeit UTC: 2026-12-17T23:14:29.498714+00:00
 Ausfuehrung erfolgreich: True
 Datenbankabgleich, keine sportliche Bewertung und keine Wettfreigabe.
 
-Datensaetze: 136; zugeordnet: 122; offen: 14
-Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 5
+Datensaetze: 160; zugeordnet: 144; offen: 16
+Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 0
 [Quellen und Abgleichdetails](identities_latest.json) | [Spielerstatus](players_latest.md)
 
 | Spieltag ET / Partie / Team | Namenskandidat | Datenbankname | Spieler-ID (DB) | Abgleichstatus | Kaderdatum |
@@ -118,15 +118,39 @@ Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 5
 | 2026-12-18 CHI SAS CHI | Sellers, Jaylin | Jaylin Sellers | 1643637 | unique_exact_name_and_prior_team_reference | 2026-12-16 |
 | 2026-12-18 CHI SAS CHI | Swain, Dailyn | Dailyn Swain | 1643517 | unique_exact_name_and_prior_team_reference | 2026-12-16 |
 | 2026-12-18 CHI SAS CHI | Wilson, Caleb | Caleb Wilson | 1643410 | unique_exact_name_and_prior_team_reference | 2026-12-16 |
+| 2026-12-18 CHI SAS SAS | Brown, Maliq | Maliq Brown | 1643576 | unique_exact_name_and_prior_team_reference | 2026-12-16 |
+| 2026-12-18 CHI SAS SAS | Fox, De&#x27;Aaron | De&#x27;Aaron Fox | 1628368 | unique_exact_name_and_prior_team_reference | 2026-12-16 |
+| 2026-12-18 CHI SAS SAS | Johnson, Keldon | Keldon Johnson | 1629640 | unique_exact_name_and_prior_team_reference | 2026-12-16 |
+| 2026-12-18 CHI SAS SAS | Quaintance, Jayden | Jayden Quaintance | 1643519 | unique_exact_name_and_prior_team_reference | 2026-12-16 |
 | 2026-12-18 HOU MEM HOU | Adams, Steven | Steven Adams | 203500 | unique_exact_name_and_prior_team_reference | 2026-12-16 |
 | 2026-12-18 HOU MEM HOU | Copeland, Quadir | Quadir Copeland | 1643595 | unique_exact_name_and_prior_team_reference | 2026-12-16 |
 | 2026-12-18 HOU MEM HOU | Phillips, Julian | Julian Phillips | 1641763 | unique_exact_name_and_prior_team_reference | 2026-12-16 |
 | 2026-12-18 HOU MEM HOU | Thornton, Bruce | Bruce Thornton | 1643570 | unique_exact_name_and_prior_team_reference | 2026-12-16 |
+| 2026-12-18 HOU MEM MEM | Boozer, Cameron | Cameron Boozer | 1643409 | unique_exact_name_and_prior_team_reference | 2026-12-16 |
+| 2026-12-18 HOU MEM MEM | Jackson, GG | GG Jackson | 1641713 | unique_exact_name_and_prior_team_reference | 2026-12-16 |
+| 2026-12-18 HOU MEM MEM | Jerome, Ty | Ty Jerome | 1629660 | unique_exact_name_and_prior_team_reference | 2026-12-16 |
+| 2026-12-18 HOU MEM MEM | Lopez, Karim | Karim Lopez | - | prior_roster_missing | - |
+| 2026-12-18 HOU MEM MEM | Post, Quinten | Quinten Post | 1642366 | unique_exact_name_and_prior_team_reference | 2026-12-16 |
+| 2026-12-18 HOU MEM MEM | Saunders, Richie | Richie Saunders | 1643563 | unique_exact_name_and_prior_team_reference | 2026-12-16 |
 | 2026-12-18 LAC MIA LAC | Beal, Bradley | Bradley Beal | 203078 | unique_exact_name_and_prior_team_reference | 2026-12-16 |
 | 2026-12-18 LAC MIA LAC | Gordon, Aaron | Aaron Gordon | - | roster_team_conflict | 2026-12-16 |
 | 2026-12-18 LAC MIA LAC | Miller, Jordan | Jordan Miller | 1641757 | unique_exact_name_and_prior_team_reference | 2026-12-16 |
 | 2026-12-18 LAC MIA LAC | Nnaji, Zeke | Zeke Nnaji | - | roster_team_conflict | 2026-12-16 |
 | 2026-12-18 LAC MIA MIA | Larsson, Pelle | Pelle Larsson | 1641796 | unique_exact_name_and_prior_team_reference | 2026-12-16 |
+| 2026-12-18 LAL MIN LAL | Doncic, Luka | - | - | ambiguous_name | - |
+| 2026-12-18 LAL MIN LAL | Grimes, Quentin | Quentin Grimes | 1629656 | unique_exact_name_and_prior_team_reference | 2026-12-16 |
+| 2026-12-18 LAL MIN LAL | James, Bronny | Bronny James | 1642355 | unique_exact_name_and_prior_team_reference | 2026-12-16 |
+| 2026-12-18 LAL MIN MIN | Beringer, Joan | Joan Beringer | 1642866 | unique_exact_name_and_prior_team_reference | 2026-12-16 |
+| 2026-12-18 LAL MIN MIN | DiVincenzo, Donte | Donte DiVincenzo | 1628978 | unique_exact_name_and_prior_team_reference | 2026-12-16 |
+| 2026-12-18 LAL MIN MIN | Edwards, Anthony | Anthony Edwards | 1630162 | unique_exact_name_and_prior_team_reference | 2026-12-16 |
+| 2026-12-18 LAL MIN MIN | Evans, Isaiah | Isaiah Evans | 1642912 | unique_exact_name_and_prior_team_reference | 2026-12-16 |
+| 2026-12-18 LAL MIN MIN | Hyland, Bones | Bones Hyland | 1630538 | unique_exact_name_and_prior_team_reference | 2026-12-16 |
+| 2026-12-18 LAL MIN MIN | Kuminga, Jonathan | Jonathan Kuminga | 1630228 | unique_exact_name_and_prior_team_reference | 2026-12-16 |
+| 2026-12-18 LAL MIN MIN | Shannon Jr, Terrence | Terrence Shannon Jr | 1630545 | unique_exact_name_and_prior_team_reference | 2026-12-16 |
+| 2026-12-18 PHX MIL PHX | Gillespie, Collin | Collin Gillespie | 1631221 | unique_exact_name_and_prior_team_reference | 2026-12-16 |
+| 2026-12-18 PHX MIL PHX | Kennard, Luke | Luke Kennard | 1628379 | unique_exact_name_and_prior_team_reference | 2026-12-16 |
+| 2026-12-18 PHX MIL PHX | Peat, Koa | Koa Peat | 1643520 | unique_exact_name_and_prior_team_reference | 2026-12-16 |
+| 2026-12-18 PHX MIL PHX | Williams, Mark | Mark Williams | 1631109 | unique_exact_name_and_prior_team_reference | 2026-12-16 |
 | 2026-12-18 PHX MIL MIL | Ament, Nate | Nate Ament | 1643417 | unique_exact_name_and_prior_team_reference | 2026-12-16 |
 | 2026-12-18 PHX MIL MIL | Jaquez Jr., Jaime | Jaime Jaquez Jr. | 1631170 | unique_exact_name_and_prior_team_reference | 2026-12-16 |
 | 2026-12-18 PHX MIL MIL | Jones, Kam | Kam Jones | 1642880 | unique_exact_name_and_prior_team_reference | 2026-12-16 |
