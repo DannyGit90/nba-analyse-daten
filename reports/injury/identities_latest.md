@@ -1,15 +1,23 @@
 # Spieler-ID-Zuordnungen
 
-Verarbeitungszeit UTC: 2026-12-17T17:46:06.735787+00:00
+Verarbeitungszeit UTC: 2026-12-17T18:16:36.095868+00:00
 Ausfuehrung erfolgreich: True
 Datenbankabgleich, keine sportliche Bewertung und keine Wettfreigabe.
 
-Datensaetze: 20; zugeordnet: 19; offen: 1
-Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 26
+Datensaetze: 33; zugeordnet: 31; offen: 2
+Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 24
 [Quellen und Abgleichdetails](identities_latest.json) | [Spielerstatus](players_latest.md)
 
 | Spieltag ET / Partie / Team | Namenskandidat | Datenbankname | Spieler-ID (DB) | Abgleichstatus | Kaderdatum |
 |---|---|---|---|---|---|
+| 2026-12-17 DAL PHI DAL | Biberovic, Tarik | - | - | name_not_found | - |
+| 2026-12-17 DAL PHI DAL | de Larrea, Sergio | Sergio de Larrea | 1643547 | unique_exact_name_and_prior_team_reference | 2026-12-16 |
+| 2026-12-17 DAL PHI DAL | Howard, Jett | Jett Howard | 1641724 | unique_exact_name_and_prior_team_reference | 2026-12-16 |
+| 2026-12-17 DAL PHI DAL | Irving, Kyrie | Kyrie Irving | 202681 | unique_exact_name_and_prior_team_reference | 2026-12-16 |
+| 2026-12-17 DAL PHI DAL | Lawal, Tobi | Tobi Lawal | 1643588 | unique_exact_name_and_prior_team_reference | 2026-12-16 |
+| 2026-12-17 DAL PHI DAL | Lively II, Dereck | Dereck Lively II | 1641726 | unique_exact_name_and_prior_team_reference | 2026-12-16 |
+| 2026-12-17 DAL PHI DAL | Martin, Caleb | Caleb Martin | 1628997 | unique_exact_name_and_prior_team_reference | 2026-12-16 |
+| 2026-12-17 DAL PHI DAL | Washington, P.J. | P.J. Washington | 1629023 | unique_exact_name_and_prior_team_reference | 2026-12-16 |
 | 2026-12-17 DAL PHI PHI | Brown, Jaylen | Jaylen Brown | 1627759 | unique_exact_name_and_prior_team_reference | 2026-12-16 |
 | 2026-12-17 DAL PHI PHI | Hukporti, Ariel | Ariel Hukporti | 1630574 | unique_exact_name_and_prior_team_reference | 2026-12-16 |
 | 2026-12-17 DAL PHI PHI | Philon Jr., Labaron | Labaron Philon Jr. | 1642889 | unique_exact_name_and_prior_team_reference | 2026-12-16 |
@@ -20,6 +28,11 @@ Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 26
 | 2026-12-17 POR IND POR | Lillard, Damian | Damian Lillard | 203081 | unique_exact_name_and_prior_team_reference | 2026-12-16 |
 | 2026-12-17 POR IND POR | Sharpe, Shaedon | Shaedon Sharpe | 1631101 | unique_exact_name_and_prior_team_reference | 2026-12-16 |
 | 2026-12-17 POR IND POR | Yang, Hansen | - | - | name_not_found | - |
+| 2026-12-17 POR IND IND | Furphy, Johnny | Johnny Furphy | 1642277 | unique_exact_name_and_prior_team_reference | 2026-12-16 |
+| 2026-12-17 POR IND IND | Haliburton, Tyrese | Tyrese Haliburton | 1630169 | unique_exact_name_and_prior_team_reference | 2026-12-16 |
+| 2026-12-17 POR IND IND | Jackson, Quenton | Quenton Jackson | 1631245 | unique_exact_name_and_prior_team_reference | 2026-12-16 |
+| 2026-12-17 POR IND IND | McConnell, T.J. | T.J. McConnell | 204456 | unique_exact_name_and_prior_team_reference | 2026-12-16 |
+| 2026-12-17 POR IND IND | Sheppard, Ben | Ben Sheppard | 1641767 | unique_exact_name_and_prior_team_reference | 2026-12-16 |
 | 2026-12-17 ATL DEN ATL | Castro, Rafael | Rafael Castro | 1643572 | unique_exact_name_and_prior_team_reference | 2026-12-16 |
 | 2026-12-17 ATL DEN ATL | Gueye, Mouhamed | Mouhamed Gueye | 1631243 | unique_exact_name_and_prior_team_reference | 2026-12-16 |
 | 2026-12-17 ATL DEN ATL | Johnson, Jalen | Jalen Johnson | 1630552 | unique_exact_name_and_prior_team_reference | 2026-12-16 |
