@@ -1,11 +1,11 @@
 # Strukturierte Spielerstatus-Daten
 
-Verarbeitungszeit UTC: 2026-12-16T23:43:06.000457+00:00
+Verarbeitungszeit UTC: 2026-12-17T00:13:32.778738+00:00
 Ausfuehrung erfolgreich: True
 Namenskandidaten ohne verifizierte Spieler-ID. Keine Rollenbewertung oder Wettfreigabe.
 
-Quellenzeit UTC: 2026-12-16T23:30:00+00:00
-Datensaetze: 143; ungeklaerte Abschnitte: 1
+Quellenzeit UTC: 2026-12-17T00:00:00+00:00
+Datensaetze: 154; ungeklaerte Abschnitte: 1
 [Vollstaendige Datensaetze und Originaltext](players_latest.json) | [Quellbericht](latest.json)
 
 ## 2026-12-16 CLE ORL CLE
@@ -124,6 +124,7 @@ Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| George, Paul | Out | Injury/Illness -Left Knee Stiffness |
 | Mitchell, Dillon | Out | G League -Two-Way |
 | Pritchard, Payton | Available | Personal Reasons |
 | White, Derrick | Out | Rest |
@@ -164,12 +165,12 @@ Offene Parserbefunde: keine
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
 | Fox, De&#x27;Aaron | Out | Injury/Illness -Right Hamstring Strain |
-| Harper, Dylan | Questionable | Injury/Illness -Right Ankle Sprain |
+| Harper, Dylan | Available | - |
 | Harris, Tobias | Out | Injury/Illness -Left Calf Injury Management |
 | Johnson, Keldon | Out | Injury/Illness -Right Hamstring Strain |
 | Kornet, Luke | Out | Personal Reasons |
 | Quaintance, Jayden | Out | Injury/Illness -Right Knee Surgery |
-| Wembanyama, Victor | Questionable | Injury/Illness -Right Glute Contusion |
+| Wembanyama, Victor | Available | - |
 
 ## 2026-12-16 SAS TOR TOR
 Quellenstatus: reported_raw; Parser vollstaendig: True
@@ -204,7 +205,7 @@ Offene Parserbefunde: keine
 | Jackson, GG | Out | Injury/Illness -Left 5th Metatarsal Fracture |
 | Jerome, Ty | Out | Injury/Illness -Right Hamstring Strain |
 | Lopez, Karim | Out | Injury/Illness -Right Hamstring Strain |
-| Post, Quinten | Questionable | Injury/Illness -Left Ankle Sprain |
+| Post, Quinten | Out | Injury/Illness -Left Ankle Sprain |
 | Saunders, Richie | Out | Injury/Illness -Right Knee Surgery |
 
 ## 2026-12-16 NYK NOP NYK
@@ -362,18 +363,28 @@ Offene Parserbefunde: keine
 |---|---|---|
 
 ## 2026-12-17 ATL DEN ATL
-Quellenstatus: not_submitted; Parser vollstaendig: True
+Quellenstatus: reported_raw; Parser vollstaendig: True
 Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Castro, Rafael | Doubtful | G League -Two-Way |
+| Gueye, Mouhamed | Out | Injury/Illness -Left Foot Fracture |
+| Johnson, Jalen | Out | Injury/Illness -Left Ankle Sprain |
+| McCollum, CJ | Out | Injury/Illness -Left Calf Strain |
+| Newell, Asa | Out | Injury/Illness -Left Great toe surgery |
+| Veesaar, Henri | Out | Injury/Illness -Right ACL Repair / Surgery |
 
 ## 2026-12-17 ATL DEN DEN
-Quellenstatus: not_submitted; Parser vollstaendig: True
+Quellenstatus: reported_raw; Parser vollstaendig: True
 Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Holmes II, DaRon | Out | G League -On Assignment |
+| Hopkins, Bryce | Out | G League -Two-Way |
+| Jones, Spencer | Out | Injury/Illness -Left Thumb Sprain |
+| Whitmore, Cam | Out | G League -Two-Way |
 ## Spieler-ID-Abgleich
 
 [Zuordnungsbericht](identities_latest.md) | [Abgleichdaten](identities_latest.json)

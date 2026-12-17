@@ -1,11 +1,11 @@
 # Spieler-ID-Zuordnungen
 
-Verarbeitungszeit UTC: 2026-12-16T23:43:08.032237+00:00
+Verarbeitungszeit UTC: 2026-12-17T00:13:35.074828+00:00
 Ausfuehrung erfolgreich: True
 Datenbankabgleich, keine sportliche Bewertung und keine Wettfreigabe.
 
-Datensaetze: 143; zugeordnet: 125; offen: 18
-Ungeklaerte Quellabschnitte: 1; nicht eingereicht: 4
+Datensaetze: 154; zugeordnet: 136; offen: 18
+Ungeklaerte Quellabschnitte: 1; nicht eingereicht: 2
 [Quellen und Abgleichdetails](identities_latest.json) | [Spielerstatus](players_latest.md)
 
 | Spieltag ET / Partie / Team | Namenskandidat | Datenbankname | Spieler-ID (DB) | Abgleichstatus | Kaderdatum |
@@ -57,6 +57,7 @@ Ungeklaerte Quellabschnitte: 1; nicht eingereicht: 4
 | 2026-12-16 WAS BOS WAS | Sarr, Alex | Alex Sarr | 1642259 | unique_exact_name_and_prior_team_reference | 2026-12-15 |
 | 2026-12-16 WAS BOS WAS | Vukcevic, Tristan | - | - | name_not_found | - |
 | 2026-12-16 WAS BOS WAS | Watkins, Jamir | Jamir Watkins | 1642364 | unique_exact_name_and_prior_team_reference | 2026-12-15 |
+| 2026-12-16 WAS BOS BOS | George, Paul | Paul George | 202331 | unique_exact_name_and_prior_team_reference | 2026-12-15 |
 | 2026-12-16 WAS BOS BOS | Mitchell, Dillon | Dillon Mitchell | 1641759 | unique_exact_name_and_prior_team_reference | 2026-12-15 |
 | 2026-12-16 WAS BOS BOS | Pritchard, Payton | Payton Pritchard | 1630202 | unique_exact_name_and_prior_team_reference | 2026-12-15 |
 | 2026-12-16 WAS BOS BOS | White, Derrick | Derrick White | 1628401 | unique_exact_name_and_prior_team_reference | 2026-12-15 |
@@ -153,6 +154,16 @@ Ungeklaerte Quellabschnitte: 1; nicht eingereicht: 4
 | 2026-12-17 POR IND POR | Lillard, Damian | Damian Lillard | 203081 | unique_exact_name_and_prior_team_reference | 2026-12-15 |
 | 2026-12-17 POR IND POR | Sharpe, Shaedon | Shaedon Sharpe | 1631101 | unique_exact_name_and_prior_team_reference | 2026-12-15 |
 | 2026-12-17 POR IND POR | Yang, Hansen | - | - | name_not_found | - |
+| 2026-12-17 ATL DEN ATL | Castro, Rafael | Rafael Castro | 1643572 | unique_exact_name_and_prior_team_reference | 2026-12-15 |
+| 2026-12-17 ATL DEN ATL | Gueye, Mouhamed | Mouhamed Gueye | 1631243 | unique_exact_name_and_prior_team_reference | 2026-12-15 |
+| 2026-12-17 ATL DEN ATL | Johnson, Jalen | Jalen Johnson | 1630552 | unique_exact_name_and_prior_team_reference | 2026-12-15 |
+| 2026-12-17 ATL DEN ATL | McCollum, CJ | CJ McCollum | 203468 | unique_exact_name_and_prior_team_reference | 2026-12-15 |
+| 2026-12-17 ATL DEN ATL | Newell, Asa | Asa Newell | 1642854 | unique_exact_name_and_prior_team_reference | 2026-12-15 |
+| 2026-12-17 ATL DEN ATL | Veesaar, Henri | Henri Veesaar | 1643539 | unique_exact_name_and_prior_team_reference | 2026-12-15 |
+| 2026-12-17 ATL DEN DEN | Holmes II, DaRon | DaRon Holmes II | 1641747 | unique_exact_name_and_prior_team_reference | 2026-12-15 |
+| 2026-12-17 ATL DEN DEN | Hopkins, Bryce | Bryce Hopkins | 1643624 | unique_exact_name_and_prior_team_reference | 2026-12-15 |
+| 2026-12-17 ATL DEN DEN | Jones, Spencer | Spencer Jones | 1642461 | unique_exact_name_and_prior_team_reference | 2026-12-15 |
+| 2026-12-17 ATL DEN DEN | Whitmore, Cam | Cam Whitmore | 1641715 | unique_exact_name_and_prior_team_reference | 2026-12-15 |
 
 Only named source records are matched, not all roster players. Missing source entries do not mean healthy.
 Database matches use the exact policy from 5a and earlier dated team references; not independent identity-registry or historical publication verification.

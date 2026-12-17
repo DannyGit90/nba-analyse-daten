@@ -1,6 +1,6 @@
 # Automatischer offizieller Personalstand
 
-Pruefzeit UTC: 2026-12-16T23:43:05.224926+00:00
+Pruefzeit UTC: 2026-12-17T00:13:31.837522+00:00
 Erfassung: captured_raw
 Keine Personalkorrektur, Empfehlung oder Wettfreigabe.
 
@@ -8,8 +8,8 @@ Tagesbericht ergaenzt: True
 
 [Letzter gesicherter Stand, nicht als neuer Abruf zu verstehen](last_good.json)
 
-Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_06_30PM.pdf
-Berichtszeit UTC: 2026-12-16T23:30:00+00:00
+Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_07_00PM.pdf
+Berichtszeit UTC: 2026-12-17T00:00:00+00:00
 
 ## 2026-12-16 CLE@ORL CLE
 Quellenstatus: reported_raw
@@ -469,7 +469,15 @@ Surgery</pre>
 ## 2026-12-16 WAS@BOS BOS
 Quellenstatus: reported_raw
 
-<pre>Mitchell,
+<pre>George,
+Paul
+Out
+Injury/Illness
+-
+Left
+Knee
+Stiffness
+Mitchell,
 Dillon
 Out
 G
@@ -577,9 +585,6 @@ League
 -
 On
 Assignment
-
-
-
 Powell,
 Drake
 Out
@@ -635,12 +640,8 @@ Hamstring
 Strain
 Harper,
 Dylan
-Questionable
-Injury/Illness
+Available
 -
-Right
-Ankle
-Sprain
 Harris,
 Tobias
 Out
@@ -673,12 +674,8 @@ Knee
 Surgery
 Wembanyama,
 Victor
-Questionable
-Injury/Illness
--
-Right
-Glute
-Contusion</pre>
+Available
+-</pre>
 
 ## 2026-12-16 SAS@TOR TOR
 Quellenstatus: reported_raw
@@ -726,6 +723,9 @@ League
 -
 Two-
 Way
+
+
+
 Murray-
 Boyles,
 Collin
@@ -736,9 +736,6 @@ Left
 Shin
 /
 Tibia
-
-
-
 Contusion
 Smith,
 Malachi
@@ -810,7 +807,7 @@ Hamstring
 Strain
 Post,
 Quinten
-Questionable
+Out
 Injury/Illness
 -
 Left
@@ -888,6 +885,9 @@ Injury/Illness
 Left
 Achilles
 Tendinitis
+
+
+
 Pierre
 Jr.,
 Jaron
@@ -897,9 +897,6 @@ League
 -
 Two-
 Way
-
-
-
 Reese,
 Julian
 Out
@@ -1048,6 +1045,9 @@ Miller,
 Leonard
 Available
 -
+
+
+
 Sellers,
 Jaylin
 Out
@@ -1056,9 +1056,6 @@ League
 -
 Two-
 Way
-
-
-
 Wilson,
 Caleb
 Out
@@ -1209,12 +1206,12 @@ Injury/Illness
 Right
 Achilles
 Tendon
+
+
+
 Repair
 /
 Surgery
-
-
-
 Edwards,
 Anthony
 Out
@@ -1347,14 +1344,96 @@ Quellenstatus: not_submitted
 <pre>NOT YET SUBMITTED</pre>
 
 ## 2026-12-17 ATL@DEN ATL
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Castro,
+Rafael
+Doubtful
+G
+League
+-
+Two-
+Way
+Gueye,
+Mouhamed
+Out
+Injury/Illness
+-
+Left
+Foot
+Fracture
+Johnson,
+Jalen
+Out
+Injury/Illness
+-
+Left
+Ankle
+Sprain
+McCollum,
+CJ
+Out
+Injury/Illness
+-
+Left
+Calf
+Strain
+Newell,
+Asa
+Out
+Injury/Illness
+-
+Left
+Great
+toe
+surgery
+Veesaar,
+Henri
+Out
+Injury/Illness
+-
+Right
+ACL
+Repair
+/
+Surgery</pre>
 
 ## 2026-12-17 ATL@DEN DEN
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Holmes
+II,
+DaRon
+Out
+G
+League
+-
+On
+Assignment
+Hopkins,
+Bryce
+Out
+G
+League
+-
+Two-
+Way
+Jones,
+Spencer
+Out
+Injury/Illness
+-
+Left
+Thumb
+Sprain
+Whitmore,
+Cam
+Out
+G
+League
+-
+Two-
+Way</pre>
 ## Strukturierte Spielerstatus-Daten
 
 [Spielerstatus-Bericht](players_latest.md) | [Datensaetze](players_latest.json)
