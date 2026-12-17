@@ -1,0 +1,176 @@
+{
+  "protocol": "season-prior10-paper-v1",
+  "generated_at_utc": "2026-12-17T02:16:57.866957+00:00",
+  "execution_ok": true,
+  "status": "paper_only_no_betting_release",
+  "money_betting_released": false,
+  "production_model_changed": false,
+  "forecasts": [
+    {
+      "game_id": "0022600380",
+      "start_time_utc": "2026-12-17T02:30:00+00:00",
+      "home_team_id": "1610612750",
+      "away_team_id": "1610612747",
+      "home": "MIN",
+      "away": "LAL",
+      "p_home_experimental": 0.645655877342419,
+      "p_away_experimental": 0.354344122657581,
+      "home_margin_point": 5.0017063153076196,
+      "total_point": 225.32406663118266,
+      "margin_interval80": [
+        -13.534279749719357,
+        23.832783272499963
+      ],
+      "total_interval80": [
+        200.19115626625248,
+        248.16755776317962
+      ],
+      "baseline_home_probability": 0.5461741424802111,
+      "betting_release": false
+    },
+    {
+      "game_id": "0022600381",
+      "start_time_utc": "2026-12-18T00:00:00+00:00",
+      "home_team_id": "1610612754",
+      "away_team_id": "1610612757",
+      "home": "IND",
+      "away": "POR",
+      "p_home_experimental": 0.5417376490630323,
+      "p_away_experimental": 0.45826235093696766,
+      "home_margin_point": 1.7826462661347147,
+      "total_point": 229.16825906775867,
+      "margin_interval80": [
+        -16.75333979889226,
+        20.61372322332706
+      ],
+      "total_interval80": [
+        204.0353487028285,
+        252.01175019975562
+      ],
+      "baseline_home_probability": 0.5461741424802111,
+      "betting_release": false
+    },
+    {
+      "game_id": "0022600382",
+      "start_time_utc": "2026-12-18T00:00:00+00:00",
+      "home_team_id": "1610612755",
+      "away_team_id": "1610612742",
+      "home": "PHI",
+      "away": "DAL",
+      "p_home_experimental": 0.45315161839863716,
+      "p_away_experimental": 0.5468483816013628,
+      "home_margin_point": -1.4753543906600608,
+      "total_point": 221.8873535417177,
+      "margin_interval80": [
+        -20.011340455687037,
+        17.355722566532283
+      ],
+      "total_interval80": [
+        196.7544431767875,
+        244.73084467371464
+      ],
+      "baseline_home_probability": 0.5461741424802111,
+      "betting_release": false
+    },
+    {
+      "game_id": "0022600383",
+      "start_time_utc": "2026-12-18T02:00:00+00:00",
+      "home_team_id": "1610612743",
+      "away_team_id": "1610612737",
+      "home": "DEN",
+      "away": "ATL",
+      "p_home_experimental": 0.46252129471890974,
+      "p_away_experimental": 0.5374787052810903,
+      "home_margin_point": -1.131173052184706,
+      "total_point": 227.371983569184,
+      "margin_interval80": [
+        -19.667159117211682,
+        17.699903905007638
+      ],
+      "total_interval80": [
+        202.23907320425383,
+        250.21547470118097
+      ],
+      "baseline_home_probability": 0.5461741424802111,
+      "betting_release": false
+    }
+  ],
+  "limitations": [
+    "No quantified injury adjustment, no bookmaker-price or profitability validation.",
+    "Forecasts and aggregate evaluation are public; no private user or betting data.",
+    "Same UTC-day results are conservatively excluded; data may lag completed games.",
+    "Unknown game status or neutral venue blocks that game.",
+    "Monthly training matches tested protocol; features update from earlier completed dates.",
+    "First archived forecast per game is the predeclared evaluation choice. No outcome-based selection.",
+    "No minimum sample or result here automatically releases betting.",
+    "Residual empirical probabilities are experimental and not guaranteed calibrated."
+  ],
+  "data_refresh": {
+    "schema": "paper-source-refresh-v1",
+    "source": "local:nba-source-store",
+    "read_attempts": 1,
+    "status": "not_needed",
+    "initial_incomplete_game_ids": [],
+    "unresolved_game_ids": [],
+    "betting_release": false,
+    "scope": "Frozen local model inputs; no network retry; shared-model freshness gate unchanged.",
+    "excluded_home_away_result_game_ids": [
+      "0022600189"
+    ],
+    "home_flag_policy": "Two missing home flags remain null: team measurements retained, unchanged model pairing excludes result. One missing or contradictory flag remains blocked.",
+    "upstream_source": "https://basketball-data.billmill.org/nba/nba.duckdb",
+    "source_mode": "local_frozen_snapshot",
+    "source_evidence": {
+      "schema": "local-model-source-v1",
+      "manifest_sha256": "edc165c9f39839b68dd0021435e57d68bf5fe7bcda539e30b4e3c2f73fdb112c",
+      "store_run_id": "49957798614-1",
+      "store_observed_at_utc": "2026-12-17T02:16:16.085224+00:00",
+      "source_metadata": [
+        {
+          "dataset": "player_game_logs",
+          "source": "stats",
+          "updated": "2026-12-16T16:45:23.456000+00:00"
+        },
+        {
+          "dataset": "rosters_daily",
+          "source": "stats",
+          "updated": "2026-12-16T16:45:23.410000+00:00"
+        },
+        {
+          "dataset": "schedule",
+          "source": "stats",
+          "updated": "2026-12-16T16:45:23.443000+00:00"
+        },
+        {
+          "dataset": "team_game_logs",
+          "source": "stats",
+          "updated": "2026-12-16T16:45:23.447000+00:00"
+        },
+        {
+          "dataset": "team_seasons",
+          "source": "stats",
+          "updated": "2026-12-16T16:45:23.474000+00:00"
+        }
+      ],
+      "history_first_season": 2010,
+      "history_last_season": 2027,
+      "model_log_rows": 41460,
+      "model_schedule_rows": 1230,
+      "team_mapping_rows": 30,
+      "external_access_enabled": false,
+      "saved_store_modified": false,
+      "historical_publication_verified": false,
+      "model_input_approved": false,
+      "betting_release": false
+    }
+  },
+  "training_games": 3790,
+  "training_latest_game": "2026-11-30",
+  "feature_data_latest_game": "2026-12-15",
+  "residual_n": 1174,
+  "prior_strength": 10,
+  "ridge_alpha": 100.0,
+  "completed_schedule_games_missing_from_logs": [],
+  "skipped_games": [],
+  "upcoming_schedule_games": 4
+}
