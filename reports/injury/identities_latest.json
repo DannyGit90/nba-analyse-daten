@@ -1,6 +1,6 @@
 {
   "schema": "personnel-identities-v1",
-  "generated_at_utc": "2026-12-17T01:11:10.074592+00:00",
+  "generated_at_utc": "2026-12-17T01:59:26.386350+00:00",
   "execution_ok": true,
   "database_source": "https://basketball-data.billmill.org/nba/nba.duckdb",
   "database_read_only": true,
@@ -4169,7 +4169,7 @@
       "section_index": 25,
       "source_record_index": 4,
       "name_candidate": "Hyland, Bones",
-      "status": "Questionable",
+      "status": "Out",
       "match": {
         "player_id": "1630538",
         "match_verified": true,
@@ -4880,8 +4880,8 @@
   },
   "unresolved_source_sections": 1,
   "not_submitted_source_sections": 2,
-  "source_published_at_utc": "2026-12-17T01:00:00+00:00",
-  "parser_generated_at_utc": "2026-12-17T01:11:07.723865+00:00",
+  "source_published_at_utc": "2026-12-17T01:45:00+00:00",
+  "parser_generated_at_utc": "2026-12-17T01:59:24.572996+00:00",
   "historical_publication_verified": false,
   "player_level_assessment_complete": false,
   "model_input_approved": false,
@@ -4891,10 +4891,10 @@
     "Database matches use the exact policy from 5a and earlier dated team references; not independent identity-registry or historical publication verification.",
     "Resource limits reject the lookup instead of silently omitting records. No probabilities, injury weights or recommendations."
   ],
-  "source": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_08_00PM.pdf",
-  "source_pdf_sha256": "d1b5e42885af9ae53dd04177a9228a78939c7d6692a74fa8cd2c4b12a3bfdc26",
-  "source_checked_at_utc": "2026-12-17T01:11:06.753755+00:00",
-  "raw_snapshot_sha256": "bd2bfdf79d49cc812800197d36920dc2be5c4fdf6c529b72a4e9e71568f99e6c",
-  "player_snapshot_sha256": "422e0e0a8837b6a15faf4903c8db527f722fa2dedcb4f65ee69efa881d8eca46",
+  "source": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_08_45PM.pdf",
+  "source_pdf_sha256": "da9915756611de18d878339286a9b7a06426dc95c4785404abfe9ac14504ead7",
+  "source_checked_at_utc": "2026-12-17T01:59:23.741533+00:00",
+  "raw_snapshot_sha256": "6f071a064ec03f5eddd89e5216b80bb31d6343b02e3022ad6ea76a83fab92b5a",
+  "player_snapshot_sha256": "0df97277e35ed4183a66c141c239965a25fa8190498ccf5be7fc5dab4da93fdf",
   "player_report_linked": true
 }

@@ -1,12 +1,12 @@
 {
   "schema": "personnel-records-v1",
-  "generated_at_utc": "2026-12-17T01:11:07.723865+00:00",
+  "generated_at_utc": "2026-12-17T01:59:24.572996+00:00",
   "execution_ok": true,
-  "source": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_08_00PM.pdf",
-  "source_checked_at_utc": "2026-12-17T01:11:06.753755+00:00",
-  "source_published_at_utc": "2026-12-17T01:00:00+00:00",
-  "source_retrieved_at_utc": "2026-12-17T01:11:06.753755+00:00",
-  "source_pdf_sha256": "d1b5e42885af9ae53dd04177a9228a78939c7d6692a74fa8cd2c4b12a3bfdc26",
+  "source": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_08_45PM.pdf",
+  "source_checked_at_utc": "2026-12-17T01:59:23.741533+00:00",
+  "source_published_at_utc": "2026-12-17T01:45:00+00:00",
+  "source_retrieved_at_utc": "2026-12-17T01:59:23.741533+00:00",
+  "source_pdf_sha256": "da9915756611de18d878339286a9b7a06426dc95c4785404abfe9ac14504ead7",
   "sections": [
     {
       "game_date_et": "2026-12-16",
@@ -2148,7 +2148,7 @@
       "home": "MIN",
       "team": "MIN",
       "status": "reported_raw",
-      "raw_text": "Beringer,\nJoan\nOut\nInjury/Illness\n-\nLeft\nKnee\nSprain\nClark,\nJaylen\nAvailable\nInjury/Illness\n-\nRight\nHamstring\nStrain\n\n\n\nDiVincenzo,\nDonte\nOut\nInjury/Illness\n-\nRight\nAchilles\nTendon\nRepair\n/\nSurgery\nEdwards,\nAnthony\nOut\nInjury/Illness\n-\nRight\nKnee\nArthroscopy\nHyland,\nBones\nQuestionable\nInjury/Illness\n-\nRight\nShin\n/\nTibia\nContusion\nShannon\nJr,\nTerrence\nOut\nInjury/Illness\n-\nLeft\nWrist\nContusion\nZikarsky,\nRocco\nAvailable\nG\nLeague\n-\nTwo-\nWay",
+      "raw_text": "Beringer,\nJoan\nOut\nInjury/Illness\n-\nLeft\nKnee\nSprain\nClark,\nJaylen\nAvailable\nInjury/Illness\n-\nRight\nHamstring\nStrain\n\n\n\nDiVincenzo,\nDonte\nOut\nInjury/Illness\n-\nRight\nAchilles\nTendon\nRepair\n/\nSurgery\nEdwards,\nAnthony\nOut\nInjury/Illness\n-\nRight\nKnee\nArthroscopy\nHyland,\nBones\nOut\nInjury/Illness\n-\nRight\nShin\n/\nTibia\nContusion\nShannon\nJr,\nTerrence\nOut\nInjury/Illness\n-\nLeft\nWrist\nContusion\nZikarsky,\nRocco\nAvailable\nG\nLeague\n-\nTwo-\nWay",
       "players": [
         {
           "name_candidate": "Beringer, Joan",
@@ -2208,8 +2208,8 @@
         },
         {
           "name_candidate": "Hyland, Bones",
-          "status": "Questionable",
-          "status_raw": "Questionable",
+          "status": "Out",
+          "status_raw": "Out",
           "reason_text": "Injury/Illness -Right Shin / Tibia Contusion",
           "source_line_start": 39,
           "source_status_line": 41,
@@ -2609,6 +2609,6 @@
     "Parsing completeness is not roster coverage, verified identity, personal impact assessment or recommendation.",
     "Only statuses explicitly present in the official source are represented. An omitted player is not inferred healthy."
   ],
-  "source_snapshot_sha256": "bd2bfdf79d49cc812800197d36920dc2be5c4fdf6c529b72a4e9e71568f99e6c",
+  "source_snapshot_sha256": "6f071a064ec03f5eddd89e5216b80bb31d6343b02e3022ad6ea76a83fab92b5a",
   "raw_report_linked": true
 }
