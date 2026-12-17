@@ -1,6 +1,6 @@
 # Automatischer offizieller Personalstand
 
-Pruefzeit UTC: 2026-12-17T18:58:29.207086+00:00
+Pruefzeit UTC: 2026-12-17T19:47:46.033134+00:00
 Erfassung: captured_raw
 Keine Personalkorrektur, Empfehlung oder Wettfreigabe.
 
@@ -8,8 +8,8 @@ Tagesbericht ergaenzt: True
 
 [Letzter gesicherter Stand, nicht als neuer Abruf zu verstehen](last_good.json)
 
-Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-17_01_45PM.pdf
-Berichtszeit UTC: 2026-12-17T18:45:00+00:00
+Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-17_02_45PM.pdf
+Berichtszeit UTC: 2026-12-17T19:45:00+00:00
 
 ## 2026-12-17 DAL@PHI DAL
 Quellenstatus: reported_raw
@@ -284,10 +284,20 @@ Surgery</pre>
 ## 2026-12-17 ATL@DEN DEN
 Quellenstatus: reported_raw
 
-<pre>Holmes
+<pre>Dunn,
+Kris
+Out
+Trade
+Pending
+Hachimura,
+Rui
+Out
+Trade
+Pending
+Holmes
 II,
 DaRon
-Out
+Available
 G
 League
 -
@@ -295,12 +305,18 @@ On
 Assignment
 Hopkins,
 Bryce
-Out
+Available
 G
 League
 -
 Two-
 Way
+Jones
+Jr.,
+Derrick
+Out
+Trade
+Pending
 Jones,
 Spencer
 Out
@@ -399,9 +415,6 @@ Neck
 Stiffness
 /
 Soreness
-
-
-
 Peterson,
 Drew
 Out

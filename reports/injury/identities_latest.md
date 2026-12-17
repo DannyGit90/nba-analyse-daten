@@ -1,10 +1,10 @@
 # Spieler-ID-Zuordnungen
 
-Verarbeitungszeit UTC: 2026-12-17T18:58:31.031378+00:00
+Verarbeitungszeit UTC: 2026-12-17T19:47:49.332069+00:00
 Ausfuehrung erfolgreich: True
 Datenbankabgleich, keine sportliche Bewertung und keine Wettfreigabe.
 
-Datensaetze: 39; zugeordnet: 36; offen: 3
+Datensaetze: 42; zugeordnet: 36; offen: 6
 Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 23
 [Quellen und Abgleichdetails](identities_latest.json) | [Spielerstatus](players_latest.md)
 
@@ -39,8 +39,11 @@ Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 23
 | 2026-12-17 ATL DEN ATL | McCollum, CJ | CJ McCollum | 203468 | unique_exact_name_and_prior_team_reference | 2026-12-16 |
 | 2026-12-17 ATL DEN ATL | Newell, Asa | Asa Newell | 1642854 | unique_exact_name_and_prior_team_reference | 2026-12-16 |
 | 2026-12-17 ATL DEN ATL | Veesaar, Henri | Henri Veesaar | 1643539 | unique_exact_name_and_prior_team_reference | 2026-12-16 |
+| 2026-12-17 ATL DEN DEN | Dunn, Kris | Kris Dunn | - | roster_team_conflict | 2026-12-16 |
+| 2026-12-17 ATL DEN DEN | Hachimura, Rui | Rui Hachimura | - | roster_team_conflict | 2026-12-16 |
 | 2026-12-17 ATL DEN DEN | Holmes II, DaRon | DaRon Holmes II | 1641747 | unique_exact_name_and_prior_team_reference | 2026-12-16 |
 | 2026-12-17 ATL DEN DEN | Hopkins, Bryce | Bryce Hopkins | 1643624 | unique_exact_name_and_prior_team_reference | 2026-12-16 |
+| 2026-12-17 ATL DEN DEN | Jones Jr., Derrick | Derrick Jones Jr. | - | roster_team_conflict | 2026-12-16 |
 | 2026-12-17 ATL DEN DEN | Jones, Spencer | Spencer Jones | 1642461 | unique_exact_name_and_prior_team_reference | 2026-12-16 |
 | 2026-12-17 ATL DEN DEN | Whitmore, Cam | Cam Whitmore | 1641715 | unique_exact_name_and_prior_team_reference | 2026-12-16 |
 | 2026-12-18 CHI SAS CHI | Awaka, Tobe | Tobe Awaka | 1643591 | unique_exact_name_and_prior_team_reference | 2026-12-16 |

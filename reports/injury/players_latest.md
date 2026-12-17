@@ -1,11 +1,11 @@
 # Strukturierte Spielerstatus-Daten
 
-Verarbeitungszeit UTC: 2026-12-17T18:58:29.666639+00:00
+Verarbeitungszeit UTC: 2026-12-17T19:47:47.404433+00:00
 Ausfuehrung erfolgreich: True
 Namenskandidaten ohne verifizierte Spieler-ID. Keine Rollenbewertung oder Wettfreigabe.
 
-Quellenzeit UTC: 2026-12-17T18:45:00+00:00
-Datensaetze: 39; ungeklaerte Abschnitte: 0
+Quellenzeit UTC: 2026-12-17T19:45:00+00:00
+Datensaetze: 42; ungeklaerte Abschnitte: 0
 [Vollstaendige Datensaetze und Originaltext](players_latest.json) | [Quellbericht](latest.json)
 
 ## 2026-12-17 DAL PHI DAL
@@ -78,8 +78,11 @@ Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
-| Holmes II, DaRon | Out | G League -On Assignment |
-| Hopkins, Bryce | Out | G League -Two-Way |
+| Dunn, Kris | Out | Trade Pending |
+| Hachimura, Rui | Out | Trade Pending |
+| Holmes II, DaRon | Available | G League -On Assignment |
+| Hopkins, Bryce | Available | G League -Two-Way |
+| Jones Jr., Derrick | Out | Trade Pending |
 | Jones, Spencer | Out | Injury/Illness -Left Thumb Sprain |
 | Whitmore, Cam | Out | G League -Two-Way |
 
