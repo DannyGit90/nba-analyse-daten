@@ -1,11 +1,11 @@
 # Strukturierte Spielerstatus-Daten
 
-Verarbeitungszeit UTC: 2026-12-17T21:48:56.140398+00:00
+Verarbeitungszeit UTC: 2026-12-17T22:08:07.215056+00:00
 Ausfuehrung erfolgreich: True
 Namenskandidaten ohne verifizierte Spieler-ID. Keine Rollenbewertung oder Wettfreigabe.
 
-Quellenzeit UTC: 2026-12-17T21:45:00+00:00
-Datensaetze: 90; ungeklaerte Abschnitte: 0
+Quellenzeit UTC: 2026-12-17T22:00:00+00:00
+Datensaetze: 108; ungeklaerte Abschnitte: 0
 [Vollstaendige Datensaetze und Originaltext](players_latest.json) | [Quellbericht](latest.json)
 
 ## 2026-12-17 DAL PHI DAL
@@ -114,11 +114,14 @@ Offene Parserbefunde: keine
 | Murray-Boyles, Collin | Questionable | Injury/Illness -Left Shin / Tibia Contusion |
 
 ## 2026-12-18 NYK WAS NYK
-Quellenstatus: not_submitted; Parser vollstaendig: True
+Quellenstatus: reported_raw; Parser vollstaendig: True
 Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Clarkson, Jordan | Out | Injury/Illness -Right Plantar Fasciitis |
+| Diawara, Mohamed | Out | Injury/Illness -Left Calf Strain |
+| McBride, Miles | Out | Injury/Illness -Left Athletic Pubalgia |
 
 ## 2026-12-18 NYK WAS WAS
 Quellenstatus: reported_raw; Parser vollstaendig: True
@@ -197,18 +200,29 @@ Offene Parserbefunde: keine
 | Wagner, Moritz | Probable | Injury/Illness -Left Knee Injury Management |
 
 ## 2026-12-18 UTA BOS UTA
-Quellenstatus: not_submitted; Parser vollstaendig: True
+Quellenstatus: reported_raw; Parser vollstaendig: True
 Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Aidoo, Jonas | Out | G League -Two-Way |
+| Bufkin, Kobe | Out | G League -Two-Way |
+| Green, Josh | Out | Injury/Illness -Right Ankle Sprain |
+| Ingram, Harrison | Out | G League -Two-Way |
+| Peterson, Darryn | Out | Injury/Illness -Right Adductor Strain |
 
 ## 2026-12-18 UTA BOS BOS
-Quellenstatus: not_submitted; Parser vollstaendig: True
+Quellenstatus: reported_raw; Parser vollstaendig: True
 Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Carter, Devin | Out | G League -Two-Way |
+| Cenac Jr., Christopher | Out | G League -On Assignment |
+| Mitchell, Dillon | Out | G League -Two-Way |
+| Pritchard, Payton | Questionable | Personal Reasons |
+| Scheierman, Baylor | Questionable | Rest |
+| Williams, Amari | Out | G League -Two-Way |
 
 ## 2026-12-18 CHI SAS CHI
 Quellenstatus: reported_raw; Parser vollstaendig: True
@@ -245,11 +259,15 @@ Offene Parserbefunde: keine
 |---|---|---|
 
 ## 2026-12-18 LAC MIA LAC
-Quellenstatus: not_submitted; Parser vollstaendig: True
+Quellenstatus: reported_raw; Parser vollstaendig: True
 Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Beal, Bradley | Out | Injury/Illness -Right Knee Injury Management |
+| Gordon, Aaron | Out | Not With Team |
+| Miller, Jordan | Out | Injury/Illness -Left Rotator Cuff Surgery |
+| Nnaji, Zeke | Out | Not With Team |
 
 ## 2026-12-18 LAC MIA MIA
 Quellenstatus: reported_raw; Parser vollstaendig: True

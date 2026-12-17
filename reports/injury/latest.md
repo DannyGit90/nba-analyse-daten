@@ -1,6 +1,6 @@
 # Automatischer offizieller Personalstand
 
-Pruefzeit UTC: 2026-12-17T21:48:55.339672+00:00
+Pruefzeit UTC: 2026-12-17T22:08:06.338588+00:00
 Erfassung: captured_raw
 Keine Personalkorrektur, Empfehlung oder Wettfreigabe.
 
@@ -8,8 +8,8 @@ Tagesbericht ergaenzt: True
 
 [Letzter gesicherter Stand, nicht als neuer Abruf zu verstehen](last_good.json)
 
-Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-17_04_45PM.pdf
-Berichtszeit UTC: 2026-12-17T21:45:00+00:00
+Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-17_05_00PM.pdf
+Berichtszeit UTC: 2026-12-17T22:00:00+00:00
 
 ## 2026-12-17 DAL@PHI DAL
 Quellenstatus: reported_raw
@@ -465,9 +465,32 @@ Tibia
 Contusion</pre>
 
 ## 2026-12-18 NYK@WAS NYK
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Clarkson,
+Jordan
+Out
+Injury/Illness
+-
+Right
+Plantar
+Fasciitis
+Diawara,
+Mohamed
+Out
+Injury/Illness
+-
+Left
+Calf
+Strain
+McBride,
+Miles
+Out
+Injury/Illness
+-
+Left
+Athletic
+Pubalgia</pre>
 
 ## 2026-12-18 NYK@WAS WAS
 Quellenstatus: reported_raw
@@ -574,9 +597,6 @@ Injury/Illness
 Right
 Knee
 Tendinopathy
-
-
-
 Green,
 Javonte
 Doubtful
@@ -706,6 +726,9 @@ League
 -
 On
 Assignment
+
+
+
 Traore,
 Nolan
 Out
@@ -714,9 +737,6 @@ Injury/Illness
 Right
 Hamstring
 Strain
-
-
-
 Wagner,
 Moritz
 Probable
@@ -728,14 +748,94 @@ Injury
 Management</pre>
 
 ## 2026-12-18 UTA@BOS UTA
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Aidoo,
+Jonas
+Out
+G
+League
+-
+Two-
+Way
+Bufkin,
+Kobe
+Out
+G
+League
+-
+Two-
+Way
+Green,
+Josh
+Out
+Injury/Illness
+-
+Right
+Ankle
+Sprain
+Ingram,
+Harrison
+Out
+G
+League
+-
+Two-
+Way
+Peterson,
+Darryn
+Out
+Injury/Illness
+-
+Right
+Adductor
+Strain</pre>
 
 ## 2026-12-18 UTA@BOS BOS
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Carter,
+Devin
+Out
+G
+League
+-
+Two-
+Way
+Cenac
+Jr.,
+Christopher
+Out
+G
+League
+-
+On
+Assignment
+Mitchell,
+Dillon
+Out
+G
+League
+-
+Two-
+Way
+Pritchard,
+Payton
+Questionable
+Personal
+Reasons
+Scheierman,
+Baylor
+Questionable
+Rest
+Williams,
+Amari
+Out
+G
+League
+-
+Two-
+Way</pre>
 
 ## 2026-12-18 CHI@SAS CHI
 Quellenstatus: reported_raw
@@ -782,6 +882,9 @@ League
 -
 On
 Assignment
+
+
+
 Wilson,
 Caleb
 Out
@@ -807,9 +910,38 @@ Quellenstatus: not_submitted
 <pre>NOT YET SUBMITTED</pre>
 
 ## 2026-12-18 LAC@MIA LAC
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Beal,
+Bradley
+Out
+Injury/Illness
+-
+Right
+Knee
+Injury
+Management
+Gordon,
+Aaron
+Out
+Not
+With
+Team
+Miller,
+Jordan
+Out
+Injury/Illness
+-
+Left
+Rotator
+Cuff
+Surgery
+Nnaji,
+Zeke
+Out
+Not
+With
+Team</pre>
 
 ## 2026-12-18 LAC@MIA MIA
 Quellenstatus: reported_raw
@@ -875,6 +1007,9 @@ Injury/Illness
 Left
 Plantar
 Fasciitis
+
+
+
 Matkovic,
 Karlo
 Out
