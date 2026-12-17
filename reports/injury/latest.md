@@ -1,6 +1,6 @@
 # Automatischer offizieller Personalstand
 
-Pruefzeit UTC: 2026-12-17T22:17:42.361979+00:00
+Pruefzeit UTC: 2026-12-17T22:48:10.406618+00:00
 Erfassung: captured_raw
 Keine Personalkorrektur, Empfehlung oder Wettfreigabe.
 
@@ -8,8 +8,8 @@ Tagesbericht ergaenzt: True
 
 [Letzter gesicherter Stand, nicht als neuer Abruf zu verstehen](last_good.json)
 
-Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-17_05_15PM.pdf
-Berichtszeit UTC: 2026-12-17T22:15:00+00:00
+Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-17_05_45PM.pdf
+Berichtszeit UTC: 2026-12-17T22:45:00+00:00
 
 ## 2026-12-17 DAL@PHI DAL
 Quellenstatus: reported_raw
@@ -25,7 +25,7 @@ Bursitis
 de
 Larrea,
 Sergio
-Doubtful
+Out
 Injury/Illness
 -
 Right
@@ -50,7 +50,7 @@ Injury
 Management
 Lawal,
 Tobi
-Questionable
+Out
 Injury/Illness
 -
 Left
@@ -109,7 +109,7 @@ Tear
 Philon
 Jr.,
 Labaron
-Probable
+Available
 Injury/Illness
 -
 Illness
@@ -134,7 +134,7 @@ Quellenstatus: reported_raw
 
 <pre>Holiday,
 Jrue
-Doubtful
+Out
 Injury/Illness
 -
 Left
@@ -210,7 +210,7 @@ Fracture
 Fracture)
 McConnell,
 T.J.
-Questionable
+Available
 Injury/Illness
 -
 Left
@@ -996,9 +996,40 @@ Quellenstatus: not_submitted
 <pre>NOT YET SUBMITTED</pre>
 
 ## 2026-12-18 HOU@MEM HOU
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Adams,
+Steven
+Questionable
+Injury/Illness
+-
+Low
+Back
+Spasms
+Copeland,
+Quadir
+Out
+G
+League
+-
+Two-
+Way
+Phillips,
+Julian
+Out
+G
+League
+-
+Two-
+Way
+Thornton,
+Bruce
+Out
+G
+League
+-
+On
+Assignment</pre>
 
 ## 2026-12-18 HOU@MEM MEM
 Quellenstatus: not_submitted
@@ -1031,9 +1062,6 @@ Injury/Illness
 Left
 Rotator
 Cuff
-
-
-
 Surgery
 Nnaji,
 Zeke
@@ -1070,14 +1098,117 @@ Quellenstatus: not_submitted
 <pre>NOT YET SUBMITTED</pre>
 
 ## 2026-12-18 PHX@MIL MIL
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Ament,
+Nate
+Doubtful
+Injury/Illness
+-
+Lumbar
+Spine
+Spasm
+Jaquez
+Jr.,
+Jaime
+Out
+Injury/Illness
+-
+Left
+Ankle
+Inflammation
+Jones,
+Kam
+Out
+G
+League
+-
+Two-
+Way
+Kuzma,
+Kyle
+Probable
+Injury/Illness
+-
+Right
+Adductor
+Injury
+Management
+Markovic,
+Bogoljub
+Out
+G
+League
+-
+On
+Assignment
+Ryan,
+Cormac
+Out
+G
+League
+-
+Two-
+Way
+Turner,
+Myles
+Out
+Injury/Illness
+-
+Right
+MCL
+Sprain</pre>
 
 ## 2026-12-18 SAC@NOP SAC
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Karaban,
+Alex
+Out
+G
+League
+-
+On
+Assignment
+Mogbo,
+Jonathan
+Out
+G
+League
+-
+Two-
+Way
+
+
+
+Murray,
+Keegan
+Out
+Injury/Illness
+-
+Left
+Ankle
+Injury
+Management
+Pedulla,
+Sean
+Out
+G
+League
+-
+Two-
+Way
+Simmons,
+Ben
+Out
+Injury/Illness
+-
+Right
+Achilles
+Tendon
+Repair
+/
+Surgery</pre>
 
 ## 2026-12-18 SAC@NOP NOP
 Quellenstatus: reported_raw

@@ -1,11 +1,11 @@
 # Strukturierte Spielerstatus-Daten
 
-Verarbeitungszeit UTC: 2026-12-17T22:17:42.838838+00:00
+Verarbeitungszeit UTC: 2026-12-17T22:48:11.366928+00:00
 Ausfuehrung erfolgreich: True
 Namenskandidaten ohne verifizierte Spieler-ID. Keine Rollenbewertung oder Wettfreigabe.
 
-Quellenzeit UTC: 2026-12-17T22:15:00+00:00
-Datensaetze: 120; ungeklaerte Abschnitte: 0
+Quellenzeit UTC: 2026-12-17T22:45:00+00:00
+Datensaetze: 136; ungeklaerte Abschnitte: 0
 [Vollstaendige Datensaetze und Originaltext](players_latest.json) | [Quellbericht](latest.json)
 
 ## 2026-12-17 DAL PHI DAL
@@ -15,10 +15,10 @@ Offene Parserbefunde: keine
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
 | Biberovic, Tarik | Out | Injury/Illness -Right Heel Bursitis |
-| de Larrea, Sergio | Doubtful | Injury/Illness -Right Knee Sprain |
+| de Larrea, Sergio | Out | Injury/Illness -Right Knee Sprain |
 | Howard, Jett | Out | Injury/Illness -Right Knee Sprain |
 | Irving, Kyrie | Out | Injury/Illness -Left Knee Injury Management |
-| Lawal, Tobi | Questionable | Injury/Illness -Left Ankle Sprain |
+| Lawal, Tobi | Out | Injury/Illness -Left Ankle Sprain |
 | Lively II, Dereck | Out | Injury/Illness -Right Foot Surgery |
 | Martin, Caleb | Available | Injury/Illness -Right Thumb Splint |
 | Washington, P.J. | Out | Injury/Illness -Left Fourth Finger Sprain |
@@ -31,7 +31,7 @@ Offene Parserbefunde: keine
 |---|---|---|
 | Brown, Jaylen | Questionable | Injury/Illness -Left Hamstring Injury Management |
 | Hukporti, Ariel | Out | Injury/Illness -Right Achilles Tendon Rupture / Tear |
-| Philon Jr., Labaron | Probable | Injury/Illness -Illness |
+| Philon Jr., Labaron | Available | Injury/Illness -Illness |
 | Wade, Dean | Questionable | Injury/Illness -Left Hamstring Injury Management |
 | Walker, Jabari | Out | Injury/Illness -Illness |
 
@@ -41,7 +41,7 @@ Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
-| Holiday, Jrue | Doubtful | Injury/Illness -Left Shoulder Strain |
+| Holiday, Jrue | Out | Injury/Illness -Left Shoulder Strain |
 | Krejci, Vit | Out | Injury/Illness -Left Ankle Fracture |
 | Lillard, Damian | Out | Injury/Illness -Right Calf Injury Management |
 | Sharpe, Shaedon | Out | Injury/Illness -Right Meniscus Surgery |
@@ -56,7 +56,7 @@ Offene Parserbefunde: keine
 | Furphy, Johnny | Out | Return to Competition Reconditioning |
 | Haliburton, Tyrese | Out | Injury/Illness -Left Hamstring Tightness / Soreness |
 | Jackson, Quenton | Out | Injury/Illness -Left 5th Metatarsal Fracture (Jones Fracture) |
-| McConnell, T.J. | Questionable | Injury/Illness -Left Hamstring Injury Management |
+| McConnell, T.J. | Available | Injury/Illness -Left Hamstring Injury Management |
 | Sheppard, Ben | Out | Injury/Illness -Left Meniscus Surgery |
 
 ## 2026-12-17 ATL DEN ATL
@@ -257,11 +257,15 @@ Offene Parserbefunde: keine
 |---|---|---|
 
 ## 2026-12-18 HOU MEM HOU
-Quellenstatus: not_submitted; Parser vollstaendig: True
+Quellenstatus: reported_raw; Parser vollstaendig: True
 Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Adams, Steven | Questionable | Injury/Illness -Low Back Spasms |
+| Copeland, Quadir | Out | G League -Two-Way |
+| Phillips, Julian | Out | G League -Two-Way |
+| Thornton, Bruce | Out | G League -On Assignment |
 
 ## 2026-12-18 HOU MEM MEM
 Quellenstatus: not_submitted; Parser vollstaendig: True
@@ -311,18 +315,30 @@ Offene Parserbefunde: keine
 |---|---|---|
 
 ## 2026-12-18 PHX MIL MIL
-Quellenstatus: not_submitted; Parser vollstaendig: True
+Quellenstatus: reported_raw; Parser vollstaendig: True
 Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Ament, Nate | Doubtful | Injury/Illness -Lumbar Spine Spasm |
+| Jaquez Jr., Jaime | Out | Injury/Illness -Left Ankle Inflammation |
+| Jones, Kam | Out | G League -Two-Way |
+| Kuzma, Kyle | Probable | Injury/Illness -Right Adductor Injury Management |
+| Markovic, Bogoljub | Out | G League -On Assignment |
+| Ryan, Cormac | Out | G League -Two-Way |
+| Turner, Myles | Out | Injury/Illness -Right MCL Sprain |
 
 ## 2026-12-18 SAC NOP SAC
-Quellenstatus: not_submitted; Parser vollstaendig: True
+Quellenstatus: reported_raw; Parser vollstaendig: True
 Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Karaban, Alex | Out | G League -On Assignment |
+| Mogbo, Jonathan | Out | G League -Two-Way |
+| Murray, Keegan | Out | Injury/Illness -Left Ankle Injury Management |
+| Pedulla, Sean | Out | G League -Two-Way |
+| Simmons, Ben | Out | Injury/Illness -Right Achilles Tendon Repair / Surgery |
 
 ## 2026-12-18 SAC NOP NOP
 Quellenstatus: reported_raw; Parser vollstaendig: True

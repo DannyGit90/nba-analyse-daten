@@ -1,11 +1,11 @@
 # Spieler-ID-Zuordnungen
 
-Verarbeitungszeit UTC: 2026-12-17T22:17:44.577954+00:00
+Verarbeitungszeit UTC: 2026-12-17T22:48:13.521648+00:00
 Ausfuehrung erfolgreich: True
 Datenbankabgleich, keine sportliche Bewertung und keine Wettfreigabe.
 
-Datensaetze: 120; zugeordnet: 106; offen: 14
-Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 8
+Datensaetze: 136; zugeordnet: 122; offen: 14
+Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 5
 [Quellen und Abgleichdetails](identities_latest.json) | [Spielerstatus](players_latest.md)
 
 | Spieltag ET / Partie / Team | Namenskandidat | Datenbankname | Spieler-ID (DB) | Abgleichstatus | Kaderdatum |
@@ -118,11 +118,27 @@ Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 8
 | 2026-12-18 CHI SAS CHI | Sellers, Jaylin | Jaylin Sellers | 1643637 | unique_exact_name_and_prior_team_reference | 2026-12-16 |
 | 2026-12-18 CHI SAS CHI | Swain, Dailyn | Dailyn Swain | 1643517 | unique_exact_name_and_prior_team_reference | 2026-12-16 |
 | 2026-12-18 CHI SAS CHI | Wilson, Caleb | Caleb Wilson | 1643410 | unique_exact_name_and_prior_team_reference | 2026-12-16 |
+| 2026-12-18 HOU MEM HOU | Adams, Steven | Steven Adams | 203500 | unique_exact_name_and_prior_team_reference | 2026-12-16 |
+| 2026-12-18 HOU MEM HOU | Copeland, Quadir | Quadir Copeland | 1643595 | unique_exact_name_and_prior_team_reference | 2026-12-16 |
+| 2026-12-18 HOU MEM HOU | Phillips, Julian | Julian Phillips | 1641763 | unique_exact_name_and_prior_team_reference | 2026-12-16 |
+| 2026-12-18 HOU MEM HOU | Thornton, Bruce | Bruce Thornton | 1643570 | unique_exact_name_and_prior_team_reference | 2026-12-16 |
 | 2026-12-18 LAC MIA LAC | Beal, Bradley | Bradley Beal | 203078 | unique_exact_name_and_prior_team_reference | 2026-12-16 |
 | 2026-12-18 LAC MIA LAC | Gordon, Aaron | Aaron Gordon | - | roster_team_conflict | 2026-12-16 |
 | 2026-12-18 LAC MIA LAC | Miller, Jordan | Jordan Miller | 1641757 | unique_exact_name_and_prior_team_reference | 2026-12-16 |
 | 2026-12-18 LAC MIA LAC | Nnaji, Zeke | Zeke Nnaji | - | roster_team_conflict | 2026-12-16 |
 | 2026-12-18 LAC MIA MIA | Larsson, Pelle | Pelle Larsson | 1641796 | unique_exact_name_and_prior_team_reference | 2026-12-16 |
+| 2026-12-18 PHX MIL MIL | Ament, Nate | Nate Ament | 1643417 | unique_exact_name_and_prior_team_reference | 2026-12-16 |
+| 2026-12-18 PHX MIL MIL | Jaquez Jr., Jaime | Jaime Jaquez Jr. | 1631170 | unique_exact_name_and_prior_team_reference | 2026-12-16 |
+| 2026-12-18 PHX MIL MIL | Jones, Kam | Kam Jones | 1642880 | unique_exact_name_and_prior_team_reference | 2026-12-16 |
+| 2026-12-18 PHX MIL MIL | Kuzma, Kyle | Kyle Kuzma | 1628398 | unique_exact_name_and_prior_team_reference | 2026-12-16 |
+| 2026-12-18 PHX MIL MIL | Markovic, Bogoljub | Bogoljub Marković | 1642881 | unique_explicit_alias_and_prior_team_reference | 2026-12-16 |
+| 2026-12-18 PHX MIL MIL | Ryan, Cormac | Cormac Ryan | 1642504 | unique_exact_name_and_prior_team_reference | 2026-12-16 |
+| 2026-12-18 PHX MIL MIL | Turner, Myles | Myles Turner | 1626167 | unique_exact_name_and_prior_team_reference | 2026-12-16 |
+| 2026-12-18 SAC NOP SAC | Karaban, Alex | Alex Karaban | 1642284 | unique_exact_name_and_prior_team_reference | 2026-12-16 |
+| 2026-12-18 SAC NOP SAC | Mogbo, Jonathan | Jonathan Mogbo | 1642367 | unique_exact_name_and_prior_team_reference | 2026-12-16 |
+| 2026-12-18 SAC NOP SAC | Murray, Keegan | Keegan Murray | 1631099 | unique_exact_name_and_prior_team_reference | 2026-12-16 |
+| 2026-12-18 SAC NOP SAC | Pedulla, Sean | Sean Pedulla | 1642951 | unique_exact_name_and_prior_team_reference | 2026-12-16 |
+| 2026-12-18 SAC NOP SAC | Simmons, Ben | Ben Simmons | 1627732 | unique_exact_name_and_prior_team_reference | 2026-12-16 |
 | 2026-12-18 SAC NOP NOP | Dia, Malik | Malik Dia | 1643738 | unique_exact_name_and_prior_team_reference | 2026-12-16 |
 | 2026-12-18 SAC NOP NOP | Johnson, AJ | AJ Johnson | 1642358 | unique_exact_name_and_prior_team_reference | 2026-12-16 |
 | 2026-12-18 SAC NOP NOP | Mathurin, Bennedict | Bennedict Mathurin | 1631097 | unique_exact_name_and_prior_team_reference | 2026-12-16 |
