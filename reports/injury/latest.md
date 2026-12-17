@@ -1,6 +1,6 @@
 # Automatischer offizieller Personalstand
 
-Pruefzeit UTC: 2026-12-17T19:47:46.033134+00:00
+Pruefzeit UTC: 2026-12-17T20:18:49.759658+00:00
 Erfassung: captured_raw
 Keine Personalkorrektur, Empfehlung oder Wettfreigabe.
 
@@ -8,8 +8,8 @@ Tagesbericht ergaenzt: True
 
 [Letzter gesicherter Stand, nicht als neuer Abruf zu verstehen](last_good.json)
 
-Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-17_02_45PM.pdf
-Berichtszeit UTC: 2026-12-17T19:45:00+00:00
+Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-17_03_15PM.pdf
+Berichtszeit UTC: 2026-12-17T20:15:00+00:00
 
 ## 2026-12-17 DAL@PHI DAL
 Quellenstatus: reported_raw
@@ -375,9 +375,62 @@ Quellenstatus: not_submitted
 <pre>NOT YET SUBMITTED</pre>
 
 ## 2026-12-18 ORL@BKN ORL
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Banchero,
+Paolo
+Out
+Injury/Illness
+-
+Right
+High
+Ankle
+Sprain
+Bitadze,
+Goga
+Available
+Injury/Illness
+-
+Face
+mask
+Isaac,
+Jonathan
+Out
+Injury/Illness
+-
+Left
+Knee
+Injury
+Management
+
+
+
+Nelson,
+Izaiyah
+Out
+Injury/Illness
+-
+Left
+Ankle
+injury
+recovery
+Penda,
+Noah
+Out
+Injury/Illness
+-
+Right
+Partially
+torn
+hamstring
+Wagner,
+Franz
+Out
+Injury/Illness
+-
+Left
+Ankle
+Sprain</pre>
 
 ## 2026-12-18 ORL@BKN BKN
 Quellenstatus: not_submitted

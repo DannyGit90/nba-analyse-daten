@@ -1,6 +1,6 @@
 {
   "schema": "personnel-identities-v1",
-  "generated_at_utc": "2026-12-17T19:47:49.332069+00:00",
+  "generated_at_utc": "2026-12-17T20:18:52.381229+00:00",
   "execution_ok": true,
   "database_source": "https://basketball-data.billmill.org/nba/nba.duckdb",
   "database_read_only": true,
@@ -10,9 +10,9 @@
     {
       "season": 2027,
       "cutoff_exclusive": "2026-12-17",
-      "player_ids_requested": 39,
-      "rows_read": 39,
-      "rows_sha256": "31ad400448b3e59beec82497716365810728fdff7be727703154b3d556af6167"
+      "player_ids_requested": 45,
+      "rows_read": 45,
+      "rows_sha256": "008fc42fdbe583bb72413ba56533588737250731dc92d8b082a19763a8fa50c0"
     }
   ],
   "records": [
@@ -1168,6 +1168,198 @@
     },
     {
       "game_date_et": "2026-12-18",
+      "away": "ORL",
+      "home": "BKN",
+      "team": "ORL",
+      "section_index": 14,
+      "source_record_index": 0,
+      "name_candidate": "Banchero, Paolo",
+      "status": "Out",
+      "match": {
+        "player_id": "1631094",
+        "match_verified": true,
+        "match_status": "unique_exact_name_and_prior_team_reference",
+        "lookup_name": "paolo banchero",
+        "database_name": "Paolo Banchero",
+        "name_match_count": 1,
+        "candidate_player_ids": [
+          "1631094"
+        ],
+        "roster_as_of_date": "2026-12-16",
+        "roster_team_id": "1610612753",
+        "roster_cutoff_date_exclusive": "2026-12-17",
+        "normalization_policy": "NFKC; casefold; whitespace; typographic apostrophe/hyphen equivalents; periods removed. No accents, suffixes or name components removed; no fuzzy or nickname matching.",
+        "match_scope": "Supplied complete database catalog and supplied dated team references only.",
+        "reference_provenance_verified": false,
+        "historical_publication_verified": false,
+        "model_input_approved": false,
+        "betting_release": false
+      },
+      "team_mapping_status": "unique",
+      "expected_team_id": "1610612753"
+    },
+    {
+      "game_date_et": "2026-12-18",
+      "away": "ORL",
+      "home": "BKN",
+      "team": "ORL",
+      "section_index": 14,
+      "source_record_index": 1,
+      "name_candidate": "Bitadze, Goga",
+      "status": "Available",
+      "match": {
+        "player_id": "1629048",
+        "match_verified": true,
+        "match_status": "unique_exact_name_and_prior_team_reference",
+        "lookup_name": "goga bitadze",
+        "database_name": "Goga Bitadze",
+        "name_match_count": 1,
+        "candidate_player_ids": [
+          "1629048"
+        ],
+        "roster_as_of_date": "2026-12-16",
+        "roster_team_id": "1610612753",
+        "roster_cutoff_date_exclusive": "2026-12-17",
+        "normalization_policy": "NFKC; casefold; whitespace; typographic apostrophe/hyphen equivalents; periods removed. No accents, suffixes or name components removed; no fuzzy or nickname matching.",
+        "match_scope": "Supplied complete database catalog and supplied dated team references only.",
+        "reference_provenance_verified": false,
+        "historical_publication_verified": false,
+        "model_input_approved": false,
+        "betting_release": false
+      },
+      "team_mapping_status": "unique",
+      "expected_team_id": "1610612753"
+    },
+    {
+      "game_date_et": "2026-12-18",
+      "away": "ORL",
+      "home": "BKN",
+      "team": "ORL",
+      "section_index": 14,
+      "source_record_index": 2,
+      "name_candidate": "Isaac, Jonathan",
+      "status": "Out",
+      "match": {
+        "player_id": "1628371",
+        "match_verified": true,
+        "match_status": "unique_exact_name_and_prior_team_reference",
+        "lookup_name": "jonathan isaac",
+        "database_name": "Jonathan Isaac",
+        "name_match_count": 1,
+        "candidate_player_ids": [
+          "1628371"
+        ],
+        "roster_as_of_date": "2026-12-16",
+        "roster_team_id": "1610612753",
+        "roster_cutoff_date_exclusive": "2026-12-17",
+        "normalization_policy": "NFKC; casefold; whitespace; typographic apostrophe/hyphen equivalents; periods removed. No accents, suffixes or name components removed; no fuzzy or nickname matching.",
+        "match_scope": "Supplied complete database catalog and supplied dated team references only.",
+        "reference_provenance_verified": false,
+        "historical_publication_verified": false,
+        "model_input_approved": false,
+        "betting_release": false
+      },
+      "team_mapping_status": "unique",
+      "expected_team_id": "1610612753"
+    },
+    {
+      "game_date_et": "2026-12-18",
+      "away": "ORL",
+      "home": "BKN",
+      "team": "ORL",
+      "section_index": 14,
+      "source_record_index": 3,
+      "name_candidate": "Nelson, Izaiyah",
+      "status": "Out",
+      "match": {
+        "player_id": "1643593",
+        "match_verified": true,
+        "match_status": "unique_exact_name_and_prior_team_reference",
+        "lookup_name": "izaiyah nelson",
+        "database_name": "Izaiyah Nelson",
+        "name_match_count": 1,
+        "candidate_player_ids": [
+          "1643593"
+        ],
+        "roster_as_of_date": "2026-12-16",
+        "roster_team_id": "1610612753",
+        "roster_cutoff_date_exclusive": "2026-12-17",
+        "normalization_policy": "NFKC; casefold; whitespace; typographic apostrophe/hyphen equivalents; periods removed. No accents, suffixes or name components removed; no fuzzy or nickname matching.",
+        "match_scope": "Supplied complete database catalog and supplied dated team references only.",
+        "reference_provenance_verified": false,
+        "historical_publication_verified": false,
+        "model_input_approved": false,
+        "betting_release": false
+      },
+      "team_mapping_status": "unique",
+      "expected_team_id": "1610612753"
+    },
+    {
+      "game_date_et": "2026-12-18",
+      "away": "ORL",
+      "home": "BKN",
+      "team": "ORL",
+      "section_index": 14,
+      "source_record_index": 4,
+      "name_candidate": "Penda, Noah",
+      "status": "Out",
+      "match": {
+        "player_id": "1642869",
+        "match_verified": true,
+        "match_status": "unique_exact_name_and_prior_team_reference",
+        "lookup_name": "noah penda",
+        "database_name": "Noah Penda",
+        "name_match_count": 1,
+        "candidate_player_ids": [
+          "1642869"
+        ],
+        "roster_as_of_date": "2026-12-16",
+        "roster_team_id": "1610612753",
+        "roster_cutoff_date_exclusive": "2026-12-17",
+        "normalization_policy": "NFKC; casefold; whitespace; typographic apostrophe/hyphen equivalents; periods removed. No accents, suffixes or name components removed; no fuzzy or nickname matching.",
+        "match_scope": "Supplied complete database catalog and supplied dated team references only.",
+        "reference_provenance_verified": false,
+        "historical_publication_verified": false,
+        "model_input_approved": false,
+        "betting_release": false
+      },
+      "team_mapping_status": "unique",
+      "expected_team_id": "1610612753"
+    },
+    {
+      "game_date_et": "2026-12-18",
+      "away": "ORL",
+      "home": "BKN",
+      "team": "ORL",
+      "section_index": 14,
+      "source_record_index": 5,
+      "name_candidate": "Wagner, Franz",
+      "status": "Out",
+      "match": {
+        "player_id": "1630532",
+        "match_verified": true,
+        "match_status": "unique_exact_name_and_prior_team_reference",
+        "lookup_name": "franz wagner",
+        "database_name": "Franz Wagner",
+        "name_match_count": 1,
+        "candidate_player_ids": [
+          "1630532"
+        ],
+        "roster_as_of_date": "2026-12-16",
+        "roster_team_id": "1610612753",
+        "roster_cutoff_date_exclusive": "2026-12-17",
+        "normalization_policy": "NFKC; casefold; whitespace; typographic apostrophe/hyphen equivalents; periods removed. No accents, suffixes or name components removed; no fuzzy or nickname matching.",
+        "match_scope": "Supplied complete database catalog and supplied dated team references only.",
+        "reference_provenance_verified": false,
+        "historical_publication_verified": false,
+        "model_input_approved": false,
+        "betting_release": false
+      },
+      "team_mapping_status": "unique",
+      "expected_team_id": "1610612753"
+    },
+    {
+      "game_date_et": "2026-12-18",
       "away": "CHI",
       "home": "SAS",
       "team": "CHI",
@@ -1360,21 +1552,21 @@
       "expected_team_id": "1610612741"
     }
   ],
-  "record_count": 42,
-  "matched_records": 36,
+  "record_count": 48,
+  "matched_records": 42,
   "unmatched_records": 6,
   "all_reported_records_matched": false,
   "match_status_counts": {
     "name_not_found": 2,
-    "unique_exact_name_and_prior_team_reference": 35,
+    "unique_exact_name_and_prior_team_reference": 41,
     "unique_explicit_alias_and_prior_team_reference": 1,
     "roster_team_conflict": 3,
     "ambiguous_name": 1
   },
   "unresolved_source_sections": 0,
-  "not_submitted_source_sections": 23,
-  "source_published_at_utc": "2026-12-17T19:45:00+00:00",
-  "parser_generated_at_utc": "2026-12-17T19:47:47.404433+00:00",
+  "not_submitted_source_sections": 22,
+  "source_published_at_utc": "2026-12-17T20:15:00+00:00",
+  "parser_generated_at_utc": "2026-12-17T20:18:50.189698+00:00",
   "historical_publication_verified": false,
   "player_level_assessment_complete": false,
   "model_input_approved": false,
@@ -1384,10 +1576,10 @@
     "Database matches use the exact policy from 5a and earlier dated team references; not independent identity-registry or historical publication verification.",
     "Resource limits reject the lookup instead of silently omitting records. No probabilities, injury weights or recommendations."
   ],
-  "source": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-17_02_45PM.pdf",
-  "source_pdf_sha256": "87bcb039517628f4c7ddf85e49a6ae7bf65b5f63b8582ae14dc8ffdb208405b4",
-  "source_checked_at_utc": "2026-12-17T19:47:46.033134+00:00",
-  "raw_snapshot_sha256": "d78b6fff17640852f1f05c929c791a0891b0fe053c781047d9b835a39932e55e",
-  "player_snapshot_sha256": "9307e9059a08bdb60fb513284dfe8b83e31b8c529ffa9bbe441598378dc776ef",
+  "source": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-17_03_15PM.pdf",
+  "source_pdf_sha256": "d11005cc66562300051d654f65d1232723897e0e6f1274c53924f3c3bdccdbfe",
+  "source_checked_at_utc": "2026-12-17T20:18:49.759658+00:00",
+  "raw_snapshot_sha256": "d83dc1a31b3ee296cfa4ce9d7983c4b77e8882543fdd7c6faf6887319bc230ed",
+  "player_snapshot_sha256": "7e219a4c11456a96b381bba2460d1779cc459d3bb7fe27243aeec0a5019ffc55",
   "player_report_linked": true
 }

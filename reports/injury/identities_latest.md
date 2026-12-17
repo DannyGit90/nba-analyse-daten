@@ -1,11 +1,11 @@
 # Spieler-ID-Zuordnungen
 
-Verarbeitungszeit UTC: 2026-12-17T19:47:49.332069+00:00
+Verarbeitungszeit UTC: 2026-12-17T20:18:52.381229+00:00
 Ausfuehrung erfolgreich: True
 Datenbankabgleich, keine sportliche Bewertung und keine Wettfreigabe.
 
-Datensaetze: 42; zugeordnet: 36; offen: 6
-Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 23
+Datensaetze: 48; zugeordnet: 42; offen: 6
+Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 22
 [Quellen und Abgleichdetails](identities_latest.json) | [Spielerstatus](players_latest.md)
 
 | Spieltag ET / Partie / Team | Namenskandidat | Datenbankname | Spieler-ID (DB) | Abgleichstatus | Kaderdatum |
@@ -46,6 +46,12 @@ Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 23
 | 2026-12-17 ATL DEN DEN | Jones Jr., Derrick | Derrick Jones Jr. | - | roster_team_conflict | 2026-12-16 |
 | 2026-12-17 ATL DEN DEN | Jones, Spencer | Spencer Jones | 1642461 | unique_exact_name_and_prior_team_reference | 2026-12-16 |
 | 2026-12-17 ATL DEN DEN | Whitmore, Cam | Cam Whitmore | 1641715 | unique_exact_name_and_prior_team_reference | 2026-12-16 |
+| 2026-12-18 ORL BKN ORL | Banchero, Paolo | Paolo Banchero | 1631094 | unique_exact_name_and_prior_team_reference | 2026-12-16 |
+| 2026-12-18 ORL BKN ORL | Bitadze, Goga | Goga Bitadze | 1629048 | unique_exact_name_and_prior_team_reference | 2026-12-16 |
+| 2026-12-18 ORL BKN ORL | Isaac, Jonathan | Jonathan Isaac | 1628371 | unique_exact_name_and_prior_team_reference | 2026-12-16 |
+| 2026-12-18 ORL BKN ORL | Nelson, Izaiyah | Izaiyah Nelson | 1643593 | unique_exact_name_and_prior_team_reference | 2026-12-16 |
+| 2026-12-18 ORL BKN ORL | Penda, Noah | Noah Penda | 1642869 | unique_exact_name_and_prior_team_reference | 2026-12-16 |
+| 2026-12-18 ORL BKN ORL | Wagner, Franz | Franz Wagner | 1630532 | unique_exact_name_and_prior_team_reference | 2026-12-16 |
 | 2026-12-18 CHI SAS CHI | Awaka, Tobe | Tobe Awaka | 1643591 | unique_exact_name_and_prior_team_reference | 2026-12-16 |
 | 2026-12-18 CHI SAS CHI | Essengue, Noa | - | - | ambiguous_name | - |
 | 2026-12-18 CHI SAS CHI | Peterson, Drew | Drew Peterson | 1641809 | unique_exact_name_and_prior_team_reference | 2026-12-16 |
