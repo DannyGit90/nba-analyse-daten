@@ -1,10 +1,10 @@
 # Strukturierte Spielerstatus-Daten
 
-Verarbeitungszeit UTC: 2026-12-17T02:55:07.446349+00:00
+Verarbeitungszeit UTC: 2026-12-17T03:52:02.149945+00:00
 Ausfuehrung erfolgreich: True
 Namenskandidaten ohne verifizierte Spieler-ID. Keine Rollenbewertung oder Wettfreigabe.
 
-Quellenzeit UTC: 2026-12-17T02:45:00+00:00
+Quellenzeit UTC: 2026-12-17T03:45:00+00:00
 Datensaetze: 155; ungeklaerte Abschnitte: 1
 [Vollstaendige Datensaetze und Originaltext](players_latest.json) | [Quellbericht](latest.json)
 
