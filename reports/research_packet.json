@@ -1,6 +1,6 @@
 {
   "schema": "research-packet-v1",
-  "generated_at_utc": "2026-12-17T02:16:57.866957+00:00",
+  "generated_at_utc": "2026-12-17T06:14:42.038136+00:00",
   "protocol": "season-prior10-paper-v1",
   "execution_ok": true,
   "betting_release": false,
@@ -8,224 +8,30 @@
   "markets_linked": false,
   "fixtures": [
     {
-      "game_id": "0022600380",
-      "start_time_utc": "2026-12-17T02:30:00+00:00",
-      "home": "MIN",
-      "away": "LAL",
-      "home_margin_point": 5.0017063153076196,
-      "total_point": 225.32406663118266,
-      "home_context": {
-        "team_id": "1610612750",
-        "season_games": 27,
-        "last10_games": 10,
-        "latest_game_date": "2026-12-14",
-        "rest_days_uncapped": 1,
-        "rest_days_model_capped7": 1,
-        "season_mean_per_game": {
-          "off_rating": 115.04444444444444,
-          "def_rating": 106.45925925925927,
-          "pace": 100.38814814814815
-        },
-        "last10_mean_per_game": {
-          "off_rating": 117.68000000000002,
-          "def_rating": 111.00999999999999,
-          "pace": 99.95
-        },
-        "recent_games": [
-          {
-            "game_id": "0022600291",
-            "date": "2026-11-23",
-            "opponent_id": "1610612751",
-            "points": 142.0
-          },
-          {
-            "game_id": "0022600058",
-            "date": "2026-11-25",
-            "opponent_id": "1610612760",
-            "points": 113.0
-          },
-          {
-            "game_id": "0022600069",
-            "date": "2026-11-27",
-            "opponent_id": "1610612763",
-            "points": 109.0
-          },
-          {
-            "game_id": "0022600311",
-            "date": "2026-11-29",
-            "opponent_id": "1610612758",
-            "points": 116.0
-          },
-          {
-            "game_id": "0022600325",
-            "date": "2026-12-01",
-            "opponent_id": "1610612757",
-            "points": 113.0
-          },
-          {
-            "game_id": "0022600335",
-            "date": "2026-12-02",
-            "opponent_id": "1610612746",
-            "points": 124.0
-          },
-          {
-            "game_id": "0022601209",
-            "date": "2026-12-06",
-            "opponent_id": "1610612746",
-            "points": 105.0
-          },
-          {
-            "game_id": "0022601225",
-            "date": "2026-12-10",
-            "opponent_id": "1610612758",
-            "points": 106.0
-          },
-          {
-            "game_id": "0022600346",
-            "date": "2026-12-12",
-            "opponent_id": "1610612756",
-            "points": 131.0
-          },
-          {
-            "game_id": "0022600364",
-            "date": "2026-12-14",
-            "opponent_id": "1610612762",
-            "points": 119.0
-          }
-        ],
-        "model_features": {
-          "rest": 1.0,
-          "prior_n": 27.0,
-          "off_rating_season": 115.17877389584706,
-          "off_rating_last10": 117.68000000000002,
-          "def_rating_season": 108.13968358602506,
-          "def_rating_last10": 111.00999999999999,
-          "pace_season": 100.68973632168753,
-          "pace_last10": 99.95
-        }
-      },
-      "away_context": {
-        "team_id": "1610612747",
-        "season_games": 25,
-        "last10_games": 10,
-        "latest_game_date": "2026-12-14",
-        "rest_days_uncapped": 1,
-        "rest_days_model_capped7": 1,
-        "season_mean_per_game": {
-          "off_rating": 117.46000000000004,
-          "def_rating": 111.87200000000001,
-          "pace": 99.30959999999999
-        },
-        "last10_mean_per_game": {
-          "off_rating": 111.47999999999999,
-          "def_rating": 109.15,
-          "pace": 98.0
-        },
-        "recent_games": [
-          {
-            "game_id": "0022600268",
-            "date": "2026-11-18",
-            "opponent_id": "1610612762",
-            "points": 97.0
-          },
-          {
-            "game_id": "0022600051",
-            "date": "2026-11-20",
-            "opponent_id": "1610612758",
-            "points": 106.0
-          },
-          {
-            "game_id": "0022600295",
-            "date": "2026-11-23",
-            "opponent_id": "1610612762",
-            "points": 109.0
-          },
-          {
-            "game_id": "0022600071",
-            "date": "2026-11-27",
-            "opponent_id": "1610612759",
-            "points": 96.0
-          },
-          {
-            "game_id": "0022600302",
-            "date": "2026-11-29",
-            "opponent_id": "1610612763",
-            "points": 103.0
-          },
-          {
-            "game_id": "0022600315",
-            "date": "2026-11-30",
-            "opponent_id": "1610612745",
-            "points": 105.0
-          },
-          {
-            "game_id": "0022600332",
-            "date": "2026-12-02",
-            "opponent_id": "1610612740",
-            "points": 129.0
-          },
-          {
-            "game_id": "0022601210",
-            "date": "2026-12-06",
-            "opponent_id": "1610612760",
-            "points": 117.0
-          },
-          {
-            "game_id": "0022601224",
-            "date": "2026-12-10",
-            "opponent_id": "1610612762",
-            "points": 119.0
-          },
-          {
-            "game_id": "0022600365",
-            "date": "2026-12-14",
-            "opponent_id": "1610612740",
-            "points": 111.0
-          }
-        ],
-        "model_features": {
-          "rest": 1.0,
-          "prior_n": 25.0,
-          "off_rating_season": 117.3177700348432,
-          "off_rating_last10": 111.47999999999999,
-          "def_rating_season": 112.91240418118466,
-          "def_rating_last10": 109.15,
-          "pace_season": 99.28253658536586,
-          "pace_last10": 98.0
-        }
-      }
-    },
-    {
       "game_id": "0022600381",
       "start_time_utc": "2026-12-18T00:00:00+00:00",
       "home": "IND",
       "away": "POR",
-      "home_margin_point": 1.7826462661347147,
-      "total_point": 229.16825906775867,
+      "home_margin_point": 0.2600354864216352,
+      "total_point": 228.50231513642217,
       "home_context": {
         "team_id": "1610612754",
-        "season_games": 25,
+        "season_games": 26,
         "last10_games": 10,
-        "latest_game_date": "2026-12-13",
-        "rest_days_uncapped": 3,
-        "rest_days_model_capped7": 3,
+        "latest_game_date": "2026-12-16",
+        "rest_days_uncapped": 0,
+        "rest_days_model_capped7": 0,
         "season_mean_per_game": {
-          "off_rating": 112.73200000000003,
-          "def_rating": 113.31599999999999,
-          "pace": 100.56
+          "off_rating": 113.16538461538464,
+          "def_rating": 112.87692307692306,
+          "pace": 100.6923076923077
         },
         "last10_mean_per_game": {
-          "off_rating": 116.00999999999999,
-          "def_rating": 112.94000000000001,
-          "pace": 100.05
+          "off_rating": 117.08,
+          "def_rating": 111.17,
+          "pace": 99.85
         },
         "recent_games": [
-          {
-            "game_id": "0022600045",
-            "date": "2026-11-20",
-            "opponent_id": "1610612739",
-            "points": 119.0
-          },
           {
             "game_id": "0022600285",
             "date": "2026-11-22",
@@ -279,17 +85,23 @@
             "date": "2026-12-13",
             "opponent_id": "1610612765",
             "points": 122.0
+          },
+          {
+            "game_id": "0022600371",
+            "date": "2026-12-16",
+            "opponent_id": "1610612744",
+            "points": 129.0
           }
         ],
         "model_features": {
-          "rest": 3.0,
-          "prior_n": 25.0,
-          "off_rating_season": 111.98662020905924,
-          "off_rating_last10": 116.01000000000002,
-          "def_rating_season": 114.64731707317073,
-          "def_rating_last10": 112.94000000000001,
-          "pace_season": 100.90682926829268,
-          "pace_last10": 100.05
+          "rest": 0.0,
+          "prior_n": 26.0,
+          "off_rating_season": 112.32032520325203,
+          "off_rating_last10": 117.08,
+          "def_rating_season": 114.2932249322493,
+          "def_rating_last10": 111.17,
+          "pace_season": 100.99275067750676,
+          "pace_last10": 99.85
         }
       },
       "away_context": {
@@ -388,8 +200,8 @@
       "start_time_utc": "2026-12-18T00:00:00+00:00",
       "home": "PHI",
       "away": "DAL",
-      "home_margin_point": -1.4753543906600608,
-      "total_point": 221.8873535417177,
+      "home_margin_point": 0.6942688025050237,
+      "total_point": 221.74156957504968,
       "home_context": {
         "team_id": "1610612755",
         "season_games": 27,
@@ -482,28 +294,22 @@
       },
       "away_context": {
         "team_id": "1610612742",
-        "season_games": 24,
+        "season_games": 25,
         "last10_games": 10,
-        "latest_game_date": "2026-12-14",
-        "rest_days_uncapped": 2,
-        "rest_days_model_capped7": 2,
+        "latest_game_date": "2026-12-16",
+        "rest_days_uncapped": 0,
+        "rest_days_model_capped7": 0,
         "season_mean_per_game": {
-          "off_rating": 113.36250000000001,
-          "def_rating": 112.2,
-          "pace": 99.58333333333333
+          "off_rating": 114.16000000000003,
+          "def_rating": 112.78800000000001,
+          "pace": 99.32
         },
         "last10_mean_per_game": {
-          "off_rating": 115.58,
-          "def_rating": 108.91000000000001,
-          "pace": 98.75
+          "off_rating": 116.95,
+          "def_rating": 111.91,
+          "pace": 98.35
         },
         "recent_games": [
-          {
-            "game_id": "0022600267",
-            "date": "2026-11-18",
-            "opponent_id": "1610612744",
-            "points": 116.0
-          },
           {
             "game_id": "0022600276",
             "date": "2026-11-21",
@@ -557,17 +363,23 @@
             "date": "2026-12-14",
             "opponent_id": "1610612749",
             "points": 119.0
+          },
+          {
+            "game_id": "0022600373",
+            "date": "2026-12-16",
+            "opponent_id": "1610612751",
+            "points": 124.0
           }
         ],
         "model_features": {
-          "rest": 2.0,
-          "prior_n": 24.0,
-          "off_rating_season": 112.46140602582497,
-          "off_rating_last10": 115.58,
-          "def_rating_season": 113.17596843615493,
-          "def_rating_last10": 108.91000000000001,
-          "pace_season": 100.48041606886657,
-          "pace_last10": 98.75
+          "rest": 0.0,
+          "prior_n": 25.0,
+          "off_rating_season": 113.05679442508712,
+          "off_rating_last10": 116.95,
+          "def_rating_season": 113.56808362369338,
+          "def_rating_last10": 111.91,
+          "pace_season": 100.26668989547039,
+          "pace_last10": 98.35
         }
       }
     },
