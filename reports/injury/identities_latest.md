@@ -1,10 +1,10 @@
 # Spieler-ID-Zuordnungen
 
-Verarbeitungszeit UTC: 2026-12-17T16:54:00.391458+00:00
+Verarbeitungszeit UTC: 2026-12-17T17:46:06.735787+00:00
 Ausfuehrung erfolgreich: True
 Datenbankabgleich, keine sportliche Bewertung und keine Wettfreigabe.
 
-Datensaetze: 19; zugeordnet: 18; offen: 1
+Datensaetze: 20; zugeordnet: 19; offen: 1
 Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 26
 [Quellen und Abgleichdetails](identities_latest.json) | [Spielerstatus](players_latest.md)
 
@@ -14,6 +14,7 @@ Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 26
 | 2026-12-17 DAL PHI PHI | Hukporti, Ariel | Ariel Hukporti | 1630574 | unique_exact_name_and_prior_team_reference | 2026-12-16 |
 | 2026-12-17 DAL PHI PHI | Philon Jr., Labaron | Labaron Philon Jr. | 1642889 | unique_exact_name_and_prior_team_reference | 2026-12-16 |
 | 2026-12-17 DAL PHI PHI | Wade, Dean | Dean Wade | 1629731 | unique_exact_name_and_prior_team_reference | 2026-12-16 |
+| 2026-12-17 DAL PHI PHI | Walker, Jabari | Jabari Walker | 1631133 | unique_exact_name_and_prior_team_reference | 2026-12-16 |
 | 2026-12-17 POR IND POR | Holiday, Jrue | Jrue Holiday | 201950 | unique_exact_name_and_prior_team_reference | 2026-12-16 |
 | 2026-12-17 POR IND POR | Krejci, Vit | Vít Krejčí | 1630249 | unique_explicit_alias_and_prior_team_reference | 2026-12-16 |
 | 2026-12-17 POR IND POR | Lillard, Damian | Damian Lillard | 203081 | unique_exact_name_and_prior_team_reference | 2026-12-16 |

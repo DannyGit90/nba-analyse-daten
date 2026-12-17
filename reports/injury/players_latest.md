@@ -1,11 +1,11 @@
 # Strukturierte Spielerstatus-Daten
 
-Verarbeitungszeit UTC: 2026-12-17T16:53:58.337166+00:00
+Verarbeitungszeit UTC: 2026-12-17T17:46:04.167549+00:00
 Ausfuehrung erfolgreich: True
 Namenskandidaten ohne verifizierte Spieler-ID. Keine Rollenbewertung oder Wettfreigabe.
 
-Quellenzeit UTC: 2026-12-17T16:45:00+00:00
-Datensaetze: 19; ungeklaerte Abschnitte: 0
+Quellenzeit UTC: 2026-12-17T17:45:00+00:00
+Datensaetze: 20; ungeklaerte Abschnitte: 0
 [Vollstaendige Datensaetze und Originaltext](players_latest.json) | [Quellbericht](latest.json)
 
 ## 2026-12-17 DAL PHI DAL
@@ -23,8 +23,9 @@ Offene Parserbefunde: keine
 |---|---|---|
 | Brown, Jaylen | Questionable | Injury/Illness -Left Hamstring Injury Management |
 | Hukporti, Ariel | Out | Injury/Illness -Right Achilles Tendon Rupture / Tear |
-| Philon Jr., Labaron | Questionable | Injury/Illness -Illness |
+| Philon Jr., Labaron | Probable | Injury/Illness -Illness |
 | Wade, Dean | Questionable | Injury/Illness -Left Hamstring Injury Management |
+| Walker, Jabari | Questionable | Injury/Illness -Illness |
 
 ## 2026-12-17 POR IND POR
 Quellenstatus: reported_raw; Parser vollstaendig: True

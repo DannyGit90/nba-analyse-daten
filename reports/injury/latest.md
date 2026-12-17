@@ -1,6 +1,6 @@
 # Automatischer offizieller Personalstand
 
-Pruefzeit UTC: 2026-12-17T16:53:57.884902+00:00
+Pruefzeit UTC: 2026-12-17T17:46:03.282126+00:00
 Erfassung: captured_raw
 Keine Personalkorrektur, Empfehlung oder Wettfreigabe.
 
@@ -8,8 +8,8 @@ Tagesbericht ergaenzt: True
 
 [Letzter gesicherter Stand, nicht als neuer Abruf zu verstehen](last_good.json)
 
-Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-17_11_45AM.pdf
-Berichtszeit UTC: 2026-12-17T16:45:00+00:00
+Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-17_12_45PM.pdf
+Berichtszeit UTC: 2026-12-17T17:45:00+00:00
 
 ## 2026-12-17 DAL@PHI DAL
 Quellenstatus: not_submitted
@@ -42,7 +42,7 @@ Tear
 Philon
 Jr.,
 Labaron
-Questionable
+Probable
 Injury/Illness
 -
 Illness
@@ -54,7 +54,13 @@ Injury/Illness
 Left
 Hamstring
 Injury
-Management</pre>
+Management
+Walker,
+Jabari
+Questionable
+Injury/Illness
+-
+Illness</pre>
 
 ## 2026-12-17 POR@IND POR
 Quellenstatus: reported_raw
@@ -125,6 +131,9 @@ Injury/Illness
 Left
 Foot
 Fracture
+
+
+
 Johnson,
 Jalen
 Out
@@ -133,9 +142,6 @@ Injury/Illness
 Left
 Ankle
 Sprain
-
-
-
 McCollum,
 CJ
 Out

@@ -1,6 +1,6 @@
 {
   "schema": "personnel-identities-v1",
-  "generated_at_utc": "2026-12-17T16:54:00.391458+00:00",
+  "generated_at_utc": "2026-12-17T17:46:06.735787+00:00",
   "execution_ok": true,
   "database_source": "https://basketball-data.billmill.org/nba/nba.duckdb",
   "database_read_only": true,
@@ -10,9 +10,9 @@
     {
       "season": 2027,
       "cutoff_exclusive": "2026-12-17",
-      "player_ids_requested": 18,
-      "rows_read": 18,
-      "rows_sha256": "76a3a607d6ea355b9607ce7b6ba0014445c4211ab5ee5ff32c72ce3885669cb4"
+      "player_ids_requested": 19,
+      "rows_read": 19,
+      "rows_sha256": "33757708009fc91dfa0fc30b13e71e62f71724d1452c554fd3d8c20c9abefa10"
     }
   ],
   "records": [
@@ -88,7 +88,7 @@
       "section_index": 1,
       "source_record_index": 2,
       "name_candidate": "Philon Jr., Labaron",
-      "status": "Questionable",
+      "status": "Probable",
       "match": {
         "player_id": "1642889",
         "match_verified": true,
@@ -130,6 +130,38 @@
         "name_match_count": 1,
         "candidate_player_ids": [
           "1629731"
+        ],
+        "roster_as_of_date": "2026-12-16",
+        "roster_team_id": "1610612755",
+        "roster_cutoff_date_exclusive": "2026-12-17",
+        "normalization_policy": "NFKC; casefold; whitespace; typographic apostrophe/hyphen equivalents; periods removed. No accents, suffixes or name components removed; no fuzzy or nickname matching.",
+        "match_scope": "Supplied complete database catalog and supplied dated team references only.",
+        "reference_provenance_verified": false,
+        "historical_publication_verified": false,
+        "model_input_approved": false,
+        "betting_release": false
+      },
+      "team_mapping_status": "unique",
+      "expected_team_id": "1610612755"
+    },
+    {
+      "game_date_et": "2026-12-17",
+      "away": "DAL",
+      "home": "PHI",
+      "team": "PHI",
+      "section_index": 1,
+      "source_record_index": 4,
+      "name_candidate": "Walker, Jabari",
+      "status": "Questionable",
+      "match": {
+        "player_id": "1631133",
+        "match_verified": true,
+        "match_status": "unique_exact_name_and_prior_team_reference",
+        "lookup_name": "jabari walker",
+        "database_name": "Jabari Walker",
+        "name_match_count": 1,
+        "candidate_player_ids": [
+          "1631133"
         ],
         "roster_as_of_date": "2026-12-16",
         "roster_team_id": "1610612755",
@@ -625,19 +657,19 @@
       "expected_team_id": "1610612743"
     }
   ],
-  "record_count": 19,
-  "matched_records": 18,
+  "record_count": 20,
+  "matched_records": 19,
   "unmatched_records": 1,
   "all_reported_records_matched": false,
   "match_status_counts": {
-    "unique_exact_name_and_prior_team_reference": 17,
+    "unique_exact_name_and_prior_team_reference": 18,
     "unique_explicit_alias_and_prior_team_reference": 1,
     "name_not_found": 1
   },
   "unresolved_source_sections": 0,
   "not_submitted_source_sections": 26,
-  "source_published_at_utc": "2026-12-17T16:45:00+00:00",
-  "parser_generated_at_utc": "2026-12-17T16:53:58.337166+00:00",
+  "source_published_at_utc": "2026-12-17T17:45:00+00:00",
+  "parser_generated_at_utc": "2026-12-17T17:46:04.167549+00:00",
   "historical_publication_verified": false,
   "player_level_assessment_complete": false,
   "model_input_approved": false,
@@ -647,10 +679,10 @@
     "Database matches use the exact policy from 5a and earlier dated team references; not independent identity-registry or historical publication verification.",
     "Resource limits reject the lookup instead of silently omitting records. No probabilities, injury weights or recommendations."
   ],
-  "source": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-17_11_45AM.pdf",
-  "source_pdf_sha256": "e2af642926f9786dd4e332af287b5b95821a39801af4f553445d48ec106c075a",
-  "source_checked_at_utc": "2026-12-17T16:53:57.884902+00:00",
-  "raw_snapshot_sha256": "ce5b3d12a2d4ca2ec30aaef5d739ce81f3e10515ac859e54b4c4a236e4f59cbb",
-  "player_snapshot_sha256": "64be26e72fcf4a0c2b76aa685db464b7bd0870472553948f0835efb5eb096144",
+  "source": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-17_12_45PM.pdf",
+  "source_pdf_sha256": "34cff91d4d632df50f471fc89d06640f72fc3df1e906dcb372d5ef78c6246b14",
+  "source_checked_at_utc": "2026-12-17T17:46:03.282126+00:00",
+  "raw_snapshot_sha256": "323051c92247f576bfcdc876f6235e14fdbb4351f8f844f1928c9f4b6a2d743f",
+  "player_snapshot_sha256": "59bf968308531fbdc18810252626a40ef8e69bbfeba50cd5cc307d8bf7b266bd",
   "player_report_linked": true
 }
