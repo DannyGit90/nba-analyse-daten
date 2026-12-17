@@ -1,6 +1,6 @@
 # Automatischer offizieller Personalstand
 
-Pruefzeit UTC: 2026-12-17T18:16:33.077263+00:00
+Pruefzeit UTC: 2026-12-17T18:58:29.207086+00:00
 Erfassung: captured_raw
 Keine Personalkorrektur, Empfehlung oder Wettfreigabe.
 
@@ -8,8 +8,8 @@ Tagesbericht ergaenzt: True
 
 [Letzter gesicherter Stand, nicht als neuer Abruf zu verstehen](last_good.json)
 
-Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-17_01_15PM.pdf
-Berichtszeit UTC: 2026-12-17T18:15:00+00:00
+Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-17_01_45PM.pdf
+Berichtszeit UTC: 2026-12-17T18:45:00+00:00
 
 ## 2026-12-17 DAL@PHI DAL
 Quellenstatus: reported_raw
@@ -379,9 +379,61 @@ Quellenstatus: not_submitted
 <pre>NOT YET SUBMITTED</pre>
 
 ## 2026-12-18 CHI@SAS CHI
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Awaka,
+Tobe
+Out
+G
+League
+-
+Two-
+Way
+Essengue,
+Noa
+Probable
+Injury/Illness
+-
+Left
+Neck
+Stiffness
+/
+Soreness
+
+
+
+Peterson,
+Drew
+Out
+G
+League
+-
+On
+Assignment
+Sellers,
+Jaylin
+Out
+G
+League
+-
+Two-
+Way
+Swain,
+Dailyn
+Out
+G
+League
+-
+On
+Assignment
+Wilson,
+Caleb
+Out
+Injury/Illness
+-
+Right
+Metacarpal
+Fracture</pre>
 
 ## 2026-12-18 CHI@SAS SAS
 Quellenstatus: not_submitted

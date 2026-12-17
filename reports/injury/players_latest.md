@@ -1,11 +1,11 @@
 # Strukturierte Spielerstatus-Daten
 
-Verarbeitungszeit UTC: 2026-12-17T18:16:34.220788+00:00
+Verarbeitungszeit UTC: 2026-12-17T18:58:29.666639+00:00
 Ausfuehrung erfolgreich: True
 Namenskandidaten ohne verifizierte Spieler-ID. Keine Rollenbewertung oder Wettfreigabe.
 
-Quellenzeit UTC: 2026-12-17T18:15:00+00:00
-Datensaetze: 33; ungeklaerte Abschnitte: 0
+Quellenzeit UTC: 2026-12-17T18:45:00+00:00
+Datensaetze: 39; ungeklaerte Abschnitte: 0
 [Vollstaendige Datensaetze und Originaltext](players_latest.json) | [Quellbericht](latest.json)
 
 ## 2026-12-17 DAL PHI DAL
@@ -168,11 +168,17 @@ Offene Parserbefunde: keine
 |---|---|---|
 
 ## 2026-12-18 CHI SAS CHI
-Quellenstatus: not_submitted; Parser vollstaendig: True
+Quellenstatus: reported_raw; Parser vollstaendig: True
 Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Awaka, Tobe | Out | G League -Two-Way |
+| Essengue, Noa | Probable | Injury/Illness -Left Neck Stiffness / Soreness |
+| Peterson, Drew | Out | G League -On Assignment |
+| Sellers, Jaylin | Out | G League -Two-Way |
+| Swain, Dailyn | Out | G League -On Assignment |
+| Wilson, Caleb | Out | Injury/Illness -Right Metacarpal Fracture |
 
 ## 2026-12-18 CHI SAS SAS
 Quellenstatus: not_submitted; Parser vollstaendig: True

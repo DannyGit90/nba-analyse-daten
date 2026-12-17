@@ -1,11 +1,11 @@
 # Spieler-ID-Zuordnungen
 
-Verarbeitungszeit UTC: 2026-12-17T18:16:36.095868+00:00
+Verarbeitungszeit UTC: 2026-12-17T18:58:31.031378+00:00
 Ausfuehrung erfolgreich: True
 Datenbankabgleich, keine sportliche Bewertung und keine Wettfreigabe.
 
-Datensaetze: 33; zugeordnet: 31; offen: 2
-Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 24
+Datensaetze: 39; zugeordnet: 36; offen: 3
+Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 23
 [Quellen und Abgleichdetails](identities_latest.json) | [Spielerstatus](players_latest.md)
 
 | Spieltag ET / Partie / Team | Namenskandidat | Datenbankname | Spieler-ID (DB) | Abgleichstatus | Kaderdatum |
@@ -43,6 +43,12 @@ Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 24
 | 2026-12-17 ATL DEN DEN | Hopkins, Bryce | Bryce Hopkins | 1643624 | unique_exact_name_and_prior_team_reference | 2026-12-16 |
 | 2026-12-17 ATL DEN DEN | Jones, Spencer | Spencer Jones | 1642461 | unique_exact_name_and_prior_team_reference | 2026-12-16 |
 | 2026-12-17 ATL DEN DEN | Whitmore, Cam | Cam Whitmore | 1641715 | unique_exact_name_and_prior_team_reference | 2026-12-16 |
+| 2026-12-18 CHI SAS CHI | Awaka, Tobe | Tobe Awaka | 1643591 | unique_exact_name_and_prior_team_reference | 2026-12-16 |
+| 2026-12-18 CHI SAS CHI | Essengue, Noa | - | - | ambiguous_name | - |
+| 2026-12-18 CHI SAS CHI | Peterson, Drew | Drew Peterson | 1641809 | unique_exact_name_and_prior_team_reference | 2026-12-16 |
+| 2026-12-18 CHI SAS CHI | Sellers, Jaylin | Jaylin Sellers | 1643637 | unique_exact_name_and_prior_team_reference | 2026-12-16 |
+| 2026-12-18 CHI SAS CHI | Swain, Dailyn | Dailyn Swain | 1643517 | unique_exact_name_and_prior_team_reference | 2026-12-16 |
+| 2026-12-18 CHI SAS CHI | Wilson, Caleb | Caleb Wilson | 1643410 | unique_exact_name_and_prior_team_reference | 2026-12-16 |
 
 Only named source records are matched, not all roster players. Missing source entries do not mean healthy.
 Database matches use the exact policy from 5a and earlier dated team references; not independent identity-registry or historical publication verification.
