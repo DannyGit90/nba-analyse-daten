@@ -1,6 +1,6 @@
 # Automatischer offizieller Personalstand
 
-Pruefzeit UTC: 2026-12-17T23:14:26.269655+00:00
+Pruefzeit UTC: 2026-12-17T23:41:59.579797+00:00
 Erfassung: captured_raw
 Keine Personalkorrektur, Empfehlung oder Wettfreigabe.
 
@@ -8,8 +8,8 @@ Tagesbericht ergaenzt: True
 
 [Letzter gesicherter Stand, nicht als neuer Abruf zu verstehen](last_good.json)
 
-Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-17_06_00PM.pdf
-Berichtszeit UTC: 2026-12-17T23:00:00+00:00
+Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-17_06_30PM.pdf
+Berichtszeit UTC: 2026-12-17T23:30:00+00:00
 
 ## 2026-12-17 DAL@PHI DAL
 Quellenstatus: reported_raw
@@ -88,7 +88,7 @@ Quellenstatus: reported_raw
 
 <pre>Brown,
 Jaylen
-Questionable
+Available
 Injury/Illness
 -
 Left
@@ -115,7 +115,7 @@ Injury/Illness
 Illness
 Wade,
 Dean
-Questionable
+Available
 Injury/Illness
 -
 Left

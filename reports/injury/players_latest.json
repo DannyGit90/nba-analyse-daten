@@ -1,12 +1,12 @@
 {
   "schema": "personnel-records-v1",
-  "generated_at_utc": "2026-12-17T23:14:27.260691+00:00",
+  "generated_at_utc": "2026-12-17T23:42:00.781698+00:00",
   "execution_ok": true,
-  "source": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-17_06_00PM.pdf",
-  "source_checked_at_utc": "2026-12-17T23:14:26.269655+00:00",
-  "source_published_at_utc": "2026-12-17T23:00:00+00:00",
-  "source_retrieved_at_utc": "2026-12-17T23:14:26.269655+00:00",
-  "source_pdf_sha256": "5e7a6ff49d3d40e722aedef273f2f58b5606dfcbacbcf89762a811f0ffd9bafd",
+  "source": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-17_06_30PM.pdf",
+  "source_checked_at_utc": "2026-12-17T23:41:59.579797+00:00",
+  "source_published_at_utc": "2026-12-17T23:30:00+00:00",
+  "source_retrieved_at_utc": "2026-12-17T23:41:59.579797+00:00",
+  "source_pdf_sha256": "04e138884785f31618e34fcb80d36823c374caf422ee5e3cb7397640db44ef9f",
   "sections": [
     {
       "game_date_et": "2026-12-17",
@@ -139,12 +139,12 @@
       "home": "PHI",
       "team": "PHI",
       "status": "reported_raw",
-      "raw_text": "Brown,\nJaylen\nQuestionable\nInjury/Illness\n-\nLeft\nHamstring\nInjury\nManagement\nHukporti,\nAriel\nOut\nInjury/Illness\n-\nRight\nAchilles\nTendon\nRupture\n/\nTear\nPhilon\nJr.,\nLabaron\nAvailable\nInjury/Illness\n-\nIllness\nWade,\nDean\nQuestionable\nInjury/Illness\n-\nLeft\nHamstring\nInjury\nManagement\nWalker,\nJabari\nOut\nInjury/Illness\n-\nIllness",
+      "raw_text": "Brown,\nJaylen\nAvailable\nInjury/Illness\n-\nLeft\nHamstring\nInjury\nManagement\nHukporti,\nAriel\nOut\nInjury/Illness\n-\nRight\nAchilles\nTendon\nRupture\n/\nTear\nPhilon\nJr.,\nLabaron\nAvailable\nInjury/Illness\n-\nIllness\nWade,\nDean\nAvailable\nInjury/Illness\n-\nLeft\nHamstring\nInjury\nManagement\nWalker,\nJabari\nOut\nInjury/Illness\n-\nIllness",
       "players": [
         {
           "name_candidate": "Brown, Jaylen",
-          "status": "Questionable",
-          "status_raw": "Questionable",
+          "status": "Available",
+          "status_raw": "Available",
           "reason_text": "Injury/Illness -Left Hamstring Injury Management",
           "source_line_start": 1,
           "source_status_line": 3,
@@ -185,8 +185,8 @@
         },
         {
           "name_candidate": "Wade, Dean",
-          "status": "Questionable",
-          "status_raw": "Questionable",
+          "status": "Available",
+          "status_raw": "Available",
           "reason_text": "Injury/Illness -Left Hamstring Injury Management",
           "source_line_start": 28,
           "source_status_line": 30,
@@ -2652,6 +2652,6 @@
     "Parsing completeness is not roster coverage, verified identity, personal impact assessment or recommendation.",
     "Only statuses explicitly present in the official source are represented. An omitted player is not inferred healthy."
   ],
-  "source_snapshot_sha256": "37a005dbbc93bc9f6ef12466def905f7e5423219b89a5b79c27bcbab97ae040e",
+  "source_snapshot_sha256": "056b8fad4fdec59e62784173c7961d495bffa2dd57912593e162686eebcad132",
   "raw_report_linked": true
 }
