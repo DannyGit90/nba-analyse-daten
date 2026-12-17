@@ -1,11 +1,11 @@
 # Strukturierte Spielerstatus-Daten
 
-Verarbeitungszeit UTC: 2026-12-17T22:08:07.215056+00:00
+Verarbeitungszeit UTC: 2026-12-17T22:17:42.838838+00:00
 Ausfuehrung erfolgreich: True
 Namenskandidaten ohne verifizierte Spieler-ID. Keine Rollenbewertung oder Wettfreigabe.
 
-Quellenzeit UTC: 2026-12-17T22:00:00+00:00
-Datensaetze: 108; ungeklaerte Abschnitte: 0
+Quellenzeit UTC: 2026-12-17T22:15:00+00:00
+Datensaetze: 120; ungeklaerte Abschnitte: 0
 [Vollstaendige Datensaetze und Originaltext](players_latest.json) | [Quellbericht](latest.json)
 
 ## 2026-12-17 DAL PHI DAL
@@ -33,7 +33,7 @@ Offene Parserbefunde: keine
 | Hukporti, Ariel | Out | Injury/Illness -Right Achilles Tendon Rupture / Tear |
 | Philon Jr., Labaron | Probable | Injury/Illness -Illness |
 | Wade, Dean | Questionable | Injury/Illness -Left Hamstring Injury Management |
-| Walker, Jabari | Questionable | Injury/Illness -Illness |
+| Walker, Jabari | Out | Injury/Illness -Illness |
 
 ## 2026-12-17 POR IND POR
 Quellenstatus: reported_raw; Parser vollstaendig: True
@@ -136,18 +136,30 @@ Offene Parserbefunde: keine
 | Watkins, Jamir | Out | Injury/Illness -Left ACL Repair / Surgery |
 
 ## 2026-12-18 OKC CHA OKC
-Quellenstatus: not_submitted; Parser vollstaendig: True
+Quellenstatus: reported_raw; Parser vollstaendig: True
 Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Caruso, Alex | Out | Injury/Illness -Left Ankle Sprain |
+| Holmgren, Chet | Out | Injury/Illness -Right Knee/ Injury Recovery |
+| Sorber, Thomas | Out | Injury/Illness -Right Knee Surgery |
+| Wallace, Cason | Out | Injury/Illness -Left Shoulder Surgery |
+| Williams, Jalen | Out | Injury/Illness -Left Ankle Surgery |
 
 ## 2026-12-18 OKC CHA CHA
-Quellenstatus: not_submitted; Parser vollstaendig: True
+Quellenstatus: reported_raw; Parser vollstaendig: True
 Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Ajayi, Michael | Out | G League -Two-Way |
+| Boswell, Kylan | Out | G League -Two-Way |
+| Hall, PJ | Out | G League -Two-Way |
+| Knueppel, Kon | Out | Injury/Illness -Left Hamstring Strain |
+| McNeeley, Liam | Out | G League -On Assignment |
+| Steinbach, Hannes | Out | G League -On Assignment |
+| White, Coby | Out | Injury/Illness -Left Calf Injury Management |
 
 ## 2026-12-18 CLE DET CLE
 Quellenstatus: reported_raw; Parser vollstaendig: True

@@ -1,11 +1,11 @@
 # Spieler-ID-Zuordnungen
 
-Verarbeitungszeit UTC: 2026-12-17T22:08:09.775448+00:00
+Verarbeitungszeit UTC: 2026-12-17T22:17:44.577954+00:00
 Ausfuehrung erfolgreich: True
 Datenbankabgleich, keine sportliche Bewertung und keine Wettfreigabe.
 
-Datensaetze: 108; zugeordnet: 94; offen: 14
-Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 10
+Datensaetze: 120; zugeordnet: 106; offen: 14
+Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 8
 [Quellen und Abgleichdetails](identities_latest.json) | [Spielerstatus](players_latest.md)
 
 | Spieltag ET / Partie / Team | Namenskandidat | Datenbankname | Spieler-ID (DB) | Abgleichstatus | Kaderdatum |
@@ -67,6 +67,18 @@ Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 10
 | 2026-12-18 NYK WAS WAS | Ukomadu, John | John Ukomadu | 1642578 | unique_exact_name_and_prior_team_reference | 2026-12-16 |
 | 2026-12-18 NYK WAS WAS | Vukcevic, Tristan | - | - | name_not_found | - |
 | 2026-12-18 NYK WAS WAS | Watkins, Jamir | Jamir Watkins | 1642364 | unique_exact_name_and_prior_team_reference | 2026-12-16 |
+| 2026-12-18 OKC CHA OKC | Caruso, Alex | Alex Caruso | 1627936 | unique_exact_name_and_prior_team_reference | 2026-12-16 |
+| 2026-12-18 OKC CHA OKC | Holmgren, Chet | Chet Holmgren | 1631096 | unique_exact_name_and_prior_team_reference | 2026-12-16 |
+| 2026-12-18 OKC CHA OKC | Sorber, Thomas | Thomas Sorber | 1642850 | unique_exact_name_and_prior_team_reference | 2026-12-16 |
+| 2026-12-18 OKC CHA OKC | Wallace, Cason | Cason Wallace | 1641717 | unique_exact_name_and_prior_team_reference | 2026-12-16 |
+| 2026-12-18 OKC CHA OKC | Williams, Jalen | Jalen Williams | 1631114 | unique_exact_name_and_prior_team_reference | 2026-12-16 |
+| 2026-12-18 OKC CHA CHA | Ajayi, Michael | Michael Ajayi | 1642369 | unique_exact_name_and_prior_team_reference | 2026-12-16 |
+| 2026-12-18 OKC CHA CHA | Boswell, Kylan | Kylan Boswell | 1643573 | unique_exact_name_and_prior_team_reference | 2026-12-16 |
+| 2026-12-18 OKC CHA CHA | Hall, PJ | PJ Hall | 1641790 | unique_exact_name_and_prior_team_reference | 2026-12-16 |
+| 2026-12-18 OKC CHA CHA | Knueppel, Kon | Kon Knueppel | 1642851 | unique_exact_name_and_prior_team_reference | 2026-12-16 |
+| 2026-12-18 OKC CHA CHA | McNeeley, Liam | Liam McNeeley | 1642862 | unique_exact_name_and_prior_team_reference | 2026-12-16 |
+| 2026-12-18 OKC CHA CHA | Steinbach, Hannes | Hannes Steinbach | 1643419 | unique_exact_name_and_prior_team_reference | 2026-12-16 |
+| 2026-12-18 OKC CHA CHA | White, Coby | Coby White | 1629632 | unique_exact_name_and_prior_team_reference | 2026-12-16 |
 | 2026-12-18 CLE DET CLE | Austin, Zack | Zack Austin | 1643113 | unique_exact_name_and_prior_team_reference | 2026-12-16 |
 | 2026-12-18 CLE DET CLE | Diop, Khalifa | Khalifa Diop | 1631215 | unique_exact_name_and_prior_team_reference | 2026-12-16 |
 | 2026-12-18 CLE DET CLE | Tomlin, Nae&#x27;Qwan | Nae&#x27;Qwan Tomlin | 1641772 | unique_exact_name_and_prior_team_reference | 2026-12-16 |

@@ -1,6 +1,6 @@
 # Automatischer offizieller Personalstand
 
-Pruefzeit UTC: 2026-12-17T22:08:06.338588+00:00
+Pruefzeit UTC: 2026-12-17T22:17:42.361979+00:00
 Erfassung: captured_raw
 Keine Personalkorrektur, Empfehlung oder Wettfreigabe.
 
@@ -8,8 +8,8 @@ Tagesbericht ergaenzt: True
 
 [Letzter gesicherter Stand, nicht als neuer Abruf zu verstehen](last_good.json)
 
-Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-17_05_00PM.pdf
-Berichtszeit UTC: 2026-12-17T22:00:00+00:00
+Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-17_05_15PM.pdf
+Berichtszeit UTC: 2026-12-17T22:15:00+00:00
 
 ## 2026-12-17 DAL@PHI DAL
 Quellenstatus: reported_raw
@@ -124,7 +124,7 @@ Injury
 Management
 Walker,
 Jabari
-Questionable
+Out
 Injury/Illness
 -
 Illness</pre>
@@ -539,14 +539,113 @@ Repair
 Surgery</pre>
 
 ## 2026-12-18 OKC@CHA OKC
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Caruso,
+Alex
+Out
+Injury/Illness
+-
+Left
+Ankle
+Sprain
+Holmgren,
+Chet
+Out
+Injury/Illness
+-
+Right
+Knee/
+Injury
+Recovery
+Sorber,
+Thomas
+Out
+Injury/Illness
+-
+Right
+Knee
+Surgery
+Wallace,
+Cason
+Out
+Injury/Illness
+-
+Left
+Shoulder
+Surgery
+Williams,
+Jalen
+Out
+Injury/Illness
+-
+Left
+Ankle
+Surgery</pre>
 
 ## 2026-12-18 OKC@CHA CHA
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Ajayi,
+Michael
+Out
+G
+League
+-
+Two-
+Way
+
+
+
+Boswell,
+Kylan
+Out
+G
+League
+-
+Two-
+Way
+Hall,
+PJ
+Out
+G
+League
+-
+Two-
+Way
+Knueppel,
+Kon
+Out
+Injury/Illness
+-
+Left
+Hamstring
+Strain
+McNeeley,
+Liam
+Out
+G
+League
+-
+On
+Assignment
+Steinbach,
+Hannes
+Out
+G
+League
+-
+On
+Assignment
+White,
+Coby
+Out
+Injury/Illness
+-
+Left
+Calf
+Injury
+Management</pre>
 
 ## 2026-12-18 CLE@DET CLE
 Quellenstatus: reported_raw
@@ -647,6 +746,9 @@ Injury/Illness
 Right
 High
 Ankle
+
+
+
 Sprain
 Bitadze,
 Goga
@@ -726,9 +828,6 @@ League
 -
 On
 Assignment
-
-
-
 Traore,
 Nolan
 Out
@@ -882,9 +981,6 @@ League
 -
 On
 Assignment
-
-
-
 Wilson,
 Caleb
 Out
@@ -935,6 +1031,9 @@ Injury/Illness
 Left
 Rotator
 Cuff
+
+
+
 Surgery
 Nnaji,
 Zeke
@@ -1007,9 +1106,6 @@ Injury/Illness
 Left
 Plantar
 Fasciitis
-
-
-
 Matkovic,
 Karlo
 Out
