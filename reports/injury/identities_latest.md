@@ -1,10 +1,10 @@
 # Spieler-ID-Zuordnungen
 
-Verarbeitungszeit UTC: 2026-12-18T15:56:47.721073+00:00
+Verarbeitungszeit UTC: 2026-12-18T20:31:52.896752+00:00
 Ausfuehrung erfolgreich: True
 Datenbankabgleich, keine sportliche Bewertung und keine Wettfreigabe.
 
-Datensaetze: 126; zugeordnet: 116; offen: 10
+Datensaetze: 134; zugeordnet: 124; offen: 10
 Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 8
 [Quellen und Abgleichdetails](identities_latest.json) | [Spielerstatus](players_latest.md)
 
@@ -28,6 +28,7 @@ Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 8
 | 2026-12-18 NYK WAS NYK | McBride, Miles | Miles McBride | 1630540 | unique_exact_name_and_prior_team_reference | 2026-12-17 |
 | 2026-12-18 NYK WAS WAS | Champagnie, Justin | Justin Champagnie | 1630551 | unique_exact_name_and_prior_team_reference | 2026-12-17 |
 | 2026-12-18 NYK WAS WAS | Okpara, Felix | Felix Okpara | 1643590 | unique_exact_name_and_prior_team_reference | 2026-12-17 |
+| 2026-12-18 NYK WAS WAS | Sarr, Alex | Alex Sarr | 1642259 | unique_exact_name_and_prior_team_reference | 2026-12-17 |
 | 2026-12-18 NYK WAS WAS | Ukomadu, John | John Ukomadu | 1642578 | unique_exact_name_and_prior_team_reference | 2026-12-17 |
 | 2026-12-18 NYK WAS WAS | Vukcevic, Tristan | - | - | name_not_found | - |
 | 2026-12-18 NYK WAS WAS | Watkins, Jamir | Jamir Watkins | 1642364 | unique_exact_name_and_prior_team_reference | 2026-12-17 |
@@ -50,11 +51,13 @@ Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 8
 | 2026-12-18 CLE DET DET | Cunningham, Cade | Cade Cunningham | 1630595 | unique_exact_name_and_prior_team_reference | 2026-12-17 |
 | 2026-12-18 CLE DET DET | Green, Javonte | Javonte Green | 1629750 | unique_exact_name_and_prior_team_reference | 2026-12-17 |
 | 2026-12-18 CLE DET DET | Joe, Isaiah | Isaiah Joe | 1630198 | unique_exact_name_and_prior_team_reference | 2026-12-17 |
+| 2026-12-18 CLE DET DET | Jones, Isaac | Isaac Jones | 1642403 | unique_exact_name_and_prior_team_reference | 2026-12-17 |
 | 2026-12-18 CLE DET DET | Onyenso, Ugonna | Ugonna Onyenso | 1642391 | unique_exact_name_and_prior_team_reference | 2026-12-17 |
 | 2026-12-18 CLE DET DET | Prince, Taurean | Taurean Prince | 1627752 | unique_exact_name_and_prior_team_reference | 2026-12-17 |
 | 2026-12-18 CLE DET DET | Reed, Paul | Paul Reed | 1630194 | unique_exact_name_and_prior_team_reference | 2026-12-17 |
 | 2026-12-18 ORL BKN ORL | Banchero, Paolo | Paolo Banchero | 1631094 | unique_exact_name_and_prior_team_reference | 2026-12-17 |
 | 2026-12-18 ORL BKN ORL | Bitadze, Goga | Goga Bitadze | 1629048 | unique_exact_name_and_prior_team_reference | 2026-12-17 |
+| 2026-12-18 ORL BKN ORL | Carter Jr., Wendell | Wendell Carter Jr. | 1628976 | unique_exact_name_and_prior_team_reference | 2026-12-17 |
 | 2026-12-18 ORL BKN ORL | Isaac, Jonathan | Jonathan Isaac | 1628371 | unique_exact_name_and_prior_team_reference | 2026-12-17 |
 | 2026-12-18 ORL BKN ORL | Nelson, Izaiyah | Izaiyah Nelson | 1643593 | unique_exact_name_and_prior_team_reference | 2026-12-17 |
 | 2026-12-18 ORL BKN ORL | Penda, Noah | Noah Penda | 1642869 | unique_exact_name_and_prior_team_reference | 2026-12-17 |
@@ -101,7 +104,11 @@ Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 8
 | 2026-12-18 LAC MIA LAC | Gordon, Aaron | Aaron Gordon | 203932 | unique_exact_name_and_prior_team_reference | 2026-12-17 |
 | 2026-12-18 LAC MIA LAC | Miller, Jordan | Jordan Miller | 1641757 | unique_exact_name_and_prior_team_reference | 2026-12-17 |
 | 2026-12-18 LAC MIA LAC | Nnaji, Zeke | Zeke Nnaji | 1630192 | unique_exact_name_and_prior_team_reference | 2026-12-17 |
+| 2026-12-18 LAC MIA MIA | Goldin, Vladislav | Vladislav Goldin | 1642884 | unique_exact_name_and_prior_team_reference | 2026-12-17 |
+| 2026-12-18 LAC MIA MIA | Johnson, Keshad | Keshad Johnson | 1642352 | unique_exact_name_and_prior_team_reference | 2026-12-17 |
 | 2026-12-18 LAC MIA MIA | Larsson, Pelle | Pelle Larsson | 1641796 | unique_exact_name_and_prior_team_reference | 2026-12-17 |
+| 2026-12-18 LAC MIA MIA | Mitchell, Davion | Davion Mitchell | 1630558 | unique_exact_name_and_prior_team_reference | 2026-12-17 |
+| 2026-12-18 LAC MIA MIA | Wiggins, Andrew | Andrew Wiggins | 203952 | unique_exact_name_and_prior_team_reference | 2026-12-17 |
 | 2026-12-18 LAL MIN LAL | Doncic, Luka | - | - | ambiguous_name | - |
 | 2026-12-18 LAL MIN LAL | Grimes, Quentin | Quentin Grimes | 1629656 | unique_exact_name_and_prior_team_reference | 2026-12-17 |
 | 2026-12-18 LAL MIN LAL | James, Bronny | Bronny James | 1642355 | unique_exact_name_and_prior_team_reference | 2026-12-17 |
@@ -121,6 +128,7 @@ Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 8
 | 2026-12-18 PHX MIL MIL | Jaquez Jr., Jaime | Jaime Jaquez Jr. | 1631170 | unique_exact_name_and_prior_team_reference | 2026-12-17 |
 | 2026-12-18 PHX MIL MIL | Jones, Kam | Kam Jones | 1642880 | unique_exact_name_and_prior_team_reference | 2026-12-17 |
 | 2026-12-18 PHX MIL MIL | Kuzma, Kyle | Kyle Kuzma | 1628398 | unique_exact_name_and_prior_team_reference | 2026-12-17 |
+| 2026-12-18 PHX MIL MIL | LeVert, Caris | Caris LeVert | 1627747 | unique_exact_name_and_prior_team_reference | 2026-12-17 |
 | 2026-12-18 PHX MIL MIL | Markovic, Bogoljub | Bogoljub Marković | 1642881 | unique_explicit_alias_and_prior_team_reference | 2026-12-17 |
 | 2026-12-18 PHX MIL MIL | Ryan, Cormac | Cormac Ryan | 1642504 | unique_exact_name_and_prior_team_reference | 2026-12-17 |
 | 2026-12-18 PHX MIL MIL | Turner, Myles | Myles Turner | 1626167 | unique_exact_name_and_prior_team_reference | 2026-12-17 |

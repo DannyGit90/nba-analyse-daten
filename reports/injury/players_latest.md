@@ -1,11 +1,11 @@
 # Strukturierte Spielerstatus-Daten
 
-Verarbeitungszeit UTC: 2026-12-18T15:56:45.566997+00:00
+Verarbeitungszeit UTC: 2026-12-18T20:31:50.944320+00:00
 Ausfuehrung erfolgreich: True
 Namenskandidaten ohne verifizierte Spieler-ID. Keine Rollenbewertung oder Wettfreigabe.
 
-Quellenzeit UTC: 2026-12-18T15:45:00+00:00
-Datensaetze: 126; ungeklaerte Abschnitte: 0
+Quellenzeit UTC: 2026-12-18T20:30:00+00:00
+Datensaetze: 134; ungeklaerte Abschnitte: 0
 [Vollstaendige Datensaetze und Originaltext](players_latest.json) | [Quellbericht](latest.json)
 
 ## 2026-12-18 GSW TOR GSW
@@ -16,7 +16,7 @@ Offene Parserbefunde: keine
 |---|---|---|
 | Butler III, Jimmy | Out | Injury/Illness -Right ACL Repair / Surgery |
 | Curry, Stephen | Questionable | Injury/Illness -Right Elbow Inflammation / Soreness |
-| Green, Draymond | Questionable | Injury/Illness -Left Abdominal Injury Management |
+| Green, Draymond | Out | Injury/Illness -Left Abdominal Injury Management |
 | Melton, De&#x27;Anthony | Questionable | Injury/Illness -Left Knee Soreness |
 | Moody, Moses | Out | Injury/Illness -Left Patellar Tendon Repair / Surgery |
 | Porzingis, Kristaps | Out | Not With Team |
@@ -53,6 +53,7 @@ Offene Parserbefunde: keine
 |---|---|---|
 | Champagnie, Justin | Out | Injury/Illness -Right Foot Surgery |
 | Okpara, Felix | Out | G League -Two-Way |
+| Sarr, Alex | Questionable | Injury/Illness -Illness |
 | Ukomadu, John | Out | G League -Two-Way |
 | Vukcevic, Tristan | Out | Injury/Illness -Left Hip Impingement |
 | Watkins, Jamir | Out | Injury/Illness -Left ACL Repair / Surgery |
@@ -101,11 +102,12 @@ Offene Parserbefunde: keine
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
 | Cunningham, Cade | Out | Injury/Illness -Right Knee Tendinopathy |
-| Green, Javonte | Doubtful | Injury/Illness -Left Adductor Strain |
+| Green, Javonte | Out | Injury/Illness -Left Adductor Strain |
 | Joe, Isaiah | Questionable | Injury/Illness -Illness |
+| Jones, Isaac | Out | G League -Two-Way |
 | Onyenso, Ugonna | Out | G League -Two-Way |
 | Prince, Taurean | Out | Injury/Illness -Right Knee Arthroscopy |
-| Reed, Paul | Doubtful | Injury/Illness -Right Ankle Sprain |
+| Reed, Paul | Out | Injury/Illness -Right Ankle Sprain |
 
 ## 2026-12-18 ORL BKN ORL
 Quellenstatus: reported_raw; Parser vollstaendig: True
@@ -115,6 +117,7 @@ Offene Parserbefunde: keine
 |---|---|---|
 | Banchero, Paolo | Out | Injury/Illness -Right High Ankle Sprain |
 | Bitadze, Goga | Available | Injury/Illness -Face mask |
+| Carter Jr., Wendell | Questionable | Injury/Illness -Left Ankle Sprain |
 | Isaac, Jonathan | Out | Injury/Illness -Left Knee Injury Management |
 | Nelson, Izaiyah | Out | Injury/Illness -Left Ankle injury recovery |
 | Penda, Noah | Out | Injury/Illness -Right Partially torn hamstring |
@@ -224,7 +227,11 @@ Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Goldin, Vladislav | Out | G League -Two-Way |
+| Johnson, Keshad | Out | G League -Two-Way |
 | Larsson, Pelle | Available | Injury/Illness -Left Ankle Sprain |
+| Mitchell, Davion | Doubtful | Injury/Illness -Bilateral Hamstring Soreness |
+| Wiggins, Andrew | Out | Personal Reasons |
 
 ## 2026-12-18 LAL MIN LAL
 Quellenstatus: reported_raw; Parser vollstaendig: True
@@ -246,9 +253,9 @@ Offene Parserbefunde: keine
 | DiVincenzo, Donte | Out | Injury/Illness -Right Achilles Tendon Repair / Surgery |
 | Edwards, Anthony | Out | Injury/Illness -Right Knee Arthroscopy |
 | Evans, Isaiah | Out | G League -On Assignment |
-| Hyland, Bones | Questionable | Injury/Illness -Right Ankle Sprain |
-| Kuminga, Jonathan | Questionable | Injury/Illness -Right Foot Inflammation / Soreness |
-| Shannon Jr, Terrence | Questionable | Injury/Illness -Left Wrist Contusion |
+| Hyland, Bones | Available | Injury/Illness -Right Ankle Sprain |
+| Kuminga, Jonathan | Available | Injury/Illness -Right Foot Inflammation / Soreness |
+| Shannon Jr, Terrence | Out | Injury/Illness -Left Wrist Contusion |
 
 ## 2026-12-18 PHX MIL PHX
 Quellenstatus: reported_raw; Parser vollstaendig: True
@@ -267,11 +274,12 @@ Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
-| Ament, Nate | Doubtful | Injury/Illness -Lumbar Spine Spasm |
+| Ament, Nate | Out | Injury/Illness -Lumbar Spine Spasm |
 | Herro, Tyler | Questionable | Injury/Illness -Right Foot Soreness |
 | Jaquez Jr., Jaime | Out | Injury/Illness -Left Ankle Inflammation |
 | Jones, Kam | Out | G League -Two-Way |
-| Kuzma, Kyle | Probable | Injury/Illness -Right Adductor Injury Management |
+| Kuzma, Kyle | Available | Injury/Illness -Right Adductor Injury Management |
+| LeVert, Caris | Questionable | Injury/Illness -Left Knee Soreness |
 | Markovic, Bogoljub | Out | G League -On Assignment |
 | Ryan, Cormac | Out | G League -Two-Way |
 | Turner, Myles | Out | Injury/Illness -Right MCL Sprain |
@@ -298,7 +306,7 @@ Offene Parserbefunde: keine
 | Johnson, AJ | Out | G League -On Assignment |
 | Mathurin, Bennedict | Out | Injury/Illness -Left Plantar Fasciitis |
 | Matkovic, Karlo | Out | Injury/Illness -Left Achilles Tendinitis |
-| McGowens, Bryce | Questionable | Injury/Illness -Flu-Like Symptoms |
+| McGowens, Bryce | Out | Injury/Illness -Flu-Like Symptoms |
 | Pierre Jr., Jaron | Out | G League -Two-Way |
 | Reese, Julian | Out | G League -Two-Way |
 

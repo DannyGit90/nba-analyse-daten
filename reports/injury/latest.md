@@ -1,6 +1,6 @@
 # Automatischer offizieller Personalstand
 
-Pruefzeit UTC: 2026-12-18T15:56:44.822101+00:00
+Pruefzeit UTC: 2026-12-18T20:31:49.987278+00:00
 Erfassung: captured_raw
 Keine Personalkorrektur, Empfehlung oder Wettfreigabe.
 
@@ -8,8 +8,8 @@ Tagesbericht ergaenzt: True
 
 [Letzter gesicherter Stand, nicht als neuer Abruf zu verstehen](last_good.json)
 
-Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-18_10_45AM.pdf
-Berichtszeit UTC: 2026-12-18T15:45:00+00:00
+Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-18_03_30PM.pdf
+Berichtszeit UTC: 2026-12-18T20:30:00+00:00
 
 ## 2026-12-18 GSW@TOR GSW
 Quellenstatus: reported_raw
@@ -37,7 +37,7 @@ Inflammation
 Soreness
 Green,
 Draymond
-Questionable
+Out
 Injury/Illness
 -
 Left
@@ -188,6 +188,12 @@ League
 -
 Two-
 Way
+Sarr,
+Alex
+Questionable
+Injury/Illness
+-
+Illness
 Ukomadu,
 John
 Out
@@ -303,6 +309,9 @@ League
 -
 On
 Assignment
+
+
+
 Steinbach,
 Hannes
 Out
@@ -311,9 +320,6 @@ League
 -
 On
 Assignment
-
-
-
 White,
 Coby
 Out
@@ -375,7 +381,7 @@ Knee
 Tendinopathy
 Green,
 Javonte
-Doubtful
+Out
 Injury/Illness
 -
 Left
@@ -387,6 +393,14 @@ Questionable
 Injury/Illness
 -
 Illness
+Jones,
+Isaac
+Out
+G
+League
+-
+Two-
+Way
 Onyenso,
 Ugonna
 Out
@@ -405,7 +419,7 @@ Knee
 Arthroscopy
 Reed,
 Paul
-Doubtful
+Out
 Injury/Illness
 -
 Right
@@ -431,6 +445,18 @@ Injury/Illness
 -
 Face
 mask
+Carter
+Jr.,
+Wendell
+Questionable
+Injury/Illness
+-
+Left
+Ankle
+Sprain
+
+
+
 Isaac,
 Jonathan
 Out
@@ -449,9 +475,6 @@ Left
 Ankle
 injury
 recovery
-
-
-
 Penda,
 Noah
 Out
@@ -584,6 +607,9 @@ League
 -
 Two-
 Way
+
+
+
 Cenac
 Jr.,
 Christopher
@@ -606,9 +632,6 @@ Payton
 Questionable
 Personal
 Reasons
-
-
-
 Scheierman,
 Baylor
 Questionable
@@ -739,6 +762,9 @@ League
 -
 Two-
 Way
+
+
+
 Thornton,
 Bruce
 Out
@@ -768,9 +794,6 @@ Injury/Illness
 Left
 5th
 Metatarsal
-
-
-
 Fracture
 Jerome,
 Ty
@@ -842,14 +865,43 @@ Team</pre>
 ## 2026-12-18 LAC@MIA MIA
 Quellenstatus: reported_raw
 
-<pre>Larsson,
+<pre>Goldin,
+Vladislav
+Out
+G
+League
+-
+Two-
+Way
+Johnson,
+Keshad
+Out
+G
+League
+-
+Two-
+Way
+Larsson,
 Pelle
 Available
 Injury/Illness
 -
 Left
 Ankle
-Sprain</pre>
+Sprain
+Mitchell,
+Davion
+Doubtful
+Injury/Illness
+-
+Bilateral
+Hamstring
+Soreness
+Wiggins,
+Andrew
+Out
+Personal
+Reasons</pre>
 
 ## 2026-12-18 LAL@MIN LAL
 Quellenstatus: reported_raw
@@ -915,12 +967,9 @@ League
 -
 On
 Assignment
-
-
-
 Hyland,
 Bones
-Questionable
+Available
 Injury/Illness
 -
 Right
@@ -928,7 +977,7 @@ Ankle
 Sprain
 Kuminga,
 Jonathan
-Questionable
+Available
 Injury/Illness
 -
 Right
@@ -939,7 +988,7 @@ Soreness
 Shannon
 Jr,
 Terrence
-Questionable
+Out
 Injury/Illness
 -
 Left
@@ -988,7 +1037,7 @@ Quellenstatus: reported_raw
 
 <pre>Ament,
 Nate
-Doubtful
+Out
 Injury/Illness
 -
 Lumbar
@@ -1002,6 +1051,9 @@ Injury/Illness
 Right
 Foot
 Soreness
+
+
+
 Jaquez
 Jr.,
 Jaime
@@ -1021,13 +1073,21 @@ Two-
 Way
 Kuzma,
 Kyle
-Probable
+Available
 Injury/Illness
 -
 Right
 Adductor
 Injury
 Management
+LeVert,
+Caris
+Questionable
+Injury/Illness
+-
+Left
+Knee
+Soreness
 Markovic,
 Bogoljub
 Out
@@ -1064,9 +1124,6 @@ League
 -
 On
 Assignment
-
-
-
 Mogbo,
 Jonathan
 Out
@@ -1141,12 +1198,15 @@ Achilles
 Tendinitis
 McGowens,
 Bryce
-Questionable
+Out
 Injury/Illness
 -
 Flu-
 Like
 Symptoms
+
+
+
 Pierre
 Jr.,
 Jaron
