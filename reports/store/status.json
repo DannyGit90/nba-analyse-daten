@@ -1,14 +1,14 @@
 {
   "schema": "nba-store-status-v1",
   "execution_ok": true,
-  "run_id": "50169037580-1",
-  "observed_at_utc": "2026-12-17T22:06:28.425043+00:00",
-  "code_sha": "17dcbab32817affa3f424bfd69f8b7d1a9b564ca",
-  "previous_manifest_sha256": "e8b19386a779bf6e795dd818a11fac8a750b64699a8c73d729237e41dc2d2907",
+  "run_id": "50245238897-1",
+  "observed_at_utc": "2026-12-18T07:05:49.716250+00:00",
+  "code_sha": "335700915b19cc834476399caca671b7a4bcad6c",
+  "previous_manifest_sha256": "d579470a98a22365e0840c9f7513c9970bdcbe35fae5abf258293aa0ae2e7a12",
   "table_count": 24,
   "table_rows": {
     "player_game_logs/season=2026.jsonl": 26651,
-    "player_game_logs/season=2027.jsonl": 8738,
+    "player_game_logs/season=2027.jsonl": 8798,
     "players.jsonl": 4483,
     "rosters_daily/season=2027.jsonl": 22580,
     "schedule/season=2027.jsonl": 1298,
@@ -29,7 +29,7 @@
     "team_game_logs/season=2024.jsonl": 2460,
     "team_game_logs/season=2025.jsonl": 2460,
     "team_game_logs/season=2026.jsonl": 2460,
-    "team_game_logs/season=2027.jsonl": 790,
+    "team_game_logs/season=2027.jsonl": 796,
     "team_seasons/season=2027.jsonl": 30
   },
   "team_history_seasons": [
@@ -63,27 +63,27 @@
     {
       "dataset": "player_game_logs",
       "source": "stats",
-      "updated": "2026-12-17T16:45:52.921000+00:00"
+      "updated": "2026-12-18T05:37:27.105000+00:00"
     },
     {
       "dataset": "rosters_daily",
       "source": "stats",
-      "updated": "2026-12-17T16:45:52.925000+00:00"
+      "updated": "2026-12-18T05:37:27.085000+00:00"
     },
     {
       "dataset": "schedule",
       "source": "stats",
-      "updated": "2026-12-17T16:45:52.957000+00:00"
+      "updated": "2026-12-18T05:37:27.088000+00:00"
     },
     {
       "dataset": "team_game_logs",
       "source": "stats",
-      "updated": "2026-12-17T16:45:52.958000+00:00"
+      "updated": "2026-12-18T05:37:27.085000+00:00"
     },
     {
       "dataset": "team_seasons",
       "source": "stats",
-      "updated": "2026-12-17T16:45:52.956000+00:00"
+      "updated": "2026-12-18T05:37:27.083000+00:00"
     }
   ],
   "error": null,
