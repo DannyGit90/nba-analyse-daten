@@ -1,10 +1,10 @@
 # Spieler-ID-Zuordnungen
 
-Verarbeitungszeit UTC: 2026-12-18T08:50:12.455430+00:00
+Verarbeitungszeit UTC: 2026-12-18T15:56:47.721073+00:00
 Ausfuehrung erfolgreich: True
 Datenbankabgleich, keine sportliche Bewertung und keine Wettfreigabe.
 
-Datensaetze: 125; zugeordnet: 116; offen: 9
+Datensaetze: 126; zugeordnet: 116; offen: 10
 Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 8
 [Quellen und Abgleichdetails](identities_latest.json) | [Spielerstatus](players_latest.md)
 
@@ -59,6 +59,7 @@ Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 8
 | 2026-12-18 ORL BKN ORL | Nelson, Izaiyah | Izaiyah Nelson | 1643593 | unique_exact_name_and_prior_team_reference | 2026-12-17 |
 | 2026-12-18 ORL BKN ORL | Penda, Noah | Noah Penda | 1642869 | unique_exact_name_and_prior_team_reference | 2026-12-17 |
 | 2026-12-18 ORL BKN ORL | Wagner, Franz | Franz Wagner | 1630532 | unique_exact_name_and_prior_team_reference | 2026-12-17 |
+| 2026-12-18 ORL BKN BKN | Demin, Egor | - | - | name_not_found | - |
 | 2026-12-18 ORL BKN BKN | Jefferson, Joshua | Joshua Jefferson | 1643538 | unique_exact_name_and_prior_team_reference | 2026-12-17 |
 | 2026-12-18 ORL BKN BKN | Johnson, Chaney | Chaney Johnson | 1643052 | unique_exact_name_and_prior_team_reference | 2026-12-17 |
 | 2026-12-18 ORL BKN BKN | Powell, Drake | Drake Powell | 1642962 | unique_exact_name_and_prior_team_reference | 2026-12-17 |

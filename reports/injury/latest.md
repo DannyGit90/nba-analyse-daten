@@ -1,6 +1,6 @@
 # Automatischer offizieller Personalstand
 
-Pruefzeit UTC: 2026-12-18T08:50:09.024319+00:00
+Pruefzeit UTC: 2026-12-18T15:56:44.822101+00:00
 Erfassung: captured_raw
 Keine Personalkorrektur, Empfehlung oder Wettfreigabe.
 
@@ -8,8 +8,8 @@ Tagesbericht ergaenzt: True
 
 [Letzter gesicherter Stand, nicht als neuer Abruf zu verstehen](last_good.json)
 
-Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-18_03_45AM.pdf
-Berichtszeit UTC: 2026-12-18T08:45:00+00:00
+Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-18_10_45AM.pdf
+Berichtszeit UTC: 2026-12-18T15:45:00+00:00
 
 ## 2026-12-18 GSW@TOR GSW
 Quellenstatus: reported_raw
@@ -473,7 +473,13 @@ Sprain</pre>
 ## 2026-12-18 ORL@BKN BKN
 Quellenstatus: reported_raw
 
-<pre>Jefferson,
+<pre>Demin,
+Egor
+Questionable
+Injury/Illness
+-
+Illness
+Jefferson,
 Joshua
 Out
 G
@@ -515,7 +521,7 @@ Hamstring
 Strain
 Wagner,
 Moritz
-Probable
+Available
 Injury/Illness
 -
 Left
@@ -600,13 +606,13 @@ Payton
 Questionable
 Personal
 Reasons
+
+
+
 Scheierman,
 Baylor
 Questionable
 Rest
-
-
-
 Williams,
 Amari
 Out
@@ -762,10 +768,10 @@ Injury/Illness
 Left
 5th
 Metatarsal
+
+
+
 Fracture
-
-
-
 Jerome,
 Ty
 Out
@@ -909,6 +915,9 @@ League
 -
 On
 Assignment
+
+
+
 Hyland,
 Bones
 Questionable
@@ -917,9 +926,6 @@ Injury/Illness
 Right
 Ankle
 Sprain
-
-
-
 Kuminga,
 Jonathan
 Questionable
@@ -1058,6 +1064,9 @@ League
 -
 On
 Assignment
+
+
+
 Mogbo,
 Jonathan
 Out
@@ -1066,9 +1075,6 @@ League
 -
 Two-
 Way
-
-
-
 Murray,
 Keegan
 Out

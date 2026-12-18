@@ -1,11 +1,11 @@
 # Strukturierte Spielerstatus-Daten
 
-Verarbeitungszeit UTC: 2026-12-18T08:50:09.844814+00:00
+Verarbeitungszeit UTC: 2026-12-18T15:56:45.566997+00:00
 Ausfuehrung erfolgreich: True
 Namenskandidaten ohne verifizierte Spieler-ID. Keine Rollenbewertung oder Wettfreigabe.
 
-Quellenzeit UTC: 2026-12-18T08:45:00+00:00
-Datensaetze: 125; ungeklaerte Abschnitte: 0
+Quellenzeit UTC: 2026-12-18T15:45:00+00:00
+Datensaetze: 126; ungeklaerte Abschnitte: 0
 [Vollstaendige Datensaetze und Originaltext](players_latest.json) | [Quellbericht](latest.json)
 
 ## 2026-12-18 GSW TOR GSW
@@ -126,12 +126,13 @@ Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Demin, Egor | Questionable | Injury/Illness -Illness |
 | Jefferson, Joshua | Out | G League -On Assignment |
 | Johnson, Chaney | Out | G League -Two-Way |
 | Powell, Drake | Out | G League -On Assignment |
 | Saraf, Ben | Out | G League -On Assignment |
 | Traore, Nolan | Out | Injury/Illness -Right Hamstring Strain |
-| Wagner, Moritz | Probable | Injury/Illness -Left Knee Injury Management |
+| Wagner, Moritz | Available | Injury/Illness -Left Knee Injury Management |
 
 ## 2026-12-18 UTA BOS UTA
 Quellenstatus: reported_raw; Parser vollstaendig: True
