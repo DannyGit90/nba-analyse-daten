@@ -1,10 +1,10 @@
 # Spieler-ID-Zuordnungen
 
-Verarbeitungszeit UTC: 2026-12-17T23:42:02.975906+00:00
+Verarbeitungszeit UTC: 2026-12-18T02:45:09.978375+00:00
 Ausfuehrung erfolgreich: True
 Datenbankabgleich, keine sportliche Bewertung und keine Wettfreigabe.
 
-Datensaetze: 160; zugeordnet: 144; offen: 16
+Datensaetze: 161; zugeordnet: 145; offen: 16
 Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 0
 [Quellen und Abgleichdetails](identities_latest.json) | [Spielerstatus](players_latest.md)
 
@@ -152,6 +152,7 @@ Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 0
 | 2026-12-18 PHX MIL PHX | Peat, Koa | Koa Peat | 1643520 | unique_exact_name_and_prior_team_reference | 2026-12-16 |
 | 2026-12-18 PHX MIL PHX | Williams, Mark | Mark Williams | 1631109 | unique_exact_name_and_prior_team_reference | 2026-12-16 |
 | 2026-12-18 PHX MIL MIL | Ament, Nate | Nate Ament | 1643417 | unique_exact_name_and_prior_team_reference | 2026-12-16 |
+| 2026-12-18 PHX MIL MIL | Herro, Tyler | Tyler Herro | 1629639 | unique_exact_name_and_prior_team_reference | 2026-12-16 |
 | 2026-12-18 PHX MIL MIL | Jaquez Jr., Jaime | Jaime Jaquez Jr. | 1631170 | unique_exact_name_and_prior_team_reference | 2026-12-16 |
 | 2026-12-18 PHX MIL MIL | Jones, Kam | Kam Jones | 1642880 | unique_exact_name_and_prior_team_reference | 2026-12-16 |
 | 2026-12-18 PHX MIL MIL | Kuzma, Kyle | Kyle Kuzma | 1628398 | unique_exact_name_and_prior_team_reference | 2026-12-16 |

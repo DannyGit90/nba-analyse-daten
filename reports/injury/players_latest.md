@@ -1,11 +1,11 @@
 # Strukturierte Spielerstatus-Daten
 
-Verarbeitungszeit UTC: 2026-12-17T23:42:00.781698+00:00
+Verarbeitungszeit UTC: 2026-12-18T02:45:08.063434+00:00
 Ausfuehrung erfolgreich: True
 Namenskandidaten ohne verifizierte Spieler-ID. Keine Rollenbewertung oder Wettfreigabe.
 
-Quellenzeit UTC: 2026-12-17T23:30:00+00:00
-Datensaetze: 160; ungeklaerte Abschnitte: 0
+Quellenzeit UTC: 2026-12-18T02:45:00+00:00
+Datensaetze: 161; ungeklaerte Abschnitte: 0
 [Vollstaendige Datensaetze und Originaltext](players_latest.json) | [Quellbericht](latest.json)
 
 ## 2026-12-17 DAL PHI DAL
@@ -65,7 +65,7 @@ Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
-| Castro, Rafael | Doubtful | G League -Two-Way |
+| Castro, Rafael | Out | G League -Two-Way |
 | Gueye, Mouhamed | Out | Injury/Illness -Left Foot Fracture |
 | Johnson, Jalen | Out | Injury/Illness -Left Ankle Sprain |
 | McCollum, CJ | Out | Injury/Illness -Left Calf Strain |
@@ -345,6 +345,7 @@ Offene Parserbefunde: keine
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
 | Ament, Nate | Doubtful | Injury/Illness -Lumbar Spine Spasm |
+| Herro, Tyler | Questionable | Injury/Illness -Right Foot Soreness |
 | Jaquez Jr., Jaime | Out | Injury/Illness -Left Ankle Inflammation |
 | Jones, Kam | Out | G League -Two-Way |
 | Kuzma, Kyle | Probable | Injury/Illness -Right Adductor Injury Management |

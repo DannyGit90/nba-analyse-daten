@@ -1,6 +1,6 @@
 # Automatischer offizieller Personalstand
 
-Pruefzeit UTC: 2026-12-17T23:41:59.579797+00:00
+Pruefzeit UTC: 2026-12-18T02:45:07.382608+00:00
 Erfassung: captured_raw
 Keine Personalkorrektur, Empfehlung oder Wettfreigabe.
 
@@ -8,8 +8,8 @@ Tagesbericht ergaenzt: True
 
 [Letzter gesicherter Stand, nicht als neuer Abruf zu verstehen](last_good.json)
 
-Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-17_06_30PM.pdf
-Berichtszeit UTC: 2026-12-17T23:30:00+00:00
+Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-17_09_45PM.pdf
+Berichtszeit UTC: 2026-12-18T02:45:00+00:00
 
 ## 2026-12-17 DAL@PHI DAL
 Quellenstatus: reported_raw
@@ -231,7 +231,7 @@ Quellenstatus: reported_raw
 
 <pre>Castro,
 Rafael
-Doubtful
+Out
 G
 League
 -
@@ -1308,6 +1308,14 @@ Injury/Illness
 Lumbar
 Spine
 Spasm
+Herro,
+Tyler
+Questionable
+Injury/Illness
+-
+Right
+Foot
+Soreness
 Jaquez
 Jr.,
 Jaime
@@ -1334,6 +1342,9 @@ Right
 Adductor
 Injury
 Management
+
+
+
 Markovic,
 Bogoljub
 Out
@@ -1342,9 +1353,6 @@ League
 -
 On
 Assignment
-
-
-
 Ryan,
 Cormac
 Out
