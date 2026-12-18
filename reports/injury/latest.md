@@ -1,6 +1,6 @@
 # Automatischer offizieller Personalstand
 
-Pruefzeit UTC: 2026-12-18T02:45:07.382608+00:00
+Pruefzeit UTC: 2026-12-18T07:07:18.856519+00:00
 Erfassung: captured_raw
 Keine Personalkorrektur, Empfehlung oder Wettfreigabe.
 
@@ -8,331 +8,8 @@ Tagesbericht ergaenzt: True
 
 [Letzter gesicherter Stand, nicht als neuer Abruf zu verstehen](last_good.json)
 
-Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-17_09_45PM.pdf
-Berichtszeit UTC: 2026-12-18T02:45:00+00:00
-
-## 2026-12-17 DAL@PHI DAL
-Quellenstatus: reported_raw
-
-<pre>Biberovic,
-Tarik
-Out
-Injury/Illness
--
-Right
-Heel
-Bursitis
-de
-Larrea,
-Sergio
-Out
-Injury/Illness
--
-Right
-Knee
-Sprain
-Howard,
-Jett
-Out
-Injury/Illness
--
-Right
-Knee
-Sprain
-Irving,
-Kyrie
-Out
-Injury/Illness
--
-Left
-Knee
-Injury
-Management
-Lawal,
-Tobi
-Out
-Injury/Illness
--
-Left
-Ankle
-Sprain
-Lively
-II,
-Dereck
-Out
-Injury/Illness
--
-Right
-Foot
-Surgery
-Martin,
-Caleb
-Available
-Injury/Illness
--
-Right
-Thumb
-Splint
-Washington,
-P.J.
-Out
-Injury/Illness
--
-Left
-Fourth
-Finger
-Sprain</pre>
-
-## 2026-12-17 DAL@PHI PHI
-Quellenstatus: reported_raw
-
-<pre>Brown,
-Jaylen
-Available
-Injury/Illness
--
-Left
-Hamstring
-Injury
-Management
-Hukporti,
-Ariel
-Out
-Injury/Illness
--
-Right
-Achilles
-Tendon
-Rupture
-/
-Tear
-Philon
-Jr.,
-Labaron
-Available
-Injury/Illness
--
-Illness
-Wade,
-Dean
-Available
-Injury/Illness
--
-Left
-Hamstring
-Injury
-Management
-Walker,
-Jabari
-Out
-Injury/Illness
--
-Illness</pre>
-
-## 2026-12-17 POR@IND POR
-Quellenstatus: reported_raw
-
-<pre>Holiday,
-Jrue
-Out
-Injury/Illness
--
-Left
-Shoulder
-Strain
-
-
-
-Krejci,
-Vit
-Out
-Injury/Illness
--
-Left
-Ankle
-Fracture
-Lillard,
-Damian
-Out
-Injury/Illness
--
-Right
-Calf
-Injury
-Management
-Sharpe,
-Shaedon
-Out
-Injury/Illness
--
-Right
-Meniscus
-Surgery
-Yang,
-Hansen
-Out
-Injury/Illness
--
-Left
-Ankle
-Sprain</pre>
-
-## 2026-12-17 POR@IND IND
-Quellenstatus: reported_raw
-
-<pre>Furphy,
-Johnny
-Out
-Return
-to
-Competition
-Reconditioning
-Haliburton,
-Tyrese
-Out
-Injury/Illness
--
-Left
-Hamstring
-Tightness
-/
-Soreness
-Jackson,
-Quenton
-Out
-Injury/Illness
--
-Left
-5th
-Metatarsal
-Fracture
-(Jones
-Fracture)
-McConnell,
-T.J.
-Available
-Injury/Illness
--
-Left
-Hamstring
-Injury
-Management
-Sheppard,
-Ben
-Out
-Injury/Illness
--
-Left
-Meniscus
-Surgery</pre>
-
-## 2026-12-17 ATL@DEN ATL
-Quellenstatus: reported_raw
-
-<pre>Castro,
-Rafael
-Out
-G
-League
--
-Two-
-Way
-Gueye,
-Mouhamed
-Out
-Injury/Illness
--
-Left
-Foot
-Fracture
-Johnson,
-Jalen
-Out
-Injury/Illness
--
-Left
-Ankle
-Sprain
-McCollum,
-CJ
-Out
-Injury/Illness
--
-Left
-Calf
-Strain
-Newell,
-Asa
-Out
-Injury/Illness
--
-Left
-Great
-toe
-surgery
-Veesaar,
-Henri
-Out
-Injury/Illness
--
-Right
-ACL
-Repair
-/
-Surgery</pre>
-
-## 2026-12-17 ATL@DEN DEN
-Quellenstatus: reported_raw
-
-<pre>Dunn,
-Kris
-Out
-Trade
-Pending
-Hachimura,
-Rui
-Out
-Trade
-Pending
-Holmes
-II,
-DaRon
-Available
-G
-League
--
-On
-Assignment
-Hopkins,
-Bryce
-Available
-G
-League
--
-Two-
-Way
-Jones
-Jr.,
-Derrick
-Out
-Trade
-Pending
-Jones,
-Spencer
-Out
-Injury/Illness
--
-Left
-Thumb
-Sprain
-Whitmore,
-Cam
-Out
-G
-League
--
-Two-
-Way</pre>
+Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-18_02_00AM.pdf
+Berichtszeit UTC: 2026-12-18T07:00:00+00:00
 
 ## 2026-12-18 GSW@TOR GSW
 Quellenstatus: reported_raw
@@ -423,9 +100,6 @@ League
 -
 On
 Assignment
-
-
-
 Jackson-
 Davis,
 Trayce
@@ -475,6 +149,9 @@ Injury/Illness
 Right
 Plantar
 Fasciitis
+
+
+
 Diawara,
 Mohamed
 Out
@@ -594,9 +271,6 @@ League
 -
 Two-
 Way
-
-
-
 Boswell,
 Kylan
 Out
@@ -637,6 +311,9 @@ League
 -
 On
 Assignment
+
+
+
 White,
 Coby
 Out
@@ -746,9 +423,6 @@ Injury/Illness
 Right
 High
 Ankle
-
-
-
 Sprain
 Bitadze,
 Goga
@@ -775,6 +449,9 @@ Left
 Ankle
 injury
 recovery
+
+
+
 Penda,
 Noah
 Out
@@ -927,6 +604,9 @@ Scheierman,
 Baylor
 Questionable
 Rest
+
+
+
 Williams,
 Amari
 Out
@@ -1045,9 +725,6 @@ League
 -
 Two-
 Way
-
-
-
 Phillips,
 Julian
 Out
@@ -1086,6 +763,9 @@ Left
 5th
 Metatarsal
 Fracture
+
+
+
 Jerome,
 Ty
 Out
@@ -1202,9 +882,6 @@ Injury/Illness
 Left
 Knee
 Sprain
-
-
-
 DiVincenzo,
 Donte
 Out
@@ -1240,6 +917,9 @@ Injury/Illness
 Right
 Ankle
 Sprain
+
+
+
 Kuminga,
 Jonathan
 Questionable
@@ -1342,9 +1022,6 @@ Right
 Adductor
 Injury
 Management
-
-
-
 Markovic,
 Bogoljub
 Out
@@ -1389,6 +1066,9 @@ League
 -
 Two-
 Way
+
+
+
 Murray,
 Keegan
 Out
@@ -1478,6 +1158,46 @@ League
 -
 Two-
 Way</pre>
+
+## 2026-12-19 POR@CHA POR
+Quellenstatus: not_submitted
+
+<pre>NOT YET SUBMITTED</pre>
+
+## 2026-12-19 POR@CHA CHA
+Quellenstatus: not_submitted
+
+<pre>NOT YET SUBMITTED</pre>
+
+## 2026-12-19 ORL@ATL ORL
+Quellenstatus: not_submitted
+
+<pre>NOT YET SUBMITTED</pre>
+
+## 2026-12-19 ORL@ATL ATL
+Quellenstatus: not_submitted
+
+<pre>NOT YET SUBMITTED</pre>
+
+## 2026-12-19 CHI@DAL CHI
+Quellenstatus: not_submitted
+
+<pre>NOT YET SUBMITTED</pre>
+
+## 2026-12-19 CHI@DAL DAL
+Quellenstatus: not_submitted
+
+<pre>NOT YET SUBMITTED</pre>
+
+## 2026-12-19 LAL@DEN LAL
+Quellenstatus: not_submitted
+
+<pre>NOT YET SUBMITTED</pre>
+
+## 2026-12-19 LAL@DEN DEN
+Quellenstatus: not_submitted
+
+<pre>NOT YET SUBMITTED</pre>
 ## Strukturierte Spielerstatus-Daten
 
 [Spielerstatus-Bericht](players_latest.md) | [Datensaetze](players_latest.json)

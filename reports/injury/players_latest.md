@@ -1,90 +1,12 @@
 # Strukturierte Spielerstatus-Daten
 
-Verarbeitungszeit UTC: 2026-12-18T02:45:08.063434+00:00
+Verarbeitungszeit UTC: 2026-12-18T07:07:19.494259+00:00
 Ausfuehrung erfolgreich: True
 Namenskandidaten ohne verifizierte Spieler-ID. Keine Rollenbewertung oder Wettfreigabe.
 
-Quellenzeit UTC: 2026-12-18T02:45:00+00:00
-Datensaetze: 161; ungeklaerte Abschnitte: 0
+Quellenzeit UTC: 2026-12-18T07:00:00+00:00
+Datensaetze: 125; ungeklaerte Abschnitte: 0
 [Vollstaendige Datensaetze und Originaltext](players_latest.json) | [Quellbericht](latest.json)
-
-## 2026-12-17 DAL PHI DAL
-Quellenstatus: reported_raw; Parser vollstaendig: True
-Offene Parserbefunde: keine
-
-| Namenskandidat | Gemeldeter Status | Quellgrund |
-|---|---|---|
-| Biberovic, Tarik | Out | Injury/Illness -Right Heel Bursitis |
-| de Larrea, Sergio | Out | Injury/Illness -Right Knee Sprain |
-| Howard, Jett | Out | Injury/Illness -Right Knee Sprain |
-| Irving, Kyrie | Out | Injury/Illness -Left Knee Injury Management |
-| Lawal, Tobi | Out | Injury/Illness -Left Ankle Sprain |
-| Lively II, Dereck | Out | Injury/Illness -Right Foot Surgery |
-| Martin, Caleb | Available | Injury/Illness -Right Thumb Splint |
-| Washington, P.J. | Out | Injury/Illness -Left Fourth Finger Sprain |
-
-## 2026-12-17 DAL PHI PHI
-Quellenstatus: reported_raw; Parser vollstaendig: True
-Offene Parserbefunde: keine
-
-| Namenskandidat | Gemeldeter Status | Quellgrund |
-|---|---|---|
-| Brown, Jaylen | Available | Injury/Illness -Left Hamstring Injury Management |
-| Hukporti, Ariel | Out | Injury/Illness -Right Achilles Tendon Rupture / Tear |
-| Philon Jr., Labaron | Available | Injury/Illness -Illness |
-| Wade, Dean | Available | Injury/Illness -Left Hamstring Injury Management |
-| Walker, Jabari | Out | Injury/Illness -Illness |
-
-## 2026-12-17 POR IND POR
-Quellenstatus: reported_raw; Parser vollstaendig: True
-Offene Parserbefunde: keine
-
-| Namenskandidat | Gemeldeter Status | Quellgrund |
-|---|---|---|
-| Holiday, Jrue | Out | Injury/Illness -Left Shoulder Strain |
-| Krejci, Vit | Out | Injury/Illness -Left Ankle Fracture |
-| Lillard, Damian | Out | Injury/Illness -Right Calf Injury Management |
-| Sharpe, Shaedon | Out | Injury/Illness -Right Meniscus Surgery |
-| Yang, Hansen | Out | Injury/Illness -Left Ankle Sprain |
-
-## 2026-12-17 POR IND IND
-Quellenstatus: reported_raw; Parser vollstaendig: True
-Offene Parserbefunde: keine
-
-| Namenskandidat | Gemeldeter Status | Quellgrund |
-|---|---|---|
-| Furphy, Johnny | Out | Return to Competition Reconditioning |
-| Haliburton, Tyrese | Out | Injury/Illness -Left Hamstring Tightness / Soreness |
-| Jackson, Quenton | Out | Injury/Illness -Left 5th Metatarsal Fracture (Jones Fracture) |
-| McConnell, T.J. | Available | Injury/Illness -Left Hamstring Injury Management |
-| Sheppard, Ben | Out | Injury/Illness -Left Meniscus Surgery |
-
-## 2026-12-17 ATL DEN ATL
-Quellenstatus: reported_raw; Parser vollstaendig: True
-Offene Parserbefunde: keine
-
-| Namenskandidat | Gemeldeter Status | Quellgrund |
-|---|---|---|
-| Castro, Rafael | Out | G League -Two-Way |
-| Gueye, Mouhamed | Out | Injury/Illness -Left Foot Fracture |
-| Johnson, Jalen | Out | Injury/Illness -Left Ankle Sprain |
-| McCollum, CJ | Out | Injury/Illness -Left Calf Strain |
-| Newell, Asa | Out | Injury/Illness -Left Great toe surgery |
-| Veesaar, Henri | Out | Injury/Illness -Right ACL Repair / Surgery |
-
-## 2026-12-17 ATL DEN DEN
-Quellenstatus: reported_raw; Parser vollstaendig: True
-Offene Parserbefunde: keine
-
-| Namenskandidat | Gemeldeter Status | Quellgrund |
-|---|---|---|
-| Dunn, Kris | Out | Trade Pending |
-| Hachimura, Rui | Out | Trade Pending |
-| Holmes II, DaRon | Available | G League -On Assignment |
-| Hopkins, Bryce | Available | G League -Two-Way |
-| Jones Jr., Derrick | Out | Trade Pending |
-| Jones, Spencer | Out | Injury/Illness -Left Thumb Sprain |
-| Whitmore, Cam | Out | G League -Two-Way |
 
 ## 2026-12-18 GSW TOR GSW
 Quellenstatus: reported_raw; Parser vollstaendig: True
@@ -378,6 +300,62 @@ Offene Parserbefunde: keine
 | McGowens, Bryce | Questionable | Injury/Illness -Flu-Like Symptoms |
 | Pierre Jr., Jaron | Out | G League -Two-Way |
 | Reese, Julian | Out | G League -Two-Way |
+
+## 2026-12-19 POR CHA POR
+Quellenstatus: not_submitted; Parser vollstaendig: True
+Offene Parserbefunde: keine
+
+| Namenskandidat | Gemeldeter Status | Quellgrund |
+|---|---|---|
+
+## 2026-12-19 POR CHA CHA
+Quellenstatus: not_submitted; Parser vollstaendig: True
+Offene Parserbefunde: keine
+
+| Namenskandidat | Gemeldeter Status | Quellgrund |
+|---|---|---|
+
+## 2026-12-19 ORL ATL ORL
+Quellenstatus: not_submitted; Parser vollstaendig: True
+Offene Parserbefunde: keine
+
+| Namenskandidat | Gemeldeter Status | Quellgrund |
+|---|---|---|
+
+## 2026-12-19 ORL ATL ATL
+Quellenstatus: not_submitted; Parser vollstaendig: True
+Offene Parserbefunde: keine
+
+| Namenskandidat | Gemeldeter Status | Quellgrund |
+|---|---|---|
+
+## 2026-12-19 CHI DAL CHI
+Quellenstatus: not_submitted; Parser vollstaendig: True
+Offene Parserbefunde: keine
+
+| Namenskandidat | Gemeldeter Status | Quellgrund |
+|---|---|---|
+
+## 2026-12-19 CHI DAL DAL
+Quellenstatus: not_submitted; Parser vollstaendig: True
+Offene Parserbefunde: keine
+
+| Namenskandidat | Gemeldeter Status | Quellgrund |
+|---|---|---|
+
+## 2026-12-19 LAL DEN LAL
+Quellenstatus: not_submitted; Parser vollstaendig: True
+Offene Parserbefunde: keine
+
+| Namenskandidat | Gemeldeter Status | Quellgrund |
+|---|---|---|
+
+## 2026-12-19 LAL DEN DEN
+Quellenstatus: not_submitted; Parser vollstaendig: True
+Offene Parserbefunde: keine
+
+| Namenskandidat | Gemeldeter Status | Quellgrund |
+|---|---|---|
 ## Spieler-ID-Abgleich
 
 [Zuordnungsbericht](identities_latest.md) | [Abgleichdaten](identities_latest.json)
