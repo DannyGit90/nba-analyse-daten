@@ -1,11 +1,11 @@
 # Spieler-ID-Zuordnungen
 
-Verarbeitungszeit UTC: 2026-12-18T21:19:33.884344+00:00
+Verarbeitungszeit UTC: 2026-12-18T23:55:05.508914+00:00
 Ausfuehrung erfolgreich: True
 Datenbankabgleich, keine sportliche Bewertung und keine Wettfreigabe.
 
-Datensaetze: 134; zugeordnet: 124; offen: 10
-Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 8
+Datensaetze: 158; zugeordnet: 146; offen: 12
+Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 5
 [Quellen und Abgleichdetails](identities_latest.json) | [Spielerstatus](players_latest.md)
 
 | Spieltag ET / Partie / Team | Namenskandidat | Datenbankname | Spieler-ID (DB) | Abgleichstatus | Kaderdatum |
@@ -26,7 +26,9 @@ Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 8
 | 2026-12-18 NYK WAS NYK | Clarkson, Jordan | Jordan Clarkson | 203903 | unique_exact_name_and_prior_team_reference | 2026-12-17 |
 | 2026-12-18 NYK WAS NYK | Diawara, Mohamed | Mohamed Diawara | 1642885 | unique_exact_name_and_prior_team_reference | 2026-12-17 |
 | 2026-12-18 NYK WAS NYK | McBride, Miles | Miles McBride | 1630540 | unique_exact_name_and_prior_team_reference | 2026-12-17 |
+| 2026-12-18 NYK WAS NYK | Shamet, Landry | Landry Shamet | 1629013 | unique_exact_name_and_prior_team_reference | 2026-12-17 |
 | 2026-12-18 NYK WAS WAS | Champagnie, Justin | Justin Champagnie | 1630551 | unique_exact_name_and_prior_team_reference | 2026-12-17 |
+| 2026-12-18 NYK WAS WAS | Davis, Anthony | Anthony Davis | 203076 | unique_exact_name_and_prior_team_reference | 2026-12-17 |
 | 2026-12-18 NYK WAS WAS | Okpara, Felix | Felix Okpara | 1643590 | unique_exact_name_and_prior_team_reference | 2026-12-17 |
 | 2026-12-18 NYK WAS WAS | Sarr, Alex | Alex Sarr | 1642259 | unique_exact_name_and_prior_team_reference | 2026-12-17 |
 | 2026-12-18 NYK WAS WAS | Ukomadu, John | John Ukomadu | 1642578 | unique_exact_name_and_prior_team_reference | 2026-12-17 |
@@ -122,6 +124,7 @@ Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 8
 | 2026-12-18 PHX MIL PHX | Gillespie, Collin | Collin Gillespie | 1631221 | unique_exact_name_and_prior_team_reference | 2026-12-17 |
 | 2026-12-18 PHX MIL PHX | Kennard, Luke | Luke Kennard | 1628379 | unique_exact_name_and_prior_team_reference | 2026-12-17 |
 | 2026-12-18 PHX MIL PHX | Peat, Koa | Koa Peat | 1643520 | unique_exact_name_and_prior_team_reference | 2026-12-17 |
+| 2026-12-18 PHX MIL PHX | Timme, Drew | Drew Timme | 1631166 | unique_exact_name_and_prior_team_reference | 2026-12-17 |
 | 2026-12-18 PHX MIL PHX | Williams, Mark | Mark Williams | 1631109 | unique_exact_name_and_prior_team_reference | 2026-12-17 |
 | 2026-12-18 PHX MIL MIL | Ament, Nate | Nate Ament | 1643417 | unique_exact_name_and_prior_team_reference | 2026-12-17 |
 | 2026-12-18 PHX MIL MIL | Herro, Tyler | Tyler Herro | 1629639 | unique_exact_name_and_prior_team_reference | 2026-12-17 |
@@ -144,6 +147,27 @@ Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 8
 | 2026-12-18 SAC NOP NOP | McGowens, Bryce | Bryce McGowens | 1631121 | unique_exact_name_and_prior_team_reference | 2026-12-17 |
 | 2026-12-18 SAC NOP NOP | Pierre Jr., Jaron | Jaron Pierre Jr. | 1643555 | unique_exact_name_and_prior_team_reference | 2026-12-17 |
 | 2026-12-18 SAC NOP NOP | Reese, Julian | Julian Reese | 1642882 | unique_exact_name_and_prior_team_reference | 2026-12-17 |
+| 2026-12-19 POR CHA POR | Holiday, Jrue | Jrue Holiday | 201950 | unique_exact_name_and_prior_team_reference | 2026-12-17 |
+| 2026-12-19 POR CHA POR | Krejci, Vit | Vít Krejčí | 1630249 | unique_explicit_alias_and_prior_team_reference | 2026-12-17 |
+| 2026-12-19 POR CHA POR | Lillard, Damian | Damian Lillard | 203081 | unique_exact_name_and_prior_team_reference | 2026-12-17 |
+| 2026-12-19 POR CHA POR | Sharpe, Shaedon | Shaedon Sharpe | 1631101 | unique_exact_name_and_prior_team_reference | 2026-12-17 |
+| 2026-12-19 POR CHA POR | Tonje, John | John Tonje | 1642910 | unique_exact_name_and_prior_team_reference | 2026-12-17 |
+| 2026-12-19 POR CHA POR | Yang, Hansen | - | - | name_not_found | - |
+| 2026-12-19 POR CHA POR | Youngblood, Chris | Chris Youngblood | 1642959 | unique_exact_name_and_prior_team_reference | 2026-12-17 |
+| 2026-12-19 ORL ATL ATL | Castro, Rafael | Rafael Castro | 1643572 | unique_exact_name_and_prior_team_reference | 2026-12-17 |
+| 2026-12-19 ORL ATL ATL | Gueye, Mouhamed | Mouhamed Gueye | 1631243 | unique_exact_name_and_prior_team_reference | 2026-12-17 |
+| 2026-12-19 ORL ATL ATL | Johnson, Jalen | Jalen Johnson | 1630552 | unique_exact_name_and_prior_team_reference | 2026-12-17 |
+| 2026-12-19 ORL ATL ATL | McCollum, CJ | CJ McCollum | 203468 | unique_exact_name_and_prior_team_reference | 2026-12-17 |
+| 2026-12-19 ORL ATL ATL | Newell, Asa | Asa Newell | 1642854 | unique_exact_name_and_prior_team_reference | 2026-12-17 |
+| 2026-12-19 ORL ATL ATL | Veesaar, Henri | Henri Veesaar | 1643539 | unique_exact_name_and_prior_team_reference | 2026-12-17 |
+| 2026-12-19 ORL ATL ATL | Wiggins, Aaron | Aaron Wiggins | 1630598 | unique_exact_name_and_prior_team_reference | 2026-12-17 |
+| 2026-12-19 CHI DAL DAL | Biberovic, Tarik | - | - | name_not_found | - |
+| 2026-12-19 CHI DAL DAL | de Larrea, Sergio | Sergio de Larrea | 1643547 | unique_exact_name_and_prior_team_reference | 2026-12-17 |
+| 2026-12-19 CHI DAL DAL | Howard, Jett | Jett Howard | 1641724 | unique_exact_name_and_prior_team_reference | 2026-12-17 |
+| 2026-12-19 CHI DAL DAL | Irving, Kyrie | Kyrie Irving | 202681 | unique_exact_name_and_prior_team_reference | 2026-12-17 |
+| 2026-12-19 CHI DAL DAL | Lively II, Dereck | Dereck Lively II | 1641726 | unique_exact_name_and_prior_team_reference | 2026-12-17 |
+| 2026-12-19 CHI DAL DAL | Martin, Caleb | Caleb Martin | 1628997 | unique_exact_name_and_prior_team_reference | 2026-12-17 |
+| 2026-12-19 CHI DAL DAL | Washington, P.J. | P.J. Washington | 1629023 | unique_exact_name_and_prior_team_reference | 2026-12-17 |
 
 Only named source records are matched, not all roster players. Missing source entries do not mean healthy.
 Database matches use the exact policy from 5a and earlier dated team references; not independent identity-registry or historical publication verification.
