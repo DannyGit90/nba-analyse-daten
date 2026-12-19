@@ -1,6 +1,6 @@
 # Automatischer offizieller Personalstand
 
-Pruefzeit UTC: 2026-12-18T23:55:02.603811+00:00
+Pruefzeit UTC: 2026-12-19T00:52:54.963524+00:00
 Erfassung: captured_raw
 Keine Personalkorrektur, Empfehlung oder Wettfreigabe.
 
@@ -8,8 +8,8 @@ Tagesbericht ergaenzt: True
 
 [Letzter gesicherter Stand, nicht als neuer Abruf zu verstehen](last_good.json)
 
-Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-18_06_45PM.pdf
-Berichtszeit UTC: 2026-12-18T23:45:00+00:00
+Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-18_07_45PM.pdf
+Berichtszeit UTC: 2026-12-19T00:45:00+00:00
 
 ## 2026-12-18 GSW@TOR GSW
 Quellenstatus: reported_raw
@@ -406,7 +406,7 @@ Adductor
 Strain
 Joe,
 Isaiah
-Questionable
+Available
 Injury/Illness
 -
 Illness
@@ -830,7 +830,7 @@ Hamstring
 Strain
 Post,
 Quinten
-Doubtful
+Out
 Injury/Illness
 -
 Left
@@ -928,7 +928,7 @@ Quellenstatus: reported_raw
 
 <pre>Doncic,
 Luka
-Questionable
+Available
 Injury/Illness
 -
 Right
@@ -1076,7 +1076,7 @@ Spine
 Spasm
 Herro,
 Tyler
-Questionable
+Out
 Injury/Illness
 -
 Right
@@ -1110,7 +1110,7 @@ Injury
 Management
 LeVert,
 Caris
-Questionable
+Out
 Injury/Illness
 -
 Left
@@ -1467,9 +1467,40 @@ Quellenstatus: not_submitted
 <pre>NOT YET SUBMITTED</pre>
 
 ## 2026-12-19 LAL@DEN DEN
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Brazile,
+Trevon
+Out
+Injury/Illness
+-
+Right
+Thumb
+Sprain
+Dunn,
+Kris
+Questionable
+Trade
+Pending
+Hachimura,
+Rui
+Questionable
+Trade
+Pending
+Jones
+Jr.,
+Derrick
+Questionable
+Trade
+Pending
+Whitmore,
+Cam
+Out
+G
+League
+-
+Two-
+Way</pre>
 ## Strukturierte Spielerstatus-Daten
 
 [Spielerstatus-Bericht](players_latest.md) | [Datensaetze](players_latest.json)

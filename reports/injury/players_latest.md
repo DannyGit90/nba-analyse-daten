@@ -1,11 +1,11 @@
 # Strukturierte Spielerstatus-Daten
 
-Verarbeitungszeit UTC: 2026-12-18T23:55:03.479128+00:00
+Verarbeitungszeit UTC: 2026-12-19T00:52:55.655521+00:00
 Ausfuehrung erfolgreich: True
 Namenskandidaten ohne verifizierte Spieler-ID. Keine Rollenbewertung oder Wettfreigabe.
 
-Quellenzeit UTC: 2026-12-18T23:45:00+00:00
-Datensaetze: 158; ungeklaerte Abschnitte: 0
+Quellenzeit UTC: 2026-12-19T00:45:00+00:00
+Datensaetze: 163; ungeklaerte Abschnitte: 0
 [Vollstaendige Datensaetze und Originaltext](players_latest.json) | [Quellbericht](latest.json)
 
 ## 2026-12-18 GSW TOR GSW
@@ -105,7 +105,7 @@ Offene Parserbefunde: keine
 |---|---|---|
 | Cunningham, Cade | Out | Injury/Illness -Right Knee Tendinopathy |
 | Green, Javonte | Out | Injury/Illness -Left Adductor Strain |
-| Joe, Isaiah | Questionable | Injury/Illness -Illness |
+| Joe, Isaiah | Available | Injury/Illness -Illness |
 | Jones, Isaac | Out | G League -Two-Way |
 | Onyenso, Ugonna | Out | G League -Two-Way |
 | Prince, Taurean | Out | Injury/Illness -Right Knee Arthroscopy |
@@ -209,7 +209,7 @@ Offene Parserbefunde: keine
 | Jackson, GG | Out | Injury/Illness -Left 5th Metatarsal Fracture |
 | Jerome, Ty | Out | Injury/Illness -Right Hamstring Strain |
 | Lopez, Karim | Out | Injury/Illness -Right Hamstring Strain |
-| Post, Quinten | Doubtful | Injury/Illness -Left Ankle Sprain |
+| Post, Quinten | Out | Injury/Illness -Left Ankle Sprain |
 | Saunders, Richie | Out | Injury/Illness -Right Knee Surgery |
 
 ## 2026-12-18 LAC MIA LAC
@@ -241,7 +241,7 @@ Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
-| Doncic, Luka | Questionable | Injury/Illness -Right Calf Contusion |
+| Doncic, Luka | Available | Injury/Illness -Right Calf Contusion |
 | Grimes, Quentin | Available | Injury/Illness -Right Finger Splint |
 | James, Bronny | Out | Injury/Illness -Illness |
 
@@ -278,11 +278,11 @@ Offene Parserbefunde: keine
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
 | Ament, Nate | Out | Injury/Illness -Lumbar Spine Spasm |
-| Herro, Tyler | Questionable | Injury/Illness -Right Foot Soreness |
+| Herro, Tyler | Out | Injury/Illness -Right Foot Soreness |
 | Jaquez Jr., Jaime | Out | Injury/Illness -Left Ankle Inflammation |
 | Jones, Kam | Out | G League -Two-Way |
 | Kuzma, Kyle | Available | Injury/Illness -Right Adductor Injury Management |
-| LeVert, Caris | Questionable | Injury/Illness -Left Knee Soreness |
+| LeVert, Caris | Out | Injury/Illness -Left Knee Soreness |
 | Markovic, Bogoljub | Out | G League -On Assignment |
 | Ryan, Cormac | Out | G League -Two-Way |
 | Turner, Myles | Out | Injury/Illness -Right MCL Sprain |
@@ -384,11 +384,16 @@ Offene Parserbefunde: keine
 |---|---|---|
 
 ## 2026-12-19 LAL DEN DEN
-Quellenstatus: not_submitted; Parser vollstaendig: True
+Quellenstatus: reported_raw; Parser vollstaendig: True
 Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Brazile, Trevon | Out | Injury/Illness -Right Thumb Sprain |
+| Dunn, Kris | Questionable | Trade Pending |
+| Hachimura, Rui | Questionable | Trade Pending |
+| Jones Jr., Derrick | Questionable | Trade Pending |
+| Whitmore, Cam | Out | G League -Two-Way |
 ## Spieler-ID-Abgleich
 
 [Zuordnungsbericht](identities_latest.md) | [Abgleichdaten](identities_latest.json)

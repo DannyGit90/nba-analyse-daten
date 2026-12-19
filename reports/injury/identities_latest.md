@@ -1,11 +1,11 @@
 # Spieler-ID-Zuordnungen
 
-Verarbeitungszeit UTC: 2026-12-18T23:55:05.508914+00:00
+Verarbeitungszeit UTC: 2026-12-19T00:52:58.062375+00:00
 Ausfuehrung erfolgreich: True
 Datenbankabgleich, keine sportliche Bewertung und keine Wettfreigabe.
 
-Datensaetze: 158; zugeordnet: 146; offen: 12
-Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 5
+Datensaetze: 163; zugeordnet: 151; offen: 12
+Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 4
 [Quellen und Abgleichdetails](identities_latest.json) | [Spielerstatus](players_latest.md)
 
 | Spieltag ET / Partie / Team | Namenskandidat | Datenbankname | Spieler-ID (DB) | Abgleichstatus | Kaderdatum |
@@ -168,6 +168,11 @@ Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 5
 | 2026-12-19 CHI DAL DAL | Lively II, Dereck | Dereck Lively II | 1641726 | unique_exact_name_and_prior_team_reference | 2026-12-17 |
 | 2026-12-19 CHI DAL DAL | Martin, Caleb | Caleb Martin | 1628997 | unique_exact_name_and_prior_team_reference | 2026-12-17 |
 | 2026-12-19 CHI DAL DAL | Washington, P.J. | P.J. Washington | 1629023 | unique_exact_name_and_prior_team_reference | 2026-12-17 |
+| 2026-12-19 LAL DEN DEN | Brazile, Trevon | Trevon Brazile | 1642350 | unique_exact_name_and_prior_team_reference | 2026-12-17 |
+| 2026-12-19 LAL DEN DEN | Dunn, Kris | Kris Dunn | 1627739 | unique_exact_name_and_prior_team_reference | 2026-12-17 |
+| 2026-12-19 LAL DEN DEN | Hachimura, Rui | Rui Hachimura | 1629060 | unique_exact_name_and_prior_team_reference | 2026-12-17 |
+| 2026-12-19 LAL DEN DEN | Jones Jr., Derrick | Derrick Jones Jr. | 1627884 | unique_exact_name_and_prior_team_reference | 2026-12-17 |
+| 2026-12-19 LAL DEN DEN | Whitmore, Cam | Cam Whitmore | 1641715 | unique_exact_name_and_prior_team_reference | 2026-12-17 |
 
 Only named source records are matched, not all roster players. Missing source entries do not mean healthy.
 Database matches use the exact policy from 5a and earlier dated team references; not independent identity-registry or historical publication verification.
