@@ -1,6 +1,6 @@
 # Automatischer offizieller Personalstand
 
-Pruefzeit UTC: 2026-12-19T15:09:28.569991+00:00
+Pruefzeit UTC: 2026-12-19T19:50:14.607644+00:00
 Erfassung: captured_raw
 Keine Personalkorrektur, Empfehlung oder Wettfreigabe.
 
@@ -8,8 +8,8 @@ Tagesbericht ergaenzt: True
 
 [Letzter gesicherter Stand, nicht als neuer Abruf zu verstehen](last_good.json)
 
-Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_10_00AM.pdf
-Berichtszeit UTC: 2026-12-19T15:00:00+00:00
+Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_02_45PM.pdf
+Berichtszeit UTC: 2026-12-19T19:45:00+00:00
 
 ## 2026-12-19 POR@CHA POR
 Quellenstatus: reported_raw
@@ -73,21 +73,131 @@ Two-
 Way</pre>
 
 ## 2026-12-19 POR@CHA CHA
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Ajayi,
+Michael
+Out
+G
+League
+-
+Two-
+Way
+Boswell,
+Kylan
+Out
+G
+League
+-
+Two-
+Way
+Hall,
+PJ
+Out
+G
+League
+-
+Two-
+Way
+Knueppel,
+Kon
+Out
+Injury/Illness
+-
+Left
+Hamstring
+Strain
+McNeeley,
+Liam
+Out
+G
+League
+-
+On
+Assignment
+Miller,
+Brandon
+Probable
+Injury/Illness
+-
+Concussion-
+like
+symptoms
+Steinbach,
+Hannes
+Out
+G
+League
+-
+On
+Assignment</pre>
 
 ## 2026-12-19 ORL@ATL ORL
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Banchero,
+Paolo
+Out
+Injury/Illness
+-
+Right
+High
+Ankle
+Sprain
+
+
+
+Carter
+Jr.,
+Wendell
+Questionable
+Injury/Illness
+-
+Left
+Ankle
+Sprain
+Isaac,
+Jonathan
+Out
+Injury/Illness
+-
+Left
+Knee
+Injury
+Management
+Nelson,
+Izaiyah
+Out
+Injury/Illness
+-
+Left
+Ankle
+injury
+recovery
+Penda,
+Noah
+Out
+Injury/Illness
+-
+Right
+Partially
+torn
+hamstring
+Wagner,
+Franz
+Out
+Injury/Illness
+-
+Left
+Ankle
+Sprain</pre>
 
 ## 2026-12-19 ORL@ATL ATL
 Quellenstatus: reported_raw
 
 <pre>Castro,
 Rafael
-Questionable
+Doubtful
 G
 League
 -
@@ -144,26 +254,102 @@ Injury/Illness
 Left
 Achilles
 Tendinitis
-
-
-Page
-2
-of
-3
 /
 Tendinopathy</pre>
 
 ## 2026-12-19 CHI@DAL CHI
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Awaka,
+Tobe
+Out
+G
+League
+-
+Two-
+Way
+Essengue,
+Noa
+Questionable
+Injury/Illness
+-
+Left
+Pelvic
+Contusion
+Giddey,
+Josh
+Probable
+Injury/Illness
+-
+Left
+Shoulder
+Inflammation
+/
+Soreness
+Jones,
+Tre
+Questionable
+Injury/Illness
+-
+Illness
+
+
+
+Peterson,
+Drew
+Out
+G
+League
+-
+On
+Assignment
+Powell,
+Norman
+Questionable
+Injury/Illness
+-
+Illness
+Sellers,
+Jaylin
+Out
+G
+League
+-
+On
+Assignment
+Smith,
+Jalen
+Doubtful
+Injury/Illness
+-
+Left
+Calf
+Tightness
+/
+Soreness
+Williams,
+Patrick
+Probable
+Injury/Illness
+-
+Right
+Hamstring
+Strain
+Wilson,
+Caleb
+Out
+Injury/Illness
+-
+Right
+Metacarpal
+Fracture</pre>
 
 ## 2026-12-19 CHI@DAL DAL
 Quellenstatus: reported_raw
 
 <pre>Biberovic,
 Tarik
-Doubtful
+Out
 Injury/Illness
 -
 Right
@@ -172,7 +358,7 @@ Bursitis
 de
 Larrea,
 Sergio
-Questionable
+Doubtful
 Injury/Illness
 -
 Right
@@ -195,6 +381,14 @@ Left
 Knee
 Injury
 Management
+Lawal,
+Tobi
+Doubtful
+G
+League
+-
+Two-
+Way
 Lively
 II,
 Dereck
@@ -240,18 +434,38 @@ Thumb
 Sprain
 Dunn,
 Kris
-Questionable
+Available
 Trade
 Pending
+
+
+
 Hachimura,
 Rui
-Questionable
+Available
 Trade
 Pending
+Holmes
+II,
+DaRon
+Out
+G
+League
+-
+On
+Assignment
+Hopkins,
+Bryce
+Out
+G
+League
+-
+Two-
+Way
 Jones
 Jr.,
 Derrick
-Questionable
+Available
 Trade
 Pending
 Whitmore,
