@@ -45,20 +45,20 @@ Ein fehlerhafter Lauf bleibt fehlerhaft; die Veroeffentlichung setzt seinen Stat
 
 ## Automatischer Personalstand
 
-Separater Abruf UTC: 2026-12-19T00:52:54.963524+00:00; Quellenstatus: captured_raw.
-Berichtszeit UTC: 2026-12-19T00:45:00+00:00.
+Separater Abruf UTC: 2026-12-19T05:13:14.495498+00:00; Quellenstatus: captured_raw.
+Berichtszeit UTC: 2026-12-19T05:00:00+00:00.
 Ergaenzt den bestehenden Berichtsstand; keine neue Prognose- oder Preispruefung.
 Berichtsabschnitte eingelesen; Teamzuordnung siehe Tabelle. Spielerbezogene Bewertung offen.
 [Personalbelege und Quellzeit](../injury/latest.md) | [Maschinenlesbare Belege](../injury/latest.json)
 
 | Begegnung | Auswaertsteam | Heimteam |
 |---|---|---|
-| LAC bei MIA | reported_raw | reported_raw |
-| HOU bei MEM | reported_raw | reported_raw |
-| PHX bei MIL | reported_raw | reported_raw |
-| LAL bei MIN | reported_raw | reported_raw |
-| SAC bei NOP | reported_raw | reported_raw |
-| CHI bei SAS | reported_raw | reported_raw |
+| LAC bei MIA | not_in_report | not_in_report |
+| HOU bei MEM | not_in_report | not_in_report |
+| PHX bei MIL | not_in_report | not_in_report |
+| LAL bei MIN | not_in_report | not_in_report |
+| SAC bei NOP | not_in_report | not_in_report |
+| CHI bei SAS | not_in_report | not_in_report |
 | POR bei CHA | reported_raw | not_submitted |
 | ORL bei ATL | not_submitted | reported_raw |
 
