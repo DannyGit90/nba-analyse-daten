@@ -42,8 +42,8 @@ Ein fehlerhafter Lauf bleibt fehlerhaft; die Veroeffentlichung setzt seinen Stat
 
 ## Automatischer Personalstand
 
-Separater Abruf UTC: 2026-12-19T20:29:36.083971+00:00; Quellenstatus: captured_raw.
-Berichtszeit UTC: 2026-12-19T20:15:00+00:00.
+Separater Abruf UTC: 2026-12-19T23:01:45.748859+00:00; Quellenstatus: captured_raw.
+Berichtszeit UTC: 2026-12-19T23:00:00+00:00.
 Ergaenzt den bestehenden Berichtsstand; keine neue Prognose- oder Preispruefung.
 Berichtsabschnitte eingelesen; Teamzuordnung siehe Tabelle. Spielerbezogene Bewertung offen.
 [Personalbelege und Quellzeit](../injury/latest.md) | [Maschinenlesbare Belege](../injury/latest.json)
@@ -54,7 +54,7 @@ Berichtsabschnitte eingelesen; Teamzuordnung siehe Tabelle. Spielerbezogene Bewe
 | ORL bei ATL | reported_raw | reported_raw |
 | CHI bei DAL | reported_raw | reported_raw |
 | LAL bei DEN | reported_raw | reported_raw |
-| WAS bei BKN | not_submitted | not_submitted |
+| WAS bei BKN | reported_raw | reported_raw |
 
 not_submitted bedeutet nicht eingereicht, nicht gesund. reported_raw bedeutet nur Quelltext zugeordnet.
 Fehlende, alte oder nicht eindeutig zuordenbare Personalbelege sperren keine unabhaengige Quotenfassung.
