@@ -1,0 +1,1240 @@
+# Automatische Team-Grundanalyse
+
+
+
+Teilbaustein, keine abgeschlossene Marktanalyse oder Empfehlung.
+
+
+
+## 0022600396 - POR bei CHA
+
+descriptive_team_analysis_only
+
+
+
+Saison: CHA minus POR: Offensivrating -4.444, Defensivrating +3.860, Nettorating -8.304, Pace -5.304. Beim Defensivrating ist niedriger guenstiger.
+
+letzte Spiele: CHA minus POR: Offensivrating +9.340, Defensivrating +3.230, Nettorating +6.110, Pace -7.700. Beim Defensivrating ist niedriger guenstiger.
+
+CHA: letzte 10 gegen Saison (26 Spiele): Offensivrating +8.650, Defensivrating -0.259; Ruhetage 0.
+
+POR: letzte 10 gegen Saison (27 Spiele): Offensivrating -5.134, Defensivrating +0.371; Ruhetage 1.
+
+Mindestens ein Team spielt laut Quelldaten an aufeinanderfolgenden Tagen; kein erfundener Punkteabschlag.
+
+Saison und juengere Teilstichprobe zeigen unterschiedliche Vorzeichen im Nettorating-Vergleich.
+
+Deskriptiver Teamvergleich vorhanden; keine unabhaengige Siegchance nachgewiesen.
+
+Nettorating-Differenz ist weder erwartete Siegmarge noch Handicap-Wahrscheinlichkeit.
+
+Pace und Effizienz getrennt ausgewiesen; kein Total oder Ueber/Unter-p aus Mittelwerten erfunden.
+
+
+
+## 0022600397 - ORL bei ATL
+
+descriptive_team_analysis_only
+
+
+
+Saison: ATL minus ORL: Offensivrating -0.781, Defensivrating -2.262, Nettorating +1.481, Pace +5.017. Beim Defensivrating ist niedriger guenstiger.
+
+letzte Spiele: ATL minus ORL: Offensivrating -5.060, Defensivrating +0.940, Nettorating -6.000, Pace +4.150. Beim Defensivrating ist niedriger guenstiger.
+
+ATL: letzte 10 gegen Saison (26 Spiele): Offensivrating -1.774, Defensivrating -0.565; Ruhetage 1.
+
+ORL: letzte 10 gegen Saison (26 Spiele): Offensivrating +2.505, Defensivrating -3.766; Ruhetage 0.
+
+Mindestens ein Team spielt laut Quelldaten an aufeinanderfolgenden Tagen; kein erfundener Punkteabschlag.
+
+Saison und juengere Teilstichprobe zeigen unterschiedliche Vorzeichen im Nettorating-Vergleich.
+
+Deskriptiver Teamvergleich vorhanden; keine unabhaengige Siegchance nachgewiesen.
+
+Nettorating-Differenz ist weder erwartete Siegmarge noch Handicap-Wahrscheinlichkeit.
+
+Pace und Effizienz getrennt ausgewiesen; kein Total oder Ueber/Unter-p aus Mittelwerten erfunden.
+
+
+
+## 0022600398 - CHI bei DAL
+
+descriptive_team_analysis_only
+
+
+
+Saison: DAL minus CHI: Offensivrating +1.148, Defensivrating -3.602, Nettorating +4.750, Pace -1.799. Beim Defensivrating ist niedriger guenstiger.
+
+letzte Spiele: DAL minus CHI: Offensivrating +3.200, Defensivrating +0.520, Nettorating +2.680, Pace +0.400. Beim Defensivrating ist niedriger guenstiger.
+
+DAL: letzte 10 gegen Saison (26 Spiele): Offensivrating +2.945, Defensivrating +0.388; Ruhetage 1.
+
+CHI: letzte 10 gegen Saison (27 Spiele): Offensivrating +0.893, Defensivrating -3.734; Ruhetage 0.
+
+Mindestens ein Team spielt laut Quelldaten an aufeinanderfolgenden Tagen; kein erfundener Punkteabschlag.
+
+Deskriptiver Teamvergleich vorhanden; keine unabhaengige Siegchance nachgewiesen.
+
+Nettorating-Differenz ist weder erwartete Siegmarge noch Handicap-Wahrscheinlichkeit.
+
+Pace und Effizienz getrennt ausgewiesen; kein Total oder Ueber/Unter-p aus Mittelwerten erfunden.
+
+
+
+## 0022600399 - LAL bei DEN
+
+descriptive_team_analysis_only
+
+
+
+Saison: DEN minus LAL: Offensivrating -3.200, Defensivrating +3.872, Nettorating -7.072, Pace -0.026. Beim Defensivrating ist niedriger guenstiger.
+
+letzte Spiele: DEN minus LAL: Offensivrating -3.690, Defensivrating +6.380, Nettorating -10.070, Pace +2.250. Beim Defensivrating ist niedriger guenstiger.
+
+DEN: letzte 10 gegen Saison (25 Spiele): Offensivrating -2.572, Defensivrating +0.902; Ruhetage 1.
+
+LAL: letzte 10 gegen Saison (27 Spiele): Offensivrating -2.082, Defensivrating -1.606; Ruhetage 0.
+
+Mindestens ein Team spielt laut Quelldaten an aufeinanderfolgenden Tagen; kein erfundener Punkteabschlag.
+
+Deskriptiver Teamvergleich vorhanden; keine unabhaengige Siegchance nachgewiesen.
+
+Nettorating-Differenz ist weder erwartete Siegmarge noch Handicap-Wahrscheinlichkeit.
+
+Pace und Effizienz getrennt ausgewiesen; kein Total oder Ueber/Unter-p aus Mittelwerten erfunden.
+
+
+
+## Verknuepfter Personalstand
+
+{"status": "bound_snapshot_only", "published_at_utc": "2026-12-19T06:45:00+00:00", "source": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_01_45AM.pdf", "raw_sha256": "dc4aa9a7f61303a0d8224b01b289322b5dee8da2c27d25f123450a28944b1e71", "players_sha256": "4d0617fc5c25d7f4925139819f4d7b8834f047188d8bce329d17e54e1e88318b", "identities_sha256": "345d6f04397fa3681e27437d6889f016c83fd8d88d97895bbc2896a0b76ac3cd", "latest_available_verified": false, "role_assessment_complete": false, "historical_publication_verified": false}
+
+### 0022600396
+{
+  "home": {
+    "status": "not_submitted",
+    "records": [],
+    "role_assessment_complete": false,
+    "absence_of_entry_means_healthy": false
+  },
+  "away": {
+    "status": "reported_statuses_only",
+    "records": [
+      {
+        "source_name": "Holiday, Jrue",
+        "reported_status": "Questionable",
+        "reason": "Injury/Illness -Left Shoulder Strain",
+        "player_id": "201950",
+        "database_match_verified": true,
+        "source_section_index": 0,
+        "source_record_index": 0,
+        "availability_scenarios": [
+          "plays",
+          "does_not_play"
+        ],
+        "scenario_weights": null,
+        "replacement_roles": null,
+        "impact_quantified": false
+      },
+      {
+        "source_name": "Krejci, Vit",
+        "reported_status": "Out",
+        "reason": "Injury/Illness -Left Ankle Fracture",
+        "player_id": "1630249",
+        "database_match_verified": true,
+        "source_section_index": 0,
+        "source_record_index": 1,
+        "availability_scenarios": [
+          "reported_unavailable"
+        ],
+        "scenario_weights": null,
+        "replacement_roles": null,
+        "impact_quantified": false
+      },
+      {
+        "source_name": "Lillard, Damian",
+        "reported_status": "Out",
+        "reason": "Injury/Illness -Right Calf Injury Management",
+        "player_id": "203081",
+        "database_match_verified": true,
+        "source_section_index": 0,
+        "source_record_index": 2,
+        "availability_scenarios": [
+          "reported_unavailable"
+        ],
+        "scenario_weights": null,
+        "replacement_roles": null,
+        "impact_quantified": false
+      },
+      {
+        "source_name": "Sharpe, Shaedon",
+        "reported_status": "Out",
+        "reason": "Injury/Illness -Right Meniscus Surgery",
+        "player_id": "1631101",
+        "database_match_verified": true,
+        "source_section_index": 0,
+        "source_record_index": 3,
+        "availability_scenarios": [
+          "reported_unavailable"
+        ],
+        "scenario_weights": null,
+        "replacement_roles": null,
+        "impact_quantified": false
+      },
+      {
+        "source_name": "Tonje, John",
+        "reported_status": "Out",
+        "reason": "G League -Two-Way",
+        "player_id": "1642910",
+        "database_match_verified": true,
+        "source_section_index": 0,
+        "source_record_index": 4,
+        "availability_scenarios": [
+          "reported_unavailable"
+        ],
+        "scenario_weights": null,
+        "replacement_roles": null,
+        "impact_quantified": false
+      },
+      {
+        "source_name": "Yang, Hansen",
+        "reported_status": "Questionable",
+        "reason": "Injury/Illness -Left Ankle Sprain",
+        "player_id": null,
+        "database_match_verified": false,
+        "source_section_index": 0,
+        "source_record_index": 5,
+        "availability_scenarios": [
+          "plays",
+          "does_not_play"
+        ],
+        "scenario_weights": null,
+        "replacement_roles": null,
+        "impact_quantified": false
+      },
+      {
+        "source_name": "Youngblood, Chris",
+        "reported_status": "Out",
+        "reason": "G League -Two-Way",
+        "player_id": "1642959",
+        "database_match_verified": true,
+        "source_section_index": 0,
+        "source_record_index": 6,
+        "availability_scenarios": [
+          "reported_unavailable"
+        ],
+        "scenario_weights": null,
+        "replacement_roles": null,
+        "impact_quantified": false
+      }
+    ],
+    "role_assessment_complete": false,
+    "absence_of_entry_means_healthy": false
+  }
+}
+
+### 0022600397
+{
+  "home": {
+    "status": "reported_statuses_only",
+    "records": [
+      {
+        "source_name": "Castro, Rafael",
+        "reported_status": "Questionable",
+        "reason": "G League -Two-Way",
+        "player_id": "1643572",
+        "database_match_verified": true,
+        "source_section_index": 3,
+        "source_record_index": 0,
+        "availability_scenarios": [
+          "plays",
+          "does_not_play"
+        ],
+        "scenario_weights": null,
+        "replacement_roles": null,
+        "impact_quantified": false
+      },
+      {
+        "source_name": "Gueye, Mouhamed",
+        "reported_status": "Out",
+        "reason": "Injury/Illness -Left Foot Fracture",
+        "player_id": "1631243",
+        "database_match_verified": true,
+        "source_section_index": 3,
+        "source_record_index": 1,
+        "availability_scenarios": [
+          "reported_unavailable"
+        ],
+        "scenario_weights": null,
+        "replacement_roles": null,
+        "impact_quantified": false
+      },
+      {
+        "source_name": "Johnson, Jalen",
+        "reported_status": "Out",
+        "reason": "Injury/Illness -Right Ankle Sprain",
+        "player_id": "1630552",
+        "database_match_verified": true,
+        "source_section_index": 3,
+        "source_record_index": 2,
+        "availability_scenarios": [
+          "reported_unavailable"
+        ],
+        "scenario_weights": null,
+        "replacement_roles": null,
+        "impact_quantified": false
+      },
+      {
+        "source_name": "McCollum, CJ",
+        "reported_status": "Out",
+        "reason": "Injury/Illness -Left Calf Strain",
+        "player_id": "203468",
+        "database_match_verified": true,
+        "source_section_index": 3,
+        "source_record_index": 3,
+        "availability_scenarios": [
+          "reported_unavailable"
+        ],
+        "scenario_weights": null,
+        "replacement_roles": null,
+        "impact_quantified": false
+      },
+      {
+        "source_name": "Newell, Asa",
+        "reported_status": "Out",
+        "reason": "Injury/Illness -Left Great Toe Surgery",
+        "player_id": "1642854",
+        "database_match_verified": true,
+        "source_section_index": 3,
+        "source_record_index": 4,
+        "availability_scenarios": [
+          "reported_unavailable"
+        ],
+        "scenario_weights": null,
+        "replacement_roles": null,
+        "impact_quantified": false
+      },
+      {
+        "source_name": "Veesaar, Henri",
+        "reported_status": "Out",
+        "reason": "Injury/Illness -Right ACL Repair / Surgery",
+        "player_id": "1643539",
+        "database_match_verified": true,
+        "source_section_index": 3,
+        "source_record_index": 5,
+        "availability_scenarios": [
+          "reported_unavailable"
+        ],
+        "scenario_weights": null,
+        "replacement_roles": null,
+        "impact_quantified": false
+      },
+      {
+        "source_name": "Wiggins, Aaron",
+        "reported_status": "Out",
+        "reason": "Injury/Illness -Left Achilles Tendinitis Page 2 of 3 / Tendinopathy",
+        "player_id": "1630598",
+        "database_match_verified": true,
+        "source_section_index": 3,
+        "source_record_index": 6,
+        "availability_scenarios": [
+          "reported_unavailable"
+        ],
+        "scenario_weights": null,
+        "replacement_roles": null,
+        "impact_quantified": false
+      }
+    ],
+    "role_assessment_complete": false,
+    "absence_of_entry_means_healthy": false
+  },
+  "away": {
+    "status": "not_submitted",
+    "records": [],
+    "role_assessment_complete": false,
+    "absence_of_entry_means_healthy": false
+  }
+}
+
+### 0022600398
+{
+  "home": {
+    "status": "reported_statuses_only",
+    "records": [
+      {
+        "source_name": "Biberovic, Tarik",
+        "reported_status": "Doubtful",
+        "reason": "Injury/Illness -Right Heel Bursitis",
+        "player_id": null,
+        "database_match_verified": false,
+        "source_section_index": 5,
+        "source_record_index": 0,
+        "availability_scenarios": [
+          "plays",
+          "does_not_play"
+        ],
+        "scenario_weights": null,
+        "replacement_roles": null,
+        "impact_quantified": false
+      },
+      {
+        "source_name": "de Larrea, Sergio",
+        "reported_status": "Questionable",
+        "reason": "Injury/Illness -Right Knee Sprain",
+        "player_id": "1643547",
+        "database_match_verified": true,
+        "source_section_index": 5,
+        "source_record_index": 1,
+        "availability_scenarios": [
+          "plays",
+          "does_not_play"
+        ],
+        "scenario_weights": null,
+        "replacement_roles": null,
+        "impact_quantified": false
+      },
+      {
+        "source_name": "Howard, Jett",
+        "reported_status": "Out",
+        "reason": "Injury/Illness -Right Knee Sprain",
+        "player_id": "1641724",
+        "database_match_verified": true,
+        "source_section_index": 5,
+        "source_record_index": 2,
+        "availability_scenarios": [
+          "reported_unavailable"
+        ],
+        "scenario_weights": null,
+        "replacement_roles": null,
+        "impact_quantified": false
+      },
+      {
+        "source_name": "Irving, Kyrie",
+        "reported_status": "Out",
+        "reason": "Injury/Illness -Left Knee Injury Management",
+        "player_id": "202681",
+        "database_match_verified": true,
+        "source_section_index": 5,
+        "source_record_index": 3,
+        "availability_scenarios": [
+          "reported_unavailable"
+        ],
+        "scenario_weights": null,
+        "replacement_roles": null,
+        "impact_quantified": false
+      },
+      {
+        "source_name": "Lively II, Dereck",
+        "reported_status": "Out",
+        "reason": "Injury/Illness -Right Foot Surgery",
+        "player_id": "1641726",
+        "database_match_verified": true,
+        "source_section_index": 5,
+        "source_record_index": 4,
+        "availability_scenarios": [
+          "reported_unavailable"
+        ],
+        "scenario_weights": null,
+        "replacement_roles": null,
+        "impact_quantified": false
+      },
+      {
+        "source_name": "Martin, Caleb",
+        "reported_status": "Available",
+        "reason": "Injury/Illness -Right Thumb Splint",
+        "player_id": "1628997",
+        "database_match_verified": true,
+        "source_section_index": 5,
+        "source_record_index": 5,
+        "availability_scenarios": [
+          "reported_available_no_minutes_guarantee"
+        ],
+        "scenario_weights": null,
+        "replacement_roles": null,
+        "impact_quantified": false
+      },
+      {
+        "source_name": "Washington, P.J.",
+        "reported_status": "Out",
+        "reason": "Injury/Illness -Left Fourth Finger Sprain",
+        "player_id": "1629023",
+        "database_match_verified": true,
+        "source_section_index": 5,
+        "source_record_index": 6,
+        "availability_scenarios": [
+          "reported_unavailable"
+        ],
+        "scenario_weights": null,
+        "replacement_roles": null,
+        "impact_quantified": false
+      }
+    ],
+    "role_assessment_complete": false,
+    "absence_of_entry_means_healthy": false
+  },
+  "away": {
+    "status": "not_submitted",
+    "records": [],
+    "role_assessment_complete": false,
+    "absence_of_entry_means_healthy": false
+  }
+}
+
+### 0022600399
+{
+  "home": {
+    "status": "reported_statuses_only",
+    "records": [
+      {
+        "source_name": "Brazile, Trevon",
+        "reported_status": "Out",
+        "reason": "Injury/Illness -Right Thumb Sprain",
+        "player_id": "1642350",
+        "database_match_verified": true,
+        "source_section_index": 7,
+        "source_record_index": 0,
+        "availability_scenarios": [
+          "reported_unavailable"
+        ],
+        "scenario_weights": null,
+        "replacement_roles": null,
+        "impact_quantified": false
+      },
+      {
+        "source_name": "Dunn, Kris",
+        "reported_status": "Questionable",
+        "reason": "Trade Pending",
+        "player_id": "1627739",
+        "database_match_verified": true,
+        "source_section_index": 7,
+        "source_record_index": 1,
+        "availability_scenarios": [
+          "plays",
+          "does_not_play"
+        ],
+        "scenario_weights": null,
+        "replacement_roles": null,
+        "impact_quantified": false
+      },
+      {
+        "source_name": "Hachimura, Rui",
+        "reported_status": "Questionable",
+        "reason": "Trade Pending",
+        "player_id": "1629060",
+        "database_match_verified": true,
+        "source_section_index": 7,
+        "source_record_index": 2,
+        "availability_scenarios": [
+          "plays",
+          "does_not_play"
+        ],
+        "scenario_weights": null,
+        "replacement_roles": null,
+        "impact_quantified": false
+      },
+      {
+        "source_name": "Jones Jr., Derrick",
+        "reported_status": "Questionable",
+        "reason": "Trade Pending",
+        "player_id": "1627884",
+        "database_match_verified": true,
+        "source_section_index": 7,
+        "source_record_index": 3,
+        "availability_scenarios": [
+          "plays",
+          "does_not_play"
+        ],
+        "scenario_weights": null,
+        "replacement_roles": null,
+        "impact_quantified": false
+      },
+      {
+        "source_name": "Whitmore, Cam",
+        "reported_status": "Out",
+        "reason": "G League -Two-Way",
+        "player_id": "1641715",
+        "database_match_verified": true,
+        "source_section_index": 7,
+        "source_record_index": 4,
+        "availability_scenarios": [
+          "reported_unavailable"
+        ],
+        "scenario_weights": null,
+        "replacement_roles": null,
+        "impact_quantified": false
+      }
+    ],
+    "role_assessment_complete": false,
+    "absence_of_entry_means_healthy": false
+  },
+  "away": {
+    "status": "not_submitted",
+    "records": [],
+    "role_assessment_complete": false,
+    "absence_of_entry_means_healthy": false
+  }
+}
+
+
+## Historische Spielerbeitraege
+
+{"status": "observed_contributions_only", "source": "https://basketball-data.billmill.org/nba/nba.duckdb", "read_only": true, "source_read_attempted": true, "role_assessment_complete": false, "limitations": ["Last ten source-known completed regular-season team games; no independent completion or publication verification.", "Means use returned player records, not assumed appearances. Missing rows are not zero-filled or labelled injured.", "Attempts, assists and rebounds describe recorded contributions, not causal impact or complete basketball roles.", "Recent teammates are not verified current roster members, available replacements or lineup-compatible substitutes.", "No minutes conversion, scenario weights, point adjustments or probability changes."], "team_profiles": 8, "errors": []}
+
+### 0022600396 home
+
+Status: observed_contributions_only
+
+1626220: 2 Quellzeilen; pts=0.00, fga=3.00, fg3a=2.50, ast=1.00, reb=4.00
+
+1628960: 9 Quellzeilen; pts=14.00, fga=9.44, fg3a=6.22, ast=2.89, reb=3.11
+
+1629632: 9 Quellzeilen; pts=22.67, fga=16.67, fg3a=7.89, ast=4.89, reb=3.22
+
+1629675: 10 Quellzeilen; pts=14.90, fga=12.80, fg3a=5.60, ast=2.50, reb=8.40
+
+1629684: 10 Quellzeilen; pts=6.70, fga=5.90, fg3a=4.50, ast=0.90, reb=2.70
+
+1631217: 9 Quellzeilen; pts=11.44, fga=6.67, fg3a=0.00, ast=2.11, reb=10.00
+
+1641706: 10 Quellzeilen; pts=18.20, fga=17.00, fg3a=8.50, ast=3.30, reb=5.00
+
+1641750: 9 Quellzeilen; pts=5.56, fga=3.44, fg3a=0.11, ast=1.44, reb=5.56
+
+1642275: 7 Quellzeilen; pts=6.29, fga=3.00, fg3a=2.57, ast=0.57, reb=2.86
+
+1642883: 10 Quellzeilen; pts=2.50, fga=2.90, fg3a=1.60, ast=0.90, reb=2.50
+
+1643419: 2 Quellzeilen; pts=6.50, fga=3.50, fg3a=0.00, ast=1.50, reb=6.50
+
+1643515: 10 Quellzeilen; pts=8.80, fga=6.50, fg3a=4.30, ast=2.90, reb=2.30
+
+203471: 6 Quellzeilen; pts=5.67, fga=4.83, fg3a=1.83, ast=2.83, reb=1.33
+
+### 0022600396 away
+
+Status: observed_contributions_only
+
+1629057: 7 Quellzeilen; pts=4.14, fga=3.86, fg3a=0.14, ast=0.43, reb=6.71
+
+1629630: 8 Quellzeilen; pts=18.75, fga=16.50, fg3a=5.38, ast=5.25, reb=3.38
+
+1630166: 10 Quellzeilen; pts=23.50, fga=16.60, fg3a=6.40, ast=6.40, reb=8.80
+
+1630695: 8 Quellzeilen; pts=3.12, fga=3.25, fg3a=2.25, ast=1.00, reb=3.25
+
+1630703: 10 Quellzeilen; pts=14.50, fga=12.10, fg3a=6.90, ast=3.00, reb=3.60
+
+1631321: 10 Quellzeilen; pts=8.00, fga=7.10, fg3a=4.80, ast=1.80, reb=4.20
+
+1641739: 10 Quellzeilen; pts=15.10, fga=12.50, fg3a=8.30, ast=1.60, reb=5.30
+
+1642270: 10 Quellzeilen; pts=10.60, fga=8.40, fg3a=2.40, ast=2.40, reb=10.50
+
+1642382: 6 Quellzeilen; pts=1.17, fga=2.00, fg3a=1.33, ast=0.50, reb=1.33
+
+1642905: 1 Quellzeilen; pts=0.00, fga=1.00, fg3a=0.00, ast=1.00, reb=2.00
+
+1642910: 4 Quellzeilen; pts=1.25, fga=1.50, fg3a=1.00, ast=0.00, reb=0.50
+
+1642959: 5 Quellzeilen; pts=1.60, fga=2.40, fg3a=2.00, ast=0.20, reb=0.80
+
+1643257: 8 Quellzeilen; pts=5.88, fga=5.25, fg3a=4.88, ast=0.25, reb=2.62
+
+201950: 5 Quellzeilen; pts=13.00, fga=13.00, fg3a=6.80, ast=4.80, reb=4.20
+
+203081: 1 Quellzeilen; pts=29.00, fga=20.00, fg3a=12.00, ast=7.00, reb=3.00
+
+### 0022600397 home
+
+Status: observed_contributions_only
+
+1627827: 2 Quellzeilen; pts=1.00, fga=1.50, fg3a=1.00, ast=0.00, reb=0.50
+
+1629111: 4 Quellzeilen; pts=8.00, fga=4.75, fg3a=2.50, ast=0.75, reb=4.00
+
+1629638: 10 Quellzeilen; pts=20.40, fga=16.00, fg3a=8.60, ast=2.70, reb=2.90
+
+1629652: 8 Quellzeilen; pts=11.12, fga=8.62, fg3a=5.00, ast=1.25, reb=3.38
+
+1630168: 10 Quellzeilen; pts=13.30, fga=11.30, fg3a=6.30, ast=2.90, reb=7.50
+
+1630552: 8 Quellzeilen; pts=19.62, fga=14.50, fg3a=3.50, ast=4.12, reb=8.62
+
+1630557: 10 Quellzeilen; pts=10.40, fga=8.40, fg3a=5.60, ast=1.30, reb=4.40
+
+1630592: 1 Quellzeilen; pts=0.00, fga=1.00, fg3a=1.00, ast=0.00, reb=0.00
+
+1630598: 10 Quellzeilen; pts=12.80, fga=11.90, fg3a=6.50, ast=1.80, reb=2.90
+
+1630700: 10 Quellzeilen; pts=9.20, fga=7.60, fg3a=2.10, ast=5.90, reb=9.50
+
+1642484: 2 Quellzeilen; pts=2.00, fga=1.50, fg3a=0.50, ast=0.00, reb=0.50
+
+1643412: 10 Quellzeilen; pts=9.10, fga=8.30, fg3a=2.10, ast=6.00, reb=3.70
+
+1643544: 10 Quellzeilen; pts=6.20, fga=4.90, fg3a=2.20, ast=1.30, reb=4.50
+
+### 0022600397 away
+
+Status: observed_contributions_only
+
+1628975: 9 Quellzeilen; pts=5.22, fga=3.22, fg3a=2.56, ast=1.44, reb=0.78
+
+1628976: 9 Quellzeilen; pts=11.00, fga=7.56, fg3a=2.67, ast=1.44, reb=9.11
+
+1629048: 10 Quellzeilen; pts=7.10, fga=5.60, fg3a=0.20, ast=1.20, reb=8.60
+
+1629645: 7 Quellzeilen; pts=10.29, fga=6.57, fg3a=2.14, ast=2.43, reb=3.57
+
+1630217: 10 Quellzeilen; pts=18.80, fga=14.00, fg3a=9.10, ast=3.40, reb=3.20
+
+1630532: 7 Quellzeilen; pts=25.14, fga=18.86, fg3a=3.29, ast=6.43, reb=6.57
+
+1630591: 10 Quellzeilen; pts=15.00, fga=12.30, fg3a=5.60, ast=5.50, reb=5.80
+
+1630658: 2 Quellzeilen; pts=1.50, fga=1.00, fg3a=0.00, ast=0.00, reb=1.00
+
+1631288: 6 Quellzeilen; pts=0.67, fga=0.83, fg3a=0.50, ast=0.00, reb=0.33
+
+1631457: 4 Quellzeilen; pts=0.00, fga=0.75, fg3a=0.25, ast=0.25, reb=0.25
+
+1641710: 9 Quellzeilen; pts=9.78, fga=8.44, fg3a=2.78, ast=4.89, reb=5.00
+
+1641783: 10 Quellzeilen; pts=14.00, fga=10.60, fg3a=8.40, ast=1.50, reb=3.60
+
+1642859: 6 Quellzeilen; pts=2.00, fga=1.17, fg3a=0.00, ast=0.33, reb=0.33
+
+202696: 9 Quellzeilen; pts=5.22, fga=6.00, fg3a=2.11, ast=1.11, reb=5.11
+
+### 0022600398 home
+
+Status: observed_contributions_only
+
+1628997: 7 Quellzeilen; pts=7.86, fga=6.86, fg3a=4.14, ast=3.43, reb=3.57
+
+1629023: 7 Quellzeilen; pts=14.00, fga=10.43, fg3a=6.43, ast=0.86, reb=6.71
+
+1629655: 10 Quellzeilen; pts=13.50, fga=8.20, fg3a=0.80, ast=2.10, reb=7.30
+
+1630230: 10 Quellzeilen; pts=9.80, fga=7.60, fg3a=3.10, ast=1.80, reb=1.80
+
+1630583: 10 Quellzeilen; pts=8.60, fga=5.30, fg3a=2.10, ast=1.50, reb=3.70
+
+1630619: 5 Quellzeilen; pts=0.80, fga=0.60, fg3a=0.00, ast=0.00, reb=2.00
+
+1631108: 10 Quellzeilen; pts=6.00, fga=4.50, fg3a=3.70, ast=0.40, reb=1.60
+
+1631204: 3 Quellzeilen; pts=0.00, fga=1.67, fg3a=1.00, ast=0.00, reb=0.00
+
+1641724: 1 Quellzeilen; pts=0.00, fga=0.00, fg3a=0.00, ast=0.00, reb=0.00
+
+1642258: 10 Quellzeilen; pts=9.80, fga=7.50, fg3a=3.20, ast=1.00, reb=3.70
+
+1642383: 10 Quellzeilen; pts=6.70, fga=5.00, fg3a=3.00, ast=2.00, reb=0.90
+
+1642843: 10 Quellzeilen; pts=28.30, fga=19.70, fg3a=5.20, ast=9.40, reb=7.30
+
+1643516: 10 Quellzeilen; pts=6.80, fga=6.40, fg3a=1.10, ast=1.60, reb=5.00
+
+202681: 7 Quellzeilen; pts=13.71, fga=14.29, fg3a=6.71, ast=6.00, reb=3.29
+
+### 0022600398 away
+
+Status: observed_contributions_only
+
+1626181: 4 Quellzeilen; pts=21.50, fga=16.25, fg3a=7.00, ast=1.75, reb=1.75
+
+1627741: 10 Quellzeilen; pts=11.50, fga=7.40, fg3a=5.50, ast=2.30, reb=3.90
+
+1628380: 4 Quellzeilen; pts=5.00, fga=3.75, fg3a=1.75, ast=0.75, reb=2.50
+
+1629651: 10 Quellzeilen; pts=7.60, fga=4.60, fg3a=0.00, ast=1.10, reb=4.00
+
+1630171: 10 Quellzeilen; pts=9.00, fga=6.40, fg3a=2.80, ast=2.00, reb=3.10
+
+1630172: 10 Quellzeilen; pts=6.40, fga=5.50, fg3a=3.00, ast=1.10, reb=2.50
+
+1630188: 9 Quellzeilen; pts=10.78, fga=9.22, fg3a=6.00, ast=2.67, reb=7.44
+
+1630200: 10 Quellzeilen; pts=13.70, fga=9.80, fg3a=1.30, ast=5.50, reb=2.70
+
+1630581: 8 Quellzeilen; pts=11.62, fga=10.50, fg3a=4.25, ast=7.75, reb=7.62
+
+1631159: 3 Quellzeilen; pts=4.33, fga=3.33, fg3a=1.67, ast=1.00, reb=3.00
+
+1641722: 7 Quellzeilen; pts=8.57, fga=7.29, fg3a=5.00, ast=1.43, reb=2.00
+
+1641809: 1 Quellzeilen; pts=2.00, fga=2.00, fg3a=0.00, ast=0.00, reb=2.00
+
+1641824: 10 Quellzeilen; pts=16.70, fga=12.10, fg3a=5.50, ast=2.10, reb=4.50
+
+1642855: 9 Quellzeilen; pts=6.89, fga=5.56, fg3a=2.78, ast=0.89, reb=2.56
+
+1643517: 4 Quellzeilen; pts=5.25, fga=4.25, fg3a=1.25, ast=2.50, reb=1.50
+
+1643637: 1 Quellzeilen; pts=13.00, fga=11.00, fg3a=7.00, ast=3.00, reb=0.00
+
+### 0022600399 home
+
+Status: observed_contributions_only
+
+1626145: 4 Quellzeilen; pts=1.00, fga=2.00, fg3a=0.50, ast=1.00, reb=0.50
+
+1627750: 9 Quellzeilen; pts=25.44, fga=18.22, fg3a=7.33, ast=4.44, reb=3.33
+
+1628963: 10 Quellzeilen; pts=6.70, fga=5.00, fg3a=1.10, ast=0.60, reb=3.50
+
+1629661: 10 Quellzeilen; pts=11.60, fga=10.10, fg3a=6.40, ast=2.60, reb=3.10
+
+1630192: 5 Quellzeilen; pts=1.60, fga=1.00, fg3a=0.00, ast=0.20, reb=0.40
+
+1631124: 9 Quellzeilen; pts=10.89, fga=8.44, fg3a=4.89, ast=2.22, reb=3.00
+
+1631128: 9 Quellzeilen; pts=11.56, fga=8.33, fg3a=3.56, ast=2.78, reb=4.22
+
+1641715: 1 Quellzeilen; pts=10.00, fga=3.00, fg3a=2.00, ast=0.00, reb=2.00
+
+1641747: 2 Quellzeilen; pts=0.00, fga=1.00, fg3a=1.00, ast=0.00, reb=0.00
+
+1642350: 10 Quellzeilen; pts=5.60, fga=3.50, fg3a=1.60, ast=0.20, reb=4.10
+
+1642461: 3 Quellzeilen; pts=3.00, fga=2.67, fg3a=2.00, ast=0.33, reb=2.00
+
+1642948: 9 Quellzeilen; pts=4.22, fga=4.89, fg3a=1.89, ast=3.11, reb=1.33
+
+1643624: 1 Quellzeilen; pts=2.00, fga=5.00, fg3a=1.00, ast=0.00, reb=3.00
+
+1643813: 5 Quellzeilen; pts=1.60, fga=2.00, fg3a=0.80, ast=0.40, reb=1.00
+
+201942: 9 Quellzeilen; pts=11.44, fga=6.89, fg3a=0.78, ast=1.89, reb=2.78
+
+203932: 8 Quellzeilen; pts=6.12, fga=5.62, fg3a=2.12, ast=2.88, reb=4.75
+
+203999: 10 Quellzeilen; pts=23.10, fga=16.60, fg3a=3.90, ast=8.20, reb=9.70
+
+### 0022600399 away
+
+Status: observed_contributions_only
+
+1629012: 10 Quellzeilen; pts=8.70, fga=7.20, fg3a=3.40, ast=1.60, reb=2.20
+
+1629020: 7 Quellzeilen; pts=0.43, fga=0.29, fg3a=0.00, ast=0.14, reb=1.86
+
+1629029: 8 Quellzeilen; pts=34.88, fga=26.25, fg3a=13.50, ast=8.12, reb=6.38
+
+1629656: 10 Quellzeilen; pts=12.50, fga=8.60, fg3a=5.10, ast=3.10, reb=2.40
+
+1629680: 10 Quellzeilen; pts=5.50, fga=4.80, fg3a=3.20, ast=0.90, reb=2.70
+
+1630533: 10 Quellzeilen; pts=7.30, fga=5.20, fg3a=3.60, ast=0.90, reb=3.10
+
+1630559: 9 Quellzeilen; pts=27.33, fga=19.67, fg3a=8.56, ast=5.56, reb=5.33
+
+1630572: 10 Quellzeilen; pts=5.90, fga=5.50, fg3a=3.10, ast=1.20, reb=3.00
+
+1631117: 10 Quellzeilen; pts=9.90, fga=6.60, fg3a=0.10, ast=2.60, reb=11.60
+
+1631222: 10 Quellzeilen; pts=8.20, fga=7.00, fg3a=3.00, ast=2.10, reb=5.00
+
+1642876: 6 Quellzeilen; pts=3.33, fga=1.33, fg3a=0.17, ast=0.33, reb=1.00
+
+1643418: 1 Quellzeilen; pts=9.00, fga=6.00, fg3a=3.00, ast=0.00, reb=0.00
+
+1643721: 1 Quellzeilen; pts=4.00, fga=2.00, fg3a=0.00, ast=4.00, reb=4.00
+
+
+## Ersatzpruefung: belegte Voraussetzungen, keine fertige Rollenbewertung
+
+### 0022600396 home
+
+evidence_screen_only
+
+| Spieler-ID | Name laut Meldung | Gemeldeter Status | Kaderreferenz | Teilnahmeanteil | Anteil erfasster Wurfversuche | Gruppe |
+
+|---|---|---|---|---|---|---|
+
+| 1626220 | - | unbekannt | matching_prior_team | 0.20 | 0.007 | nicht eingeordnet |
+
+| 1628960 | - | unbekannt | matching_prior_team | 0.90 | 0.101 | nicht eingeordnet |
+
+| 1629632 | - | unbekannt | matching_prior_team | 0.90 | 0.179 | nicht eingeordnet |
+
+| 1629675 | - | unbekannt | matching_prior_team | 1.00 | 0.152 | nicht eingeordnet |
+
+| 1629684 | - | unbekannt | matching_prior_team | 1.00 | 0.070 | nicht eingeordnet |
+
+| 1631217 | - | unbekannt | matching_prior_team | 0.90 | 0.071 | nicht eingeordnet |
+
+| 1641706 | - | unbekannt | matching_prior_team | 1.00 | 0.202 | nicht eingeordnet |
+
+| 1641750 | - | unbekannt | matching_prior_team | 0.90 | 0.037 | nicht eingeordnet |
+
+| 1642275 | - | unbekannt | matching_prior_team | 0.70 | 0.025 | nicht eingeordnet |
+
+| 1642883 | - | unbekannt | matching_prior_team | 1.00 | 0.035 | nicht eingeordnet |
+
+| 1643419 | - | unbekannt | matching_prior_team | 0.20 | 0.008 | nicht eingeordnet |
+
+| 1643515 | - | unbekannt | matching_prior_team | 1.00 | 0.077 | nicht eingeordnet |
+
+| 203471 | - | unbekannt | matching_prior_team | 0.60 | 0.035 | nicht eingeordnet |
+
+### 0022600396 away
+
+evidence_screen_only
+
+| Spieler-ID | Name laut Meldung | Gemeldeter Status | Kaderreferenz | Teilnahmeanteil | Anteil erfasster Wurfversuche | Gruppe |
+
+|---|---|---|---|---|---|---|
+
+| 1629057 | - | unbekannt | matching_prior_team | 0.70 | 0.030 | nicht eingeordnet |
+
+| 1629630 | - | unbekannt | matching_prior_team | 0.80 | 0.145 | nicht eingeordnet |
+
+| 1630166 | - | unbekannt | matching_prior_team | 1.00 | 0.182 | nicht eingeordnet |
+
+| 1630249 | Krejci, Vit | Out | matching_prior_team | - | - | nicht eingeordnet |
+
+| 1630695 | - | unbekannt | matching_prior_team | 0.80 | 0.029 | nicht eingeordnet |
+
+| 1630703 | - | unbekannt | matching_prior_team | 1.00 | 0.133 | nicht eingeordnet |
+
+| 1631101 | Sharpe, Shaedon | Out | matching_prior_team | - | - | nicht eingeordnet |
+
+| 1631321 | - | unbekannt | matching_prior_team | 1.00 | 0.078 | nicht eingeordnet |
+
+| 1641739 | - | unbekannt | matching_prior_team | 1.00 | 0.137 | nicht eingeordnet |
+
+| 1642270 | - | unbekannt | matching_prior_team | 1.00 | 0.092 | nicht eingeordnet |
+
+| 1642382 | - | unbekannt | matching_prior_team | 0.60 | 0.013 | nicht eingeordnet |
+
+| 1642905 | - | unbekannt | matching_prior_team | 0.10 | 0.001 | nicht eingeordnet |
+
+| 1642910 | Tonje, John | Out | matching_prior_team | 0.40 | 0.007 | nicht eingeordnet |
+
+| 1642959 | Youngblood, Chris | Out | matching_prior_team | 0.50 | 0.013 | nicht eingeordnet |
+
+| 1643257 | - | unbekannt | matching_prior_team | 0.80 | 0.046 | nicht eingeordnet |
+
+| 201950 | Holiday, Jrue | Questionable | matching_prior_team | 0.50 | 0.071 | nicht eingeordnet |
+
+| 203081 | Lillard, Damian | Out | matching_prior_team | 0.10 | 0.022 | nicht eingeordnet |
+
+### 0022600397 home
+
+evidence_screen_only
+
+| Spieler-ID | Name laut Meldung | Gemeldeter Status | Kaderreferenz | Teilnahmeanteil | Anteil erfasster Wurfversuche | Gruppe |
+
+|---|---|---|---|---|---|---|
+
+| 1627827 | - | unbekannt | matching_prior_team | 0.20 | 0.003 | nicht eingeordnet |
+
+| 1629111 | - | unbekannt | matching_prior_team | 0.40 | 0.021 | nicht eingeordnet |
+
+| 1629638 | - | unbekannt | matching_prior_team | 1.00 | 0.179 | nicht eingeordnet |
+
+| 1629652 | - | unbekannt | matching_prior_team | 0.80 | 0.077 | nicht eingeordnet |
+
+| 1630168 | - | unbekannt | matching_prior_team | 1.00 | 0.126 | nicht eingeordnet |
+
+| 1630552 | Johnson, Jalen | Out | matching_prior_team | 0.80 | 0.130 | nicht eingeordnet |
+
+| 1630557 | - | unbekannt | matching_prior_team | 1.00 | 0.094 | nicht eingeordnet |
+
+| 1630592 | - | unbekannt | matching_prior_team | 0.10 | 0.001 | nicht eingeordnet |
+
+| 1630598 | Wiggins, Aaron | Out | matching_prior_team | 1.00 | 0.133 | nicht eingeordnet |
+
+| 1630700 | - | unbekannt | matching_prior_team | 1.00 | 0.085 | nicht eingeordnet |
+
+| 1631243 | Gueye, Mouhamed | Out | matching_prior_team | - | - | nicht eingeordnet |
+
+| 1642484 | - | unbekannt | matching_prior_team | 0.20 | 0.003 | nicht eingeordnet |
+
+| 1642854 | Newell, Asa | Out | matching_prior_team | - | - | nicht eingeordnet |
+
+| 1643412 | - | unbekannt | matching_prior_team | 1.00 | 0.093 | nicht eingeordnet |
+
+| 1643539 | Veesaar, Henri | Out | matching_prior_team | - | - | nicht eingeordnet |
+
+| 1643544 | - | unbekannt | matching_prior_team | 1.00 | 0.055 | nicht eingeordnet |
+
+| 1643572 | Castro, Rafael | Questionable | matching_prior_team | - | - | nicht eingeordnet |
+
+| 203468 | McCollum, CJ | Out | matching_prior_team | - | - | nicht eingeordnet |
+
+### 0022600397 away
+
+evidence_screen_only
+
+| Spieler-ID | Name laut Meldung | Gemeldeter Status | Kaderreferenz | Teilnahmeanteil | Anteil erfasster Wurfversuche | Gruppe |
+
+|---|---|---|---|---|---|---|
+
+| 1628975 | - | unbekannt | matching_prior_team | 0.90 | 0.034 | nicht eingeordnet |
+
+| 1628976 | - | unbekannt | matching_prior_team | 0.90 | 0.080 | nicht eingeordnet |
+
+| 1629048 | - | unbekannt | matching_prior_team | 1.00 | 0.066 | nicht eingeordnet |
+
+| 1629645 | - | unbekannt | matching_prior_team | 0.70 | 0.054 | nicht eingeordnet |
+
+| 1630217 | - | unbekannt | matching_prior_team | 1.00 | 0.165 | nicht eingeordnet |
+
+| 1630532 | - | unbekannt | matching_prior_team | 0.70 | 0.156 | nicht eingeordnet |
+
+| 1630591 | - | unbekannt | matching_prior_team | 1.00 | 0.145 | nicht eingeordnet |
+
+| 1630658 | - | unbekannt | matching_prior_team | 0.20 | 0.002 | nicht eingeordnet |
+
+| 1631288 | - | unbekannt | matching_prior_team | 0.60 | 0.006 | nicht eingeordnet |
+
+| 1631457 | - | unbekannt | matching_prior_team | 0.40 | 0.004 | nicht eingeordnet |
+
+| 1641710 | - | unbekannt | matching_prior_team | 0.90 | 0.090 | nicht eingeordnet |
+
+| 1641783 | - | unbekannt | matching_prior_team | 1.00 | 0.125 | nicht eingeordnet |
+
+| 1642859 | - | unbekannt | matching_prior_team | 0.60 | 0.008 | nicht eingeordnet |
+
+| 202696 | - | unbekannt | matching_prior_team | 0.90 | 0.064 | nicht eingeordnet |
+
+### 0022600398 home
+
+evidence_screen_only
+
+| Spieler-ID | Name laut Meldung | Gemeldeter Status | Kaderreferenz | Teilnahmeanteil | Anteil erfasster Wurfversuche | Gruppe |
+
+|---|---|---|---|---|---|---|
+
+| 1628997 | Martin, Caleb | Available | matching_prior_team | 0.70 | 0.055 | zusaetzliche Option (Pruefkandidat) |
+
+| 1629023 | Washington, P.J. | Out | matching_prior_team | 0.70 | 0.084 | nicht eingeordnet |
+
+| 1629655 | - | unbekannt | matching_prior_team | 1.00 | 0.094 | nicht eingeordnet |
+
+| 1630230 | - | unbekannt | matching_prior_team | 1.00 | 0.087 | nicht eingeordnet |
+
+| 1630583 | - | unbekannt | matching_prior_team | 1.00 | 0.061 | nicht eingeordnet |
+
+| 1630619 | - | unbekannt | matching_prior_team | 0.50 | 0.003 | nicht eingeordnet |
+
+| 1631108 | - | unbekannt | matching_prior_team | 1.00 | 0.052 | nicht eingeordnet |
+
+| 1631204 | - | unbekannt | matching_prior_team | 0.30 | 0.006 | nicht eingeordnet |
+
+| 1641724 | Howard, Jett | Out | matching_prior_team | 0.10 | 0.000 | nicht eingeordnet |
+
+| 1641726 | Lively II, Dereck | Out | matching_prior_team | - | - | nicht eingeordnet |
+
+| 1642258 | - | unbekannt | matching_prior_team | 1.00 | 0.086 | nicht eingeordnet |
+
+| 1642383 | - | unbekannt | matching_prior_team | 1.00 | 0.057 | nicht eingeordnet |
+
+| 1642843 | - | unbekannt | matching_prior_team | 1.00 | 0.226 | nicht eingeordnet |
+
+| 1643516 | - | unbekannt | matching_prior_team | 1.00 | 0.073 | nicht eingeordnet |
+
+| 1643547 | de Larrea, Sergio | Questionable | matching_prior_team | - | - | nicht eingeordnet |
+
+| 202681 | Irving, Kyrie | Out | matching_prior_team | 0.70 | 0.115 | nicht eingeordnet |
+
+### 0022600398 away
+
+evidence_screen_only
+
+| Spieler-ID | Name laut Meldung | Gemeldeter Status | Kaderreferenz | Teilnahmeanteil | Anteil erfasster Wurfversuche | Gruppe |
+
+|---|---|---|---|---|---|---|
+
+| 1626181 | - | unbekannt | matching_prior_team | 0.40 | 0.077 | nicht eingeordnet |
+
+| 1627741 | - | unbekannt | matching_prior_team | 1.00 | 0.087 | nicht eingeordnet |
+
+| 1628380 | - | unbekannt | matching_prior_team | 0.40 | 0.018 | nicht eingeordnet |
+
+| 1629651 | - | unbekannt | matching_prior_team | 1.00 | 0.054 | nicht eingeordnet |
+
+| 1630171 | - | unbekannt | matching_prior_team | 1.00 | 0.076 | nicht eingeordnet |
+
+| 1630172 | - | unbekannt | matching_prior_team | 1.00 | 0.065 | nicht eingeordnet |
+
+| 1630188 | - | unbekannt | matching_prior_team | 0.90 | 0.098 | nicht eingeordnet |
+
+| 1630200 | - | unbekannt | matching_prior_team | 1.00 | 0.116 | nicht eingeordnet |
+
+| 1630581 | - | unbekannt | matching_prior_team | 0.80 | 0.099 | nicht eingeordnet |
+
+| 1631159 | - | unbekannt | matching_prior_team | 0.30 | 0.012 | nicht eingeordnet |
+
+| 1641722 | - | unbekannt | matching_prior_team | 0.70 | 0.060 | nicht eingeordnet |
+
+| 1641809 | - | unbekannt | matching_prior_team | 0.10 | 0.002 | nicht eingeordnet |
+
+| 1641824 | - | unbekannt | matching_prior_team | 1.00 | 0.143 | nicht eingeordnet |
+
+| 1642855 | - | unbekannt | matching_prior_team | 0.90 | 0.059 | nicht eingeordnet |
+
+| 1643517 | - | unbekannt | matching_prior_team | 0.40 | 0.020 | nicht eingeordnet |
+
+| 1643637 | - | unbekannt | matching_prior_team | 0.10 | 0.013 | nicht eingeordnet |
+
+### 0022600399 home
+
+evidence_screen_only
+
+| Spieler-ID | Name laut Meldung | Gemeldeter Status | Kaderreferenz | Teilnahmeanteil | Anteil erfasster Wurfversuche | Gruppe |
+
+|---|---|---|---|---|---|---|
+
+| 1626145 | - | unbekannt | matching_prior_team | 0.40 | 0.009 | nicht eingeordnet |
+
+| 1627739 | Dunn, Kris | Questionable | matching_prior_team | - | - | nicht eingeordnet |
+
+| 1627750 | - | unbekannt | matching_prior_team | 0.90 | 0.191 | nicht eingeordnet |
+
+| 1627884 | Jones Jr., Derrick | Questionable | matching_prior_team | - | - | nicht eingeordnet |
+
+| 1628963 | - | unbekannt | matching_prior_team | 1.00 | 0.058 | nicht eingeordnet |
+
+| 1629060 | Hachimura, Rui | Questionable | matching_prior_team | - | - | nicht eingeordnet |
+
+| 1629661 | - | unbekannt | matching_prior_team | 1.00 | 0.118 | nicht eingeordnet |
+
+| 1630192 | - | unbekannt | different_prior_team | 0.50 | 0.006 | nicht eingeordnet |
+
+| 1631124 | - | unbekannt | matching_prior_team | 0.90 | 0.088 | nicht eingeordnet |
+
+| 1631128 | - | unbekannt | matching_prior_team | 0.90 | 0.087 | nicht eingeordnet |
+
+| 1641715 | Whitmore, Cam | Out | matching_prior_team | 0.10 | 0.003 | nicht eingeordnet |
+
+| 1641747 | - | unbekannt | matching_prior_team | 0.20 | 0.002 | nicht eingeordnet |
+
+| 1642350 | Brazile, Trevon | Out | matching_prior_team | 1.00 | 0.041 | nicht eingeordnet |
+
+| 1642461 | - | unbekannt | matching_prior_team | 0.30 | 0.009 | nicht eingeordnet |
+
+| 1642948 | - | unbekannt | matching_prior_team | 0.90 | 0.051 | nicht eingeordnet |
+
+| 1643624 | - | unbekannt | matching_prior_team | 0.10 | 0.006 | nicht eingeordnet |
+
+| 1643813 | - | unbekannt | matching_prior_team | 0.50 | 0.012 | nicht eingeordnet |
+
+| 201942 | - | unbekannt | matching_prior_team | 0.90 | 0.072 | nicht eingeordnet |
+
+| 203932 | - | unbekannt | different_prior_team | 0.80 | 0.052 | nicht eingeordnet |
+
+| 203999 | - | unbekannt | matching_prior_team | 1.00 | 0.193 | nicht eingeordnet |
+
+### 0022600399 away
+
+evidence_screen_only
+
+| Spieler-ID | Name laut Meldung | Gemeldeter Status | Kaderreferenz | Teilnahmeanteil | Anteil erfasster Wurfversuche | Gruppe |
+
+|---|---|---|---|---|---|---|
+
+| 1629012 | - | unbekannt | matching_prior_team | 1.00 | 0.084 | nicht eingeordnet |
+
+| 1629020 | - | unbekannt | matching_prior_team | 0.70 | 0.002 | nicht eingeordnet |
+
+| 1629029 | - | unbekannt | matching_prior_team | 0.80 | 0.246 | nicht eingeordnet |
+
+| 1629656 | - | unbekannt | matching_prior_team | 1.00 | 0.101 | nicht eingeordnet |
+
+| 1629680 | - | unbekannt | matching_prior_team | 1.00 | 0.056 | nicht eingeordnet |
+
+| 1630533 | - | unbekannt | matching_prior_team | 1.00 | 0.061 | nicht eingeordnet |
+
+| 1630559 | - | unbekannt | matching_prior_team | 0.90 | 0.207 | nicht eingeordnet |
+
+| 1630572 | - | unbekannt | matching_prior_team | 1.00 | 0.064 | nicht eingeordnet |
+
+| 1631117 | - | unbekannt | matching_prior_team | 1.00 | 0.077 | nicht eingeordnet |
+
+| 1631222 | - | unbekannt | matching_prior_team | 1.00 | 0.082 | nicht eingeordnet |
+
+| 1642876 | - | unbekannt | matching_prior_team | 0.60 | 0.009 | nicht eingeordnet |
+
+| 1643418 | - | unbekannt | matching_prior_team | 0.10 | 0.007 | nicht eingeordnet |
+
+| 1643721 | - | unbekannt | matching_prior_team | 0.10 | 0.002 | nicht eingeordnet |
+
+
+## Angebote mit belegten Befunden und Luecken: keine Bewertung, keine Empfehlung
+
+### 0022600396 POR bei CHA
+
+| Markt | Seite | Linie | Anbieter | Bestquote | Offene Luecken |
+
+|---|---|---|---|---|---|
+
+| moneyline | away | - | 1 | 1.558659217877095 | independent_line_probability_missing, calibration_unvalidated, offer_rules_unverified, price_time_unknown, single_provider_reference |
+
+| moneyline | home | - | 1 | 2.5 | independent_line_probability_missing, calibration_unvalidated, offer_rules_unverified, price_time_unknown, single_provider_reference |
+
+| spread | away | -4.5 | 1 | 1.8928571428571428 | independent_line_probability_missing, calibration_unvalidated, offer_rules_unverified, price_time_unknown, single_provider_reference |
+
+| spread | home | 4.5 | 1 | 1.925925925925926 | independent_line_probability_missing, calibration_unvalidated, offer_rules_unverified, price_time_unknown, single_provider_reference |
+
+| total | over | 212.5 | 1 | 1.8928571428571428 | independent_line_probability_missing, calibration_unvalidated, offer_rules_unverified, price_time_unknown, single_provider_reference |
+
+| total | under | 212.5 | 1 | 1.925925925925926 | independent_line_probability_missing, calibration_unvalidated, offer_rules_unverified, price_time_unknown, single_provider_reference |
+
+### 0022600397 ORL bei ATL
+
+| Markt | Seite | Linie | Anbieter | Bestquote | Offene Luecken |
+
+|---|---|---|---|---|---|
+
+| moneyline | away | - | 1 | 2.5 | independent_line_probability_missing, calibration_unvalidated, offer_rules_unverified, price_time_unknown, single_provider_reference |
+
+| moneyline | home | - | 1 | 1.558659217877095 | independent_line_probability_missing, calibration_unvalidated, offer_rules_unverified, price_time_unknown, single_provider_reference |
+
+| spread | away | 4.5 | 1 | 1.8928571428571428 | independent_line_probability_missing, calibration_unvalidated, offer_rules_unverified, price_time_unknown, single_provider_reference |
+
+| spread | home | -4.5 | 1 | 1.925925925925926 | independent_line_probability_missing, calibration_unvalidated, offer_rules_unverified, price_time_unknown, single_provider_reference |
+
+| total | over | 218.5 | 1 | 1.925925925925926 | independent_line_probability_missing, calibration_unvalidated, offer_rules_unverified, price_time_unknown, single_provider_reference |
+
+| total | under | 218.5 | 1 | 1.8928571428571428 | independent_line_probability_missing, calibration_unvalidated, offer_rules_unverified, price_time_unknown, single_provider_reference |
+
+### 0022600398 CHI bei DAL
+
+| Markt | Seite | Linie | Anbieter | Bestquote | Offene Luecken |
+
+|---|---|---|---|---|---|
+
+| moneyline | away | - | 1 | 2.94 | independent_line_probability_missing, calibration_unvalidated, offer_rules_unverified, price_time_unknown, single_provider_reference |
+
+| moneyline | home | - | 1 | 1.425531914893617 | independent_line_probability_missing, calibration_unvalidated, offer_rules_unverified, price_time_unknown, single_provider_reference |
+
+| spread | away | 6.5 | 1 | 1.8771929824561404 | independent_line_probability_missing, calibration_unvalidated, offer_rules_unverified, price_time_unknown, single_provider_reference |
+
+| spread | home | -6.5 | 1 | 1.9433962264150944 | independent_line_probability_missing, calibration_unvalidated, offer_rules_unverified, price_time_unknown, single_provider_reference |
+
+| total | over | 228.5 | 1 | 1.8928571428571428 | independent_line_probability_missing, calibration_unvalidated, offer_rules_unverified, price_time_unknown, single_provider_reference |
+
+| total | under | 228.5 | 1 | 1.925925925925926 | independent_line_probability_missing, calibration_unvalidated, offer_rules_unverified, price_time_unknown, single_provider_reference |
+
+### 0022600399 LAL bei DEN
+
+| Markt | Seite | Linie | Anbieter | Bestquote | Offene Luecken |
+
+|---|---|---|---|---|---|
+
+| moneyline | away | - | 1 | 2.49 | independent_line_probability_missing, calibration_unvalidated, offer_rules_unverified, price_time_unknown, single_provider_reference |
+
+| moneyline | home | - | 1 | 1.5617977528089888 | independent_line_probability_missing, calibration_unvalidated, offer_rules_unverified, price_time_unknown, single_provider_reference |
+
+| spread | away | 4.5 | 1 | 1.8928571428571428 | independent_line_probability_missing, calibration_unvalidated, offer_rules_unverified, price_time_unknown, single_provider_reference |
+
+| spread | home | -4.5 | 1 | 1.925925925925926 | independent_line_probability_missing, calibration_unvalidated, offer_rules_unverified, price_time_unknown, single_provider_reference |
+
+| total | over | 231.5 | 1 | 1.9090909090909092 | independent_line_probability_missing, calibration_unvalidated, offer_rules_unverified, price_time_unknown, single_provider_reference |
+
+| total | under | 231.5 | 1 | 1.9090909090909092 | independent_line_probability_missing, calibration_unvalidated, offer_rules_unverified, price_time_unknown, single_provider_reference |
