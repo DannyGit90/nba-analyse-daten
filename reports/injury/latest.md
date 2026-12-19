@@ -1,6 +1,6 @@
 # Automatischer offizieller Personalstand
 
-Pruefzeit UTC: 2026-12-19T05:13:14.495498+00:00
+Pruefzeit UTC: 2026-12-19T06:54:10.574017+00:00
 Erfassung: captured_raw
 Keine Personalkorrektur, Empfehlung oder Wettfreigabe.
 
@@ -8,8 +8,8 @@ Tagesbericht ergaenzt: True
 
 [Letzter gesicherter Stand, nicht als neuer Abruf zu verstehen](last_good.json)
 
-Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_12_00AM.pdf
-Berichtszeit UTC: 2026-12-19T05:00:00+00:00
+Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_01_45AM.pdf
+Berichtszeit UTC: 2026-12-19T06:45:00+00:00
 
 ## 2026-12-19 POR@CHA POR
 Quellenstatus: reported_raw
