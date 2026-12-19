@@ -1,11 +1,11 @@
 # Strukturierte Spielerstatus-Daten
 
-Verarbeitungszeit UTC: 2026-12-19T19:50:15.902484+00:00
+Verarbeitungszeit UTC: 2026-12-19T20:29:36.715774+00:00
 Ausfuehrung erfolgreich: True
 Namenskandidaten ohne verifizierte Spieler-ID. Keine Rollenbewertung oder Wettfreigabe.
 
-Quellenzeit UTC: 2026-12-19T19:45:00+00:00
-Datensaetze: 52; ungeklaerte Abschnitte: 0
+Quellenzeit UTC: 2026-12-19T20:15:00+00:00
+Datensaetze: 57; ungeklaerte Abschnitte: 0
 [Vollstaendige Datensaetze und Originaltext](players_latest.json) | [Quellbericht](latest.json)
 
 ## 2026-12-19 POR CHA POR
@@ -96,11 +96,16 @@ Offene Parserbefunde: keine
 | Washington, P.J. | Out | Injury/Illness -Left Fourth Finger Sprain |
 
 ## 2026-12-19 LAL DEN LAL
-Quellenstatus: not_submitted; Parser vollstaendig: True
+Quellenstatus: reported_raw; Parser vollstaendig: True
 Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Doncic, Luka | Out | Injury/Illness -Right Calf Contusion |
+| Grimes, Quentin | Available | Injury/Illness -Right Finger Splint |
+| James, Bronny | Out | Injury/Illness -Illness |
+| Thiero, Adou | Questionable | Injury/Illness -Left Orbital Contusion |
+| Thybulle, Matisse | Questionable | Injury/Illness -Right Knee Contusion / Bone Bruise |
 
 ## 2026-12-19 LAL DEN DEN
 Quellenstatus: reported_raw; Parser vollstaendig: True

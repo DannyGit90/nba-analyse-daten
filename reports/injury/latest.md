@@ -1,6 +1,6 @@
 # Automatischer offizieller Personalstand
 
-Pruefzeit UTC: 2026-12-19T19:50:14.607644+00:00
+Pruefzeit UTC: 2026-12-19T20:29:36.083971+00:00
 Erfassung: captured_raw
 Keine Personalkorrektur, Empfehlung oder Wettfreigabe.
 
@@ -8,8 +8,8 @@ Tagesbericht ergaenzt: True
 
 [Letzter gesicherter Stand, nicht als neuer Abruf zu verstehen](last_good.json)
 
-Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_02_45PM.pdf
-Berichtszeit UTC: 2026-12-19T19:45:00+00:00
+Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_03_15PM.pdf
+Berichtszeit UTC: 2026-12-19T20:15:00+00:00
 
 ## 2026-12-19 POR@CHA POR
 Quellenstatus: reported_raw
@@ -417,9 +417,52 @@ Finger
 Sprain</pre>
 
 ## 2026-12-19 LAL@DEN LAL
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Doncic,
+Luka
+Out
+Injury/Illness
+-
+Right
+Calf
+Contusion
+Grimes,
+Quentin
+Available
+Injury/Illness
+-
+Right
+Finger
+Splint
+James,
+Bronny
+Out
+Injury/Illness
+-
+Illness
+
+
+
+Thiero,
+Adou
+Questionable
+Injury/Illness
+-
+Left
+Orbital
+Contusion
+Thybulle,
+Matisse
+Questionable
+Injury/Illness
+-
+Right
+Knee
+Contusion
+/
+Bone
+Bruise</pre>
 
 ## 2026-12-19 LAL@DEN DEN
 Quellenstatus: reported_raw
@@ -437,9 +480,6 @@ Kris
 Available
 Trade
 Pending
-
-
-
 Hachimura,
 Rui
 Available

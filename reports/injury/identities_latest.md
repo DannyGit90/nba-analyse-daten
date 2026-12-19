@@ -1,11 +1,11 @@
 # Spieler-ID-Zuordnungen
 
-Verarbeitungszeit UTC: 2026-12-19T19:50:18.067294+00:00
+Verarbeitungszeit UTC: 2026-12-19T20:29:38.725324+00:00
 Ausfuehrung erfolgreich: True
 Datenbankabgleich, keine sportliche Bewertung und keine Wettfreigabe.
 
-Datensaetze: 52; zugeordnet: 49; offen: 3
-Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 21
+Datensaetze: 57; zugeordnet: 53; offen: 4
+Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 20
 [Quellen und Abgleichdetails](identities_latest.json) | [Spielerstatus](players_latest.md)
 
 | Spieltag ET / Partie / Team | Namenskandidat | Datenbankname | Spieler-ID (DB) | Abgleichstatus | Kaderdatum |
@@ -55,6 +55,11 @@ Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 21
 | 2026-12-19 CHI DAL DAL | Lively II, Dereck | Dereck Lively II | 1641726 | unique_exact_name_and_prior_team_reference | 2026-12-18 |
 | 2026-12-19 CHI DAL DAL | Martin, Caleb | Caleb Martin | 1628997 | unique_exact_name_and_prior_team_reference | 2026-12-18 |
 | 2026-12-19 CHI DAL DAL | Washington, P.J. | P.J. Washington | 1629023 | unique_exact_name_and_prior_team_reference | 2026-12-18 |
+| 2026-12-19 LAL DEN LAL | Doncic, Luka | - | - | ambiguous_name | - |
+| 2026-12-19 LAL DEN LAL | Grimes, Quentin | Quentin Grimes | 1629656 | unique_exact_name_and_prior_team_reference | 2026-12-18 |
+| 2026-12-19 LAL DEN LAL | James, Bronny | Bronny James | 1642355 | unique_exact_name_and_prior_team_reference | 2026-12-18 |
+| 2026-12-19 LAL DEN LAL | Thiero, Adou | Adou Thiero | 1642876 | unique_exact_name_and_prior_team_reference | 2026-12-18 |
+| 2026-12-19 LAL DEN LAL | Thybulle, Matisse | Matisse Thybulle | 1629680 | unique_exact_name_and_prior_team_reference | 2026-12-18 |
 | 2026-12-19 LAL DEN DEN | Brazile, Trevon | Trevon Brazile | 1642350 | unique_exact_name_and_prior_team_reference | 2026-12-18 |
 | 2026-12-19 LAL DEN DEN | Dunn, Kris | Kris Dunn | 1627739 | unique_exact_name_and_prior_team_reference | 2026-12-18 |
 | 2026-12-19 LAL DEN DEN | Hachimura, Rui | Rui Hachimura | 1629060 | unique_exact_name_and_prior_team_reference | 2026-12-18 |
