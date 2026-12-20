@@ -1,23 +1,22 @@
 # Zeilen mit Papier-p mindestens 65 %
 
-Stand Berechnung: 2026-12-18T21:18:14.849845+00:00 UTC; Tabelle erzeugt: 2026-12-18T21:19:08.755712+00:00 UTC.
+Stand Berechnung: 2026-12-20T15:25:47.132635+00:00 UTC; Tabelle erzeugt: 2026-12-20T15:26:35.666143+00:00 UTC.
 
-Berechnete Angebote: 72 von 72 (nicht berechnet: 0).
+Berechnete Angebote: 524 von 538 (nicht berechnet: 14).
 Papier-p ist unkalibriert; keine Empfehlung, keine Freigabe.
 
-Hoechstes berechnetes p im Bestand: 85,5 % (UTA@BOS, Sieger inkl. OT, BOS).
+Hoechstes berechnetes p im Bestand: 81,8 % (SAC@MIA, Sieger inkl. OT, MIA).
 
 | Beginn Berlin | Spiel | Markt | Auswahl | p Papier | Quote jetzt | Anbieter | Quote fuer EV > 0 | Abstand | Quote fuer +3 % EV | EV bei Quote | Stand / Hinweise |
 |---|---|---|---|---:|---:|---|---:|---:|---:|---:|---|
-| 19.12. 01:30 | UTA bei BOS | Sieger inkl. OT | BOS | 85,5 % | 1,164 | Draft Kings (1 Anbieter) | 1,169 | -0,005 | 1,204 | -0,5 % | Preiszeit unbekannt; Alter seit Abruf 0 min; Regeln ungeprueft; ein Anbieter |
-| 19.12. 02:00 | CHI bei SAS | Sieger inkl. OT | SAS | 79,4 % | 1,167 | Draft Kings (1 Anbieter) | 1,260 | -0,093 | 1,298 | -7,4 % | Preiszeit unbekannt; Alter seit Abruf 0 min; Regeln ungeprueft; ein Anbieter |
-| 19.12. 02:00 | LAC bei MIA | Sieger inkl. OT | MIA | 73,8 % | 1,238 | Draft Kings (1 Anbieter) | 1,355 | -0,117 | 1,395 | -8,6 % | Preiszeit unbekannt; Alter seit Abruf 0 min; Regeln ungeprueft; ein Anbieter |
-| 19.12. 01:30 | CLE bei DET | Sieger inkl. OT | DET | 72,1 % | 1,909 | Draft Kings (1 Anbieter) | 1,386 | +0,523 | 1,428 | +37,7 % | Preiszeit unbekannt; Alter seit Abruf 0 min; Regeln ungeprueft; ein Anbieter |
-| 19.12. 01:00 | NYK bei WAS | Sieger inkl. OT | NYK | 71,4 % | 1,389 | Draft Kings (1 Anbieter) | 1,401 | -0,012 | 1,443 | -0,8 % | Preiszeit unbekannt; Alter seit Abruf 0 min; Regeln ungeprueft; ein Anbieter |
-| 19.12. 02:00 | SAC bei NOP | Sieger inkl. OT | NOP | 70,8 % | 1,325 | Draft Kings (1 Anbieter) | 1,413 | -0,088 | 1,455 | -6,2 % | Preiszeit unbekannt; Alter seit Abruf 0 min; Regeln ungeprueft; ein Anbieter |
-| 19.12. 01:30 | CLE bei DET | Handicap | DET -1.5 | 68,4 % | 2,000 | Draft Kings (1 Anbieter) | 1,463 | +0,537 | 1,507 | +36,7 % | Preiszeit unbekannt; Alter seit Abruf 0 min; Regeln ungeprueft; ein Anbieter |
-| 19.12. 02:00 | PHX bei MIL | Sieger inkl. OT | PHX | 68,2 % | 1,420 | Draft Kings (1 Anbieter) | 1,467 | -0,046 | 1,511 | -3,2 % | Preiszeit unbekannt; Alter seit Abruf 0 min; Regeln ungeprueft; ein Anbieter |
-| 19.12. 02:00 | LAC bei MIA | Gesamtpunkte | Unter 230.5 | 66,5 % | 1,935 | Draft Kings (1 Anbieter) | 1,504 | +0,431 | 1,549 | +28,6 % | Preiszeit unbekannt; Alter seit Abruf 0 min; Regeln ungeprueft; ein Anbieter |
+| 21.12. 00:00 | SAC bei MIA | Sieger inkl. OT | MIA | 81,8 % | 1,154 | BetMGM (9 Anbieter) | 1,222 | -0,068 | 1,259 | -5,6 % | Preiszeit unbekannt; Alter seit Abruf 0 min; Regeln ungeprueft |
+| 21.12. 01:00 | SAS bei NOP | Sieger inkl. OT | SAS | 75,0 % | 1,238 | Caesars, DraftKings (9 Anbieter) | 1,334 | -0,096 | 1,374 | -7,2 % | Preiszeit unbekannt; Alter seit Abruf 0 min; Regeln ungeprueft |
+| 21.12. 02:00 | GSW bei MIL | Sieger inkl. OT | GSW | 69,1 % | 1,556 | FanDuel (9 Anbieter) | 1,448 | +0,108 | 1,491 | +7,5 % | Preiszeit unbekannt; Alter seit Abruf 0 min; Regeln ungeprueft |
+| 20.12. 21:00 | WAS bei BKN | Gesamtpunkte | Unter 224.5 | 67,5 % | 1,952 | theScore Bet (2 Anbieter) | 1,482 | +0,470 | 1,526 | +31,7 % | Preiszeit unbekannt; Alter seit Abruf 0 min; Regeln ungeprueft |
+| 21.12. 02:00 | DET bei BOS | Sieger inkl. OT | BOS | 67,1 % | 1,345 | theScore Bet (9 Anbieter) | 1,489 | -0,145 | 1,534 | -9,7 % | Preiszeit unbekannt; Alter seit Abruf 0 min; Regeln ungeprueft |
+| 21.12. 00:00 | UTA bei CLE | Sieger inkl. OT | CLE | 65,5 % | 1,364 | Hard Rock Bet (9 Anbieter) | 1,526 | -0,162 | 1,571 | -10,6 % | Preiszeit unbekannt; Alter seit Abruf 0 min; Regeln ungeprueft |
+| 20.12. 21:30 | HOU bei TOR | Sieger inkl. OT | HOU | 65,5 % | 1,345 | Caesars, FanDuel (9 Anbieter) | 1,526 | -0,181 | 1,571 | -11,9 % | Preiszeit unbekannt; Alter seit Abruf 0 min; Regeln ungeprueft |
+| 20.12. 21:00 | WAS bei BKN | Gesamtpunkte | Unter 223.5 | 65,5 % | 1,952 | BetMGM, Hard Rock Bet (6 Anbieter) | 1,528 | +0,425 | 1,574 | +27,8 % | Preiszeit unbekannt; Alter seit Abruf 0 min; Regeln ungeprueft |
 
 Abstand = beste Quote minus Quote fuer EV > 0; positiv heisst: Papier-EV positiv, bleibt aber unvalidiert.
 
