@@ -1,6 +1,6 @@
 # Automatischer offizieller Personalstand
 
-Pruefzeit UTC: 2026-12-20T08:11:19.760090+00:00
+Pruefzeit UTC: 2026-12-20T20:05:35.068305+00:00
 Erfassung: captured_raw
 Keine Personalkorrektur, Empfehlung oder Wettfreigabe.
 
@@ -8,8 +8,8 @@ Tagesbericht ergaenzt: True
 
 [Letzter gesicherter Stand, nicht als neuer Abruf zu verstehen](last_good.json)
 
-Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-20_03_00AM.pdf
-Berichtszeit UTC: 2026-12-20T08:00:00+00:00
+Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-20_03_00PM.pdf
+Berichtszeit UTC: 2026-12-20T20:00:00+00:00
 
 ## 2026-12-20 WAS@BKN WAS
 Quellenstatus: reported_raw
@@ -24,7 +24,7 @@ Foot
 Surgery
 Davis,
 Anthony
-Questionable
+Available
 Injury/Illness
 -
 Mid
@@ -34,7 +34,7 @@ Back
 Spasm
 Johnson,
 Tre
-Questionable
+Out
 Injury/Illness
 -
 Right
@@ -171,7 +171,7 @@ Knee
 Strain
 Battle,
 Jamison
-Questionable
+Available
 Injury/Illness
 -
 Low
@@ -204,7 +204,7 @@ Knee
 Surgery
 Poeltl,
 Jakob
-Questionable
+Out
 Injury/Illness
 -
 Right
@@ -212,7 +212,7 @@ Oblique
 Strain
 Shead,
 Jamal
-Questionable
+Available
 Injury/Illness
 -
 Illness</pre>
@@ -222,7 +222,7 @@ Quellenstatus: reported_raw
 
 <pre>Brooks,
 Dillon
-Doubtful
+Out
 Injury/Illness
 -
 Left
@@ -267,7 +267,7 @@ Quellenstatus: reported_raw
 
 <pre>Boozer,
 Cameron
-Doubtful
+Out
 Injury/Illness
 -
 Right
@@ -310,6 +310,14 @@ Sprain
 
 
 
+Prosper,
+Olivier-
+Maxence
+Questionable
+Injury/Illness
+-
+Head
+Injury
 Saunders,
 Richie
 Out
@@ -388,7 +396,7 @@ Two-
 Way
 Mitchell,
 Davion
-Probable
+Available
 Injury/Illness
 -
 Bilateral
@@ -396,7 +404,7 @@ Hamstring
 Soreness
 Wiggins,
 Andrew
-Questionable
+Available
 Personal
 Reasons</pre>
 
@@ -463,6 +471,9 @@ League
 -
 On
 Assignment
+
+
+
 Tomlin,
 Nae&#x27;Qwan
 Out
@@ -471,9 +482,6 @@ Injury/Illness
 Low
 Back
 Stress
-
-
-
 Reaction
 Udeh
 Jr.,
@@ -549,9 +557,69 @@ Back
 Spasms</pre>
 
 ## 2026-12-20 OKC@ATL ATL
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Castro,
+Rafael
+Doubtful
+G
+League
+-
+Two-
+Way
+Gueye,
+Mouhamed
+Out
+Injury/Illness
+-
+Left
+Foot
+Fracture
+Johnson,
+Jalen
+Out
+Injury/Illness
+-
+Left
+Ankle
+Sprain
+McCollum,
+CJ
+Out
+Injury/Illness
+-
+Left
+Calf
+Strain
+Newell,
+Asa
+Out
+Injury/Illness
+-
+Left
+Great
+Toe
+Surgery
+Veesaar,
+Henri
+Out
+Injury/Illness
+-
+Right
+ACL
+Repair
+/
+Surgery
+Wiggins,
+Aaron
+Out
+Injury/Illness
+-
+Left
+Achilles
+Tendinitis
+/
+Tendinopathy</pre>
 
 ## 2026-12-20 SAS@NOP SAS
 Quellenstatus: reported_raw
@@ -625,9 +693,6 @@ Injury/Illness
 Left
 Plantar
 Fasciitis
-
-
-
 Matkovic,
 Karlo
 Out
@@ -683,7 +748,7 @@ Knee
 Tendinopathy
 Duren,
 Jalen
-Questionable
+Out
 Injury/Illness
 -
 Right
@@ -701,7 +766,7 @@ Adductor
 Strain
 Jones,
 Isaac
-Questionable
+Out
 G
 League
 -
@@ -715,6 +780,9 @@ League
 -
 Two-
 Way
+
+
+
 Prince,
 Taurean
 Out
@@ -805,7 +873,7 @@ Injury
 Management
 Green,
 Draymond
-Questionable
+Out
 Injury/Illness
 -
 Left
@@ -840,7 +908,7 @@ With
 Team
 Santos,
 Gui
-Questionable
+Probable
 Injury/Illness
 -
 Right
@@ -852,12 +920,15 @@ Quellenstatus: reported_raw
 
 <pre>Ament,
 Nate
-Questionable
+Out
 Injury/Illness
 -
 Lumbar
 Spine
 Spasm
+
+
+
 Jaquez
 Jr.,
 Jaime
@@ -877,7 +948,7 @@ Two-
 Way
 LeVert,
 Caris
-Questionable
+Out
 Injury/Illness
 -
 Left
@@ -918,9 +989,6 @@ Injury/Illness
 Left
 Hamstring
 Strain
-
-
-
 Jackson,
 Quenton
 Out
@@ -1000,6 +1068,9 @@ Injury/Illness
 Right
 Toe
 Injury
+
+
+
 Management</pre>
 
 ## 2026-12-21 NYK@CLE NYK

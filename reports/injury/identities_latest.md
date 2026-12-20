@@ -1,11 +1,11 @@
 # Spieler-ID-Zuordnungen
 
-Verarbeitungszeit UTC: 2026-12-20T08:11:22.530823+00:00
+Verarbeitungszeit UTC: 2026-12-20T20:05:38.039783+00:00
 Ausfuehrung erfolgreich: True
 Datenbankabgleich, keine sportliche Bewertung und keine Wettfreigabe.
 
-Datensaetze: 108; zugeordnet: 101; offen: 7
-Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 21
+Datensaetze: 116; zugeordnet: 109; offen: 7
+Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 20
 [Quellen und Abgleichdetails](identities_latest.json) | [Spielerstatus](players_latest.md)
 
 | Spieltag ET / Partie / Team | Namenskandidat | Datenbankname | Spieler-ID (DB) | Abgleichstatus | Kaderdatum |
@@ -43,6 +43,7 @@ Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 21
 | 2026-12-20 PHX MEM MEM | Jerome, Ty | Ty Jerome | 1629660 | unique_exact_name_and_prior_team_reference | 2026-12-19 |
 | 2026-12-20 PHX MEM MEM | Lopez, Karim | Karim Lopez | - | prior_roster_missing | - |
 | 2026-12-20 PHX MEM MEM | Post, Quinten | Quinten Post | 1642366 | unique_exact_name_and_prior_team_reference | 2026-12-19 |
+| 2026-12-20 PHX MEM MEM | Prosper, Olivier-Maxence | Olivier-Maxence Prosper | 1641765 | unique_exact_name_and_prior_team_reference | 2026-12-19 |
 | 2026-12-20 PHX MEM MEM | Saunders, Richie | Richie Saunders | 1643563 | unique_exact_name_and_prior_team_reference | 2026-12-19 |
 | 2026-12-20 SAC MIA SAC | Karaban, Alex | Alex Karaban | 1642284 | unique_exact_name_and_prior_team_reference | 2026-12-19 |
 | 2026-12-20 SAC MIA SAC | Mogbo, Jonathan | Jonathan Mogbo | 1642367 | unique_exact_name_and_prior_team_reference | 2026-12-19 |
@@ -69,6 +70,13 @@ Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 21
 | 2026-12-20 OKC ATL OKC | Wallace, Cason | Cason Wallace | 1641717 | unique_exact_name_and_prior_team_reference | 2026-12-19 |
 | 2026-12-20 OKC ATL OKC | Williams, Jalen | Jalen Williams | 1631114 | unique_exact_name_and_prior_team_reference | 2026-12-19 |
 | 2026-12-20 OKC ATL OKC | Williams, Jaylin | Jaylin Williams | 1631119 | unique_exact_name_and_prior_team_reference | 2026-12-19 |
+| 2026-12-20 OKC ATL ATL | Castro, Rafael | Rafael Castro | 1643572 | unique_exact_name_and_prior_team_reference | 2026-12-19 |
+| 2026-12-20 OKC ATL ATL | Gueye, Mouhamed | Mouhamed Gueye | 1631243 | unique_exact_name_and_prior_team_reference | 2026-12-19 |
+| 2026-12-20 OKC ATL ATL | Johnson, Jalen | Jalen Johnson | 1630552 | unique_exact_name_and_prior_team_reference | 2026-12-19 |
+| 2026-12-20 OKC ATL ATL | McCollum, CJ | CJ McCollum | 203468 | unique_exact_name_and_prior_team_reference | 2026-12-19 |
+| 2026-12-20 OKC ATL ATL | Newell, Asa | Asa Newell | 1642854 | unique_exact_name_and_prior_team_reference | 2026-12-19 |
+| 2026-12-20 OKC ATL ATL | Veesaar, Henri | Henri Veesaar | 1643539 | unique_exact_name_and_prior_team_reference | 2026-12-19 |
+| 2026-12-20 OKC ATL ATL | Wiggins, Aaron | Aaron Wiggins | 1630598 | unique_exact_name_and_prior_team_reference | 2026-12-19 |
 | 2026-12-20 SAS NOP SAS | Brown, Maliq | Maliq Brown | 1643576 | unique_exact_name_and_prior_team_reference | 2026-12-19 |
 | 2026-12-20 SAS NOP SAS | Fox, De&#x27;Aaron | De&#x27;Aaron Fox | 1628368 | unique_exact_name_and_prior_team_reference | 2026-12-19 |
 | 2026-12-20 SAS NOP SAS | Harris, Tobias | Tobias Harris | 202699 | unique_exact_name_and_prior_team_reference | 2026-12-19 |
