@@ -1,11 +1,11 @@
 # Spieler-ID-Zuordnungen
 
-Verarbeitungszeit UTC: 2026-12-20T20:41:17.641344+00:00
+Verarbeitungszeit UTC: 2026-12-20T23:34:43.459603+00:00
 Ausfuehrung erfolgreich: True
 Datenbankabgleich, keine sportliche Bewertung und keine Wettfreigabe.
 
-Datensaetze: 117; zugeordnet: 110; offen: 7
-Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 20
+Datensaetze: 158; zugeordnet: 150; offen: 8
+Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 13
 [Quellen und Abgleichdetails](identities_latest.json) | [Spielerstatus](players_latest.md)
 
 | Spieltag ET / Partie / Team | Namenskandidat | Datenbankname | Spieler-ID (DB) | Abgleichstatus | Kaderdatum |
@@ -111,6 +111,7 @@ Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 20
 | 2026-12-20 GSW MIL GSW | Porzingis, Kristaps | - | - | name_not_found | - |
 | 2026-12-20 GSW MIL GSW | Santos, Gui | Gui Santos | 1630611 | unique_exact_name_and_prior_team_reference | 2026-12-19 |
 | 2026-12-20 GSW MIL MIL | Ament, Nate | Nate Ament | 1643417 | unique_exact_name_and_prior_team_reference | 2026-12-19 |
+| 2026-12-20 GSW MIL MIL | Herro, Tyler | Tyler Herro | 1629639 | unique_exact_name_and_prior_team_reference | 2026-12-19 |
 | 2026-12-20 GSW MIL MIL | Jaquez Jr., Jaime | Jaime Jaquez Jr. | 1631170 | unique_exact_name_and_prior_team_reference | 2026-12-19 |
 | 2026-12-20 GSW MIL MIL | Jones, Kam | Kam Jones | 1642880 | unique_exact_name_and_prior_team_reference | 2026-12-19 |
 | 2026-12-20 GSW MIL MIL | LeVert, Caris | Caris LeVert | 1627747 | unique_exact_name_and_prior_team_reference | 2026-12-19 |
@@ -127,6 +128,46 @@ Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 20
 | 2026-12-20 IND LAC LAC | Jackson, Isaiah | Isaiah Jackson | 1630543 | unique_exact_name_and_prior_team_reference | 2026-12-19 |
 | 2026-12-20 IND LAC LAC | Miller, Jordan | Jordan Miller | 1641757 | unique_exact_name_and_prior_team_reference | 2026-12-19 |
 | 2026-12-20 IND LAC LAC | Niederhauser, Yanic Konan | - | - | name_not_found | - |
+| 2026-12-21 NYK CLE NYK | Brunson, Jalen | Jalen Brunson | 1628973 | unique_exact_name_and_prior_team_reference | 2026-12-19 |
+| 2026-12-21 NYK CLE NYK | Clarkson, Jordan | Jordan Clarkson | 203903 | unique_exact_name_and_prior_team_reference | 2026-12-19 |
+| 2026-12-21 NYK CLE NYK | Diawara, Mohamed | Mohamed Diawara | 1642885 | unique_exact_name_and_prior_team_reference | 2026-12-19 |
+| 2026-12-21 NYK CLE NYK | McBride, Miles | Miles McBride | 1630540 | unique_exact_name_and_prior_team_reference | 2026-12-19 |
+| 2026-12-21 NYK CLE NYK | Shamet, Landry | Landry Shamet | 1629013 | unique_exact_name_and_prior_team_reference | 2026-12-19 |
+| 2026-12-21 PHI CHA PHI | Barlow, Dominick | Dominick Barlow | 1631230 | unique_exact_name_and_prior_team_reference | 2026-12-19 |
+| 2026-12-21 PHI CHA PHI | Embiid, Joel | Joel Embiid | 203954 | unique_exact_name_and_prior_team_reference | 2026-12-19 |
+| 2026-12-21 PHI CHA PHI | Hukporti, Ariel | Ariel Hukporti | 1630574 | unique_exact_name_and_prior_team_reference | 2026-12-19 |
+| 2026-12-21 PHI CHA PHI | Love, Caleb | Caleb Love | 1631126 | unique_exact_name_and_prior_team_reference | 2026-12-19 |
+| 2026-12-21 PHI CHA PHI | Rupert, Rayan | Rayan Rupert | 1641712 | unique_exact_name_and_prior_team_reference | 2026-12-19 |
+| 2026-12-21 PHI CHA CHA | Ajayi, Michael | Michael Ajayi | 1642369 | unique_exact_name_and_prior_team_reference | 2026-12-19 |
+| 2026-12-21 PHI CHA CHA | Boswell, Kylan | Kylan Boswell | 1643573 | unique_exact_name_and_prior_team_reference | 2026-12-19 |
+| 2026-12-21 PHI CHA CHA | Hall, PJ | PJ Hall | 1641790 | unique_exact_name_and_prior_team_reference | 2026-12-19 |
+| 2026-12-21 PHI CHA CHA | Knueppel, Kon | Kon Knueppel | 1642851 | unique_exact_name_and_prior_team_reference | 2026-12-19 |
+| 2026-12-21 PHI CHA CHA | McNeeley, Liam | Liam McNeeley | 1642862 | unique_exact_name_and_prior_team_reference | 2026-12-19 |
+| 2026-12-21 PHI CHA CHA | Steinbach, Hannes | Hannes Steinbach | 1643419 | unique_exact_name_and_prior_team_reference | 2026-12-19 |
+| 2026-12-21 SAC ORL ORL | Banchero, Paolo | Paolo Banchero | 1631094 | unique_exact_name_and_prior_team_reference | 2026-12-19 |
+| 2026-12-21 SAC ORL ORL | Bitadze, Goga | Goga Bitadze | 1629048 | unique_exact_name_and_prior_team_reference | 2026-12-19 |
+| 2026-12-21 SAC ORL ORL | Isaac, Jonathan | Jonathan Isaac | 1628371 | unique_exact_name_and_prior_team_reference | 2026-12-19 |
+| 2026-12-21 SAC ORL ORL | Nelson, Izaiyah | Izaiyah Nelson | 1643593 | unique_exact_name_and_prior_team_reference | 2026-12-19 |
+| 2026-12-21 SAC ORL ORL | Penda, Noah | Noah Penda | 1642869 | unique_exact_name_and_prior_team_reference | 2026-12-19 |
+| 2026-12-21 SAC ORL ORL | Wagner, Franz | Franz Wagner | 1630532 | unique_exact_name_and_prior_team_reference | 2026-12-19 |
+| 2026-12-21 CHI MIA CHI | Awaka, Tobe | Tobe Awaka | 1643591 | unique_exact_name_and_prior_team_reference | 2026-12-19 |
+| 2026-12-21 CHI MIA CHI | Claxton, Nic | Nic Claxton | 1629651 | unique_exact_name_and_prior_team_reference | 2026-12-19 |
+| 2026-12-21 CHI MIA CHI | Essengue, Noa | - | - | ambiguous_name | - |
+| 2026-12-21 CHI MIA CHI | Peterson, Drew | Drew Peterson | 1641809 | unique_exact_name_and_prior_team_reference | 2026-12-19 |
+| 2026-12-21 CHI MIA CHI | Sellers, Jaylin | Jaylin Sellers | 1643637 | unique_exact_name_and_prior_team_reference | 2026-12-19 |
+| 2026-12-21 CHI MIA CHI | Smith, Jalen | Jalen Smith | 1630188 | unique_exact_name_and_prior_team_reference | 2026-12-19 |
+| 2026-12-21 CHI MIA CHI | Wilson, Caleb | Caleb Wilson | 1643410 | unique_exact_name_and_prior_team_reference | 2026-12-19 |
+| 2026-12-21 POR BKN POR | Krejci, Vit | Vít Krejčí | 1630249 | unique_explicit_alias_and_prior_team_reference | 2026-12-19 |
+| 2026-12-21 POR BKN POR | Lillard, Damian | Damian Lillard | 203081 | unique_exact_name_and_prior_team_reference | 2026-12-19 |
+| 2026-12-21 POR BKN POR | Sharpe, Shaedon | Shaedon Sharpe | 1631101 | unique_exact_name_and_prior_team_reference | 2026-12-19 |
+| 2026-12-21 POR BKN POR | Tonje, John | John Tonje | 1642910 | unique_exact_name_and_prior_team_reference | 2026-12-19 |
+| 2026-12-21 POR BKN POR | Youngblood, Chris | Chris Youngblood | 1642959 | unique_exact_name_and_prior_team_reference | 2026-12-19 |
+| 2026-12-21 PHX MIN MIN | Beringer, Joan | Joan Beringer | 1642866 | unique_exact_name_and_prior_team_reference | 2026-12-19 |
+| 2026-12-21 PHX MIN MIN | DiVincenzo, Donte | Donte DiVincenzo | 1628978 | unique_exact_name_and_prior_team_reference | 2026-12-19 |
+| 2026-12-21 PHX MIN MIN | Edwards, Anthony | Anthony Edwards | 1630162 | unique_exact_name_and_prior_team_reference | 2026-12-19 |
+| 2026-12-21 PHX MIN MIN | Evans, Isaiah | Isaiah Evans | 1642912 | unique_exact_name_and_prior_team_reference | 2026-12-19 |
+| 2026-12-21 PHX MIN MIN | Hyland, Bones | Bones Hyland | 1630538 | unique_exact_name_and_prior_team_reference | 2026-12-19 |
+| 2026-12-21 PHX MIN MIN | Shannon Jr, Terrence | Terrence Shannon Jr | 1630545 | unique_exact_name_and_prior_team_reference | 2026-12-19 |
 
 Only named source records are matched, not all roster players. Missing source entries do not mean healthy.
 Database matches use the exact policy from 5a and earlier dated team references; not independent identity-registry or historical publication verification.
