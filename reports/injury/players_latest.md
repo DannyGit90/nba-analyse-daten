@@ -1,11 +1,11 @@
 # Strukturierte Spielerstatus-Daten
 
-Verarbeitungszeit UTC: 2026-12-20T20:05:36.115129+00:00
+Verarbeitungszeit UTC: 2026-12-20T20:41:15.360217+00:00
 Ausfuehrung erfolgreich: True
 Namenskandidaten ohne verifizierte Spieler-ID. Keine Rollenbewertung oder Wettfreigabe.
 
-Quellenzeit UTC: 2026-12-20T20:00:00+00:00
-Datensaetze: 116; ungeklaerte Abschnitte: 0
+Quellenzeit UTC: 2026-12-20T20:30:00+00:00
+Datensaetze: 117; ungeklaerte Abschnitte: 0
 [Vollstaendige Datensaetze und Originaltext](players_latest.json) | [Quellbericht](latest.json)
 
 ## 2026-12-20 WAS BKN WAS
@@ -67,8 +67,9 @@ Offene Parserbefunde: keine
 |---|---|---|
 | Brooks, Dillon | Out | Injury/Illness -Left Knee Soreness |
 | Gillespie, Collin | Out | Injury/Illness -Right Ankle Sprain |
-| Kennard, Luke | Questionable | Injury/Illness -Cervical Thoracic Sprain |
+| Kennard, Luke | Available | Injury/Illness -Cervical Thoracic Sprain |
 | Peat, Koa | Out | Injury/Illness -Left Ankle Boney Edema |
+| Timme, Drew | Out | G League -Two-Way |
 | Williams, Mark | Out | Injury/Illness -Left Shoulder Surgery |
 
 ## 2026-12-20 PHX MEM MEM
@@ -82,7 +83,7 @@ Offene Parserbefunde: keine
 | Jerome, Ty | Out | Injury/Illness -Right Hamstring Strain |
 | Lopez, Karim | Out | Injury/Illness -Right Hamstring Strain |
 | Post, Quinten | Out | Injury/Illness -Left Ankle Sprain |
-| Prosper, Olivier-Maxence | Questionable | Injury/Illness -Head Injury |
+| Prosper, Olivier-Maxence | Available | Injury/Illness -Head Injury |
 | Saunders, Richie | Out | Injury/Illness -Right Knee Surgery |
 
 ## 2026-12-20 SAC MIA SAC
@@ -157,7 +158,7 @@ Offene Parserbefunde: keine
 | McCollum, CJ | Out | Injury/Illness -Left Calf Strain |
 | Newell, Asa | Out | Injury/Illness -Left Great Toe Surgery |
 | Veesaar, Henri | Out | Injury/Illness -Right ACL Repair / Surgery |
-| Wiggins, Aaron | Out | Injury/Illness -Left Achilles Tendinitis / Tendinopathy |
+| Wiggins, Aaron | Out | Injury/Illness -Left Achilles Tendinitis Page 5 of 9 / Tendinopathy |
 
 ## 2026-12-20 SAS NOP SAS
 Quellenstatus: reported_raw; Parser vollstaendig: True
@@ -259,10 +260,10 @@ Offene Parserbefunde: keine
 |---|---|---|
 | Beal, Bradley | Out | Injury/Illness -Right Knee Injury Management |
 | Gordon, Aaron | Out | Return to Competition Reconditioning |
-| Ingram, Brandon | Questionable | Injury/Illness -Head Contusion |
-| Jackson, Isaiah | Questionable | Injury/Illness -Head Contusion |
+| Ingram, Brandon | Probable | Injury/Illness -Head Contusion |
+| Jackson, Isaiah | Probable | Injury/Illness -Head Contusion |
 | Miller, Jordan | Out | Injury/Illness -Left Rotator Cuff Surgery |
-| Niederhauser, Yanic Konan | Questionable | Injury/Illness -Right Toe Injury Management |
+| Niederhauser, Yanic Konan | Out | Injury/Illness -Right Toe Injury Management |
 
 ## 2026-12-21 NYK CLE NYK
 Quellenstatus: not_submitted; Parser vollstaendig: True

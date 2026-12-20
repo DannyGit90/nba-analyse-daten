@@ -1,6 +1,6 @@
 # Automatischer offizieller Personalstand
 
-Pruefzeit UTC: 2026-12-20T20:05:35.068305+00:00
+Pruefzeit UTC: 2026-12-20T20:41:14.413671+00:00
 Erfassung: captured_raw
 Keine Personalkorrektur, Empfehlung oder Wettfreigabe.
 
@@ -8,8 +8,8 @@ Tagesbericht ergaenzt: True
 
 [Letzter gesicherter Stand, nicht als neuer Abruf zu verstehen](last_good.json)
 
-Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-20_03_00PM.pdf
-Berichtszeit UTC: 2026-12-20T20:00:00+00:00
+Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-20_03_30PM.pdf
+Berichtszeit UTC: 2026-12-20T20:30:00+00:00
 
 ## 2026-12-20 WAS@BKN WAS
 Quellenstatus: reported_raw
@@ -238,7 +238,7 @@ Ankle
 Sprain
 Kennard,
 Luke
-Questionable
+Available
 Injury/Illness
 -
 Cervical
@@ -253,6 +253,14 @@ Left
 Ankle
 Boney
 Edema
+Timme,
+Drew
+Out
+G
+League
+-
+Two-
+Way
 Williams,
 Mark
 Out
@@ -299,6 +307,9 @@ Injury/Illness
 Right
 Hamstring
 Strain
+
+
+
 Post,
 Quinten
 Out
@@ -307,13 +318,10 @@ Injury/Illness
 Left
 Ankle
 Sprain
-
-
-
 Prosper,
 Olivier-
 Maxence
-Questionable
+Available
 Injury/Illness
 -
 Head
@@ -463,6 +471,9 @@ League
 -
 Two-
 Way
+
+
+
 Diop,
 Khalifa
 Out
@@ -471,9 +482,6 @@ League
 -
 On
 Assignment
-
-
-
 Tomlin,
 Nae&#x27;Qwan
 Out
@@ -618,6 +626,12 @@ Injury/Illness
 Left
 Achilles
 Tendinitis
+
+
+Page
+5
+of
+9
 /
 Tendinopathy</pre>
 
@@ -772,6 +786,9 @@ League
 -
 Two-
 Way
+
+
+
 Onyenso,
 Ugonna
 Out
@@ -780,9 +797,6 @@ League
 -
 Two-
 Way
-
-
-
 Prince,
 Taurean
 Out
@@ -926,9 +940,6 @@ Injury/Illness
 Lumbar
 Spine
 Spasm
-
-
-
 Jaquez
 Jr.,
 Jaime
@@ -1038,14 +1049,14 @@ Competition
 Reconditioning
 Ingram,
 Brandon
-Questionable
+Probable
 Injury/Illness
 -
 Head
 Contusion
 Jackson,
 Isaiah
-Questionable
+Probable
 Injury/Illness
 -
 Head
@@ -1059,18 +1070,18 @@ Left
 Rotator
 Cuff
 Surgery
+
+
+
 Niederhauser,
 Yanic
 Konan
-Questionable
+Out
 Injury/Illness
 -
 Right
 Toe
 Injury
-
-
-
 Management</pre>
 
 ## 2026-12-21 NYK@CLE NYK
