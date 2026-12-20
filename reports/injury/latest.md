@@ -1,6 +1,6 @@
 # Automatischer offizieller Personalstand
 
-Pruefzeit UTC: 2026-12-20T01:55:49.902176+00:00
+Pruefzeit UTC: 2026-12-20T07:00:59.426465+00:00
 Erfassung: captured_raw
 Keine Personalkorrektur, Empfehlung oder Wettfreigabe.
 
@@ -8,500 +8,8 @@ Tagesbericht ergaenzt: True
 
 [Letzter gesicherter Stand, nicht als neuer Abruf zu verstehen](last_good.json)
 
-Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_08_45PM.pdf
-Berichtszeit UTC: 2026-12-20T01:45:00+00:00
-
-## 2026-12-19 POR@CHA POR
-Quellenstatus: reported_raw
-
-<pre>Holiday,
-Jrue
-Available
-Injury/Illness
--
-Left
-Shoulder
-Strain
-Krejci,
-Vit
-Out
-Injury/Illness
--
-Left
-Ankle
-Fracture
-Lillard,
-Damian
-Out
-Injury/Illness
--
-Right
-Calf
-Injury
-Management
-Sharpe,
-Shaedon
-Out
-Injury/Illness
--
-Right
-Meniscus
-Surgery
-Tonje,
-John
-Out
-G
-League
--
-Two-
-Way
-Yang,
-Hansen
-Available
-Injury/Illness
--
-Left
-Ankle
-Sprain
-Youngblood,
-Chris
-Out
-G
-League
--
-Two-
-Way</pre>
-
-## 2026-12-19 POR@CHA CHA
-Quellenstatus: reported_raw
-
-<pre>Ajayi,
-Michael
-Out
-G
-League
--
-Two-
-Way
-Boswell,
-Kylan
-Out
-G
-League
--
-Two-
-Way
-Hall,
-PJ
-Out
-G
-League
--
-Two-
-Way
-Knueppel,
-Kon
-Out
-Injury/Illness
--
-Left
-Hamstring
-Strain
-McNeeley,
-Liam
-Out
-G
-League
--
-On
-Assignment
-Miller,
-Brandon
-Available
-Injury/Illness
--
-Concussion-
-like
-symptoms
-Steinbach,
-Hannes
-Out
-G
-League
--
-On
-Assignment</pre>
-
-## 2026-12-19 ORL@ATL ORL
-Quellenstatus: reported_raw
-
-<pre>Banchero,
-Paolo
-Out
-Injury/Illness
--
-Right
-High
-Ankle
-Sprain
-
-
-
-Carter
-Jr.,
-Wendell
-Available
-Injury/Illness
--
-Left
-Ankle
-Sprain
-Isaac,
-Jonathan
-Out
-Injury/Illness
--
-Left
-Knee
-Injury
-Management
-Nelson,
-Izaiyah
-Out
-Injury/Illness
--
-Left
-Ankle
-injury
-recovery
-Penda,
-Noah
-Out
-Injury/Illness
--
-Right
-Partially
-torn
-hamstring
-Wagner,
-Franz
-Out
-Injury/Illness
--
-Left
-Ankle
-Sprain</pre>
-
-## 2026-12-19 ORL@ATL ATL
-Quellenstatus: reported_raw
-
-<pre>Castro,
-Rafael
-Out
-G
-League
--
-Two-
-Way
-Gueye,
-Mouhamed
-Out
-Injury/Illness
--
-Left
-Foot
-Fracture
-Johnson,
-Jalen
-Out
-Injury/Illness
--
-Right
-Ankle
-Sprain
-McCollum,
-CJ
-Out
-Injury/Illness
--
-Left
-Calf
-Strain
-Newell,
-Asa
-Out
-Injury/Illness
--
-Left
-Great
-Toe
-Surgery
-Veesaar,
-Henri
-Out
-Injury/Illness
--
-Right
-ACL
-Repair
-/
-Surgery
-Wiggins,
-Aaron
-Out
-Injury/Illness
--
-Left
-Achilles
-Tendinitis
-/
-Tendinopathy</pre>
-
-## 2026-12-19 CHI@DAL CHI
-Quellenstatus: reported_raw
-
-<pre>Awaka,
-Tobe
-Out
-G
-League
--
-Two-
-Way
-Essengue,
-Noa
-Out
-Injury/Illness
--
-Left
-Pelvic
-Contusion
-Giddey,
-Josh
-Available
--
-Jones,
-Tre
-Available
--
-
-
-
-Peterson,
-Drew
-Out
-G
-League
--
-On
-Assignment
-Powell,
-Norman
-Available
--
-Sellers,
-Jaylin
-Out
-G
-League
--
-On
-Assignment
-Smith,
-Jalen
-Out
-Injury/Illness
--
-Left
-Calf
-Tightness
-/
-Soreness
-Williams,
-Patrick
-Available
--
-Wilson,
-Caleb
-Out
-Injury/Illness
--
-Right
-Metacarpal
-Fracture</pre>
-
-## 2026-12-19 CHI@DAL DAL
-Quellenstatus: reported_raw
-
-<pre>Biberovic,
-Tarik
-Out
-Injury/Illness
--
-Right
-Heel
-Bursitis
-de
-Larrea,
-Sergio
-Out
-Injury/Illness
--
-Right
-Knee
-Sprain
-Howard,
-Jett
-Out
-Injury/Illness
--
-Right
-Knee
-Sprain
-Irving,
-Kyrie
-Out
-Injury/Illness
--
-Left
-Knee
-Injury
-Management
-Lawal,
-Tobi
-Out
-G
-League
--
-Two-
-Way
-Lively
-II,
-Dereck
-Out
-Injury/Illness
--
-Right
-Foot
-Surgery
-Martin,
-Caleb
-Available
-Injury/Illness
--
-Right
-Thumb
-Splint
-Washington,
-P.J.
-Out
-Injury/Illness
--
-Left
-Fourth
-Finger
-Sprain</pre>
-
-## 2026-12-19 LAL@DEN LAL
-Quellenstatus: reported_raw
-
-<pre>Doncic,
-Luka
-Out
-Injury/Illness
--
-Right
-Calf
-Contusion
-Grimes,
-Quentin
-Available
-Injury/Illness
--
-Right
-Finger
-Splint
-James,
-Bronny
-Out
-Injury/Illness
--
-Illness
-
-
-
-Thiero,
-Adou
-Out
-Injury/Illness
--
-Left
-Orbital
-Contusion
-Thybulle,
-Matisse
-Out
-Injury/Illness
--
-Right
-Knee
-Contusion
-/
-Bone
-Bruise</pre>
-
-## 2026-12-19 LAL@DEN DEN
-Quellenstatus: reported_raw
-
-<pre>Brazile,
-Trevon
-Out
-Injury/Illness
--
-Right
-Thumb
-Sprain
-Dunn,
-Kris
-Available
-Trade
-Pending
-Hachimura,
-Rui
-Available
-Trade
-Pending
-Holmes
-II,
-DaRon
-Out
-G
-League
--
-On
-Assignment
-Hopkins,
-Bryce
-Out
-G
-League
--
-Two-
-Way
-Jones
-Jr.,
-Derrick
-Available
-Trade
-Pending
-Whitmore,
-Cam
-Out
-G
-League
--
-Two-
-Way</pre>
+Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-20_02_00AM.pdf
+Berichtszeit UTC: 2026-12-20T07:00:00+00:00
 
 ## 2026-12-20 WAS@BKN WAS
 Quellenstatus: reported_raw
@@ -581,9 +89,6 @@ League
 -
 On
 Assignment
-
-
-
 Johnson,
 Chaney
 Out
@@ -747,9 +252,6 @@ Injury/Illness
 Left
 Ankle
 Boney
-
-
-
 Edema
 Williams,
 Mark
@@ -805,6 +307,9 @@ Injury/Illness
 Left
 Ankle
 Sprain
+
+
+
 Saunders,
 Richie
 Out
@@ -889,9 +394,6 @@ Injury/Illness
 Bilateral
 Hamstring
 Soreness
-
-
-
 Wiggins,
 Andrew
 Questionable
@@ -969,6 +471,9 @@ Injury/Illness
 Low
 Back
 Stress
+
+
+
 Reaction
 Udeh
 Jr.,
@@ -1120,6 +625,9 @@ Injury/Illness
 Left
 Plantar
 Fasciitis
+
+
+
 Matkovic,
 Karlo
 Out
@@ -1207,9 +715,6 @@ League
 -
 Two-
 Way
-
-
-
 Prince,
 Taurean
 Out
@@ -1353,9 +858,6 @@ Injury/Illness
 Lumbar
 Spine
 Spasm
-
-
-
 Jaquez
 Jr.,
 Jaime
@@ -1416,6 +918,9 @@ Injury/Illness
 Left
 Hamstring
 Strain
+
+
+
 Jackson,
 Quenton
 Out
@@ -1495,10 +1000,107 @@ Injury/Illness
 Right
 Toe
 Injury
-
-
-
 Management</pre>
+
+## 2026-12-21 NYK@CLE NYK
+Quellenstatus: not_submitted
+
+<pre>NOT YET SUBMITTED</pre>
+
+## 2026-12-21 NYK@CLE CLE
+Quellenstatus: not_submitted
+
+<pre>NOT YET SUBMITTED</pre>
+
+## 2026-12-21 PHI@CHA PHI
+Quellenstatus: not_submitted
+
+<pre>NOT YET SUBMITTED</pre>
+
+## 2026-12-21 PHI@CHA CHA
+Quellenstatus: not_submitted
+
+<pre>NOT YET SUBMITTED</pre>
+
+## 2026-12-21 SAC@ORL SAC
+Quellenstatus: not_submitted
+
+<pre>NOT YET SUBMITTED</pre>
+
+## 2026-12-21 SAC@ORL ORL
+Quellenstatus: not_submitted
+
+<pre>NOT YET SUBMITTED</pre>
+
+## 2026-12-21 CHI@MIA CHI
+Quellenstatus: not_submitted
+
+<pre>NOT YET SUBMITTED</pre>
+
+## 2026-12-21 CHI@MIA MIA
+Quellenstatus: not_submitted
+
+<pre>NOT YET SUBMITTED</pre>
+
+## 2026-12-21 POR@BKN POR
+Quellenstatus: not_submitted
+
+<pre>NOT YET SUBMITTED</pre>
+
+## 2026-12-21 POR@BKN BKN
+Quellenstatus: not_submitted
+
+<pre>NOT YET SUBMITTED</pre>
+
+## 2026-12-21 MEM@NOP MEM
+Quellenstatus: not_submitted
+
+<pre>NOT YET SUBMITTED</pre>
+
+## 2026-12-21 MEM@NOP NOP
+Quellenstatus: not_submitted
+
+<pre>NOT YET SUBMITTED</pre>
+
+## 2026-12-21 MIL@SAS MIL
+Quellenstatus: not_submitted
+
+<pre>NOT YET SUBMITTED</pre>
+
+## 2026-12-21 MIL@SAS SAS
+Quellenstatus: not_submitted
+
+<pre>NOT YET SUBMITTED</pre>
+
+## 2026-12-21 PHX@MIN PHX
+Quellenstatus: not_submitted
+
+<pre>NOT YET SUBMITTED</pre>
+
+## 2026-12-21 PHX@MIN MIN
+Quellenstatus: not_submitted
+
+<pre>NOT YET SUBMITTED</pre>
+
+## 2026-12-21 IND@LAL IND
+Quellenstatus: not_submitted
+
+<pre>NOT YET SUBMITTED</pre>
+
+## 2026-12-21 IND@LAL LAL
+Quellenstatus: not_submitted
+
+<pre>NOT YET SUBMITTED</pre>
+
+## 2026-12-21 DEN@LAC DEN
+Quellenstatus: not_submitted
+
+<pre>NOT YET SUBMITTED</pre>
+
+## 2026-12-21 DEN@LAC LAC
+Quellenstatus: not_submitted
+
+<pre>NOT YET SUBMITTED</pre>
 ## Strukturierte Spielerstatus-Daten
 
 [Spielerstatus-Bericht](players_latest.md) | [Datensaetze](players_latest.json)
