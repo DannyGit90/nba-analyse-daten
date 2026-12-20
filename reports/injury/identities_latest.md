@@ -1,11 +1,11 @@
 # Spieler-ID-Zuordnungen
 
-Verarbeitungszeit UTC: 2026-12-19T23:01:48.973257+00:00
+Verarbeitungszeit UTC: 2026-12-20T01:55:52.314921+00:00
 Ausfuehrung erfolgreich: True
 Datenbankabgleich, keine sportliche Bewertung und keine Wettfreigabe.
 
-Datensaetze: 138; zugeordnet: 129; offen: 9
-Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 6
+Datensaetze: 165; zugeordnet: 154; offen: 11
+Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 1
 [Quellen und Abgleichdetails](identities_latest.json) | [Spielerstatus](players_latest.md)
 
 | Spieltag ET / Partie / Team | Namenskandidat | Datenbankname | Spieler-ID (DB) | Abgleichstatus | Kaderdatum |
@@ -90,6 +90,17 @@ Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 6
 | 2026-12-20 HOU TOR TOR | Leonard, Kawhi | Kawhi Leonard | 202695 | unique_exact_name_and_prior_team_reference | 2026-12-18 |
 | 2026-12-20 HOU TOR TOR | Poeltl, Jakob | Jakob Poeltl | 1627751 | unique_exact_name_and_prior_team_reference | 2026-12-18 |
 | 2026-12-20 HOU TOR TOR | Shead, Jamal | Jamal Shead | 1642347 | unique_exact_name_and_prior_team_reference | 2026-12-18 |
+| 2026-12-20 PHX MEM PHX | Brooks, Dillon | Dillon Brooks | 1628415 | unique_exact_name_and_prior_team_reference | 2026-12-18 |
+| 2026-12-20 PHX MEM PHX | Gillespie, Collin | Collin Gillespie | 1631221 | unique_exact_name_and_prior_team_reference | 2026-12-18 |
+| 2026-12-20 PHX MEM PHX | Kennard, Luke | Luke Kennard | 1628379 | unique_exact_name_and_prior_team_reference | 2026-12-18 |
+| 2026-12-20 PHX MEM PHX | Peat, Koa | Koa Peat | 1643520 | unique_exact_name_and_prior_team_reference | 2026-12-18 |
+| 2026-12-20 PHX MEM PHX | Williams, Mark | Mark Williams | 1631109 | unique_exact_name_and_prior_team_reference | 2026-12-18 |
+| 2026-12-20 PHX MEM MEM | Boozer, Cameron | Cameron Boozer | 1643409 | unique_exact_name_and_prior_team_reference | 2026-12-18 |
+| 2026-12-20 PHX MEM MEM | Jackson, GG | GG Jackson | 1641713 | unique_exact_name_and_prior_team_reference | 2026-12-18 |
+| 2026-12-20 PHX MEM MEM | Jerome, Ty | Ty Jerome | 1629660 | unique_exact_name_and_prior_team_reference | 2026-12-18 |
+| 2026-12-20 PHX MEM MEM | Lopez, Karim | Karim Lopez | - | prior_roster_missing | - |
+| 2026-12-20 PHX MEM MEM | Post, Quinten | Quinten Post | 1642366 | unique_exact_name_and_prior_team_reference | 2026-12-18 |
+| 2026-12-20 PHX MEM MEM | Saunders, Richie | Richie Saunders | 1643563 | unique_exact_name_and_prior_team_reference | 2026-12-18 |
 | 2026-12-20 SAC MIA SAC | Karaban, Alex | Alex Karaban | 1642284 | unique_exact_name_and_prior_team_reference | 2026-12-18 |
 | 2026-12-20 SAC MIA SAC | Mogbo, Jonathan | Jonathan Mogbo | 1642367 | unique_exact_name_and_prior_team_reference | 2026-12-18 |
 | 2026-12-20 SAC MIA SAC | Murray, Keegan | Keegan Murray | 1631099 | unique_exact_name_and_prior_team_reference | 2026-12-18 |
@@ -115,6 +126,11 @@ Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 6
 | 2026-12-20 OKC ATL OKC | Wallace, Cason | Cason Wallace | 1641717 | unique_exact_name_and_prior_team_reference | 2026-12-18 |
 | 2026-12-20 OKC ATL OKC | Williams, Jalen | Jalen Williams | 1631114 | unique_exact_name_and_prior_team_reference | 2026-12-18 |
 | 2026-12-20 OKC ATL OKC | Williams, Jaylin | Jaylin Williams | 1631119 | unique_exact_name_and_prior_team_reference | 2026-12-18 |
+| 2026-12-20 SAS NOP SAS | Brown, Maliq | Maliq Brown | 1643576 | unique_exact_name_and_prior_team_reference | 2026-12-18 |
+| 2026-12-20 SAS NOP SAS | Fox, De&#x27;Aaron | De&#x27;Aaron Fox | 1628368 | unique_exact_name_and_prior_team_reference | 2026-12-18 |
+| 2026-12-20 SAS NOP SAS | Harris, Tobias | Tobias Harris | 202699 | unique_exact_name_and_prior_team_reference | 2026-12-18 |
+| 2026-12-20 SAS NOP SAS | Johnson, Keldon | Keldon Johnson | 1629640 | unique_exact_name_and_prior_team_reference | 2026-12-18 |
+| 2026-12-20 SAS NOP SAS | Quaintance, Jayden | Jayden Quaintance | 1643519 | unique_exact_name_and_prior_team_reference | 2026-12-18 |
 | 2026-12-20 SAS NOP NOP | Dia, Malik | Malik Dia | 1643738 | unique_exact_name_and_prior_team_reference | 2026-12-18 |
 | 2026-12-20 SAS NOP NOP | Johnson, AJ | AJ Johnson | 1642358 | unique_exact_name_and_prior_team_reference | 2026-12-18 |
 | 2026-12-20 SAS NOP NOP | Mathurin, Bennedict | Bennedict Mathurin | 1631097 | unique_exact_name_and_prior_team_reference | 2026-12-18 |
@@ -148,6 +164,17 @@ Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 6
 | 2026-12-20 GSW MIL MIL | LeVert, Caris | Caris LeVert | 1627747 | unique_exact_name_and_prior_team_reference | 2026-12-18 |
 | 2026-12-20 GSW MIL MIL | Markovic, Bogoljub | Bogoljub Marković | 1642881 | unique_explicit_alias_and_prior_team_reference | 2026-12-18 |
 | 2026-12-20 GSW MIL MIL | Turner, Myles | Myles Turner | 1626167 | unique_exact_name_and_prior_team_reference | 2026-12-18 |
+| 2026-12-20 IND LAC IND | Furphy, Johnny | Johnny Furphy | 1642277 | unique_exact_name_and_prior_team_reference | 2026-12-18 |
+| 2026-12-20 IND LAC IND | Haliburton, Tyrese | Tyrese Haliburton | 1630169 | unique_exact_name_and_prior_team_reference | 2026-12-18 |
+| 2026-12-20 IND LAC IND | Jackson, Quenton | Quenton Jackson | 1631245 | unique_exact_name_and_prior_team_reference | 2026-12-18 |
+| 2026-12-20 IND LAC IND | Sheppard, Ben | Ben Sheppard | 1641767 | unique_exact_name_and_prior_team_reference | 2026-12-18 |
+| 2026-12-20 IND LAC IND | Smith, Braden | Braden Smith | 1643552 | unique_exact_name_and_prior_team_reference | 2026-12-18 |
+| 2026-12-20 IND LAC LAC | Beal, Bradley | Bradley Beal | 203078 | unique_exact_name_and_prior_team_reference | 2026-12-18 |
+| 2026-12-20 IND LAC LAC | Gordon, Aaron | Aaron Gordon | 203932 | unique_exact_name_and_prior_team_reference | 2026-12-18 |
+| 2026-12-20 IND LAC LAC | Ingram, Brandon | Brandon Ingram | 1627742 | unique_exact_name_and_prior_team_reference | 2026-12-18 |
+| 2026-12-20 IND LAC LAC | Jackson, Isaiah | Isaiah Jackson | 1630543 | unique_exact_name_and_prior_team_reference | 2026-12-18 |
+| 2026-12-20 IND LAC LAC | Miller, Jordan | Jordan Miller | 1641757 | unique_exact_name_and_prior_team_reference | 2026-12-18 |
+| 2026-12-20 IND LAC LAC | Niederhauser, Yanic Konan | - | - | name_not_found | - |
 
 Only named source records are matched, not all roster players. Missing source entries do not mean healthy.
 Database matches use the exact policy from 5a and earlier dated team references; not independent identity-registry or historical publication verification.

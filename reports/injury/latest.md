@@ -1,6 +1,6 @@
 # Automatischer offizieller Personalstand
 
-Pruefzeit UTC: 2026-12-19T23:01:45.748859+00:00
+Pruefzeit UTC: 2026-12-20T01:55:49.902176+00:00
 Erfassung: captured_raw
 Keine Personalkorrektur, Empfehlung oder Wettfreigabe.
 
@@ -8,8 +8,8 @@ Tagesbericht ergaenzt: True
 
 [Letzter gesicherter Stand, nicht als neuer Abruf zu verstehen](last_good.json)
 
-Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_06_00PM.pdf
-Berichtszeit UTC: 2026-12-19T23:00:00+00:00
+Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_08_45PM.pdf
+Berichtszeit UTC: 2026-12-20T01:45:00+00:00
 
 ## 2026-12-19 POR@CHA POR
 Quellenstatus: reported_raw
@@ -270,7 +270,7 @@ Two-
 Way
 Essengue,
 Noa
-Questionable
+Out
 Injury/Illness
 -
 Left
@@ -278,20 +278,12 @@ Pelvic
 Contusion
 Giddey,
 Josh
-Probable
-Injury/Illness
+Available
 -
-Left
-Shoulder
-Inflammation
-/
-Soreness
 Jones,
 Tre
-Questionable
-Injury/Illness
+Available
 -
-Illness
 
 
 
@@ -305,10 +297,8 @@ On
 Assignment
 Powell,
 Norman
-Questionable
-Injury/Illness
+Available
 -
-Illness
 Sellers,
 Jaylin
 Out
@@ -319,7 +309,7 @@ On
 Assignment
 Smith,
 Jalen
-Doubtful
+Out
 Injury/Illness
 -
 Left
@@ -329,12 +319,8 @@ Tightness
 Soreness
 Williams,
 Patrick
-Probable
-Injury/Illness
+Available
 -
-Right
-Hamstring
-Strain
 Wilson,
 Caleb
 Out
@@ -358,7 +344,7 @@ Bursitis
 de
 Larrea,
 Sergio
-Doubtful
+Out
 Injury/Illness
 -
 Right
@@ -383,7 +369,7 @@ Injury
 Management
 Lawal,
 Tobi
-Doubtful
+Out
 G
 League
 -
@@ -446,7 +432,7 @@ Illness
 
 Thiero,
 Adou
-Questionable
+Out
 Injury/Illness
 -
 Left
@@ -454,7 +440,7 @@ Orbital
 Contusion
 Thybulle,
 Matisse
-Questionable
+Out
 Injury/Illness
 -
 Right
@@ -727,14 +713,106 @@ Injury/Illness
 Illness</pre>
 
 ## 2026-12-20 PHX@MEM PHX
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Brooks,
+Dillon
+Doubtful
+Injury/Illness
+-
+Left
+Knee
+Soreness
+Gillespie,
+Collin
+Out
+Injury/Illness
+-
+Right
+Ankle
+Sprain
+Kennard,
+Luke
+Questionable
+Injury/Illness
+-
+Cervical
+Thoracic
+Sprain
+Peat,
+Koa
+Out
+Injury/Illness
+-
+Left
+Ankle
+Boney
+
+
+
+Edema
+Williams,
+Mark
+Out
+Injury/Illness
+-
+Left
+Shoulder
+Surgery</pre>
 
 ## 2026-12-20 PHX@MEM MEM
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Boozer,
+Cameron
+Doubtful
+Injury/Illness
+-
+Right
+Medial
+Ankle
+Sprain
+Jackson,
+GG
+Out
+Injury/Illness
+-
+Left
+5th
+Metatarsal
+Fracture
+Jerome,
+Ty
+Out
+Injury/Illness
+-
+Right
+Hamstring
+Strain
+Lopez,
+Karim
+Out
+Injury/Illness
+-
+Right
+Hamstring
+Strain
+Post,
+Quinten
+Out
+Injury/Illness
+-
+Left
+Ankle
+Sprain
+Saunders,
+Richie
+Out
+Injury/Illness
+-
+Right
+Knee
+Surgery</pre>
 
 ## 2026-12-20 SAC@MIA SAC
 Quellenstatus: reported_raw
@@ -755,9 +833,6 @@ League
 -
 Two-
 Way
-
-
-
 Murray,
 Keegan
 Out
@@ -814,6 +889,9 @@ Injury/Illness
 Bilateral
 Hamstring
 Soreness
+
+
+
 Wiggins,
 Andrew
 Questionable
@@ -913,9 +991,6 @@ Injury/Illness
 Left
 Ankle
 Sprain
-
-
-
 Holmgren,
 Chet
 Out
@@ -974,9 +1049,49 @@ Quellenstatus: not_submitted
 <pre>NOT YET SUBMITTED</pre>
 
 ## 2026-12-20 SAS@NOP SAS
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Brown,
+Maliq
+Out
+G
+League
+-
+Two-
+Way
+Fox,
+De&#x27;Aaron
+Out
+Injury/Illness
+-
+Right
+Hamstring
+Strain
+Harris,
+Tobias
+Out
+Injury/Illness
+-
+Left
+Calf
+Injury
+Management
+Johnson,
+Keldon
+Out
+Injury/Illness
+-
+Right
+Hamstring
+Strain
+Quaintance,
+Jayden
+Out
+Injury/Illness
+-
+Right
+Knee
+Surgery</pre>
 
 ## 2026-12-20 SAS@NOP NOP
 Quellenstatus: reported_raw
@@ -1065,9 +1180,6 @@ Injury/Illness
 -
 Right
 Hamstring
-
-
-
 Tightness
 /
 Soreness
@@ -1095,6 +1207,9 @@ League
 -
 Two-
 Way
+
+
+
 Prince,
 Taurean
 Out
@@ -1209,9 +1324,6 @@ Injury/Illness
 Left
 Patellar
 Tendon
-
-
-
 Repair
 /
 Surgery
@@ -1241,6 +1353,9 @@ Injury/Illness
 Lumbar
 Spine
 Spasm
+
+
+
 Jaquez
 Jr.,
 Jaime
@@ -1284,14 +1399,106 @@ MCL
 Sprain</pre>
 
 ## 2026-12-20 IND@LAC IND
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Furphy,
+Johnny
+Questionable
+Return
+to
+Competition
+Reconditioning
+Haliburton,
+Tyrese
+Out
+Injury/Illness
+-
+Left
+Hamstring
+Strain
+Jackson,
+Quenton
+Out
+Injury/Illness
+-
+Left
+5th
+Metatarsal
+Fracture
+(Jones
+Fracture)
+Sheppard,
+Ben
+Out
+Injury/Illness
+-
+Left
+Meniscus
+Surgery
+Smith,
+Braden
+Questionable
+Injury/Illness
+-
+Right
+Shoulder
+Strain</pre>
 
 ## 2026-12-20 IND@LAC LAC
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Beal,
+Bradley
+Out
+Injury/Illness
+-
+Right
+Knee
+Injury
+Management
+Gordon,
+Aaron
+Out
+Return
+to
+Competition
+Reconditioning
+Ingram,
+Brandon
+Questionable
+Injury/Illness
+-
+Head
+Contusion
+Jackson,
+Isaiah
+Questionable
+Injury/Illness
+-
+Head
+Contusion
+Miller,
+Jordan
+Out
+Injury/Illness
+-
+Left
+Rotator
+Cuff
+Surgery
+Niederhauser,
+Yanic
+Konan
+Questionable
+Injury/Illness
+-
+Right
+Toe
+Injury
+
+
+
+Management</pre>
 ## Strukturierte Spielerstatus-Daten
 
 [Spielerstatus-Bericht](players_latest.md) | [Datensaetze](players_latest.json)
