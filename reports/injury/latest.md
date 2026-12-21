@@ -1,6 +1,6 @@
 # Automatischer offizieller Personalstand
 
-Pruefzeit UTC: 2026-12-21T00:41:35.139182+00:00
+Pruefzeit UTC: 2026-12-21T02:41:34.631171+00:00
 Erfassung: captured_raw
 Keine Personalkorrektur, Empfehlung oder Wettfreigabe.
 
@@ -8,8 +8,8 @@ Tagesbericht ergaenzt: True
 
 [Letzter gesicherter Stand, nicht als neuer Abruf zu verstehen](last_good.json)
 
-Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-20_07_30PM.pdf
-Berichtszeit UTC: 2026-12-21T00:30:00+00:00
+Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-20_09_30PM.pdf
+Berichtszeit UTC: 2026-12-21T02:30:00+00:00
 
 ## 2026-12-20 WAS@BKN WAS
 Quellenstatus: reported_raw
@@ -998,7 +998,7 @@ Quellenstatus: reported_raw
 
 <pre>Furphy,
 Johnny
-Questionable
+Available
 Return
 to
 Competition
@@ -1032,12 +1032,12 @@ Meniscus
 Surgery
 Smith,
 Braden
-Questionable
-Injury/Illness
+Out
+G
+League
 -
-Right
-Shoulder
-Strain</pre>
+Two-
+Way</pre>
 
 ## 2026-12-20 IND@LAC LAC
 Quellenstatus: reported_raw
@@ -1060,14 +1060,14 @@ Competition
 Reconditioning
 Ingram,
 Brandon
-Probable
+Available
 Injury/Illness
 -
 Head
 Contusion
 Jackson,
 Isaiah
-Probable
+Available
 Injury/Illness
 -
 Head
@@ -1379,7 +1379,17 @@ Quellenstatus: not_submitted
 ## 2026-12-21 POR@BKN POR
 Quellenstatus: reported_raw
 
-<pre>Krejci,
+<pre>Holiday,
+Jrue
+Questionable
+Injury/Illness
+-
+Left
+Shoulder
+Inflammation
+/
+Soreness
+Krejci,
 Vit
 Out
 Injury/Illness
@@ -1480,6 +1490,9 @@ Injury/Illness
 -
 Right
 Knee
+
+
+
 Arthroscopy
 Evans,
 Isaiah
@@ -1489,9 +1502,6 @@ League
 -
 On
 Assignment
-
-
-
 Hyland,
 Bones
 Questionable
@@ -1516,14 +1526,72 @@ Quellenstatus: not_submitted
 <pre>NOT YET SUBMITTED</pre>
 
 ## 2026-12-21 IND@LAL LAL
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Grimes,
+Quentin
+Available
+Injury/Illness
+-
+Right
+Finger
+Splint
+Thiero,
+Adou
+Questionable
+Injury/Illness
+-
+Left
+Orbital
+Contusion
+Thybulle,
+Matisse
+Questionable
+Injury/Illness
+-
+Right
+Knee
+Contusion
+/
+Bone
+Bruise</pre>
 
 ## 2026-12-21 DEN@LAC DEN
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Brazile,
+Trevon
+Out
+Injury/Illness
+-
+Right
+Thumb
+Sprain
+Holmes
+II,
+DaRon
+Out
+G
+League
+-
+On
+Assignment
+Hopkins,
+Bryce
+Out
+G
+League
+-
+Two-
+Way
+Whitmore,
+Cam
+Out
+G
+League
+-
+Two-
+Way</pre>
 
 ## 2026-12-21 DEN@LAC LAC
 Quellenstatus: not_submitted

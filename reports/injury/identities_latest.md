@@ -1,11 +1,11 @@
 # Spieler-ID-Zuordnungen
 
-Verarbeitungszeit UTC: 2026-12-21T00:41:37.674408+00:00
+Verarbeitungszeit UTC: 2026-12-21T02:41:38.157320+00:00
 Ausfuehrung erfolgreich: True
 Datenbankabgleich, keine sportliche Bewertung und keine Wettfreigabe.
 
-Datensaetze: 158; zugeordnet: 150; offen: 8
-Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 13
+Datensaetze: 166; zugeordnet: 158; offen: 8
+Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 11
 [Quellen und Abgleichdetails](identities_latest.json) | [Spielerstatus](players_latest.md)
 
 | Spieltag ET / Partie / Team | Namenskandidat | Datenbankname | Spieler-ID (DB) | Abgleichstatus | Kaderdatum |
@@ -157,6 +157,7 @@ Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 13
 | 2026-12-21 CHI MIA CHI | Sellers, Jaylin | Jaylin Sellers | 1643637 | unique_exact_name_and_prior_team_reference | 2026-12-19 |
 | 2026-12-21 CHI MIA CHI | Smith, Jalen | Jalen Smith | 1630188 | unique_exact_name_and_prior_team_reference | 2026-12-19 |
 | 2026-12-21 CHI MIA CHI | Wilson, Caleb | Caleb Wilson | 1643410 | unique_exact_name_and_prior_team_reference | 2026-12-19 |
+| 2026-12-21 POR BKN POR | Holiday, Jrue | Jrue Holiday | 201950 | unique_exact_name_and_prior_team_reference | 2026-12-19 |
 | 2026-12-21 POR BKN POR | Krejci, Vit | Vít Krejčí | 1630249 | unique_explicit_alias_and_prior_team_reference | 2026-12-19 |
 | 2026-12-21 POR BKN POR | Lillard, Damian | Damian Lillard | 203081 | unique_exact_name_and_prior_team_reference | 2026-12-19 |
 | 2026-12-21 POR BKN POR | Sharpe, Shaedon | Shaedon Sharpe | 1631101 | unique_exact_name_and_prior_team_reference | 2026-12-19 |
@@ -168,6 +169,13 @@ Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 13
 | 2026-12-21 PHX MIN MIN | Evans, Isaiah | Isaiah Evans | 1642912 | unique_exact_name_and_prior_team_reference | 2026-12-19 |
 | 2026-12-21 PHX MIN MIN | Hyland, Bones | Bones Hyland | 1630538 | unique_exact_name_and_prior_team_reference | 2026-12-19 |
 | 2026-12-21 PHX MIN MIN | Shannon Jr, Terrence | Terrence Shannon Jr | 1630545 | unique_exact_name_and_prior_team_reference | 2026-12-19 |
+| 2026-12-21 IND LAL LAL | Grimes, Quentin | Quentin Grimes | 1629656 | unique_exact_name_and_prior_team_reference | 2026-12-19 |
+| 2026-12-21 IND LAL LAL | Thiero, Adou | Adou Thiero | 1642876 | unique_exact_name_and_prior_team_reference | 2026-12-19 |
+| 2026-12-21 IND LAL LAL | Thybulle, Matisse | Matisse Thybulle | 1629680 | unique_exact_name_and_prior_team_reference | 2026-12-19 |
+| 2026-12-21 DEN LAC DEN | Brazile, Trevon | Trevon Brazile | 1642350 | unique_exact_name_and_prior_team_reference | 2026-12-19 |
+| 2026-12-21 DEN LAC DEN | Holmes II, DaRon | DaRon Holmes II | 1641747 | unique_exact_name_and_prior_team_reference | 2026-12-19 |
+| 2026-12-21 DEN LAC DEN | Hopkins, Bryce | Bryce Hopkins | 1643624 | unique_exact_name_and_prior_team_reference | 2026-12-19 |
+| 2026-12-21 DEN LAC DEN | Whitmore, Cam | Cam Whitmore | 1641715 | unique_exact_name_and_prior_team_reference | 2026-12-19 |
 
 Only named source records are matched, not all roster players. Missing source entries do not mean healthy.
 Database matches use the exact policy from 5a and earlier dated team references; not independent identity-registry or historical publication verification.

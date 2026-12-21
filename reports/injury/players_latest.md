@@ -1,11 +1,11 @@
 # Strukturierte Spielerstatus-Daten
 
-Verarbeitungszeit UTC: 2026-12-21T00:41:35.961337+00:00
+Verarbeitungszeit UTC: 2026-12-21T02:41:35.310814+00:00
 Ausfuehrung erfolgreich: True
 Namenskandidaten ohne verifizierte Spieler-ID. Keine Rollenbewertung oder Wettfreigabe.
 
-Quellenzeit UTC: 2026-12-21T00:30:00+00:00
-Datensaetze: 158; ungeklaerte Abschnitte: 0
+Quellenzeit UTC: 2026-12-21T02:30:00+00:00
+Datensaetze: 166; ungeklaerte Abschnitte: 0
 [Vollstaendige Datensaetze und Originaltext](players_latest.json) | [Quellbericht](latest.json)
 
 ## 2026-12-20 WAS BKN WAS
@@ -247,11 +247,11 @@ Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
-| Furphy, Johnny | Questionable | Return to Competition Reconditioning |
+| Furphy, Johnny | Available | Return to Competition Reconditioning |
 | Haliburton, Tyrese | Out | Injury/Illness -Left Hamstring Strain |
 | Jackson, Quenton | Out | Injury/Illness -Left 5th Metatarsal Fracture (Jones Fracture) |
 | Sheppard, Ben | Out | Injury/Illness -Left Meniscus Surgery |
-| Smith, Braden | Questionable | Injury/Illness -Right Shoulder Strain |
+| Smith, Braden | Out | G League -Two-Way |
 
 ## 2026-12-20 IND LAC LAC
 Quellenstatus: reported_raw; Parser vollstaendig: True
@@ -261,8 +261,8 @@ Offene Parserbefunde: keine
 |---|---|---|
 | Beal, Bradley | Out | Injury/Illness -Right Knee Injury Management |
 | Gordon, Aaron | Out | Return to Competition Reconditioning |
-| Ingram, Brandon | Probable | Injury/Illness -Head Contusion |
-| Jackson, Isaiah | Probable | Injury/Illness -Head Contusion |
+| Ingram, Brandon | Available | Injury/Illness -Head Contusion |
+| Jackson, Isaiah | Available | Injury/Illness -Head Contusion |
 | Miller, Jordan | Out | Injury/Illness -Left Rotator Cuff Surgery |
 | Niederhauser, Yanic Konan | Out | Injury/Illness -Right Toe Injury Management |
 
@@ -357,6 +357,7 @@ Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Holiday, Jrue | Questionable | Injury/Illness -Left Shoulder Inflammation / Soreness |
 | Krejci, Vit | Out | Injury/Illness -Left Ankle Fracture |
 | Lillard, Damian | Out | Injury/Illness -Right Calf Injury Management |
 | Sharpe, Shaedon | Out | Injury/Illness -Right Meniscus Surgery |
@@ -426,18 +427,25 @@ Offene Parserbefunde: keine
 |---|---|---|
 
 ## 2026-12-21 IND LAL LAL
-Quellenstatus: not_submitted; Parser vollstaendig: True
+Quellenstatus: reported_raw; Parser vollstaendig: True
 Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Grimes, Quentin | Available | Injury/Illness -Right Finger Splint |
+| Thiero, Adou | Questionable | Injury/Illness -Left Orbital Contusion |
+| Thybulle, Matisse | Questionable | Injury/Illness -Right Knee Contusion / Bone Bruise |
 
 ## 2026-12-21 DEN LAC DEN
-Quellenstatus: not_submitted; Parser vollstaendig: True
+Quellenstatus: reported_raw; Parser vollstaendig: True
 Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Brazile, Trevon | Out | Injury/Illness -Right Thumb Sprain |
+| Holmes II, DaRon | Out | G League -On Assignment |
+| Hopkins, Bryce | Out | G League -Two-Way |
+| Whitmore, Cam | Out | G League -Two-Way |
 
 ## 2026-12-21 DEN LAC LAC
 Quellenstatus: not_submitted; Parser vollstaendig: True
