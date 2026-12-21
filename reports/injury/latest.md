@@ -1,6 +1,6 @@
 # Automatischer offizieller Personalstand
 
-Pruefzeit UTC: 2026-12-21T07:48:31.207320+00:00
+Pruefzeit UTC: 2026-12-21T09:42:48.959910+00:00
 Erfassung: captured_raw
 Keine Personalkorrektur, Empfehlung oder Wettfreigabe.
 
@@ -8,8 +8,8 @@ Tagesbericht ergaenzt: True
 
 [Letzter gesicherter Stand, nicht als neuer Abruf zu verstehen](last_good.json)
 
-Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-21_02_45AM.pdf
-Berichtszeit UTC: 2026-12-21T07:45:00+00:00
+Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-21_04_30AM.pdf
+Berichtszeit UTC: 2026-12-21T09:30:00+00:00
 
 ## 2026-12-21 NYK@CLE NYK
 Quellenstatus: reported_raw
