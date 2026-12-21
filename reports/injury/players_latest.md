@@ -1,10 +1,10 @@
 # Strukturierte Spielerstatus-Daten
 
-Verarbeitungszeit UTC: 2026-12-20T23:34:40.739096+00:00
+Verarbeitungszeit UTC: 2026-12-21T00:41:35.961337+00:00
 Ausfuehrung erfolgreich: True
 Namenskandidaten ohne verifizierte Spieler-ID. Keine Rollenbewertung oder Wettfreigabe.
 
-Quellenzeit UTC: 2026-12-20T23:30:00+00:00
+Quellenzeit UTC: 2026-12-21T00:30:00+00:00
 Datensaetze: 158; ungeklaerte Abschnitte: 0
 [Vollstaendige Datensaetze und Originaltext](players_latest.json) | [Quellbericht](latest.json)
 
@@ -195,11 +195,11 @@ Offene Parserbefunde: keine
 |---|---|---|
 | Cunningham, Cade | Out | Injury/Illness -Right Knee Tendinopathy |
 | Duren, Jalen | Out | Injury/Illness -Right Hamstring Tightness / Soreness |
-| Green, Javonte | Questionable | Injury/Illness -Left Adductor Strain |
+| Green, Javonte | Available | Injury/Illness -Left Adductor Strain |
 | Jones, Isaac | Out | G League -Two-Way |
 | Onyenso, Ugonna | Out | G League -Two-Way |
 | Prince, Taurean | Out | Injury/Illness -Right Knee Arthroscopy |
-| Reed, Paul | Questionable | Injury/Illness -Right Ankle Sprain |
+| Reed, Paul | Available | Injury/Illness -Right Ankle Sprain |
 
 ## 2026-12-20 DET BOS BOS
 Quellenstatus: reported_raw; Parser vollstaendig: True
@@ -220,12 +220,12 @@ Offene Parserbefunde: keine
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
 | Butler III, Jimmy | Out | Injury/Illness -Right ACL Repair / Surgery |
-| Curry, Stephen | Questionable | Injury/Illness -Right Elbow Injury Management |
+| Curry, Stephen | Available | Injury/Illness -Right Elbow Injury Management |
 | Green, Draymond | Out | Injury/Illness -Left Abdominal Injury Management |
-| Melton, De&#x27;Anthony | Questionable | Injury/Illness -Left Knee Injury Management |
+| Melton, De&#x27;Anthony | Out | Injury/Illness -Left Knee Injury Management |
 | Moody, Moses | Out | Injury/Illness -Left Patellar Tendon Repair / Surgery |
 | Porzingis, Kristaps | Out | Not With Team |
-| Santos, Gui | Probable | Injury/Illness -Right Pelvic Contusion |
+| Santos, Gui | Available | Injury/Illness -Right Pelvic Contusion |
 
 ## 2026-12-20 GSW MIL MIL
 Quellenstatus: reported_raw; Parser vollstaendig: True
@@ -234,7 +234,7 @@ Offene Parserbefunde: keine
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
 | Ament, Nate | Out | Injury/Illness -Lumbar Spine Spasm |
-| Herro, Tyler | Questionable | Injury/Illness -Lumbar Spine Spasm |
+| Herro, Tyler | Out | Injury/Illness -Lumbar Spine Spasm |
 | Jaquez Jr., Jaime | Out | Injury/Illness -Left Ankle Synovitis |
 | Jones, Kam | Out | G League -Two-Way |
 | LeVert, Caris | Out | Injury/Illness -Left Patellar Tendinopathy |

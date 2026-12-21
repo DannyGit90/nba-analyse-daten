@@ -1,6 +1,6 @@
 {
   "schema": "personnel-identities-v1",
-  "generated_at_utc": "2026-12-20T23:34:43.459603+00:00",
+  "generated_at_utc": "2026-12-21T00:41:37.674408+00:00",
   "execution_ok": true,
   "database_source": "https://basketball-data.billmill.org/nba/nba.duckdb",
   "database_read_only": true,
@@ -2677,7 +2677,7 @@
       "section_index": 14,
       "source_record_index": 2,
       "name_candidate": "Green, Javonte",
-      "status": "Questionable",
+      "status": "Available",
       "match": {
         "player_id": "1629750",
         "match_verified": true,
@@ -2805,7 +2805,7 @@
       "section_index": 14,
       "source_record_index": 6,
       "name_candidate": "Reed, Paul",
-      "status": "Questionable",
+      "status": "Available",
       "match": {
         "player_id": "1630194",
         "match_verified": true,
@@ -3027,7 +3027,7 @@
       "section_index": 16,
       "source_record_index": 1,
       "name_candidate": "Curry, Stephen",
-      "status": "Questionable",
+      "status": "Available",
       "match": {
         "player_id": "201939",
         "match_verified": true,
@@ -3091,7 +3091,7 @@
       "section_index": 16,
       "source_record_index": 3,
       "name_candidate": "Melton, De'Anthony",
-      "status": "Questionable",
+      "status": "Out",
       "match": {
         "player_id": "1629001",
         "match_verified": true,
@@ -3185,7 +3185,7 @@
       "section_index": 16,
       "source_record_index": 6,
       "name_candidate": "Santos, Gui",
-      "status": "Probable",
+      "status": "Available",
       "match": {
         "player_id": "1630611",
         "match_verified": true,
@@ -3249,7 +3249,7 @@
       "section_index": 17,
       "source_record_index": 1,
       "name_candidate": "Herro, Tyler",
-      "status": "Questionable",
+      "status": "Out",
       "match": {
         "player_id": "1629639",
         "match_verified": true,
@@ -5082,8 +5082,8 @@
   },
   "unresolved_source_sections": 0,
   "not_submitted_source_sections": 13,
-  "source_published_at_utc": "2026-12-20T23:30:00+00:00",
-  "parser_generated_at_utc": "2026-12-20T23:34:40.739096+00:00",
+  "source_published_at_utc": "2026-12-21T00:30:00+00:00",
+  "parser_generated_at_utc": "2026-12-21T00:41:35.961337+00:00",
   "historical_publication_verified": false,
   "player_level_assessment_complete": false,
   "model_input_approved": false,
@@ -5093,10 +5093,10 @@
     "Database matches use the exact policy from 5a and earlier dated team references; not independent identity-registry or historical publication verification.",
     "Resource limits reject the lookup instead of silently omitting records. No probabilities, injury weights or recommendations."
   ],
-  "source": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-20_06_30PM.pdf",
-  "source_pdf_sha256": "09b4defc34d6fcdc4802e9da59a830bd8750f967cabc4129ce9cc35248c44e63",
-  "source_checked_at_utc": "2026-12-20T23:34:40.041784+00:00",
-  "raw_snapshot_sha256": "f8788f14f28a5221cbccb5e2a126b741001003e4f228f77f4c54c24ccce7540c",
-  "player_snapshot_sha256": "101fbd0581bcc9c1021cef95651c7fb811afae2b6acdaea30d7c2e50a54e50dc",
+  "source": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-20_07_30PM.pdf",
+  "source_pdf_sha256": "372fe81541d679324fcde6aa5e042baea0602c977d33e5774dc7705e00c841e0",
+  "source_checked_at_utc": "2026-12-21T00:41:35.139182+00:00",
+  "raw_snapshot_sha256": "c7b33e50e48a18d579a70fe8fa56316a64a74dc987a157c3b0d8236e3d7e70fe",
+  "player_snapshot_sha256": "267cb3688861f7f95c4814cdeb4e0ee11c29be7e1f252ac01c8f1e00a85e28bf",
   "player_report_linked": true
 }
