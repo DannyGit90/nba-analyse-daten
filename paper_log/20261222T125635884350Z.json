@@ -1,0 +1,154 @@
+{
+  "protocol": "season-prior10-paper-v1",
+  "generated_at_utc": "2026-12-22T12:56:35.884350+00:00",
+  "execution_ok": true,
+  "status": "paper_only_no_betting_release",
+  "money_betting_released": false,
+  "production_model_changed": false,
+  "forecasts": [
+    {
+      "game_id": "0022600420",
+      "start_time_utc": "2026-12-23T00:00:00+00:00",
+      "home_team_id": "1610612764",
+      "away_team_id": "1610612761",
+      "home": "WAS",
+      "away": "TOR",
+      "p_home_experimental": 0.32157850545759864,
+      "p_away_experimental": 0.6784214945424014,
+      "home_margin_point": -5.809907434905931,
+      "total_point": 219.3169495353853,
+      "margin_interval80": [
+        -24.532543394038065,
+        13.022219628751003
+      ],
+      "total_interval80": [
+        194.87823596397516,
+        241.53389031428463
+      ],
+      "baseline_home_probability": 0.5461741424802111,
+      "betting_release": false
+    },
+    {
+      "game_id": "0022600421",
+      "start_time_utc": "2026-12-23T01:00:00+00:00",
+      "home_team_id": "1610612760",
+      "away_team_id": "1610612765",
+      "home": "OKC",
+      "away": "DET",
+      "p_home_experimental": 0.5734676742233418,
+      "p_away_experimental": 0.4265323257766582,
+      "home_margin_point": 2.762945465122357,
+      "total_point": 215.90992302847644,
+      "margin_interval80": [
+        -15.959690494009777,
+        21.59507252877929
+      ],
+      "total_interval80": [
+        191.4712094570663,
+        238.12686380737577
+      ],
+      "baseline_home_probability": 0.5461741424802111,
+      "betting_release": false
+    },
+    {
+      "game_id": "0022600422",
+      "start_time_utc": "2026-12-23T03:30:00+00:00",
+      "home_team_id": "1610612744",
+      "away_team_id": "1610612742",
+      "home": "GSW",
+      "away": "DAL",
+      "p_home_experimental": 0.47019311502938704,
+      "p_away_experimental": 0.529806884970613,
+      "home_margin_point": -0.4511117197566741,
+      "total_point": 227.40163399078781,
+      "margin_interval80": [
+        -19.17374767888881,
+        18.38101534390026
+      ],
+      "total_interval80": [
+        202.96292041937767,
+        249.61857476968714
+      ],
+      "baseline_home_probability": 0.5461741424802111,
+      "betting_release": false
+    }
+  ],
+  "limitations": [
+    "No quantified injury adjustment, no bookmaker-price or profitability validation.",
+    "Forecasts and aggregate evaluation are public; no private user or betting data.",
+    "Same UTC-day results are conservatively excluded; data may lag completed games.",
+    "Unknown game status or neutral venue blocks that game.",
+    "Monthly training matches tested protocol; features update from earlier completed dates.",
+    "First archived forecast per game is the predeclared evaluation choice. No outcome-based selection.",
+    "No minimum sample or result here automatically releases betting.",
+    "Residual empirical probabilities are experimental and not guaranteed calibrated."
+  ],
+  "data_refresh": {
+    "schema": "paper-source-refresh-v1",
+    "source": "local:nba-source-store",
+    "read_attempts": 1,
+    "status": "not_needed",
+    "initial_incomplete_game_ids": [],
+    "unresolved_game_ids": [],
+    "betting_release": false,
+    "scope": "Frozen local model inputs; no network retry; shared-model freshness gate unchanged.",
+    "excluded_home_away_result_game_ids": [
+      "0022600189"
+    ],
+    "home_flag_policy": "Two missing home flags remain null: team measurements retained, unchanged model pairing excludes result. One missing or contradictory flag remains blocked.",
+    "upstream_source": "https://basketball-data.billmill.org/nba/nba.duckdb",
+    "source_mode": "local_frozen_snapshot",
+    "source_evidence": {
+      "schema": "local-model-source-v1",
+      "manifest_sha256": "fa1e96f5289abd3f84c61012801453e0a0329610c39d0dc44a6cb475d195f9fe",
+      "store_run_id": "51062829539-1",
+      "store_observed_at_utc": "2026-12-22T12:55:48.230955+00:00",
+      "source_metadata": [
+        {
+          "dataset": "player_game_logs",
+          "source": "stats",
+          "updated": "2026-12-22T12:47:08.244000+00:00"
+        },
+        {
+          "dataset": "rosters_daily",
+          "source": "stats",
+          "updated": "2026-12-22T12:47:08.282000+00:00"
+        },
+        {
+          "dataset": "schedule",
+          "source": "stats",
+          "updated": "2026-12-22T12:47:08.299000+00:00"
+        },
+        {
+          "dataset": "team_game_logs",
+          "source": "stats",
+          "updated": "2026-12-22T12:47:08.302000+00:00"
+        },
+        {
+          "dataset": "team_seasons",
+          "source": "stats",
+          "updated": "2026-12-22T12:47:08.325000+00:00"
+        }
+      ],
+      "history_first_season": 2010,
+      "history_last_season": 2027,
+      "model_log_rows": 41564,
+      "model_schedule_rows": 1230,
+      "team_mapping_rows": 30,
+      "external_access_enabled": false,
+      "saved_store_modified": false,
+      "historical_publication_verified": false,
+      "model_input_approved": false,
+      "betting_release": false
+    }
+  },
+  "training_games": 3790,
+  "training_latest_game": "2026-11-30",
+  "feature_data_latest_game": "2026-12-21",
+  "residual_n": 1191,
+  "prior_strength": 10,
+  "ridge_alpha": 100.0,
+  "completed_schedule_games_missing_from_logs": [],
+  "skipped_games": [],
+  "upcoming_schedule_games": 3
+}
