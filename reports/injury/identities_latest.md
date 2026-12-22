@@ -1,11 +1,11 @@
 # Spieler-ID-Zuordnungen
 
-Verarbeitungszeit UTC: 2026-12-22T12:57:38.828085+00:00
+Verarbeitungszeit UTC: 2026-12-22T20:01:38.158452+00:00
 Ausfuehrung erfolgreich: True
 Datenbankabgleich, keine sportliche Bewertung und keine Wettfreigabe.
 
-Datensaetze: 39; zugeordnet: 36; offen: 3
-Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 30
+Datensaetze: 43; zugeordnet: 39; offen: 4
+Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 29
 [Quellen und Abgleichdetails](identities_latest.json) | [Spielerstatus](players_latest.md)
 
 | Spieltag ET / Partie / Team | Namenskandidat | Datenbankname | Spieler-ID (DB) | Abgleichstatus | Kaderdatum |
@@ -20,6 +20,7 @@ Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 30
 | 2026-12-22 TOR WAS WAS | Riley, Will | Will Riley | 1642860 | unique_exact_name_and_prior_team_reference | 2026-12-21 |
 | 2026-12-22 TOR WAS WAS | Vukcevic, Tristan | - | - | name_not_found | - |
 | 2026-12-22 TOR WAS WAS | Watkins, Jamir | Jamir Watkins | 1642364 | unique_exact_name_and_prior_team_reference | 2026-12-21 |
+| 2026-12-22 DET OKC DET | Collins, John | John Collins | 1628381 | unique_exact_name_and_prior_team_reference | 2026-12-21 |
 | 2026-12-22 DET OKC DET | Cunningham, Cade | Cade Cunningham | 1630595 | unique_exact_name_and_prior_team_reference | 2026-12-21 |
 | 2026-12-22 DET OKC DET | Duren, Jalen | Jalen Duren | 1631105 | unique_exact_name_and_prior_team_reference | 2026-12-21 |
 | 2026-12-22 DET OKC DET | Jones, Isaac | Isaac Jones | 1642403 | unique_exact_name_and_prior_team_reference | 2026-12-21 |
@@ -49,6 +50,9 @@ Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 30
 | 2026-12-22 DAL GSW GSW | Moody, Moses | Moses Moody | 1630541 | unique_exact_name_and_prior_team_reference | 2026-12-21 |
 | 2026-12-22 DAL GSW GSW | Payton II, Gary | Gary Payton II | 1627780 | unique_exact_name_and_prior_team_reference | 2026-12-21 |
 | 2026-12-22 DAL GSW GSW | Porzingis, Kristaps | - | - | name_not_found | - |
+| 2026-12-23 CHI MIA CHI | Essengue, Noa | - | - | ambiguous_name | - |
+| 2026-12-23 CHI MIA CHI | Smith, Jalen | Jalen Smith | 1630188 | unique_exact_name_and_prior_team_reference | 2026-12-21 |
+| 2026-12-23 CHI MIA CHI | Wilson, Caleb | Caleb Wilson | 1643410 | unique_exact_name_and_prior_team_reference | 2026-12-21 |
 
 Only named source records are matched, not all roster players. Missing source entries do not mean healthy.
 Database matches use the exact policy from 5a and earlier dated team references; not independent identity-registry or historical publication verification.

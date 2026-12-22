@@ -1,11 +1,11 @@
 # Strukturierte Spielerstatus-Daten
 
-Verarbeitungszeit UTC: 2026-12-22T12:57:36.882290+00:00
+Verarbeitungszeit UTC: 2026-12-22T20:01:36.502556+00:00
 Ausfuehrung erfolgreich: True
 Namenskandidaten ohne verifizierte Spieler-ID. Keine Rollenbewertung oder Wettfreigabe.
 
-Quellenzeit UTC: 2026-12-22T12:45:00+00:00
-Datensaetze: 39; ungeklaerte Abschnitte: 0
+Quellenzeit UTC: 2026-12-22T20:00:00+00:00
+Datensaetze: 43; ungeklaerte Abschnitte: 0
 [Vollstaendige Datensaetze und Originaltext](players_latest.json) | [Quellbericht](latest.json)
 
 ## 2026-12-22 TOR WAS TOR
@@ -28,7 +28,7 @@ Offene Parserbefunde: keine
 |---|---|---|
 | Champagnie, Justin | Out | Injury/Illness -Right Foot Surgery |
 | Johnson, Tre | Questionable | Injury/Illness -Right Knee Contusion / Bone Bruise |
-| Riley, Will | Questionable | Injury/Illness -Right Toe Soreness |
+| Riley, Will | Available | Injury/Illness -Right Toe Soreness |
 | Vukcevic, Tristan | Out | Injury/Illness -Left Hip Impingement |
 | Watkins, Jamir | Out | Injury/Illness -Left ACL Repair / Surgery |
 
@@ -38,6 +38,7 @@ Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Collins, John | Questionable | Injury/Illness -Right Hamstring Tightness / Soreness |
 | Cunningham, Cade | Out | Injury/Illness -Right Knee Tendinopathy |
 | Duren, Jalen | Out | Injury/Illness -Right Hamstring Injury Management |
 | Jones, Isaac | Out | G League -Two-Way |
@@ -132,11 +133,14 @@ Offene Parserbefunde: keine
 |---|---|---|
 
 ## 2026-12-23 CHI MIA CHI
-Quellenstatus: not_submitted; Parser vollstaendig: True
+Quellenstatus: reported_raw; Parser vollstaendig: True
 Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Essengue, Noa | Questionable | Injury/Illness -Left Hip Contusion |
+| Smith, Jalen | Out | Injury/Illness -Left Calf Strain |
+| Wilson, Caleb | Doubtful | Injury/Illness -Right Metacarpal Fracture |
 
 ## 2026-12-23 CHI MIA MIA
 Quellenstatus: not_submitted; Parser vollstaendig: True

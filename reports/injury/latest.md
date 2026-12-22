@@ -1,6 +1,6 @@
 # Automatischer offizieller Personalstand
 
-Pruefzeit UTC: 2026-12-22T12:57:35.456618+00:00
+Pruefzeit UTC: 2026-12-22T20:01:35.840811+00:00
 Erfassung: captured_raw
 Keine Personalkorrektur, Empfehlung oder Wettfreigabe.
 
@@ -8,8 +8,8 @@ Tagesbericht ergaenzt: True
 
 [Letzter gesicherter Stand, nicht als neuer Abruf zu verstehen](last_good.json)
 
-Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-22_07_45AM.pdf
-Berichtszeit UTC: 2026-12-22T12:45:00+00:00
+Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-22_03_00PM.pdf
+Berichtszeit UTC: 2026-12-22T20:00:00+00:00
 
 ## 2026-12-22 TOR@WAS TOR
 Quellenstatus: reported_raw
@@ -80,7 +80,7 @@ Bone
 Bruise
 Riley,
 Will
-Questionable
+Available
 Injury/Illness
 -
 Right
@@ -108,7 +108,17 @@ Surgery</pre>
 ## 2026-12-22 DET@OKC DET
 Quellenstatus: reported_raw
 
-<pre>Cunningham,
+<pre>Collins,
+John
+Questionable
+Injury/Illness
+-
+Right
+Hamstring
+Tightness
+/
+Soreness
+Cunningham,
 Cade
 Out
 Injury/Illness
@@ -133,6 +143,9 @@ League
 -
 Two-
 Way
+
+
+
 Onyenso,
 Ugonna
 Out
@@ -148,9 +161,6 @@ Injury/Illness
 -
 Right
 Knee
-
-
-
 Arthroscopy</pre>
 
 ## 2026-12-22 DET@OKC OKC
@@ -293,6 +303,9 @@ Injury/Illness
 Left
 Fourth
 Finger
+
+
+
 Sprain</pre>
 
 ## 2026-12-22 DAL@GSW GSW
@@ -308,9 +321,6 @@ Right
 ACL
 Repair
 /
-
-
-
 Surgery
 Curry,
 Stephen
@@ -407,9 +417,35 @@ Quellenstatus: not_submitted
 <pre>NOT YET SUBMITTED</pre>
 
 ## 2026-12-23 CHI@MIA CHI
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Essengue,
+Noa
+Questionable
+Injury/Illness
+-
+Left
+Hip
+Contusion
+
+
+
+Smith,
+Jalen
+Out
+Injury/Illness
+-
+Left
+Calf
+Strain
+Wilson,
+Caleb
+Doubtful
+Injury/Illness
+-
+Right
+Metacarpal
+Fracture</pre>
 
 ## 2026-12-23 CHI@MIA MIA
 Quellenstatus: not_submitted
