@@ -1,10 +1,10 @@
 {
   "schema": "nba-store-status-v1",
   "execution_ok": true,
-  "run_id": "51062829539-1",
-  "observed_at_utc": "2026-12-22T12:55:48.230955+00:00",
-  "code_sha": "bb547b5c0681976100dc0672aed4b1a1eb0653cd",
-  "previous_manifest_sha256": "e48d3ac044007d97cc83ab3f8c6dfa749da69dfb983b0edbd3ac409cc3335448",
+  "run_id": "51155764367-1",
+  "observed_at_utc": "2026-12-22T20:00:02.896870+00:00",
+  "code_sha": "076f2e79871bcecbedf499965079e87b7fe1b4d3",
+  "previous_manifest_sha256": "fa1e96f5289abd3f84c61012801453e0a0329610c39d0dc44a6cb475d195f9fe",
   "table_count": 24,
   "table_rows": {
     "player_game_logs/season=2026.jsonl": 26651,
@@ -63,27 +63,27 @@
     {
       "dataset": "player_game_logs",
       "source": "stats",
-      "updated": "2026-12-22T12:47:08.244000+00:00"
+      "updated": "2026-12-22T18:50:49.001000+00:00"
     },
     {
       "dataset": "rosters_daily",
       "source": "stats",
-      "updated": "2026-12-22T12:47:08.282000+00:00"
+      "updated": "2026-12-22T18:50:48.871000+00:00"
     },
     {
       "dataset": "schedule",
       "source": "stats",
-      "updated": "2026-12-22T12:47:08.299000+00:00"
+      "updated": "2026-12-22T18:50:48.889000+00:00"
     },
     {
       "dataset": "team_game_logs",
       "source": "stats",
-      "updated": "2026-12-22T12:47:08.302000+00:00"
+      "updated": "2026-12-22T18:50:48.888000+00:00"
     },
     {
       "dataset": "team_seasons",
       "source": "stats",
-      "updated": "2026-12-22T12:47:08.325000+00:00"
+      "updated": "2026-12-22T18:50:48.934000+00:00"
     }
   ],
   "error": null,
