@@ -1,11 +1,11 @@
 # Strukturierte Spielerstatus-Daten
 
-Verarbeitungszeit UTC: 2026-12-22T20:01:36.502556+00:00
+Verarbeitungszeit UTC: 2026-12-22T21:28:43.647141+00:00
 Ausfuehrung erfolgreich: True
 Namenskandidaten ohne verifizierte Spieler-ID. Keine Rollenbewertung oder Wettfreigabe.
 
-Quellenzeit UTC: 2026-12-22T20:00:00+00:00
-Datensaetze: 43; ungeklaerte Abschnitte: 0
+Quellenzeit UTC: 2026-12-22T21:15:00+00:00
+Datensaetze: 61; ungeklaerte Abschnitte: 0
 [Vollstaendige Datensaetze und Originaltext](players_latest.json) | [Quellbericht](latest.json)
 
 ## 2026-12-22 TOR WAS TOR
@@ -65,7 +65,7 @@ Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
-| Biberovic, Tarik | Doubtful | Injury/Illness -Right Heel Bursitis |
+| Biberovic, Tarik | Out | Injury/Illness -Right Heel Bursitis |
 | de Larrea, Sergio | Probable | Injury/Illness -Right Knee Sprain |
 | Howard, Jett | Out | Injury/Illness -Right Knee Sprain |
 | Irving, Kyrie | Out | Injury/Illness -Left Knee Injury Management |
@@ -81,10 +81,11 @@ Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Bassey, Charles | Probable | Injury/Illness -Illness |
 | Butler III, Jimmy | Out | Injury/Illness -Right ACL Repair / Surgery |
-| Curry, Stephen | Questionable | Injury/Illness -Right Elbow Injury Management |
-| Green, Draymond | Questionable | Injury/Illness -Left Abdominal Injury Management |
-| Horford, Al | Questionable | Injury/Illness -Bilateral Low Back Injury Management |
+| Curry, Stephen | Out | Injury/Illness -Right Elbow Injury Management |
+| Green, Draymond | Out | Injury/Illness -Left Abdominal Injury Management |
+| Horford, Al | Out | Injury/Illness -Bilateral Low Back Injury Management |
 | Melton, De&#x27;Anthony | Questionable | Injury/Illness -Left Knee Injury Management |
 | Moody, Moses | Out | Injury/Illness -Left Patellar Tendon Repair / Surgery |
 | Payton II, Gary | Questionable | Injury/Illness -Left Ankle Sprain |
@@ -98,11 +99,17 @@ Offene Parserbefunde: keine
 |---|---|---|
 
 ## 2026-12-23 CHA ORL ORL
-Quellenstatus: not_submitted; Parser vollstaendig: True
+Quellenstatus: reported_raw; Parser vollstaendig: True
 Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Banchero, Paolo | Out | Injury/Illness -Right High Ankle Sprain |
+| Bitadze, Goga | Out | Injury/Illness -Left Ruptured pectoral tendon |
+| Isaac, Jonathan | Out | Injury/Illness -Left Knee Injury Management |
+| Nelson, Izaiyah | Out | Injury/Illness -Left Ankle injury recovery |
+| Penda, Noah | Out | Injury/Illness -Right Partially torn hamstring |
+| Wagner, Franz | Out | Injury/Illness -Left Ankle Sprain |
 
 ## 2026-12-23 CLE WAS CLE
 Quellenstatus: not_submitted; Parser vollstaendig: True
@@ -150,11 +157,14 @@ Offene Parserbefunde: keine
 |---|---|---|
 
 ## 2026-12-23 HOU PHI HOU
-Quellenstatus: not_submitted; Parser vollstaendig: True
+Quellenstatus: reported_raw; Parser vollstaendig: True
 Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Eason, Tari | Questionable | Injury/Illness -Right Big Toe Inflammation |
+| Smart, Marcus | Questionable | Injury/Illness -Low Back Tightness |
+| Smith Jr., Jabari | Out | Injury/Illness -Right Ankle Sprain |
 
 ## 2026-12-23 HOU PHI PHI
 Quellenstatus: not_submitted; Parser vollstaendig: True
@@ -171,18 +181,26 @@ Offene Parserbefunde: keine
 |---|---|---|
 
 ## 2026-12-23 POR BOS BOS
-Quellenstatus: not_submitted; Parser vollstaendig: True
+Quellenstatus: reported_raw; Parser vollstaendig: True
 Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Carter, Devin | Questionable | G League -Two-Way |
+| Cenac Jr., Christopher | Questionable | G League -On Assignment |
+| Mitchell, Dillon | Questionable | G League -Two-Way |
+| Queta, Neemias | Probable | Injury/Illness -Right Knee Contusion / Bone Bruise |
+| Williams, Amari | Questionable | G League -Two-Way |
 
 ## 2026-12-23 SAS BKN SAS
-Quellenstatus: not_submitted; Parser vollstaendig: True
+Quellenstatus: reported_raw; Parser vollstaendig: True
 Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Fox, De&#x27;Aaron | Out | Injury/Illness -Right Hamstring Strain |
+| Johnson, Keldon | Out | Injury/Illness -Right Hamstring Strain |
+| Quaintance, Jayden | Out | Injury/Illness -Right Knee Surgery |
 
 ## 2026-12-23 SAS BKN BKN
 Quellenstatus: not_submitted; Parser vollstaendig: True

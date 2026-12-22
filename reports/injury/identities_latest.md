@@ -1,11 +1,11 @@
 # Spieler-ID-Zuordnungen
 
-Verarbeitungszeit UTC: 2026-12-22T20:01:38.158452+00:00
+Verarbeitungszeit UTC: 2026-12-22T21:28:45.755271+00:00
 Ausfuehrung erfolgreich: True
 Datenbankabgleich, keine sportliche Bewertung und keine Wettfreigabe.
 
-Datensaetze: 43; zugeordnet: 39; offen: 4
-Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 29
+Datensaetze: 61; zugeordnet: 56; offen: 5
+Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 25
 [Quellen und Abgleichdetails](identities_latest.json) | [Spielerstatus](players_latest.md)
 
 | Spieltag ET / Partie / Team | Namenskandidat | Datenbankname | Spieler-ID (DB) | Abgleichstatus | Kaderdatum |
@@ -42,6 +42,7 @@ Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 29
 | 2026-12-22 DAL GSW DAL | Marshall, Naji | Naji Marshall | 1630230 | unique_exact_name_and_prior_team_reference | 2026-12-21 |
 | 2026-12-22 DAL GSW DAL | Martin, Caleb | Caleb Martin | 1628997 | unique_exact_name_and_prior_team_reference | 2026-12-21 |
 | 2026-12-22 DAL GSW DAL | Washington, P.J. | P.J. Washington | 1629023 | unique_exact_name_and_prior_team_reference | 2026-12-21 |
+| 2026-12-22 DAL GSW GSW | Bassey, Charles | Charles Bassey | 1629646 | unique_exact_name_and_prior_team_reference | 2026-12-21 |
 | 2026-12-22 DAL GSW GSW | Butler III, Jimmy | Jimmy Butler III | 202710 | unique_exact_name_and_prior_team_reference | 2026-12-21 |
 | 2026-12-22 DAL GSW GSW | Curry, Stephen | Stephen Curry | 201939 | unique_exact_name_and_prior_team_reference | 2026-12-21 |
 | 2026-12-22 DAL GSW GSW | Green, Draymond | Draymond Green | 203110 | unique_exact_name_and_prior_team_reference | 2026-12-21 |
@@ -50,9 +51,26 @@ Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 29
 | 2026-12-22 DAL GSW GSW | Moody, Moses | Moses Moody | 1630541 | unique_exact_name_and_prior_team_reference | 2026-12-21 |
 | 2026-12-22 DAL GSW GSW | Payton II, Gary | Gary Payton II | 1627780 | unique_exact_name_and_prior_team_reference | 2026-12-21 |
 | 2026-12-22 DAL GSW GSW | Porzingis, Kristaps | - | - | name_not_found | - |
+| 2026-12-23 CHA ORL ORL | Banchero, Paolo | Paolo Banchero | 1631094 | unique_exact_name_and_prior_team_reference | 2026-12-21 |
+| 2026-12-23 CHA ORL ORL | Bitadze, Goga | Goga Bitadze | 1629048 | unique_exact_name_and_prior_team_reference | 2026-12-21 |
+| 2026-12-23 CHA ORL ORL | Isaac, Jonathan | Jonathan Isaac | 1628371 | unique_exact_name_and_prior_team_reference | 2026-12-21 |
+| 2026-12-23 CHA ORL ORL | Nelson, Izaiyah | Izaiyah Nelson | 1643593 | unique_exact_name_and_prior_team_reference | 2026-12-21 |
+| 2026-12-23 CHA ORL ORL | Penda, Noah | Noah Penda | 1642869 | unique_exact_name_and_prior_team_reference | 2026-12-21 |
+| 2026-12-23 CHA ORL ORL | Wagner, Franz | Franz Wagner | 1630532 | unique_exact_name_and_prior_team_reference | 2026-12-21 |
 | 2026-12-23 CHI MIA CHI | Essengue, Noa | - | - | ambiguous_name | - |
 | 2026-12-23 CHI MIA CHI | Smith, Jalen | Jalen Smith | 1630188 | unique_exact_name_and_prior_team_reference | 2026-12-21 |
 | 2026-12-23 CHI MIA CHI | Wilson, Caleb | Caleb Wilson | 1643410 | unique_exact_name_and_prior_team_reference | 2026-12-21 |
+| 2026-12-23 HOU PHI HOU | Eason, Tari | Tari Eason | 1631106 | unique_exact_name_and_prior_team_reference | 2026-12-21 |
+| 2026-12-23 HOU PHI HOU | Smart, Marcus | Marcus Smart | 203935 | unique_exact_name_and_prior_team_reference | 2026-12-21 |
+| 2026-12-23 HOU PHI HOU | Smith Jr., Jabari | Jabari Smith Jr. | 1631095 | unique_exact_name_and_prior_team_reference | 2026-12-21 |
+| 2026-12-23 POR BOS BOS | Carter, Devin | Devin Carter | 1642269 | unique_exact_name_and_prior_team_reference | 2026-12-21 |
+| 2026-12-23 POR BOS BOS | Cenac Jr., Christopher | - | - | name_not_found | - |
+| 2026-12-23 POR BOS BOS | Mitchell, Dillon | Dillon Mitchell | 1641759 | unique_exact_name_and_prior_team_reference | 2026-12-21 |
+| 2026-12-23 POR BOS BOS | Queta, Neemias | Neemias Queta | 1629674 | unique_exact_name_and_prior_team_reference | 2026-12-21 |
+| 2026-12-23 POR BOS BOS | Williams, Amari | Amari Williams | 1642873 | unique_exact_name_and_prior_team_reference | 2026-12-21 |
+| 2026-12-23 SAS BKN SAS | Fox, De&#x27;Aaron | De&#x27;Aaron Fox | 1628368 | unique_exact_name_and_prior_team_reference | 2026-12-21 |
+| 2026-12-23 SAS BKN SAS | Johnson, Keldon | Keldon Johnson | 1629640 | unique_exact_name_and_prior_team_reference | 2026-12-21 |
+| 2026-12-23 SAS BKN SAS | Quaintance, Jayden | Jayden Quaintance | 1643519 | unique_exact_name_and_prior_team_reference | 2026-12-21 |
 
 Only named source records are matched, not all roster players. Missing source entries do not mean healthy.
 Database matches use the exact policy from 5a and earlier dated team references; not independent identity-registry or historical publication verification.
