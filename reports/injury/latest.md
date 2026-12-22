@@ -1,6 +1,6 @@
 # Automatischer offizieller Personalstand
 
-Pruefzeit UTC: 2026-12-21T23:01:43.523673+00:00
+Pruefzeit UTC: 2026-12-22T02:51:29.948820+00:00
 Erfassung: captured_raw
 Keine Personalkorrektur, Empfehlung oder Wettfreigabe.
 
@@ -8,8 +8,8 @@ Tagesbericht ergaenzt: True
 
 [Letzter gesicherter Stand, nicht als neuer Abruf zu verstehen](last_good.json)
 
-Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-21_06_00PM.pdf
-Berichtszeit UTC: 2026-12-21T23:00:00+00:00
+Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-21_09_45PM.pdf
+Berichtszeit UTC: 2026-12-22T02:45:00+00:00
 
 ## 2026-12-21 NYK@CLE NYK
 Quellenstatus: reported_raw
@@ -94,7 +94,7 @@ Two-
 Way
 Watson,
 Peyton
-Questionable
+Out
 Injury/Illness
 -
 Low
@@ -467,7 +467,7 @@ Injury
 Management
 Demin,
 Egor
-Probable
+Available
 Injury/Illness
 -
 Right
@@ -520,7 +520,7 @@ Quellenstatus: reported_raw
 
 <pre>Boozer,
 Cameron
-Questionable
+Available
 Injury/Illness
 -
 Right
@@ -552,6 +552,14 @@ Injury/Illness
 Right
 Hamstring
 Strain
+Mashack,
+Jahmai
+Out
+G
+League
+-
+Two-
+Way
 Post,
 Quinten
 Out
@@ -570,7 +578,7 @@ Knee
 Surgery
 Stewart,
 Isaiah
-Questionable
+Available
 Injury/Illness
 -
 Right
@@ -588,9 +596,6 @@ League
 -
 Two-
 Way
-
-
-
 Johnson,
 AJ
 Out
@@ -627,7 +632,7 @@ Way
 Porter
 Jr.,
 Michael
-Questionable
+Available
 Injury/Illness
 -
 Illness
@@ -641,7 +646,7 @@ Two-
 Way
 Watford,
 Trendon
-Questionable
+Available
 Injury/Illness
 -
 Right
@@ -737,6 +742,9 @@ Injury/Illness
 Right
 Hip
 Tightness
+
+
+
 Wembanyama,
 Victor
 Out
@@ -756,7 +764,7 @@ Tendon
 Strain
 Gillespie,
 Collin
-Doubtful
+Out
 Injury/Illness
 -
 Right
@@ -771,6 +779,14 @@ Left
 Ankle
 Boney
 Edema
+Timme,
+Drew
+Out
+G
+League
+-
+Two-
+Way
 Williams,
 Mark
 Out
@@ -829,7 +845,7 @@ Sprain
 Shannon
 Jr,
 Terrence
-Questionable
+Available
 Injury/Illness
 -
 Left
@@ -841,7 +857,7 @@ Quellenstatus: reported_raw
 
 <pre>Furphy,
 Johnny
-Questionable
+Available
 Injury/Illness
 -
 Left
@@ -869,12 +885,15 @@ Fracture
 Fracture)
 McConnell,
 T.J.
-Questionable
+Out
 Injury/Illness
 -
 Left
 Hamstring
 Injury
+
+
+
 Management
 Sheppard,
 Ben
@@ -884,9 +903,6 @@ Injury/Illness
 Left
 Meniscus
 Surgery
-
-
-
 Smith,
 Braden
 Out
@@ -915,7 +931,7 @@ Orbital
 Contusion
 Thybulle,
 Matisse
-Questionable
+Available
 Injury/Illness
 -
 Right
@@ -1030,6 +1046,9 @@ Injury/Illness
 Left
 Knee
 Surgery
+
+
+
 Poeltl,
 Jakob
 Questionable
@@ -1050,9 +1069,6 @@ Injury/Illness
 Right
 Foot
 Surgery
-
-
-
 Johnson,
 Tre
 Questionable
@@ -1181,6 +1197,9 @@ Injury/Illness
 Left
 Shoulder
 Surgery
+
+
+
 Williams,
 Jalen
 Out
@@ -1199,14 +1218,165 @@ Back
 Spasms</pre>
 
 ## 2026-12-22 DAL@GSW DAL
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Biberovic,
+Tarik
+Doubtful
+Injury/Illness
+-
+Right
+Heel
+Bursitis
+de
+Larrea,
+Sergio
+Probable
+Injury/Illness
+-
+Right
+Knee
+Sprain
+Howard,
+Jett
+Out
+Injury/Illness
+-
+Right
+Knee
+Sprain
+Irving,
+Kyrie
+Out
+Injury/Illness
+-
+Left
+Knee
+Injury
+Management
+Lawal,
+Tobi
+Questionable
+G
+League
+-
+Two-
+Way
+Lively
+II,
+Dereck
+Out
+Injury/Illness
+-
+Right
+Foot
+Surgery
+Marshall,
+Naji
+Questionable
+Injury/Illness
+-
+Right
+Shoulder
+Stinger
+Martin,
+Caleb
+Available
+Injury/Illness
+-
+Right
+Thumb
+Splint
+Washington,
+P.J.
+Out
+Injury/Illness
+-
+Left
+Fourth
+Finger
+Sprain</pre>
 
 ## 2026-12-22 DAL@GSW GSW
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Butler
+III,
+Jimmy
+Out
+Injury/Illness
+-
+Right
+ACL
+Repair
+/
+Surgery
+Curry,
+Stephen
+Questionable
+Injury/Illness
+-
+Right
+Elbow
+Injury
+Management
+Green,
+Draymond
+Questionable
+Injury/Illness
+-
+Left
+Abdominal
+Injury
+Management
+Horford,
+Al
+Questionable
+Injury/Illness
+-
+Bilateral
+Low
+Back
+Injury
+Management
+Melton,
+De&#x27;Anthony
+Questionable
+Injury/Illness
+-
+Left
+Knee
+Injury
+
+
+
+Management
+Moody,
+Moses
+Out
+Injury/Illness
+-
+Left
+Patellar
+Tendon
+Repair
+/
+Surgery
+Payton
+II,
+Gary
+Questionable
+Injury/Illness
+-
+Left
+Ankle
+Sprain
+Porzingis,
+Kristaps
+Out
+Not
+With
+Team</pre>
 ## Strukturierte Spielerstatus-Daten
 
 [Spielerstatus-Bericht](players_latest.md) | [Datensaetze](players_latest.json)

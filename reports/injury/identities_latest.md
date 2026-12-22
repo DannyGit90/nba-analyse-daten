@@ -1,11 +1,11 @@
 # Spieler-ID-Zuordnungen
 
-Verarbeitungszeit UTC: 2026-12-21T23:01:46.319158+00:00
+Verarbeitungszeit UTC: 2026-12-22T02:51:32.872913+00:00
 Ausfuehrung erfolgreich: True
 Datenbankabgleich, keine sportliche Bewertung und keine Wettfreigabe.
 
-Datensaetze: 130; zugeordnet: 120; offen: 10
-Ungeklaerte Quellabschnitte: 1; nicht eingereicht: 2
+Datensaetze: 149; zugeordnet: 137; offen: 12
+Ungeklaerte Quellabschnitte: 1; nicht eingereicht: 0
 [Quellen und Abgleichdetails](identities_latest.json) | [Spielerstatus](players_latest.md)
 
 | Spieltag ET / Partie / Team | Namenskandidat | Datenbankname | Spieler-ID (DB) | Abgleichstatus | Kaderdatum |
@@ -69,6 +69,7 @@ Ungeklaerte Quellabschnitte: 1; nicht eingereicht: 2
 | 2026-12-21 MEM NOP MEM | Jackson, GG | GG Jackson | 1641713 | unique_exact_name_and_prior_team_reference | 2026-12-20 |
 | 2026-12-21 MEM NOP MEM | Jerome, Ty | Ty Jerome | 1629660 | unique_exact_name_and_prior_team_reference | 2026-12-20 |
 | 2026-12-21 MEM NOP MEM | Lopez, Karim | Karim Lopez | - | prior_roster_missing | - |
+| 2026-12-21 MEM NOP MEM | Mashack, Jahmai | Jahmai Mashack | 1642942 | unique_exact_name_and_prior_team_reference | 2026-12-20 |
 | 2026-12-21 MEM NOP MEM | Post, Quinten | Quinten Post | 1642366 | unique_exact_name_and_prior_team_reference | 2026-12-20 |
 | 2026-12-21 MEM NOP MEM | Saunders, Richie | Richie Saunders | 1643563 | unique_exact_name_and_prior_team_reference | 2026-12-20 |
 | 2026-12-21 MEM NOP MEM | Stewart, Isaiah | Isaiah Stewart | 1630191 | unique_exact_name_and_prior_team_reference | 2026-12-20 |
@@ -94,6 +95,7 @@ Ungeklaerte Quellabschnitte: 1; nicht eingereicht: 2
 | 2026-12-21 PHX MIN PHX | Brooks, Dillon | Dillon Brooks | 1628415 | unique_exact_name_and_prior_team_reference | 2026-12-20 |
 | 2026-12-21 PHX MIN PHX | Gillespie, Collin | Collin Gillespie | 1631221 | unique_exact_name_and_prior_team_reference | 2026-12-20 |
 | 2026-12-21 PHX MIN PHX | Peat, Koa | Koa Peat | 1643520 | unique_exact_name_and_prior_team_reference | 2026-12-20 |
+| 2026-12-21 PHX MIN PHX | Timme, Drew | Drew Timme | 1631166 | unique_exact_name_and_prior_team_reference | 2026-12-20 |
 | 2026-12-21 PHX MIN PHX | Williams, Mark | Mark Williams | 1631109 | unique_exact_name_and_prior_team_reference | 2026-12-20 |
 | 2026-12-21 PHX MIN MIN | Beringer, Joan | Joan Beringer | 1642866 | unique_exact_name_and_prior_team_reference | 2026-12-20 |
 | 2026-12-21 PHX MIN MIN | DiVincenzo, Donte | Donte DiVincenzo | 1628978 | unique_exact_name_and_prior_team_reference | 2026-12-20 |
@@ -140,6 +142,23 @@ Ungeklaerte Quellabschnitte: 1; nicht eingereicht: 2
 | 2026-12-22 DET OKC OKC | Wallace, Cason | Cason Wallace | 1641717 | unique_exact_name_and_prior_team_reference | 2026-12-20 |
 | 2026-12-22 DET OKC OKC | Williams, Jalen | Jalen Williams | 1631114 | unique_exact_name_and_prior_team_reference | 2026-12-20 |
 | 2026-12-22 DET OKC OKC | Williams, Jaylin | Jaylin Williams | 1631119 | unique_exact_name_and_prior_team_reference | 2026-12-20 |
+| 2026-12-22 DAL GSW DAL | Biberovic, Tarik | - | - | name_not_found | - |
+| 2026-12-22 DAL GSW DAL | de Larrea, Sergio | Sergio de Larrea | 1643547 | unique_exact_name_and_prior_team_reference | 2026-12-20 |
+| 2026-12-22 DAL GSW DAL | Howard, Jett | Jett Howard | 1641724 | unique_exact_name_and_prior_team_reference | 2026-12-20 |
+| 2026-12-22 DAL GSW DAL | Irving, Kyrie | Kyrie Irving | 202681 | unique_exact_name_and_prior_team_reference | 2026-12-20 |
+| 2026-12-22 DAL GSW DAL | Lawal, Tobi | Tobi Lawal | 1643588 | unique_exact_name_and_prior_team_reference | 2026-12-20 |
+| 2026-12-22 DAL GSW DAL | Lively II, Dereck | Dereck Lively II | 1641726 | unique_exact_name_and_prior_team_reference | 2026-12-20 |
+| 2026-12-22 DAL GSW DAL | Marshall, Naji | Naji Marshall | 1630230 | unique_exact_name_and_prior_team_reference | 2026-12-20 |
+| 2026-12-22 DAL GSW DAL | Martin, Caleb | Caleb Martin | 1628997 | unique_exact_name_and_prior_team_reference | 2026-12-20 |
+| 2026-12-22 DAL GSW DAL | Washington, P.J. | P.J. Washington | 1629023 | unique_exact_name_and_prior_team_reference | 2026-12-20 |
+| 2026-12-22 DAL GSW GSW | Butler III, Jimmy | Jimmy Butler III | 202710 | unique_exact_name_and_prior_team_reference | 2026-12-20 |
+| 2026-12-22 DAL GSW GSW | Curry, Stephen | Stephen Curry | 201939 | unique_exact_name_and_prior_team_reference | 2026-12-20 |
+| 2026-12-22 DAL GSW GSW | Green, Draymond | Draymond Green | 203110 | unique_exact_name_and_prior_team_reference | 2026-12-20 |
+| 2026-12-22 DAL GSW GSW | Horford, Al | Al Horford | 201143 | unique_exact_name_and_prior_team_reference | 2026-12-20 |
+| 2026-12-22 DAL GSW GSW | Melton, De&#x27;Anthony | De&#x27;Anthony Melton | 1629001 | unique_exact_name_and_prior_team_reference | 2026-12-20 |
+| 2026-12-22 DAL GSW GSW | Moody, Moses | Moses Moody | 1630541 | unique_exact_name_and_prior_team_reference | 2026-12-20 |
+| 2026-12-22 DAL GSW GSW | Payton II, Gary | Gary Payton II | 1627780 | unique_exact_name_and_prior_team_reference | 2026-12-20 |
+| 2026-12-22 DAL GSW GSW | Porzingis, Kristaps | - | - | name_not_found | - |
 
 Only named source records are matched, not all roster players. Missing source entries do not mean healthy.
 Database matches use the exact policy from 5a and earlier dated team references; not independent identity-registry or historical publication verification.
