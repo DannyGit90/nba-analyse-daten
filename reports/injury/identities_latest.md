@@ -1,11 +1,11 @@
 # Spieler-ID-Zuordnungen
 
-Verarbeitungszeit UTC: 2026-12-23T12:39:05.900928+00:00
+Verarbeitungszeit UTC: 2026-12-23T19:43:51.846272+00:00
 Ausfuehrung erfolgreich: True
 Datenbankabgleich, keine sportliche Bewertung und keine Wettfreigabe.
 
-Datensaetze: 110; zugeordnet: 105; offen: 5
-Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 6
+Datensaetze: 137; zugeordnet: 131; offen: 6
+Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 2
 [Quellen und Abgleichdetails](identities_latest.json) | [Spielerstatus](players_latest.md)
 
 | Spieltag ET / Partie / Team | Namenskandidat | Datenbankname | Spieler-ID (DB) | Abgleichstatus | Kaderdatum |
@@ -17,13 +17,24 @@ Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 6
 | 2026-12-23 CHA ORL ORL | Isaac, Jonathan | Jonathan Isaac | 1628371 | unique_exact_name_and_prior_team_reference | 2026-12-22 |
 | 2026-12-23 CHA ORL ORL | Nelson, Izaiyah | Izaiyah Nelson | 1643593 | unique_exact_name_and_prior_team_reference | 2026-12-22 |
 | 2026-12-23 CHA ORL ORL | Penda, Noah | Noah Penda | 1642869 | unique_exact_name_and_prior_team_reference | 2026-12-22 |
+| 2026-12-23 CHA ORL ORL | Richardson, Jase | Jase Richardson | 1642859 | unique_exact_name_and_prior_team_reference | 2026-12-22 |
 | 2026-12-23 CHA ORL ORL | Wagner, Franz | Franz Wagner | 1630532 | unique_exact_name_and_prior_team_reference | 2026-12-22 |
 | 2026-12-23 CLE WAS CLE | Austin, Zack | Zack Austin | 1643113 | unique_exact_name_and_prior_team_reference | 2026-12-22 |
 | 2026-12-23 CLE WAS CLE | Diop, Khalifa | Khalifa Diop | 1631215 | unique_exact_name_and_prior_team_reference | 2026-12-22 |
+| 2026-12-23 CLE WAS CLE | Omier, Norchad | Norchad Omier | 1641807 | unique_exact_name_and_prior_team_reference | 2026-12-22 |
 | 2026-12-23 CLE WAS CLE | Tomlin, Nae&#x27;Qwan | Nae&#x27;Qwan Tomlin | 1641772 | unique_exact_name_and_prior_team_reference | 2026-12-22 |
 | 2026-12-23 CLE WAS CLE | Tyson, Jaylon | Jaylon Tyson | 1642281 | unique_exact_name_and_prior_team_reference | 2026-12-22 |
 | 2026-12-23 CLE WAS CLE | Udeh Jr., Ernest | Ernest Udeh Jr. | 1643640 | unique_exact_name_and_prior_team_reference | 2026-12-22 |
 | 2026-12-23 CLE WAS CLE | Watson, Peyton | Peyton Watson | 1631212 | unique_exact_name_and_prior_team_reference | 2026-12-22 |
+| 2026-12-23 CLE WAS WAS | Champagnie, Justin | Justin Champagnie | 1630551 | unique_exact_name_and_prior_team_reference | 2026-12-22 |
+| 2026-12-23 CLE WAS WAS | Davis, Anthony | Anthony Davis | 203076 | unique_exact_name_and_prior_team_reference | 2026-12-22 |
+| 2026-12-23 CLE WAS WAS | Vukcevic, Tristan | - | - | name_not_found | - |
+| 2026-12-23 CLE WAS WAS | Watkins, Jamir | Jamir Watkins | 1642364 | unique_exact_name_and_prior_team_reference | 2026-12-22 |
+| 2026-12-23 DET ATL DET | Cunningham, Cade | Cade Cunningham | 1630595 | unique_exact_name_and_prior_team_reference | 2026-12-22 |
+| 2026-12-23 DET ATL DET | Duren, Jalen | Jalen Duren | 1631105 | unique_exact_name_and_prior_team_reference | 2026-12-22 |
+| 2026-12-23 DET ATL DET | Jones, Isaac | Isaac Jones | 1642403 | unique_exact_name_and_prior_team_reference | 2026-12-22 |
+| 2026-12-23 DET ATL DET | Onyenso, Ugonna | Ugonna Onyenso | 1642391 | unique_exact_name_and_prior_team_reference | 2026-12-22 |
+| 2026-12-23 DET ATL DET | Prince, Taurean | Taurean Prince | 1627752 | unique_exact_name_and_prior_team_reference | 2026-12-22 |
 | 2026-12-23 DET ATL ATL | Castro, Rafael | Rafael Castro | 1643572 | unique_exact_name_and_prior_team_reference | 2026-12-22 |
 | 2026-12-23 DET ATL ATL | Gueye, Mouhamed | Mouhamed Gueye | 1631243 | unique_exact_name_and_prior_team_reference | 2026-12-22 |
 | 2026-12-23 DET ATL ATL | Johnson, Jalen | Jalen Johnson | 1630552 | unique_exact_name_and_prior_team_reference | 2026-12-22 |
@@ -33,6 +44,7 @@ Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 6
 | 2026-12-23 DET ATL ATL | Wiggins, Aaron | Aaron Wiggins | 1630598 | unique_exact_name_and_prior_team_reference | 2026-12-22 |
 | 2026-12-23 CHI MIA CHI | Essengue, Noa | - | - | ambiguous_name | - |
 | 2026-12-23 CHI MIA CHI | Smith, Jalen | Jalen Smith | 1630188 | unique_exact_name_and_prior_team_reference | 2026-12-22 |
+| 2026-12-23 CHI MIA CHI | Williams, Patrick | Patrick Williams | 1630172 | unique_exact_name_and_prior_team_reference | 2026-12-22 |
 | 2026-12-23 CHI MIA CHI | Wilson, Caleb | Caleb Wilson | 1643410 | unique_exact_name_and_prior_team_reference | 2026-12-22 |
 | 2026-12-23 CHI MIA MIA | Donaldson, Tre | Tre Donaldson | 1643621 | unique_exact_name_and_prior_team_reference | 2026-12-22 |
 | 2026-12-23 CHI MIA MIA | Goldin, Vladislav | Vladislav Goldin | 1642884 | unique_exact_name_and_prior_team_reference | 2026-12-22 |
@@ -82,12 +94,26 @@ Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 6
 | 2026-12-23 MIN MIL MIL | Jaquez Jr., Jaime | Jaime Jaquez Jr. | 1631170 | unique_exact_name_and_prior_team_reference | 2026-12-22 |
 | 2026-12-23 MIN MIL MIL | LeVert, Caris | Caris LeVert | 1627747 | unique_exact_name_and_prior_team_reference | 2026-12-22 |
 | 2026-12-23 MIN MIL MIL | Turner, Myles | Myles Turner | 1626167 | unique_exact_name_and_prior_team_reference | 2026-12-22 |
+| 2026-12-23 OKC NOP OKC | Caruso, Alex | Alex Caruso | 1627936 | unique_exact_name_and_prior_team_reference | 2026-12-22 |
+| 2026-12-23 OKC NOP OKC | Holmgren, Chet | Chet Holmgren | 1631096 | unique_exact_name_and_prior_team_reference | 2026-12-22 |
+| 2026-12-23 OKC NOP OKC | Mitchell, Ajay | Ajay Mitchell | 1642349 | unique_exact_name_and_prior_team_reference | 2026-12-22 |
+| 2026-12-23 OKC NOP OKC | Sorber, Thomas | Thomas Sorber | 1642850 | unique_exact_name_and_prior_team_reference | 2026-12-22 |
+| 2026-12-23 OKC NOP OKC | Wallace, Cason | Cason Wallace | 1641717 | unique_exact_name_and_prior_team_reference | 2026-12-22 |
+| 2026-12-23 OKC NOP OKC | Williams, Jalen | Jalen Williams | 1631114 | unique_exact_name_and_prior_team_reference | 2026-12-22 |
+| 2026-12-23 OKC NOP OKC | Williams, Jaylin | Jaylin Williams | 1631119 | unique_exact_name_and_prior_team_reference | 2026-12-22 |
 | 2026-12-23 OKC NOP NOP | Dia, Malik | Malik Dia | 1643738 | unique_exact_name_and_prior_team_reference | 2026-12-22 |
 | 2026-12-23 OKC NOP NOP | Johnson, AJ | AJ Johnson | 1642358 | unique_exact_name_and_prior_team_reference | 2026-12-22 |
 | 2026-12-23 OKC NOP NOP | Mathurin, Bennedict | Bennedict Mathurin | 1631097 | unique_exact_name_and_prior_team_reference | 2026-12-22 |
 | 2026-12-23 OKC NOP NOP | Matkovic, Karlo | - | - | name_not_found | - |
 | 2026-12-23 OKC NOP NOP | Pierre Jr., Jaron | Jaron Pierre Jr. | 1643555 | unique_exact_name_and_prior_team_reference | 2026-12-22 |
 | 2026-12-23 OKC NOP NOP | Reese, Julian | Julian Reese | 1642882 | unique_exact_name_and_prior_team_reference | 2026-12-22 |
+| 2026-12-23 OKC NOP NOP | Williamson, Zion | Zion Williamson | 1629627 | unique_exact_name_and_prior_team_reference | 2026-12-22 |
+| 2026-12-23 TOR MEM TOR | Barnes, Scottie | Scottie Barnes | 1630567 | unique_exact_name_and_prior_team_reference | 2026-12-22 |
+| 2026-12-23 TOR MEM TOR | Battle, Jamison | Jamison Battle | 1642419 | unique_exact_name_and_prior_team_reference | 2026-12-22 |
+| 2026-12-23 TOR MEM TOR | Bradley, Jaden | Jaden Bradley | 1643558 | unique_exact_name_and_prior_team_reference | 2026-12-22 |
+| 2026-12-23 TOR MEM TOR | Jackson-Davis, Trayce | Trayce Jackson-Davis | 1631218 | unique_exact_name_and_prior_team_reference | 2026-12-22 |
+| 2026-12-23 TOR MEM TOR | Leonard, Kawhi | Kawhi Leonard | 202695 | unique_exact_name_and_prior_team_reference | 2026-12-22 |
+| 2026-12-23 TOR MEM TOR | Poeltl, Jakob | Jakob Poeltl | 1627751 | unique_exact_name_and_prior_team_reference | 2026-12-22 |
 | 2026-12-23 TOR MEM MEM | Coward, Cedric | Cedric Coward | 1642907 | unique_exact_name_and_prior_team_reference | 2026-12-22 |
 | 2026-12-23 TOR MEM MEM | Jackson, GG | GG Jackson | 1641713 | unique_exact_name_and_prior_team_reference | 2026-12-22 |
 | 2026-12-23 TOR MEM MEM | Jerome, Ty | Ty Jerome | 1629660 | unique_exact_name_and_prior_team_reference | 2026-12-22 |
@@ -99,6 +125,7 @@ Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 6
 | 2026-12-23 IND PHX IND | Haliburton, Tyrese | Tyrese Haliburton | 1630169 | unique_exact_name_and_prior_team_reference | 2026-12-22 |
 | 2026-12-23 IND PHX IND | Jackson, Quenton | Quenton Jackson | 1631245 | unique_exact_name_and_prior_team_reference | 2026-12-22 |
 | 2026-12-23 IND PHX IND | McConnell, T.J. | T.J. McConnell | 204456 | unique_exact_name_and_prior_team_reference | 2026-12-22 |
+| 2026-12-23 IND PHX IND | Oubre Jr., Kelly | Kelly Oubre Jr. | 1626162 | unique_exact_name_and_prior_team_reference | 2026-12-22 |
 | 2026-12-23 IND PHX IND | Sheppard, Ben | Ben Sheppard | 1641767 | unique_exact_name_and_prior_team_reference | 2026-12-22 |
 | 2026-12-23 IND PHX IND | Smith, Braden | Braden Smith | 1643552 | unique_exact_name_and_prior_team_reference | 2026-12-22 |
 | 2026-12-23 IND PHX IND | Zubac, Ivica | Ivica Zubac | 1627826 | unique_exact_name_and_prior_team_reference | 2026-12-22 |
