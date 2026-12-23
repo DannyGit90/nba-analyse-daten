@@ -1,95 +1,12 @@
 # Strukturierte Spielerstatus-Daten
 
-Verarbeitungszeit UTC: 2026-12-23T01:46:10.603868+00:00
+Verarbeitungszeit UTC: 2026-12-23T07:53:11.051223+00:00
 Ausfuehrung erfolgreich: True
 Namenskandidaten ohne verifizierte Spieler-ID. Keine Rollenbewertung oder Wettfreigabe.
 
-Quellenzeit UTC: 2026-12-23T01:45:00+00:00
-Datensaetze: 151; ungeklaerte Abschnitte: 0
+Quellenzeit UTC: 2026-12-23T07:45:00+00:00
+Datensaetze: 110; ungeklaerte Abschnitte: 0
 [Vollstaendige Datensaetze und Originaltext](players_latest.json) | [Quellbericht](latest.json)
-
-## 2026-12-22 TOR WAS TOR
-Quellenstatus: reported_raw; Parser vollstaendig: True
-Offene Parserbefunde: keine
-
-| Namenskandidat | Gemeldeter Status | Quellgrund |
-|---|---|---|
-| Barnes, Scottie | Out | Injury/Illness -Right Knee Strain |
-| Bradley, Jaden | Out | G League -On Assignment |
-| Jackson-Davis, Trayce | Out | Injury/Illness -Left Ankle Sprain |
-| Leonard, Kawhi | Out | Injury/Illness -Left Knee Surgery |
-| Poeltl, Jakob | Out | Injury/Illness -Right Oblique Strain |
-
-## 2026-12-22 TOR WAS WAS
-Quellenstatus: reported_raw; Parser vollstaendig: True
-Offene Parserbefunde: keine
-
-| Namenskandidat | Gemeldeter Status | Quellgrund |
-|---|---|---|
-| Champagnie, Justin | Out | Injury/Illness -Right Foot Surgery |
-| Johnson, Tre | Available | Injury/Illness -Right Knee Contusion / Bone Bruise |
-| Riley, Will | Available | Injury/Illness -Right Toe Soreness |
-| Vukcevic, Tristan | Out | Injury/Illness -Left Hip Impingement |
-| Watkins, Jamir | Out | Injury/Illness -Left ACL Repair / Surgery |
-
-## 2026-12-22 DET OKC DET
-Quellenstatus: reported_raw; Parser vollstaendig: True
-Offene Parserbefunde: keine
-
-| Namenskandidat | Gemeldeter Status | Quellgrund |
-|---|---|---|
-| Collins, John | Available | Injury/Illness -Right Hamstring Tightness / Soreness |
-| Cunningham, Cade | Out | Injury/Illness -Right Knee Tendinopathy |
-| Duren, Jalen | Out | Injury/Illness -Right Hamstring Injury Management |
-| Jones, Isaac | Out | G League -Two-Way |
-| Onyenso, Ugonna | Out | G League -Two-Way |
-| Prince, Taurean | Out | Injury/Illness -Right Knee Arthroscopy |
-
-## 2026-12-22 DET OKC OKC
-Quellenstatus: reported_raw; Parser vollstaendig: True
-Offene Parserbefunde: keine
-
-| Namenskandidat | Gemeldeter Status | Quellgrund |
-|---|---|---|
-| Caruso, Alex | Out | Injury/Illness -Left Ankle Sprain |
-| Holmgren, Chet | Out | Injury/Illness -Right Knee/ Injury Recovery |
-| Mitchell, Ajay | Out | Injury/Illness -Left Torn ACL/ MCL |
-| Sorber, Thomas | Out | Injury/Illness -Right Knee Surgery |
-| Wallace, Cason | Out | Injury/Illness -Left Shoulder Surgery |
-| Williams, Jalen | Out | Injury/Illness -Left Ankle Surgery |
-| Williams, Jaylin | Out | Injury/Illness -Low Back Spasms |
-
-## 2026-12-22 DAL GSW DAL
-Quellenstatus: reported_raw; Parser vollstaendig: True
-Offene Parserbefunde: keine
-
-| Namenskandidat | Gemeldeter Status | Quellgrund |
-|---|---|---|
-| Biberovic, Tarik | Out | Injury/Illness -Right Heel Bursitis |
-| de Larrea, Sergio | Probable | Injury/Illness -Right Knee Sprain |
-| Howard, Jett | Out | Injury/Illness -Right Knee Sprain |
-| Irving, Kyrie | Out | Injury/Illness -Left Knee Injury Management |
-| Lawal, Tobi | Questionable | G League -Two-Way |
-| Lively II, Dereck | Out | Injury/Illness -Right Foot Surgery |
-| Marshall, Naji | Questionable | Injury/Illness -Right Shoulder Stinger |
-| Martin, Caleb | Available | Injury/Illness -Right Thumb Splint |
-| Washington, P.J. | Out | Injury/Illness -Left Fourth Finger Sprain |
-
-## 2026-12-22 DAL GSW GSW
-Quellenstatus: reported_raw; Parser vollstaendig: True
-Offene Parserbefunde: keine
-
-| Namenskandidat | Gemeldeter Status | Quellgrund |
-|---|---|---|
-| Bassey, Charles | Available | Injury/Illness -Illness |
-| Butler III, Jimmy | Out | Injury/Illness -Right ACL Repair / Surgery |
-| Curry, Stephen | Out | Injury/Illness -Right Elbow Injury Management |
-| Green, Draymond | Out | Injury/Illness -Left Abdominal Injury Management |
-| Horford, Al | Out | Injury/Illness -Bilateral Low Back Injury Management |
-| Melton, De&#x27;Anthony | Questionable | Injury/Illness -Left Knee Injury Management |
-| Moody, Moses | Out | Injury/Illness -Left Patellar Tendon Repair / Surgery |
-| Payton II, Gary | Available | Injury/Illness -Left Ankle Sprain |
-| Porzingis, Kristaps | Out | Not With Team |
 
 ## 2026-12-23 CHA ORL CHA
 Quellenstatus: reported_raw; Parser vollstaendig: True
