@@ -1,11 +1,11 @@
 # Spieler-ID-Zuordnungen
 
-Verarbeitungszeit UTC: 2026-12-23T19:43:51.846272+00:00
+Verarbeitungszeit UTC: 2026-12-23T21:20:23.092254+00:00
 Ausfuehrung erfolgreich: True
 Datenbankabgleich, keine sportliche Bewertung und keine Wettfreigabe.
 
-Datensaetze: 137; zugeordnet: 131; offen: 6
-Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 2
+Datensaetze: 154; zugeordnet: 146; offen: 8
+Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 0
 [Quellen und Abgleichdetails](identities_latest.json) | [Spielerstatus](players_latest.md)
 
 | Spieltag ET / Partie / Team | Namenskandidat | Datenbankname | Spieler-ID (DB) | Abgleichstatus | Kaderdatum |
@@ -134,8 +134,18 @@ Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 2
 | 2026-12-23 IND PHX PHX | Gillespie, Collin | Collin Gillespie | 1631221 | unique_exact_name_and_prior_team_reference | 2026-12-22 |
 | 2026-12-23 IND PHX PHX | Peat, Koa | Koa Peat | 1643520 | unique_exact_name_and_prior_team_reference | 2026-12-22 |
 | 2026-12-23 IND PHX PHX | Williams, Mark | Mark Williams | 1631109 | unique_exact_name_and_prior_team_reference | 2026-12-22 |
+| 2026-12-23 DAL SAC DAL | Biberovic, Tarik | - | - | name_not_found | - |
+| 2026-12-23 DAL SAC DAL | Howard, Jett | Jett Howard | 1641724 | unique_exact_name_and_prior_team_reference | 2026-12-22 |
+| 2026-12-23 DAL SAC DAL | Irving, Kyrie | Kyrie Irving | 202681 | unique_exact_name_and_prior_team_reference | 2026-12-22 |
+| 2026-12-23 DAL SAC DAL | Lawal, Tobi | Tobi Lawal | 1643588 | unique_exact_name_and_prior_team_reference | 2026-12-22 |
+| 2026-12-23 DAL SAC DAL | Lively II, Dereck | Dereck Lively II | 1641726 | unique_exact_name_and_prior_team_reference | 2026-12-22 |
+| 2026-12-23 DAL SAC DAL | Marshall, Naji | Naji Marshall | 1630230 | unique_exact_name_and_prior_team_reference | 2026-12-22 |
+| 2026-12-23 DAL SAC DAL | Martin, Caleb | Caleb Martin | 1628997 | unique_exact_name_and_prior_team_reference | 2026-12-22 |
+| 2026-12-23 DAL SAC DAL | Washington, P.J. | P.J. Washington | 1629023 | unique_exact_name_and_prior_team_reference | 2026-12-22 |
 | 2026-12-23 DAL SAC SAC | Black, Leaky | Leaky Black | 1641778 | unique_exact_name_and_prior_team_reference | 2026-12-22 |
+| 2026-12-23 DAL SAC SAC | Mogbo, Jonathan | Jonathan Mogbo | 1642367 | unique_exact_name_and_prior_team_reference | 2026-12-22 |
 | 2026-12-23 DAL SAC SAC | Murray, Keegan | Keegan Murray | 1631099 | unique_exact_name_and_prior_team_reference | 2026-12-22 |
+| 2026-12-23 DAL SAC SAC | Pedulla, Sean | Sean Pedulla | 1642951 | unique_exact_name_and_prior_team_reference | 2026-12-22 |
 | 2026-12-23 DAL SAC SAC | Plowden, Daeqwon | Daeqwon Plowden | 1631342 | unique_exact_name_and_prior_team_reference | 2026-12-22 |
 | 2026-12-23 DAL SAC SAC | Sabonis, Domantas | Domantas Sabonis | 1627734 | unique_exact_name_and_prior_team_reference | 2026-12-22 |
 | 2026-12-23 DAL SAC SAC | Simmons, Ben | Ben Simmons | 1627732 | unique_exact_name_and_prior_team_reference | 2026-12-22 |
@@ -143,6 +153,13 @@ Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 2
 | 2026-12-23 DEN LAL DEN | Whitmore, Cam | Cam Whitmore | 1641715 | unique_exact_name_and_prior_team_reference | 2026-12-22 |
 | 2026-12-23 DEN LAL LAL | Grimes, Quentin | Quentin Grimes | 1629656 | unique_exact_name_and_prior_team_reference | 2026-12-22 |
 | 2026-12-23 DEN LAL LAL | Thiero, Adou | Adou Thiero | 1642876 | unique_exact_name_and_prior_team_reference | 2026-12-22 |
+| 2026-12-23 GSW LAC GSW | Bassey, Charles | Charles Bassey | 1629646 | unique_exact_name_and_prior_team_reference | 2026-12-22 |
+| 2026-12-23 GSW LAC GSW | Butler III, Jimmy | Jimmy Butler III | 202710 | unique_exact_name_and_prior_team_reference | 2026-12-22 |
+| 2026-12-23 GSW LAC GSW | Curry, Stephen | Stephen Curry | 201939 | unique_exact_name_and_prior_team_reference | 2026-12-22 |
+| 2026-12-23 GSW LAC GSW | Green, Draymond | Draymond Green | 203110 | unique_exact_name_and_prior_team_reference | 2026-12-22 |
+| 2026-12-23 GSW LAC GSW | Melton, De&#x27;Anthony | De&#x27;Anthony Melton | 1629001 | unique_exact_name_and_prior_team_reference | 2026-12-22 |
+| 2026-12-23 GSW LAC GSW | Moody, Moses | Moses Moody | 1630541 | unique_exact_name_and_prior_team_reference | 2026-12-22 |
+| 2026-12-23 GSW LAC GSW | Porzingis, Kristaps | - | - | name_not_found | - |
 | 2026-12-23 GSW LAC LAC | Beal, Bradley | Bradley Beal | 203078 | unique_exact_name_and_prior_team_reference | 2026-12-22 |
 | 2026-12-23 GSW LAC LAC | Jackson, Isaiah | Isaiah Jackson | 1630543 | unique_exact_name_and_prior_team_reference | 2026-12-22 |
 | 2026-12-23 GSW LAC LAC | Miller, Jordan | Jordan Miller | 1641757 | unique_exact_name_and_prior_team_reference | 2026-12-22 |

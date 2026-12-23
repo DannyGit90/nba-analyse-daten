@@ -1,11 +1,11 @@
 # Strukturierte Spielerstatus-Daten
 
-Verarbeitungszeit UTC: 2026-12-23T19:43:49.857396+00:00
+Verarbeitungszeit UTC: 2026-12-23T21:20:21.257272+00:00
 Ausfuehrung erfolgreich: True
 Namenskandidaten ohne verifizierte Spieler-ID. Keine Rollenbewertung oder Wettfreigabe.
 
-Quellenzeit UTC: 2026-12-23T19:30:00+00:00
-Datensaetze: 137; ungeklaerte Abschnitte: 0
+Quellenzeit UTC: 2026-12-23T21:15:00+00:00
+Datensaetze: 154; ungeklaerte Abschnitte: 0
 [Vollstaendige Datensaetze und Originaltext](players_latest.json) | [Quellbericht](latest.json)
 
 ## 2026-12-23 CHA ORL CHA
@@ -301,11 +301,19 @@ Offene Parserbefunde: keine
 | Williams, Mark | Out | Injury/Illness -Left Shoulder Surgery |
 
 ## 2026-12-23 DAL SAC DAL
-Quellenstatus: not_submitted; Parser vollstaendig: True
+Quellenstatus: reported_raw; Parser vollstaendig: True
 Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Biberovic, Tarik | Questionable | Injury/Illness -Right Heel Bursitis |
+| Howard, Jett | Out | Injury/Illness -Right Knee Sprain |
+| Irving, Kyrie | Out | Injury/Illness -Left Knee Injury Management |
+| Lawal, Tobi | Out | Injury/Illness -Right Ankle Impingement |
+| Lively II, Dereck | Out | Injury/Illness -Right Foot Surgery |
+| Marshall, Naji | Questionable | Injury/Illness -Right Shoulder Stinger |
+| Martin, Caleb | Available | Injury/Illness -Right Thumb Splint |
+| Washington, P.J. | Out | Injury/Illness -Left Fourth Finger Sprain |
 
 ## 2026-12-23 DAL SAC SAC
 Quellenstatus: reported_raw; Parser vollstaendig: True
@@ -313,10 +321,12 @@ Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
-| Black, Leaky | Doubtful | Injury/Illness -Left Ankle Soreness |
+| Black, Leaky | Out | Injury/Illness -Left Ankle Soreness |
+| Mogbo, Jonathan | Out | G League -Two-Way |
 | Murray, Keegan | Out | Injury/Illness -Left Ankle Injury Management |
-| Plowden, Daeqwon | Questionable | Injury/Illness -Left Shoulder Inflammation / Soreness |
-| Sabonis, Domantas | Questionable | Injury/Illness -Left Thigh Soreness |
+| Pedulla, Sean | Out | G League -Two-Way |
+| Plowden, Daeqwon | Available | - |
+| Sabonis, Domantas | Available | - |
 | Simmons, Ben | Out | Injury/Illness -Right Achilles Tendon Repair / Surgery |
 
 ## 2026-12-23 DEN LAL DEN
@@ -338,11 +348,18 @@ Offene Parserbefunde: keine
 | Thiero, Adou | Questionable | Injury/Illness -Left Orbital Contusion |
 
 ## 2026-12-23 GSW LAC GSW
-Quellenstatus: not_submitted; Parser vollstaendig: True
+Quellenstatus: reported_raw; Parser vollstaendig: True
 Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Bassey, Charles | Probable | Injury/Illness -Illness |
+| Butler III, Jimmy | Out | Injury/Illness -Right ACL Repair / Surgery |
+| Curry, Stephen | Questionable | Injury/Illness -Right Elbow Injury Management |
+| Green, Draymond | Questionable | Injury/Illness -Left Abdominal Injury Management |
+| Melton, De&#x27;Anthony | Out | Injury/Illness -Left Knee Injury Management |
+| Moody, Moses | Out | Injury/Illness -Left Patellar Tendon Repair / Surgery |
+| Porzingis, Kristaps | Out | Not With Team |
 
 ## 2026-12-23 GSW LAC LAC
 Quellenstatus: reported_raw; Parser vollstaendig: True
