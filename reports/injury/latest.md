@@ -1,6 +1,6 @@
 # Automatischer offizieller Personalstand
 
-Pruefzeit UTC: 2026-12-23T21:20:20.220189+00:00
+Pruefzeit UTC: 2026-12-24T01:48:08.444971+00:00
 Erfassung: captured_raw
 Keine Personalkorrektur, Empfehlung oder Wettfreigabe.
 
@@ -8,8 +8,8 @@ Tagesbericht ergaenzt: True
 
 [Letzter gesicherter Stand, nicht als neuer Abruf zu verstehen](last_good.json)
 
-Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-23_04_15PM.pdf
-Berichtszeit UTC: 2026-12-23T21:15:00+00:00
+Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-23_08_45PM.pdf
+Berichtszeit UTC: 2026-12-24T01:45:00+00:00
 
 ## 2026-12-23 CHA@ORL CHA
 Quellenstatus: reported_raw
@@ -149,7 +149,7 @@ Two-
 Way
 Watson,
 Peyton
-Questionable
+Available
 Injury/Illness
 -
 Low
@@ -169,7 +169,7 @@ Foot
 Surgery
 Davis,
 Anthony
-Questionable
+Out
 Injury/Illness
 -
 Mid
@@ -244,7 +244,7 @@ Quellenstatus: reported_raw
 
 <pre>Castro,
 Rafael
-Questionable
+Out
 G
 League
 -
@@ -312,7 +312,7 @@ Quellenstatus: reported_raw
 
 <pre>Essengue,
 Noa
-Doubtful
+Out
 Injury/Illness
 -
 Left
@@ -328,7 +328,7 @@ Calf
 Strain
 Williams,
 Patrick
-Questionable
+Out
 Injury/Illness
 -
 Right
@@ -386,7 +386,7 @@ Quellenstatus: reported_raw
 
 <pre>Eason,
 Tari
-Questionable
+Available
 Injury/Illness
 -
 Right
@@ -395,7 +395,7 @@ Toe
 Inflammation
 Smart,
 Marcus
-Questionable
+Available
 Injury/Illness
 -
 Low
@@ -447,7 +447,7 @@ Back/Sciatica
 Management
 Rupert,
 Rayan
-Probable
+Available
 Personal
 Reasons</pre>
 
@@ -489,7 +489,7 @@ Surgery
 Williams
 III,
 Robert
-Questionable
+Available
 Injury/Illness
 -
 Left
@@ -509,7 +509,7 @@ Quellenstatus: reported_raw
 
 <pre>Carter,
 Devin
-Questionable
+Available
 G
 League
 -
@@ -518,7 +518,7 @@ Way
 Cenac
 Jr.,
 Christopher
-Questionable
+Available
 G
 League
 -
@@ -526,7 +526,7 @@ On
 Assignment
 Mitchell,
 Dillon
-Questionable
+Available
 G
 League
 -
@@ -534,7 +534,7 @@ Two-
 Way
 Queta,
 Neemias
-Probable
+Available
 Injury/Illness
 -
 Right
@@ -652,7 +652,7 @@ Quellenstatus: reported_raw
 
 <pre>Brunson,
 Jalen
-Questionable
+Available
 Injury/Illness
 -
 Left
@@ -731,7 +731,7 @@ On
 Assignment
 Hyland,
 Bones
-Questionable
+Available
 Injury/Illness
 -
 Right
@@ -755,7 +755,7 @@ Quellenstatus: reported_raw
 
 <pre>Ament,
 Nate
-Questionable
+Out
 Injury/Illness
 -
 Lumbar
@@ -930,7 +930,7 @@ Knee
 Strain
 Battle,
 Jamison
-Questionable
+Out
 Injury/Illness
 -
 Left
@@ -963,7 +963,7 @@ Knee
 Surgery
 Poeltl,
 Jakob
-Questionable
+Out
 Injury/Illness
 -
 Right
@@ -975,7 +975,7 @@ Quellenstatus: reported_raw
 
 <pre>Coward,
 Cedric
-Questionable
+Available
 Injury/Illness
 -
 Neck
@@ -1005,6 +1005,14 @@ Injury/Illness
 Right
 Hamstring
 Strain
+Mashack,
+Jahmai
+Out
+G
+League
+-
+Two-
+Way
 Post,
 Quinten
 Out
@@ -1023,7 +1031,7 @@ Knee
 Surgery
 Wells,
 Jaylen
-Questionable
+Available
 Injury/Illness
 -
 Neck
@@ -1034,7 +1042,7 @@ Quellenstatus: reported_raw
 
 <pre>Furphy,
 Johnny
-Questionable
+Available
 Injury/Illness
 -
 Left
@@ -1049,6 +1057,9 @@ Injury/Illness
 Left
 Hamstring
 Strain
+
+
+
 Jackson,
 Quenton
 Out
@@ -1060,12 +1071,9 @@ Metatarsal
 Fracture
 (Jones
 Fracture)
-
-
-
 McConnell,
 T.J.
-Questionable
+Available
 Injury/Illness
 -
 Left
@@ -1075,7 +1083,7 @@ Management
 Oubre
 Jr.,
 Kelly
-Questionable
+Available
 Injury/Illness
 -
 Illness
@@ -1089,13 +1097,15 @@ Meniscus
 Tear
 Smith,
 Braden
-Questionable
-Injury/Illness
+Out
+G
+League
 -
-Illness
+Two-
+Way
 Zubac,
 Ivica
-Questionable
+Available
 Injury/Illness
 -
 Left
@@ -1107,7 +1117,7 @@ Quellenstatus: reported_raw
 
 <pre>Bridges,
 Miles
-Questionable
+Available
 Injury/Illness
 -
 Left
@@ -1124,7 +1134,7 @@ Tendon
 Strain
 Gillespie,
 Collin
-Questionable
+Out
 Injury/Illness
 -
 Right
@@ -1139,6 +1149,14 @@ Left
 Ankle
 Boney
 Edema
+Timme,
+Drew
+Out
+G
+League
+-
+Two-
+Way
 Williams,
 Mark
 Out
@@ -1184,6 +1202,9 @@ Injury/Illness
 Right
 Ankle
 Impingement
+
+
+
 Lively
 II,
 Dereck
@@ -1201,9 +1222,6 @@ Injury/Illness
 Right
 Shoulder
 Stinger
-
-
-
 Martin,
 Caleb
 Available
@@ -1311,7 +1329,7 @@ Finger
 Splint
 Thiero,
 Adou
-Questionable
+Available
 Injury/Illness
 -
 Left
@@ -1338,6 +1356,9 @@ ACL
 Repair
 /
 Surgery
+
+
+
 Curry,
 Stephen
 Questionable
@@ -1347,9 +1368,6 @@ Right
 Elbow
 Injury
 Management
-
-
-
 Green,
 Draymond
 Questionable
