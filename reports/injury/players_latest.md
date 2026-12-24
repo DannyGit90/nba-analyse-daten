@@ -1,26 +1,28 @@
 # Strukturierte Spielerstatus-Daten
 
-Verarbeitungszeit UTC: 2026-12-24T19:40:49.092919+00:00
+Verarbeitungszeit UTC: 2026-12-24T21:18:37.280716+00:00
 Ausfuehrung erfolgreich: True
 Namenskandidaten ohne verifizierte Spieler-ID. Keine Rollenbewertung oder Wettfreigabe.
 
-Quellenzeit UTC: 2026-12-24T19:30:00+00:00
-Datensaetze: 0; ungeklaerte Abschnitte: 0
+Quellenzeit UTC: 2026-12-24T21:15:00+00:00
+Datensaetze: 5; ungeklaerte Abschnitte: 0
 [Vollstaendige Datensaetze und Originaltext](players_latest.json) | [Quellbericht](latest.json)
 
 ## 2026-12-25 MIA BOS MIA
-Quellenstatus: not_submitted; Parser vollstaendig: True
+Quellenstatus: reported_raw; Parser vollstaendig: True
 Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Wiggins, Andrew | Available | Injury/Illness -Low Back Spasms |
 
 ## 2026-12-25 MIA BOS BOS
-Quellenstatus: not_submitted; Parser vollstaendig: True
+Quellenstatus: reported_raw; Parser vollstaendig: True
 Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Williams, Amari | Out | Injury/Illness -Wisdom Teeth Extraction |
 
 ## 2026-12-25 PHI LAL PHI
 Quellenstatus: not_submitted; Parser vollstaendig: True
@@ -65,11 +67,14 @@ Offene Parserbefunde: keine
 |---|---|---|
 
 ## 2026-12-25 SAS NYK SAS
-Quellenstatus: not_submitted; Parser vollstaendig: True
+Quellenstatus: reported_raw; Parser vollstaendig: True
 Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Fox, De&#x27;Aaron | Out | Injury/Illness -Right Hamstring Strain |
+| Johnson, Keldon | Out | Injury/Illness -Right Hamstring Strain |
+| Quaintance, Jayden | Out | Injury/Illness -Right Knee Surgery |
 
 ## 2026-12-25 SAS NYK NYK
 Quellenstatus: not_submitted; Parser vollstaendig: True

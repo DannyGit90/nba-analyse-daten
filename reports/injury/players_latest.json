@@ -1,21 +1,36 @@
 {
   "schema": "personnel-records-v1",
-  "generated_at_utc": "2026-12-24T19:40:49.092919+00:00",
+  "generated_at_utc": "2026-12-24T21:18:37.280716+00:00",
   "execution_ok": true,
-  "source": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-24_02_30PM.pdf",
-  "source_checked_at_utc": "2026-12-24T19:40:48.522965+00:00",
-  "source_published_at_utc": "2026-12-24T19:30:00+00:00",
-  "source_retrieved_at_utc": "2026-12-24T19:40:48.522965+00:00",
-  "source_pdf_sha256": "19f2b13d90ea44596cb01161c1be93ed5baa152d868813215c8459ed87fd31c0",
+  "source": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-24_04_15PM.pdf",
+  "source_checked_at_utc": "2026-12-24T21:18:36.293045+00:00",
+  "source_published_at_utc": "2026-12-24T21:15:00+00:00",
+  "source_retrieved_at_utc": "2026-12-24T21:18:36.293045+00:00",
+  "source_pdf_sha256": "dbbfb2841a52b8276dee1157a275d8db771e586e48d1213b24d04a20530d286a",
   "sections": [
     {
       "game_date_et": "2026-12-25",
       "away": "MIA",
       "home": "BOS",
       "team": "MIA",
-      "status": "not_submitted",
-      "raw_text": "NOT YET SUBMITTED",
-      "players": [],
+      "status": "reported_raw",
+      "raw_text": "Wiggins,\nAndrew\nAvailable\nInjury/Illness\n-\nLow\nBack\nSpasms",
+      "players": [
+        {
+          "name_candidate": "Wiggins, Andrew",
+          "status": "Available",
+          "status_raw": "Available",
+          "reason_text": "Injury/Illness -Low Back Spasms",
+          "source_line_start": 1,
+          "source_status_line": 3,
+          "source_line_end": 8,
+          "raw_name_text": "Wiggins,\nAndrew",
+          "raw_reason_text": "Injury/Illness\n-\nLow\nBack\nSpasms",
+          "player_id": null,
+          "identity_verified": false,
+          "usable_for_identity_lookup": true
+        }
+      ],
       "errors": [],
       "parsing_complete": true,
       "player_level_assessment_complete": false
@@ -25,9 +40,24 @@
       "away": "MIA",
       "home": "BOS",
       "team": "BOS",
-      "status": "not_submitted",
-      "raw_text": "NOT YET SUBMITTED",
-      "players": [],
+      "status": "reported_raw",
+      "raw_text": "Williams,\nAmari\nOut\nInjury/Illness\n-\nWisdom\nTeeth\nExtraction",
+      "players": [
+        {
+          "name_candidate": "Williams, Amari",
+          "status": "Out",
+          "status_raw": "Out",
+          "reason_text": "Injury/Illness -Wisdom Teeth Extraction",
+          "source_line_start": 1,
+          "source_status_line": 3,
+          "source_line_end": 8,
+          "raw_name_text": "Williams,\nAmari",
+          "raw_reason_text": "Injury/Illness\n-\nWisdom\nTeeth\nExtraction",
+          "player_id": null,
+          "identity_verified": false,
+          "usable_for_identity_lookup": true
+        }
+      ],
       "errors": [],
       "parsing_complete": true,
       "player_level_assessment_complete": false
@@ -109,9 +139,52 @@
       "away": "SAS",
       "home": "NYK",
       "team": "SAS",
-      "status": "not_submitted",
-      "raw_text": "NOT YET SUBMITTED",
-      "players": [],
+      "status": "reported_raw",
+      "raw_text": "Fox,\nDe'Aaron\nOut\nInjury/Illness\n-\nRight\nHamstring\nStrain\nJohnson,\nKeldon\nOut\nInjury/Illness\n-\nRight\nHamstring\nStrain\nQuaintance,\nJayden\nOut\nInjury/Illness\n-\nRight\nKnee\nSurgery",
+      "players": [
+        {
+          "name_candidate": "Fox, De'Aaron",
+          "status": "Out",
+          "status_raw": "Out",
+          "reason_text": "Injury/Illness -Right Hamstring Strain",
+          "source_line_start": 1,
+          "source_status_line": 3,
+          "source_line_end": 8,
+          "raw_name_text": "Fox,\nDe'Aaron",
+          "raw_reason_text": "Injury/Illness\n-\nRight\nHamstring\nStrain",
+          "player_id": null,
+          "identity_verified": false,
+          "usable_for_identity_lookup": true
+        },
+        {
+          "name_candidate": "Johnson, Keldon",
+          "status": "Out",
+          "status_raw": "Out",
+          "reason_text": "Injury/Illness -Right Hamstring Strain",
+          "source_line_start": 9,
+          "source_status_line": 11,
+          "source_line_end": 16,
+          "raw_name_text": "Johnson,\nKeldon",
+          "raw_reason_text": "Injury/Illness\n-\nRight\nHamstring\nStrain",
+          "player_id": null,
+          "identity_verified": false,
+          "usable_for_identity_lookup": true
+        },
+        {
+          "name_candidate": "Quaintance, Jayden",
+          "status": "Out",
+          "status_raw": "Out",
+          "reason_text": "Injury/Illness -Right Knee Surgery",
+          "source_line_start": 17,
+          "source_status_line": 19,
+          "source_line_end": 24,
+          "raw_name_text": "Quaintance,\nJayden",
+          "raw_reason_text": "Injury/Illness\n-\nRight\nKnee\nSurgery",
+          "player_id": null,
+          "identity_verified": false,
+          "usable_for_identity_lookup": true
+        }
+      ],
       "errors": [],
       "parsing_complete": true,
       "player_level_assessment_complete": false
@@ -130,9 +203,9 @@
     }
   ],
   "section_count": 10,
-  "player_record_count": 0,
+  "player_record_count": 5,
   "unresolved_section_count": 0,
-  "not_submitted_section_count": 10,
+  "not_submitted_section_count": 7,
   "parsing_complete": true,
   "identity_resolution_complete": false,
   "player_level_assessment_complete": false,
@@ -142,6 +215,6 @@
     "Parsing completeness is not roster coverage, verified identity, personal impact assessment or recommendation.",
     "Only statuses explicitly present in the official source are represented. An omitted player is not inferred healthy."
   ],
-  "source_snapshot_sha256": "b77e23bc32a1b171b72474c3d6c3684d8278dd3515d21ff4d3d30c873b21963f",
+  "source_snapshot_sha256": "60823a1f30324b5c7aaeeaa5cf60e18b7f7a33c0ce7972e554e1cdbac9586500",
   "raw_report_linked": true
 }

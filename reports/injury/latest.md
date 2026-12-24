@@ -1,6 +1,6 @@
 # Automatischer offizieller Personalstand
 
-Pruefzeit UTC: 2026-12-24T19:40:48.522965+00:00
+Pruefzeit UTC: 2026-12-24T21:18:36.293045+00:00
 Erfassung: captured_raw
 Keine Personalkorrektur, Empfehlung oder Wettfreigabe.
 
@@ -8,18 +8,32 @@ Tagesbericht ergaenzt: True
 
 [Letzter gesicherter Stand, nicht als neuer Abruf zu verstehen](last_good.json)
 
-Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-24_02_30PM.pdf
-Berichtszeit UTC: 2026-12-24T19:30:00+00:00
+Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-24_04_15PM.pdf
+Berichtszeit UTC: 2026-12-24T21:15:00+00:00
 
 ## 2026-12-25 MIA@BOS MIA
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Wiggins,
+Andrew
+Available
+Injury/Illness
+-
+Low
+Back
+Spasms</pre>
 
 ## 2026-12-25 MIA@BOS BOS
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Williams,
+Amari
+Out
+Injury/Illness
+-
+Wisdom
+Teeth
+Extraction</pre>
 
 ## 2026-12-25 PHI@LAL PHI
 Quellenstatus: not_submitted
@@ -52,9 +66,32 @@ Quellenstatus: not_submitted
 <pre>NOT YET SUBMITTED</pre>
 
 ## 2026-12-25 SAS@NYK SAS
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Fox,
+De&#x27;Aaron
+Out
+Injury/Illness
+-
+Right
+Hamstring
+Strain
+Johnson,
+Keldon
+Out
+Injury/Illness
+-
+Right
+Hamstring
+Strain
+Quaintance,
+Jayden
+Out
+Injury/Illness
+-
+Right
+Knee
+Surgery</pre>
 
 ## 2026-12-25 SAS@NYK NYK
 Quellenstatus: not_submitted
