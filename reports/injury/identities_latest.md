@@ -1,10 +1,10 @@
 # Spieler-ID-Zuordnungen
 
-Verarbeitungszeit UTC: 2026-12-25T12:34:58.097427+00:00
+Verarbeitungszeit UTC: 2026-12-25T21:19:50.023256+00:00
 Ausfuehrung erfolgreich: True
 Datenbankabgleich, keine sportliche Bewertung und keine Wettfreigabe.
 
-Datensaetze: 37; zugeordnet: 35; offen: 2
+Datensaetze: 38; zugeordnet: 36; offen: 2
 Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 16
 [Quellen und Abgleichdetails](identities_latest.json) | [Spielerstatus](players_latest.md)
 
@@ -33,6 +33,7 @@ Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 16
 | 2026-12-25 OKC MIN MIN | Shannon Jr, Terrence | Terrence Shannon Jr | 1630545 | unique_exact_name_and_prior_team_reference | 2026-12-24 |
 | 2026-12-25 DEN GSW DEN | Brazile, Trevon | Trevon Brazile | 1642350 | unique_exact_name_and_prior_team_reference | 2026-12-24 |
 | 2026-12-25 DEN GSW DEN | DeRozan, DeMar | DeMar DeRozan | 201942 | unique_exact_name_and_prior_team_reference | 2026-12-24 |
+| 2026-12-25 DEN GSW DEN | Hachimura, Rui | Rui Hachimura | 1629060 | unique_exact_name_and_prior_team_reference | 2026-12-24 |
 | 2026-12-25 DEN GSW DEN | Jones, Spencer | Spencer Jones | 1642461 | unique_exact_name_and_prior_team_reference | 2026-12-24 |
 | 2026-12-25 DEN GSW GSW | Butler III, Jimmy | Jimmy Butler III | 202710 | unique_exact_name_and_prior_team_reference | 2026-12-24 |
 | 2026-12-25 DEN GSW GSW | Curry, Stephen | Stephen Curry | 201939 | unique_exact_name_and_prior_team_reference | 2026-12-24 |

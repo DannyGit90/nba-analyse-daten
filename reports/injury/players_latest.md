@@ -1,11 +1,11 @@
 # Strukturierte Spielerstatus-Daten
 
-Verarbeitungszeit UTC: 2026-12-25T12:34:55.815206+00:00
+Verarbeitungszeit UTC: 2026-12-25T21:19:48.152362+00:00
 Ausfuehrung erfolgreich: True
 Namenskandidaten ohne verifizierte Spieler-ID. Keine Rollenbewertung oder Wettfreigabe.
 
-Quellenzeit UTC: 2026-12-25T12:30:00+00:00
-Datensaetze: 37; ungeklaerte Abschnitte: 0
+Quellenzeit UTC: 2026-12-25T21:15:00+00:00
+Datensaetze: 38; ungeklaerte Abschnitte: 0
 [Vollstaendige Datensaetze und Originaltext](players_latest.json) | [Quellbericht](latest.json)
 
 ## 2026-12-25 MIA BOS MIA
@@ -30,10 +30,10 @@ Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
-| Bona, Adem | Probable | Injury/Illness -Right Hamstring Tightness / Soreness |
+| Bona, Adem | Available | Injury/Illness -Right Hamstring Tightness / Soreness |
 | Embiid, Joel | Out | Injury/Illness -Left Ankle Sprain/Bone Bruise |
 | Hukporti, Ariel | Out | Injury/Illness -Right Achilles Tendon Rupture / Tear |
-| James, LeBron | Probable | Injury/Illness -Low Back/Sciatica Management |
+| James, LeBron | Available | Injury/Illness -Low Back/Sciatica Management |
 
 ## 2026-12-25 PHI LAL LAL
 Quellenstatus: reported_raw; Parser vollstaendig: True
@@ -68,7 +68,7 @@ Offene Parserbefunde: keine
 | DiVincenzo, Donte | Questionable | Injury/Illness -Right Achilles Tendon Repair / Surgery |
 | Edwards, Anthony | Out | Injury/Illness -Right Knee Arthroscopy |
 | Hyland, Bones | Out | Injury/Illness -Right Ankle Sprain |
-| Kuminga, Jonathan | Questionable | Injury/Illness -Right Foot / Heel Injury Management |
+| Kuminga, Jonathan | Out | Injury/Illness -Right Foot / Heel Injury Management |
 | Shannon Jr, Terrence | Out | Injury/Illness -Left Wrist Contusion |
 
 ## 2026-12-25 DEN GSW DEN
@@ -79,6 +79,7 @@ Offene Parserbefunde: keine
 |---|---|---|
 | Brazile, Trevon | Out | Injury/Illness -Right Thumb Sprain |
 | DeRozan, DeMar | Out | Personal Reasons |
+| Hachimura, Rui | Out | Injury/Illness -Illness |
 | Jones, Spencer | Out | Injury/Illness -Left Thumb Sprain |
 
 ## 2026-12-25 DEN GSW GSW
@@ -110,7 +111,7 @@ Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
-| Clarkson, Jordan | Questionable | Injury/Illness -Right Plantar Fasciitis |
+| Clarkson, Jordan | Available | Injury/Illness -Right Plantar Fasciitis |
 | Diawara, Mohamed | Out | Injury/Illness -Left Calf Strain |
 | McBride, Miles | Out | Injury/Illness -Left Athletic Pubalgia |
 | Shamet, Landry | Out | Injury/Illness -Right Calf Strain |

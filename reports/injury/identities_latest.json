@@ -1,6 +1,6 @@
 {
   "schema": "personnel-identities-v1",
-  "generated_at_utc": "2026-12-25T12:34:58.097427+00:00",
+  "generated_at_utc": "2026-12-25T21:19:50.023256+00:00",
   "execution_ok": true,
   "database_source": "https://basketball-data.billmill.org/nba/nba.duckdb",
   "database_read_only": true,
@@ -10,9 +10,9 @@
     {
       "season": 2027,
       "cutoff_exclusive": "2026-12-25",
-      "player_ids_requested": 35,
-      "rows_read": 35,
-      "rows_sha256": "8a719ce75470169d923371385a098cc3194fe6df06b2f894476dbf0d8bfafc0e"
+      "player_ids_requested": 36,
+      "rows_read": 36,
+      "rows_sha256": "b90a46942fca37e929679dccd49ac1a5df49f95a9ffeecb737a0f0bab84e590c"
     }
   ],
   "records": [
@@ -88,7 +88,7 @@
       "section_index": 2,
       "source_record_index": 0,
       "name_candidate": "Bona, Adem",
-      "status": "Probable",
+      "status": "Available",
       "match": {
         "player_id": "1641737",
         "match_verified": true,
@@ -184,7 +184,7 @@
       "section_index": 2,
       "source_record_index": 3,
       "name_candidate": "James, LeBron",
-      "status": "Probable",
+      "status": "Available",
       "match": {
         "player_id": "2544",
         "match_verified": true,
@@ -633,7 +633,7 @@
       "section_index": 5,
       "source_record_index": 4,
       "name_candidate": "Kuminga, Jonathan",
-      "status": "Questionable",
+      "status": "Out",
       "match": {
         "player_id": "1630228",
         "match_verified": true,
@@ -760,6 +760,38 @@
       "team": "DEN",
       "section_index": 6,
       "source_record_index": 2,
+      "name_candidate": "Hachimura, Rui",
+      "status": "Out",
+      "match": {
+        "player_id": "1629060",
+        "match_verified": true,
+        "match_status": "unique_exact_name_and_prior_team_reference",
+        "lookup_name": "rui hachimura",
+        "database_name": "Rui Hachimura",
+        "name_match_count": 1,
+        "candidate_player_ids": [
+          "1629060"
+        ],
+        "roster_as_of_date": "2026-12-24",
+        "roster_team_id": "1610612743",
+        "roster_cutoff_date_exclusive": "2026-12-25",
+        "normalization_policy": "NFKC; casefold; whitespace; typographic apostrophe/hyphen equivalents; periods removed. No accents, suffixes or name components removed; no fuzzy or nickname matching.",
+        "match_scope": "Supplied complete database catalog and supplied dated team references only.",
+        "reference_provenance_verified": false,
+        "historical_publication_verified": false,
+        "model_input_approved": false,
+        "betting_release": false
+      },
+      "team_mapping_status": "unique",
+      "expected_team_id": "1610612743"
+    },
+    {
+      "game_date_et": "2026-12-25",
+      "away": "DEN",
+      "home": "GSW",
+      "team": "DEN",
+      "section_index": 6,
+      "source_record_index": 3,
       "name_candidate": "Jones, Spencer",
       "status": "Out",
       "match": {
@@ -1079,7 +1111,7 @@
       "section_index": 9,
       "source_record_index": 0,
       "name_candidate": "Clarkson, Jordan",
-      "status": "Questionable",
+      "status": "Available",
       "match": {
         "player_id": "203903",
         "match_verified": true,
@@ -1200,19 +1232,19 @@
       "expected_team_id": "1610612752"
     }
   ],
-  "record_count": 37,
-  "matched_records": 35,
+  "record_count": 38,
+  "matched_records": 36,
   "unmatched_records": 2,
   "all_reported_records_matched": false,
   "match_status_counts": {
-    "unique_exact_name_and_prior_team_reference": 35,
+    "unique_exact_name_and_prior_team_reference": 36,
     "ambiguous_name": 1,
     "name_not_found": 1
   },
   "unresolved_source_sections": 0,
   "not_submitted_source_sections": 16,
-  "source_published_at_utc": "2026-12-25T12:30:00+00:00",
-  "parser_generated_at_utc": "2026-12-25T12:34:55.815206+00:00",
+  "source_published_at_utc": "2026-12-25T21:15:00+00:00",
+  "parser_generated_at_utc": "2026-12-25T21:19:48.152362+00:00",
   "historical_publication_verified": false,
   "player_level_assessment_complete": false,
   "model_input_approved": false,
@@ -1222,10 +1254,10 @@
     "Database matches use the exact policy from 5a and earlier dated team references; not independent identity-registry or historical publication verification.",
     "Resource limits reject the lookup instead of silently omitting records. No probabilities, injury weights or recommendations."
   ],
-  "source": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_07_30AM.pdf",
-  "source_pdf_sha256": "a575499b5349c532bf6bca0e3939cb3218449b3683395ef703c041c0913de07a",
-  "source_checked_at_utc": "2026-12-25T12:34:55.240370+00:00",
-  "raw_snapshot_sha256": "658f15a35af4543c7c723325779b7f299865ab57ef88a4b8a402343f6bbc3be4",
-  "player_snapshot_sha256": "dd89d0316e8519cef4f60c615ca6f25e10b7217ff9d1eb26f80e53b6b4cf3ed1",
+  "source": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_04_15PM.pdf",
+  "source_pdf_sha256": "b566a3e6c2eb021a44124a6cfcc86be54128336326081a2bc84d83fa20975515",
+  "source_checked_at_utc": "2026-12-25T21:19:47.096318+00:00",
+  "raw_snapshot_sha256": "0daeec7b7a49f9270058398a2e113028a66e900a877b0ff29973c565975baf3a",
+  "player_snapshot_sha256": "27bb89dbc355b4091fb62495493f866d704479ee03635628553538ea4aff565a",
   "player_report_linked": true
 }
