@@ -1,6 +1,6 @@
 # Automatischer offizieller Personalstand
 
-Pruefzeit UTC: 2026-12-24T21:18:36.293045+00:00
+Pruefzeit UTC: 2026-12-25T01:24:44.689811+00:00
 Erfassung: captured_raw
 Keine Personalkorrektur, Empfehlung oder Wettfreigabe.
 
@@ -8,8 +8,8 @@ Tagesbericht ergaenzt: True
 
 [Letzter gesicherter Stand, nicht als neuer Abruf zu verstehen](last_good.json)
 
-Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-24_04_15PM.pdf
-Berichtszeit UTC: 2026-12-24T21:15:00+00:00
+Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-24_08_15PM.pdf
+Berichtszeit UTC: 2026-12-25T01:15:00+00:00
 
 ## 2026-12-25 MIA@BOS MIA
 Quellenstatus: reported_raw
@@ -36,34 +36,275 @@ Teeth
 Extraction</pre>
 
 ## 2026-12-25 PHI@LAL PHI
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Bona,
+Adem
+Probable
+Injury/Illness
+-
+Right
+Hamstring
+Tightness
+/
+Soreness
+Embiid,
+Joel
+Out
+Injury/Illness
+-
+Left
+Ankle
+Sprain/Bone
+Bruise
+Hukporti,
+Ariel
+Out
+Injury/Illness
+-
+Right
+Achilles
+Tendon
+Rupture
+/
+Tear
+James,
+LeBron
+Probable
+Injury/Illness
+-
+Low
+Back/Sciatica
+Management</pre>
 
 ## 2026-12-25 PHI@LAL LAL
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Doncic,
+Luka
+Out
+Injury/Illness
+-
+Right
+Quadriceps
+Contusion
+Grimes,
+Quentin
+Available
+Injury/Illness
+-
+Right
+Finger
+Splint
+Thiero,
+Adou
+Available
+Injury/Illness
+-
+Face
+Mask</pre>
 
 ## 2026-12-25 OKC@MIN OKC
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Holmgren,
+Chet
+Out
+Injury/Illness
+-
+Right
+Knee/
+Injury
+Recovery
+Mitchell,
+Ajay
+Out
+Injury/Illness
+-
+Left
+Knee/
+Torn
+ACL-
+MCL
+Sorber,
+Thomas
+Out
+Injury/Illness
+-
+Right
+Knee
+Surgery
+
+
+
+Wallace,
+Cason
+Out
+Injury/Illness
+-
+Left
+Shoulder
+Surgery
+Williams,
+Jalen
+Out
+Injury/Illness
+-
+Left
+Ankle
+Surgery
+Williams,
+Jaylin
+Out
+Injury/Illness
+-
+Illness</pre>
 
 ## 2026-12-25 OKC@MIN MIN
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Beringer,
+Joan
+Out
+Injury/Illness
+-
+Left
+Knee
+Sprain
+DiVincenzo,
+Donte
+Questionable
+Injury/Illness
+-
+Right
+Achilles
+Tendon
+Repair
+/
+Surgery
+Edwards,
+Anthony
+Out
+Injury/Illness
+-
+Right
+Knee
+Arthroscopy
+Hyland,
+Bones
+Out
+Injury/Illness
+-
+Right
+Ankle
+Sprain
+Kuminga,
+Jonathan
+Questionable
+Injury/Illness
+-
+Right
+Foot
+/
+Heel
+Injury
+Management
+Shannon
+Jr,
+Terrence
+Out
+Injury/Illness
+-
+Left
+Wrist
+Contusion</pre>
 
 ## 2026-12-25 DEN@GSW DEN
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Brazile,
+Trevon
+Out
+Injury/Illness
+-
+Right
+Thumb
+Sprain
+DeRozan,
+DeMar
+Out
+Personal
+Reasons
+Jones,
+Spencer
+Out
+Injury/Illness
+-
+Left
+Thumb
+Sprain</pre>
 
 ## 2026-12-25 DEN@GSW GSW
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Butler
+III,
+Jimmy
+Out
+Injury/Illness
+-
+Right
+ACL
+Repair
+/
+Surgery
+Curry,
+Stephen
+Questionable
+Injury/Illness
+-
+Right
+Elbow
+Injury
+Management
+Green,
+Draymond
+Probable
+Injury/Illness
+-
+Left
+Abdominal
+Injury
+Management
+Melton,
+De&#x27;Anthony
+Out
+Injury/Illness
+-
+Left
+Knee
+Injury
+
+
+
+Management
+Moody,
+Moses
+Out
+Injury/Illness
+-
+Left
+Patellar
+Tendon
+Repair
+/
+Surgery
+Porzingis,
+Kristaps
+Out
+Not
+With
+Team</pre>
 
 ## 2026-12-25 SAS@NYK SAS
 Quellenstatus: reported_raw
@@ -94,9 +335,40 @@ Knee
 Surgery</pre>
 
 ## 2026-12-25 SAS@NYK NYK
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Clarkson,
+Jordan
+Questionable
+Injury/Illness
+-
+Right
+Plantar
+Fasciitis
+Diawara,
+Mohamed
+Out
+Injury/Illness
+-
+Left
+Calf
+Strain
+McBride,
+Miles
+Out
+Injury/Illness
+-
+Left
+Athletic
+Pubalgia
+Shamet,
+Landry
+Out
+Injury/Illness
+-
+Right
+Calf
+Strain</pre>
 ## Strukturierte Spielerstatus-Daten
 
 [Spielerstatus-Bericht](players_latest.md) | [Datensaetze](players_latest.json)

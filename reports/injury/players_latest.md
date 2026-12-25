@@ -1,11 +1,11 @@
 # Strukturierte Spielerstatus-Daten
 
-Verarbeitungszeit UTC: 2026-12-24T21:18:37.280716+00:00
+Verarbeitungszeit UTC: 2026-12-25T01:24:45.240382+00:00
 Ausfuehrung erfolgreich: True
 Namenskandidaten ohne verifizierte Spieler-ID. Keine Rollenbewertung oder Wettfreigabe.
 
-Quellenzeit UTC: 2026-12-24T21:15:00+00:00
-Datensaetze: 5; ungeklaerte Abschnitte: 0
+Quellenzeit UTC: 2026-12-25T01:15:00+00:00
+Datensaetze: 37; ungeklaerte Abschnitte: 0
 [Vollstaendige Datensaetze und Originaltext](players_latest.json) | [Quellbericht](latest.json)
 
 ## 2026-12-25 MIA BOS MIA
@@ -25,46 +25,74 @@ Offene Parserbefunde: keine
 | Williams, Amari | Out | Injury/Illness -Wisdom Teeth Extraction |
 
 ## 2026-12-25 PHI LAL PHI
-Quellenstatus: not_submitted; Parser vollstaendig: True
+Quellenstatus: reported_raw; Parser vollstaendig: True
 Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Bona, Adem | Probable | Injury/Illness -Right Hamstring Tightness / Soreness |
+| Embiid, Joel | Out | Injury/Illness -Left Ankle Sprain/Bone Bruise |
+| Hukporti, Ariel | Out | Injury/Illness -Right Achilles Tendon Rupture / Tear |
+| James, LeBron | Probable | Injury/Illness -Low Back/Sciatica Management |
 
 ## 2026-12-25 PHI LAL LAL
-Quellenstatus: not_submitted; Parser vollstaendig: True
+Quellenstatus: reported_raw; Parser vollstaendig: True
 Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Doncic, Luka | Out | Injury/Illness -Right Quadriceps Contusion |
+| Grimes, Quentin | Available | Injury/Illness -Right Finger Splint |
+| Thiero, Adou | Available | Injury/Illness -Face Mask |
 
 ## 2026-12-25 OKC MIN OKC
-Quellenstatus: not_submitted; Parser vollstaendig: True
+Quellenstatus: reported_raw; Parser vollstaendig: True
 Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Holmgren, Chet | Out | Injury/Illness -Right Knee/ Injury Recovery |
+| Mitchell, Ajay | Out | Injury/Illness -Left Knee/ Torn ACL-MCL |
+| Sorber, Thomas | Out | Injury/Illness -Right Knee Surgery |
+| Wallace, Cason | Out | Injury/Illness -Left Shoulder Surgery |
+| Williams, Jalen | Out | Injury/Illness -Left Ankle Surgery |
+| Williams, Jaylin | Out | Injury/Illness -Illness |
 
 ## 2026-12-25 OKC MIN MIN
-Quellenstatus: not_submitted; Parser vollstaendig: True
+Quellenstatus: reported_raw; Parser vollstaendig: True
 Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Beringer, Joan | Out | Injury/Illness -Left Knee Sprain |
+| DiVincenzo, Donte | Questionable | Injury/Illness -Right Achilles Tendon Repair / Surgery |
+| Edwards, Anthony | Out | Injury/Illness -Right Knee Arthroscopy |
+| Hyland, Bones | Out | Injury/Illness -Right Ankle Sprain |
+| Kuminga, Jonathan | Questionable | Injury/Illness -Right Foot / Heel Injury Management |
+| Shannon Jr, Terrence | Out | Injury/Illness -Left Wrist Contusion |
 
 ## 2026-12-25 DEN GSW DEN
-Quellenstatus: not_submitted; Parser vollstaendig: True
+Quellenstatus: reported_raw; Parser vollstaendig: True
 Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Brazile, Trevon | Out | Injury/Illness -Right Thumb Sprain |
+| DeRozan, DeMar | Out | Personal Reasons |
+| Jones, Spencer | Out | Injury/Illness -Left Thumb Sprain |
 
 ## 2026-12-25 DEN GSW GSW
-Quellenstatus: not_submitted; Parser vollstaendig: True
+Quellenstatus: reported_raw; Parser vollstaendig: True
 Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Butler III, Jimmy | Out | Injury/Illness -Right ACL Repair / Surgery |
+| Curry, Stephen | Questionable | Injury/Illness -Right Elbow Injury Management |
+| Green, Draymond | Probable | Injury/Illness -Left Abdominal Injury Management |
+| Melton, De&#x27;Anthony | Out | Injury/Illness -Left Knee Injury Management |
+| Moody, Moses | Out | Injury/Illness -Left Patellar Tendon Repair / Surgery |
+| Porzingis, Kristaps | Out | Not With Team |
 
 ## 2026-12-25 SAS NYK SAS
 Quellenstatus: reported_raw; Parser vollstaendig: True
@@ -77,11 +105,15 @@ Offene Parserbefunde: keine
 | Quaintance, Jayden | Out | Injury/Illness -Right Knee Surgery |
 
 ## 2026-12-25 SAS NYK NYK
-Quellenstatus: not_submitted; Parser vollstaendig: True
+Quellenstatus: reported_raw; Parser vollstaendig: True
 Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Clarkson, Jordan | Questionable | Injury/Illness -Right Plantar Fasciitis |
+| Diawara, Mohamed | Out | Injury/Illness -Left Calf Strain |
+| McBride, Miles | Out | Injury/Illness -Left Athletic Pubalgia |
+| Shamet, Landry | Out | Injury/Illness -Right Calf Strain |
 ## Spieler-ID-Abgleich
 
 [Zuordnungsbericht](identities_latest.md) | [Abgleichdaten](identities_latest.json)
