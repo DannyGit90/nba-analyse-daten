@@ -1,20 +1,124 @@
 {
-  "generated_at_utc": "2026-12-24T12:45:42.853288+00:00",
+  "generated_at_utc": "2026-12-25T01:42:03.274589+00:00",
   "protocol": "season-prior10-paper-v1",
   "schema": "p65-table-v1",
-  "created_at_utc": "2026-12-24T12:46:14.694153+00:00",
+  "created_at_utc": "2026-12-25T01:42:43.871002+00:00",
   "betting_release": false,
   "recommendation": null,
   "threshold": 0.65,
   "target_ev": 0.03,
   "summary": {
-    "offers_total": 0,
-    "offers_computed": 0,
-    "offers_not_computed": 0,
-    "selections_at_or_above_threshold": 0,
-    "highest_computed_p": null
+    "offers_total": 216,
+    "offers_computed": 212,
+    "offers_not_computed": 4,
+    "selections_at_or_above_threshold": 4,
+    "highest_computed_p": {
+      "p": 0.7558922558922558,
+      "game": "PHI@LAL",
+      "market": "spread",
+      "selection": "LAL +1.5"
+    }
   },
-  "rows": [],
+  "rows": [
+    {
+      "game_id": "0022600012",
+      "start_berlin": "25.12. 23:00",
+      "started": false,
+      "game": "PHI bei LAL",
+      "market": "spread",
+      "selection": "LAL +1.5",
+      "line": 1.5,
+      "p_paper": 0.7558922558922558,
+      "p_consistent": true,
+      "best_odds": 1.9090909090909092,
+      "best_bookmakers": [
+        "theScore Bet"
+      ],
+      "providers": 9,
+      "odds_needed_ev_above_zero": 1.3229398663697105,
+      "odds_needed_ev_target": 1.3626280623608018,
+      "odds_minus_needed": 0.5861510427211987,
+      "ev_at_best_odds": 0.4430670339761249,
+      "price_age_minutes_max": 0.36561106666666665,
+      "price_time_known": false,
+      "rules_verified": false,
+      "integer_line": false
+    },
+    {
+      "game_id": "0022600011",
+      "start_berlin": "25.12. 20:30",
+      "started": false,
+      "game": "MIA bei BOS",
+      "market": "moneyline",
+      "selection": "BOS",
+      "line": null,
+      "p_paper": 0.7247474747474747,
+      "p_consistent": true,
+      "best_odds": 1.4444444444444444,
+      "best_bookmakers": [
+        "Caesars",
+        "Hard Rock Bet",
+        "theScore Bet"
+      ],
+      "providers": 9,
+      "odds_needed_ev_above_zero": 1.3797909407665505,
+      "odds_needed_ev_target": 1.421184668989547,
+      "odds_minus_needed": 0.06465350367789391,
+      "ev_at_best_odds": 0.046857463524130116,
+      "price_age_minutes_max": 0.36561106666666665,
+      "price_time_known": false,
+      "rules_verified": false,
+      "integer_line": false
+    },
+    {
+      "game_id": "0022600012",
+      "start_berlin": "25.12. 23:00",
+      "started": false,
+      "game": "PHI bei LAL",
+      "market": "moneyline",
+      "selection": "LAL",
+      "line": null,
+      "p_paper": 0.7230639730639731,
+      "p_consistent": true,
+      "best_odds": 2.05,
+      "best_bookmakers": [
+        "theScore Bet"
+      ],
+      "providers": 9,
+      "odds_needed_ev_above_zero": 1.3830034924330616,
+      "odds_needed_ev_target": 1.4244935972060535,
+      "odds_minus_needed": 0.6669965075669382,
+      "ev_at_best_odds": 0.4822811447811446,
+      "price_age_minutes_max": 0.36561106666666665,
+      "price_time_known": false,
+      "rules_verified": false,
+      "integer_line": false
+    },
+    {
+      "game_id": "0022600010",
+      "start_berlin": "25.12. 18:00",
+      "started": false,
+      "game": "SAS bei NYK",
+      "market": "moneyline",
+      "selection": "SAS",
+      "line": null,
+      "p_paper": 0.6624579124579124,
+      "p_consistent": true,
+      "best_odds": 1.5,
+      "best_bookmakers": [
+        "FanDuel"
+      ],
+      "providers": 9,
+      "odds_needed_ev_above_zero": 1.5095298602287168,
+      "odds_needed_ev_target": 1.5548157560355782,
+      "odds_minus_needed": -0.009529860228716824,
+      "ev_at_best_odds": -0.0063131313131313815,
+      "price_age_minutes_max": 0.36561106666666665,
+      "price_time_known": false,
+      "rules_verified": false,
+      "integer_line": false
+    }
+  ],
   "notes": [
     "Paper probabilities are uncalibrated experimental values; no recommendation, no release.",
     "Odds needed for EV above zero = 1/p; odds needed for the +3 percent target = 1.03/p.",
