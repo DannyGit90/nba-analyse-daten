@@ -1,6 +1,6 @@
 {
   "schema": "personnel-identities-v1",
-  "generated_at_utc": "2026-12-25T01:43:05.000712+00:00",
+  "generated_at_utc": "2026-12-25T08:08:04.845778+00:00",
   "execution_ok": true,
   "database_source": "https://basketball-data.billmill.org/nba/nba.duckdb",
   "database_read_only": true,
@@ -9,10 +9,10 @@
   "roster_query_proofs": [
     {
       "season": 2027,
-      "cutoff_exclusive": "2026-12-24",
+      "cutoff_exclusive": "2026-12-25",
       "player_ids_requested": 35,
       "rows_read": 35,
-      "rows_sha256": "022ffc98b8e1b9c6055a7780b32d5623c03fc0e9ea5aac3595270e99a30bd1f3"
+      "rows_sha256": "8a719ce75470169d923371385a098cc3194fe6df06b2f894476dbf0d8bfafc0e"
     }
   ],
   "records": [
@@ -35,9 +35,9 @@
         "candidate_player_ids": [
           "203952"
         ],
-        "roster_as_of_date": "2026-12-23",
+        "roster_as_of_date": "2026-12-24",
         "roster_team_id": "1610612748",
-        "roster_cutoff_date_exclusive": "2026-12-24",
+        "roster_cutoff_date_exclusive": "2026-12-25",
         "normalization_policy": "NFKC; casefold; whitespace; typographic apostrophe/hyphen equivalents; periods removed. No accents, suffixes or name components removed; no fuzzy or nickname matching.",
         "match_scope": "Supplied complete database catalog and supplied dated team references only.",
         "reference_provenance_verified": false,
@@ -67,9 +67,9 @@
         "candidate_player_ids": [
           "1642873"
         ],
-        "roster_as_of_date": "2026-12-23",
+        "roster_as_of_date": "2026-12-24",
         "roster_team_id": "1610612738",
-        "roster_cutoff_date_exclusive": "2026-12-24",
+        "roster_cutoff_date_exclusive": "2026-12-25",
         "normalization_policy": "NFKC; casefold; whitespace; typographic apostrophe/hyphen equivalents; periods removed. No accents, suffixes or name components removed; no fuzzy or nickname matching.",
         "match_scope": "Supplied complete database catalog and supplied dated team references only.",
         "reference_provenance_verified": false,
@@ -99,9 +99,9 @@
         "candidate_player_ids": [
           "1641737"
         ],
-        "roster_as_of_date": "2026-12-23",
+        "roster_as_of_date": "2026-12-24",
         "roster_team_id": "1610612755",
-        "roster_cutoff_date_exclusive": "2026-12-24",
+        "roster_cutoff_date_exclusive": "2026-12-25",
         "normalization_policy": "NFKC; casefold; whitespace; typographic apostrophe/hyphen equivalents; periods removed. No accents, suffixes or name components removed; no fuzzy or nickname matching.",
         "match_scope": "Supplied complete database catalog and supplied dated team references only.",
         "reference_provenance_verified": false,
@@ -131,9 +131,9 @@
         "candidate_player_ids": [
           "203954"
         ],
-        "roster_as_of_date": "2026-12-23",
+        "roster_as_of_date": "2026-12-24",
         "roster_team_id": "1610612755",
-        "roster_cutoff_date_exclusive": "2026-12-24",
+        "roster_cutoff_date_exclusive": "2026-12-25",
         "normalization_policy": "NFKC; casefold; whitespace; typographic apostrophe/hyphen equivalents; periods removed. No accents, suffixes or name components removed; no fuzzy or nickname matching.",
         "match_scope": "Supplied complete database catalog and supplied dated team references only.",
         "reference_provenance_verified": false,
@@ -163,9 +163,9 @@
         "candidate_player_ids": [
           "1630574"
         ],
-        "roster_as_of_date": "2026-12-23",
+        "roster_as_of_date": "2026-12-24",
         "roster_team_id": "1610612755",
-        "roster_cutoff_date_exclusive": "2026-12-24",
+        "roster_cutoff_date_exclusive": "2026-12-25",
         "normalization_policy": "NFKC; casefold; whitespace; typographic apostrophe/hyphen equivalents; periods removed. No accents, suffixes or name components removed; no fuzzy or nickname matching.",
         "match_scope": "Supplied complete database catalog and supplied dated team references only.",
         "reference_provenance_verified": false,
@@ -195,9 +195,9 @@
         "candidate_player_ids": [
           "2544"
         ],
-        "roster_as_of_date": "2026-12-23",
+        "roster_as_of_date": "2026-12-24",
         "roster_team_id": "1610612755",
-        "roster_cutoff_date_exclusive": "2026-12-24",
+        "roster_cutoff_date_exclusive": "2026-12-25",
         "normalization_policy": "NFKC; casefold; whitespace; typographic apostrophe/hyphen equivalents; periods removed. No accents, suffixes or name components removed; no fuzzy or nickname matching.",
         "match_scope": "Supplied complete database catalog and supplied dated team references only.",
         "reference_provenance_verified": false,
@@ -230,7 +230,7 @@
         ],
         "roster_as_of_date": null,
         "roster_team_id": null,
-        "roster_cutoff_date_exclusive": "2026-12-24",
+        "roster_cutoff_date_exclusive": "2026-12-25",
         "normalization_policy": "NFKC; casefold; whitespace; typographic apostrophe/hyphen equivalents; periods removed. No accents, suffixes or name components removed; no fuzzy or nickname matching.",
         "match_scope": "Supplied complete database catalog and supplied dated team references only.",
         "reference_provenance_verified": false,
@@ -260,9 +260,9 @@
         "candidate_player_ids": [
           "1629656"
         ],
-        "roster_as_of_date": "2026-12-23",
+        "roster_as_of_date": "2026-12-24",
         "roster_team_id": "1610612747",
-        "roster_cutoff_date_exclusive": "2026-12-24",
+        "roster_cutoff_date_exclusive": "2026-12-25",
         "normalization_policy": "NFKC; casefold; whitespace; typographic apostrophe/hyphen equivalents; periods removed. No accents, suffixes or name components removed; no fuzzy or nickname matching.",
         "match_scope": "Supplied complete database catalog and supplied dated team references only.",
         "reference_provenance_verified": false,
@@ -292,9 +292,9 @@
         "candidate_player_ids": [
           "1642876"
         ],
-        "roster_as_of_date": "2026-12-23",
+        "roster_as_of_date": "2026-12-24",
         "roster_team_id": "1610612747",
-        "roster_cutoff_date_exclusive": "2026-12-24",
+        "roster_cutoff_date_exclusive": "2026-12-25",
         "normalization_policy": "NFKC; casefold; whitespace; typographic apostrophe/hyphen equivalents; periods removed. No accents, suffixes or name components removed; no fuzzy or nickname matching.",
         "match_scope": "Supplied complete database catalog and supplied dated team references only.",
         "reference_provenance_verified": false,
@@ -324,9 +324,9 @@
         "candidate_player_ids": [
           "1631096"
         ],
-        "roster_as_of_date": "2026-12-23",
+        "roster_as_of_date": "2026-12-24",
         "roster_team_id": "1610612760",
-        "roster_cutoff_date_exclusive": "2026-12-24",
+        "roster_cutoff_date_exclusive": "2026-12-25",
         "normalization_policy": "NFKC; casefold; whitespace; typographic apostrophe/hyphen equivalents; periods removed. No accents, suffixes or name components removed; no fuzzy or nickname matching.",
         "match_scope": "Supplied complete database catalog and supplied dated team references only.",
         "reference_provenance_verified": false,
@@ -356,9 +356,9 @@
         "candidate_player_ids": [
           "1642349"
         ],
-        "roster_as_of_date": "2026-12-23",
+        "roster_as_of_date": "2026-12-24",
         "roster_team_id": "1610612760",
-        "roster_cutoff_date_exclusive": "2026-12-24",
+        "roster_cutoff_date_exclusive": "2026-12-25",
         "normalization_policy": "NFKC; casefold; whitespace; typographic apostrophe/hyphen equivalents; periods removed. No accents, suffixes or name components removed; no fuzzy or nickname matching.",
         "match_scope": "Supplied complete database catalog and supplied dated team references only.",
         "reference_provenance_verified": false,
@@ -388,9 +388,9 @@
         "candidate_player_ids": [
           "1642850"
         ],
-        "roster_as_of_date": "2026-12-23",
+        "roster_as_of_date": "2026-12-24",
         "roster_team_id": "1610612760",
-        "roster_cutoff_date_exclusive": "2026-12-24",
+        "roster_cutoff_date_exclusive": "2026-12-25",
         "normalization_policy": "NFKC; casefold; whitespace; typographic apostrophe/hyphen equivalents; periods removed. No accents, suffixes or name components removed; no fuzzy or nickname matching.",
         "match_scope": "Supplied complete database catalog and supplied dated team references only.",
         "reference_provenance_verified": false,
@@ -420,9 +420,9 @@
         "candidate_player_ids": [
           "1641717"
         ],
-        "roster_as_of_date": "2026-12-23",
+        "roster_as_of_date": "2026-12-24",
         "roster_team_id": "1610612760",
-        "roster_cutoff_date_exclusive": "2026-12-24",
+        "roster_cutoff_date_exclusive": "2026-12-25",
         "normalization_policy": "NFKC; casefold; whitespace; typographic apostrophe/hyphen equivalents; periods removed. No accents, suffixes or name components removed; no fuzzy or nickname matching.",
         "match_scope": "Supplied complete database catalog and supplied dated team references only.",
         "reference_provenance_verified": false,
@@ -452,9 +452,9 @@
         "candidate_player_ids": [
           "1631114"
         ],
-        "roster_as_of_date": "2026-12-23",
+        "roster_as_of_date": "2026-12-24",
         "roster_team_id": "1610612760",
-        "roster_cutoff_date_exclusive": "2026-12-24",
+        "roster_cutoff_date_exclusive": "2026-12-25",
         "normalization_policy": "NFKC; casefold; whitespace; typographic apostrophe/hyphen equivalents; periods removed. No accents, suffixes or name components removed; no fuzzy or nickname matching.",
         "match_scope": "Supplied complete database catalog and supplied dated team references only.",
         "reference_provenance_verified": false,
@@ -484,9 +484,9 @@
         "candidate_player_ids": [
           "1631119"
         ],
-        "roster_as_of_date": "2026-12-23",
+        "roster_as_of_date": "2026-12-24",
         "roster_team_id": "1610612760",
-        "roster_cutoff_date_exclusive": "2026-12-24",
+        "roster_cutoff_date_exclusive": "2026-12-25",
         "normalization_policy": "NFKC; casefold; whitespace; typographic apostrophe/hyphen equivalents; periods removed. No accents, suffixes or name components removed; no fuzzy or nickname matching.",
         "match_scope": "Supplied complete database catalog and supplied dated team references only.",
         "reference_provenance_verified": false,
@@ -516,9 +516,9 @@
         "candidate_player_ids": [
           "1642866"
         ],
-        "roster_as_of_date": "2026-12-23",
+        "roster_as_of_date": "2026-12-24",
         "roster_team_id": "1610612750",
-        "roster_cutoff_date_exclusive": "2026-12-24",
+        "roster_cutoff_date_exclusive": "2026-12-25",
         "normalization_policy": "NFKC; casefold; whitespace; typographic apostrophe/hyphen equivalents; periods removed. No accents, suffixes or name components removed; no fuzzy or nickname matching.",
         "match_scope": "Supplied complete database catalog and supplied dated team references only.",
         "reference_provenance_verified": false,
@@ -548,9 +548,9 @@
         "candidate_player_ids": [
           "1628978"
         ],
-        "roster_as_of_date": "2026-12-23",
+        "roster_as_of_date": "2026-12-24",
         "roster_team_id": "1610612750",
-        "roster_cutoff_date_exclusive": "2026-12-24",
+        "roster_cutoff_date_exclusive": "2026-12-25",
         "normalization_policy": "NFKC; casefold; whitespace; typographic apostrophe/hyphen equivalents; periods removed. No accents, suffixes or name components removed; no fuzzy or nickname matching.",
         "match_scope": "Supplied complete database catalog and supplied dated team references only.",
         "reference_provenance_verified": false,
@@ -580,9 +580,9 @@
         "candidate_player_ids": [
           "1630162"
         ],
-        "roster_as_of_date": "2026-12-23",
+        "roster_as_of_date": "2026-12-24",
         "roster_team_id": "1610612750",
-        "roster_cutoff_date_exclusive": "2026-12-24",
+        "roster_cutoff_date_exclusive": "2026-12-25",
         "normalization_policy": "NFKC; casefold; whitespace; typographic apostrophe/hyphen equivalents; periods removed. No accents, suffixes or name components removed; no fuzzy or nickname matching.",
         "match_scope": "Supplied complete database catalog and supplied dated team references only.",
         "reference_provenance_verified": false,
@@ -612,9 +612,9 @@
         "candidate_player_ids": [
           "1630538"
         ],
-        "roster_as_of_date": "2026-12-23",
+        "roster_as_of_date": "2026-12-24",
         "roster_team_id": "1610612750",
-        "roster_cutoff_date_exclusive": "2026-12-24",
+        "roster_cutoff_date_exclusive": "2026-12-25",
         "normalization_policy": "NFKC; casefold; whitespace; typographic apostrophe/hyphen equivalents; periods removed. No accents, suffixes or name components removed; no fuzzy or nickname matching.",
         "match_scope": "Supplied complete database catalog and supplied dated team references only.",
         "reference_provenance_verified": false,
@@ -644,9 +644,9 @@
         "candidate_player_ids": [
           "1630228"
         ],
-        "roster_as_of_date": "2026-12-23",
+        "roster_as_of_date": "2026-12-24",
         "roster_team_id": "1610612750",
-        "roster_cutoff_date_exclusive": "2026-12-24",
+        "roster_cutoff_date_exclusive": "2026-12-25",
         "normalization_policy": "NFKC; casefold; whitespace; typographic apostrophe/hyphen equivalents; periods removed. No accents, suffixes or name components removed; no fuzzy or nickname matching.",
         "match_scope": "Supplied complete database catalog and supplied dated team references only.",
         "reference_provenance_verified": false,
@@ -676,9 +676,9 @@
         "candidate_player_ids": [
           "1630545"
         ],
-        "roster_as_of_date": "2026-12-23",
+        "roster_as_of_date": "2026-12-24",
         "roster_team_id": "1610612750",
-        "roster_cutoff_date_exclusive": "2026-12-24",
+        "roster_cutoff_date_exclusive": "2026-12-25",
         "normalization_policy": "NFKC; casefold; whitespace; typographic apostrophe/hyphen equivalents; periods removed. No accents, suffixes or name components removed; no fuzzy or nickname matching.",
         "match_scope": "Supplied complete database catalog and supplied dated team references only.",
         "reference_provenance_verified": false,
@@ -708,9 +708,9 @@
         "candidate_player_ids": [
           "1642350"
         ],
-        "roster_as_of_date": "2026-12-23",
+        "roster_as_of_date": "2026-12-24",
         "roster_team_id": "1610612743",
-        "roster_cutoff_date_exclusive": "2026-12-24",
+        "roster_cutoff_date_exclusive": "2026-12-25",
         "normalization_policy": "NFKC; casefold; whitespace; typographic apostrophe/hyphen equivalents; periods removed. No accents, suffixes or name components removed; no fuzzy or nickname matching.",
         "match_scope": "Supplied complete database catalog and supplied dated team references only.",
         "reference_provenance_verified": false,
@@ -740,9 +740,9 @@
         "candidate_player_ids": [
           "201942"
         ],
-        "roster_as_of_date": "2026-12-23",
+        "roster_as_of_date": "2026-12-24",
         "roster_team_id": "1610612743",
-        "roster_cutoff_date_exclusive": "2026-12-24",
+        "roster_cutoff_date_exclusive": "2026-12-25",
         "normalization_policy": "NFKC; casefold; whitespace; typographic apostrophe/hyphen equivalents; periods removed. No accents, suffixes or name components removed; no fuzzy or nickname matching.",
         "match_scope": "Supplied complete database catalog and supplied dated team references only.",
         "reference_provenance_verified": false,
@@ -772,9 +772,9 @@
         "candidate_player_ids": [
           "1642461"
         ],
-        "roster_as_of_date": "2026-12-23",
+        "roster_as_of_date": "2026-12-24",
         "roster_team_id": "1610612743",
-        "roster_cutoff_date_exclusive": "2026-12-24",
+        "roster_cutoff_date_exclusive": "2026-12-25",
         "normalization_policy": "NFKC; casefold; whitespace; typographic apostrophe/hyphen equivalents; periods removed. No accents, suffixes or name components removed; no fuzzy or nickname matching.",
         "match_scope": "Supplied complete database catalog and supplied dated team references only.",
         "reference_provenance_verified": false,
@@ -804,9 +804,9 @@
         "candidate_player_ids": [
           "202710"
         ],
-        "roster_as_of_date": "2026-12-23",
+        "roster_as_of_date": "2026-12-24",
         "roster_team_id": "1610612744",
-        "roster_cutoff_date_exclusive": "2026-12-24",
+        "roster_cutoff_date_exclusive": "2026-12-25",
         "normalization_policy": "NFKC; casefold; whitespace; typographic apostrophe/hyphen equivalents; periods removed. No accents, suffixes or name components removed; no fuzzy or nickname matching.",
         "match_scope": "Supplied complete database catalog and supplied dated team references only.",
         "reference_provenance_verified": false,
@@ -836,9 +836,9 @@
         "candidate_player_ids": [
           "201939"
         ],
-        "roster_as_of_date": "2026-12-23",
+        "roster_as_of_date": "2026-12-24",
         "roster_team_id": "1610612744",
-        "roster_cutoff_date_exclusive": "2026-12-24",
+        "roster_cutoff_date_exclusive": "2026-12-25",
         "normalization_policy": "NFKC; casefold; whitespace; typographic apostrophe/hyphen equivalents; periods removed. No accents, suffixes or name components removed; no fuzzy or nickname matching.",
         "match_scope": "Supplied complete database catalog and supplied dated team references only.",
         "reference_provenance_verified": false,
@@ -868,9 +868,9 @@
         "candidate_player_ids": [
           "203110"
         ],
-        "roster_as_of_date": "2026-12-23",
+        "roster_as_of_date": "2026-12-24",
         "roster_team_id": "1610612744",
-        "roster_cutoff_date_exclusive": "2026-12-24",
+        "roster_cutoff_date_exclusive": "2026-12-25",
         "normalization_policy": "NFKC; casefold; whitespace; typographic apostrophe/hyphen equivalents; periods removed. No accents, suffixes or name components removed; no fuzzy or nickname matching.",
         "match_scope": "Supplied complete database catalog and supplied dated team references only.",
         "reference_provenance_verified": false,
@@ -900,9 +900,9 @@
         "candidate_player_ids": [
           "1629001"
         ],
-        "roster_as_of_date": "2026-12-23",
+        "roster_as_of_date": "2026-12-24",
         "roster_team_id": "1610612744",
-        "roster_cutoff_date_exclusive": "2026-12-24",
+        "roster_cutoff_date_exclusive": "2026-12-25",
         "normalization_policy": "NFKC; casefold; whitespace; typographic apostrophe/hyphen equivalents; periods removed. No accents, suffixes or name components removed; no fuzzy or nickname matching.",
         "match_scope": "Supplied complete database catalog and supplied dated team references only.",
         "reference_provenance_verified": false,
@@ -932,9 +932,9 @@
         "candidate_player_ids": [
           "1630541"
         ],
-        "roster_as_of_date": "2026-12-23",
+        "roster_as_of_date": "2026-12-24",
         "roster_team_id": "1610612744",
-        "roster_cutoff_date_exclusive": "2026-12-24",
+        "roster_cutoff_date_exclusive": "2026-12-25",
         "normalization_policy": "NFKC; casefold; whitespace; typographic apostrophe/hyphen equivalents; periods removed. No accents, suffixes or name components removed; no fuzzy or nickname matching.",
         "match_scope": "Supplied complete database catalog and supplied dated team references only.",
         "reference_provenance_verified": false,
@@ -964,7 +964,7 @@
         "candidate_player_ids": [],
         "roster_as_of_date": null,
         "roster_team_id": null,
-        "roster_cutoff_date_exclusive": "2026-12-24",
+        "roster_cutoff_date_exclusive": "2026-12-25",
         "normalization_policy": "NFKC; casefold; whitespace; typographic apostrophe/hyphen equivalents; periods removed. No accents, suffixes or name components removed; no fuzzy or nickname matching.",
         "match_scope": "Supplied complete database catalog and supplied dated team references only.",
         "reference_provenance_verified": false,
@@ -994,9 +994,9 @@
         "candidate_player_ids": [
           "1628368"
         ],
-        "roster_as_of_date": "2026-12-23",
+        "roster_as_of_date": "2026-12-24",
         "roster_team_id": "1610612759",
-        "roster_cutoff_date_exclusive": "2026-12-24",
+        "roster_cutoff_date_exclusive": "2026-12-25",
         "normalization_policy": "NFKC; casefold; whitespace; typographic apostrophe/hyphen equivalents; periods removed. No accents, suffixes or name components removed; no fuzzy or nickname matching.",
         "match_scope": "Supplied complete database catalog and supplied dated team references only.",
         "reference_provenance_verified": false,
@@ -1026,9 +1026,9 @@
         "candidate_player_ids": [
           "1629640"
         ],
-        "roster_as_of_date": "2026-12-23",
+        "roster_as_of_date": "2026-12-24",
         "roster_team_id": "1610612759",
-        "roster_cutoff_date_exclusive": "2026-12-24",
+        "roster_cutoff_date_exclusive": "2026-12-25",
         "normalization_policy": "NFKC; casefold; whitespace; typographic apostrophe/hyphen equivalents; periods removed. No accents, suffixes or name components removed; no fuzzy or nickname matching.",
         "match_scope": "Supplied complete database catalog and supplied dated team references only.",
         "reference_provenance_verified": false,
@@ -1058,9 +1058,9 @@
         "candidate_player_ids": [
           "1643519"
         ],
-        "roster_as_of_date": "2026-12-23",
+        "roster_as_of_date": "2026-12-24",
         "roster_team_id": "1610612759",
-        "roster_cutoff_date_exclusive": "2026-12-24",
+        "roster_cutoff_date_exclusive": "2026-12-25",
         "normalization_policy": "NFKC; casefold; whitespace; typographic apostrophe/hyphen equivalents; periods removed. No accents, suffixes or name components removed; no fuzzy or nickname matching.",
         "match_scope": "Supplied complete database catalog and supplied dated team references only.",
         "reference_provenance_verified": false,
@@ -1090,9 +1090,9 @@
         "candidate_player_ids": [
           "203903"
         ],
-        "roster_as_of_date": "2026-12-23",
+        "roster_as_of_date": "2026-12-24",
         "roster_team_id": "1610612752",
-        "roster_cutoff_date_exclusive": "2026-12-24",
+        "roster_cutoff_date_exclusive": "2026-12-25",
         "normalization_policy": "NFKC; casefold; whitespace; typographic apostrophe/hyphen equivalents; periods removed. No accents, suffixes or name components removed; no fuzzy or nickname matching.",
         "match_scope": "Supplied complete database catalog and supplied dated team references only.",
         "reference_provenance_verified": false,
@@ -1122,9 +1122,9 @@
         "candidate_player_ids": [
           "1642885"
         ],
-        "roster_as_of_date": "2026-12-23",
+        "roster_as_of_date": "2026-12-24",
         "roster_team_id": "1610612752",
-        "roster_cutoff_date_exclusive": "2026-12-24",
+        "roster_cutoff_date_exclusive": "2026-12-25",
         "normalization_policy": "NFKC; casefold; whitespace; typographic apostrophe/hyphen equivalents; periods removed. No accents, suffixes or name components removed; no fuzzy or nickname matching.",
         "match_scope": "Supplied complete database catalog and supplied dated team references only.",
         "reference_provenance_verified": false,
@@ -1154,9 +1154,9 @@
         "candidate_player_ids": [
           "1630540"
         ],
-        "roster_as_of_date": "2026-12-23",
+        "roster_as_of_date": "2026-12-24",
         "roster_team_id": "1610612752",
-        "roster_cutoff_date_exclusive": "2026-12-24",
+        "roster_cutoff_date_exclusive": "2026-12-25",
         "normalization_policy": "NFKC; casefold; whitespace; typographic apostrophe/hyphen equivalents; periods removed. No accents, suffixes or name components removed; no fuzzy or nickname matching.",
         "match_scope": "Supplied complete database catalog and supplied dated team references only.",
         "reference_provenance_verified": false,
@@ -1186,9 +1186,9 @@
         "candidate_player_ids": [
           "1629013"
         ],
-        "roster_as_of_date": "2026-12-23",
+        "roster_as_of_date": "2026-12-24",
         "roster_team_id": "1610612752",
-        "roster_cutoff_date_exclusive": "2026-12-24",
+        "roster_cutoff_date_exclusive": "2026-12-25",
         "normalization_policy": "NFKC; casefold; whitespace; typographic apostrophe/hyphen equivalents; periods removed. No accents, suffixes or name components removed; no fuzzy or nickname matching.",
         "match_scope": "Supplied complete database catalog and supplied dated team references only.",
         "reference_provenance_verified": false,
@@ -1210,9 +1210,9 @@
     "name_not_found": 1
   },
   "unresolved_source_sections": 0,
-  "not_submitted_source_sections": 0,
-  "source_published_at_utc": "2026-12-25T01:30:00+00:00",
-  "parser_generated_at_utc": "2026-12-25T01:43:03.330092+00:00",
+  "not_submitted_source_sections": 16,
+  "source_published_at_utc": "2026-12-25T08:00:00+00:00",
+  "parser_generated_at_utc": "2026-12-25T08:08:03.068462+00:00",
   "historical_publication_verified": false,
   "player_level_assessment_complete": false,
   "model_input_approved": false,
@@ -1222,10 +1222,10 @@
     "Database matches use the exact policy from 5a and earlier dated team references; not independent identity-registry or historical publication verification.",
     "Resource limits reject the lookup instead of silently omitting records. No probabilities, injury weights or recommendations."
   ],
-  "source": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-24_08_30PM.pdf",
-  "source_pdf_sha256": "136a6faf866c8d1bad6cc6447b64290161c85207a2cad8550eca2f9806e6efa4",
-  "source_checked_at_utc": "2026-12-25T01:43:02.678208+00:00",
-  "raw_snapshot_sha256": "1364671bfbb2c5587670a72bb1b91fbf02a6c085dcbd1894b8b5288ada616487",
-  "player_snapshot_sha256": "bd55b0abbe1374de61f92a6572d051dd6c0d74ab8a4a77f1809bda15221c47fc",
+  "source": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_03_00AM.pdf",
+  "source_pdf_sha256": "a699f6ea8b344f43fcd1d2ae35f4b48cb521c9c1fd8fcce9cca884d61f884f66",
+  "source_checked_at_utc": "2026-12-25T08:08:02.358393+00:00",
+  "raw_snapshot_sha256": "256bcee373a1ce00892eee6de05efb5cd91d04133a274b7e9c2199a7a6ac2719",
+  "player_snapshot_sha256": "38723d02ad74e8bbbfd53021ea6101d265cee2a7e76a58434db70e204a238a48",
   "player_report_linked": true
 }
