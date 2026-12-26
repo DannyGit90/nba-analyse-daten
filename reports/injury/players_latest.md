@@ -1,11 +1,11 @@
 # Strukturierte Spielerstatus-Daten
 
-Verarbeitungszeit UTC: 2026-12-26T20:08:25.287660+00:00
+Verarbeitungszeit UTC: 2026-12-26T21:04:39.846252+00:00
 Ausfuehrung erfolgreich: True
 Namenskandidaten ohne verifizierte Spieler-ID. Keine Rollenbewertung oder Wettfreigabe.
 
-Quellenzeit UTC: 2026-12-26T20:00:00+00:00
-Datensaetze: 91; ungeklaerte Abschnitte: 0
+Quellenzeit UTC: 2026-12-26T21:00:00+00:00
+Datensaetze: 93; ungeklaerte Abschnitte: 0
 [Vollstaendige Datensaetze und Originaltext](players_latest.json) | [Quellbericht](latest.json)
 
 ## 2026-12-26 POR WAS POR
@@ -64,9 +64,11 @@ Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Brown, Kobe | Out | G League -Two-Way |
 | Haliburton, Tyrese | Out | Injury/Illness -Left Hamstring Strain |
 | Jackson, Quenton | Out | Injury/Illness -Left 5th Metatarsal Fracture (Jones Fracture) |
 | Sheppard, Ben | Out | Injury/Illness -Left Meniscus Tear |
+| Smith, Braden | Out | G League -Two-Way |
 
 ## 2026-12-26 IND UTA UTA
 Quellenstatus: reported_raw; Parser vollstaendig: True

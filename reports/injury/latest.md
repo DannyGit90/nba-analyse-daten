@@ -1,6 +1,6 @@
 # Automatischer offizieller Personalstand
 
-Pruefzeit UTC: 2026-12-26T20:08:23.984155+00:00
+Pruefzeit UTC: 2026-12-26T21:04:38.939332+00:00
 Erfassung: captured_raw
 Keine Personalkorrektur, Empfehlung oder Wettfreigabe.
 
@@ -8,8 +8,8 @@ Tagesbericht ergaenzt: True
 
 [Letzter gesicherter Stand, nicht als neuer Abruf zu verstehen](last_good.json)
 
-Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-26_03_00PM.pdf
-Berichtszeit UTC: 2026-12-26T20:00:00+00:00
+Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-26_04_00PM.pdf
+Berichtszeit UTC: 2026-12-26T21:00:00+00:00
 
 ## 2026-12-26 POR@WAS POR
 Quellenstatus: reported_raw
@@ -214,7 +214,15 @@ Tendinopathy</pre>
 ## 2026-12-26 IND@UTA IND
 Quellenstatus: reported_raw
 
-<pre>Haliburton,
+<pre>Brown,
+Kobe
+Out
+G
+League
+-
+Two-
+Way
+Haliburton,
 Tyrese
 Out
 Injury/Illness
@@ -240,7 +248,15 @@ Injury/Illness
 -
 Left
 Meniscus
-Tear</pre>
+Tear
+Smith,
+Braden
+Out
+G
+League
+-
+Two-
+Way</pre>
 
 ## 2026-12-26 IND@UTA UTA
 Quellenstatus: reported_raw
@@ -285,6 +301,9 @@ Injury/Illness
 Left
 Calf
 Contusion
+
+
+
 Nurkic,
 Jusuf
 Questionable
@@ -294,9 +313,6 @@ Right
 Foot
 injury
 management
-
-
-
 Peterson,
 Darryn
 Out
@@ -459,6 +475,9 @@ Injury/Illness
 Right
 High
 Ankle
+
+
+
 Sprain
 Bitadze,
 Goga
@@ -468,9 +487,6 @@ Injury/Illness
 Left
 Ruptured
 pectoral
-
-
-
 tendon
 Isaac,
 Jonathan
@@ -587,6 +603,9 @@ Injury/Illness
 Left
 Calf
 Strain
+
+
+
 Williams,
 Patrick
 Out
@@ -597,9 +616,6 @@ Hamstring
 Tightness
 /
 Soreness
-
-
-
 Wilson,
 Caleb
 Probable
@@ -729,6 +745,9 @@ Injury/Illness
 Left
 5th
 Metatarsal
+
+
+
 Fracture
 Jerome,
 Ty
@@ -738,9 +757,6 @@ Injury/Illness
 Right
 Hamstring
 Strain
-
-
-
 Lopez,
 Karim
 Out

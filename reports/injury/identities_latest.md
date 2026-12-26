@@ -1,10 +1,10 @@
 # Spieler-ID-Zuordnungen
 
-Verarbeitungszeit UTC: 2026-12-26T20:08:27.590992+00:00
+Verarbeitungszeit UTC: 2026-12-26T21:04:41.639656+00:00
 Ausfuehrung erfolgreich: True
 Datenbankabgleich, keine sportliche Bewertung und keine Wettfreigabe.
 
-Datensaetze: 91; zugeordnet: 83; offen: 8
+Datensaetze: 93; zugeordnet: 85; offen: 8
 Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 23
 [Quellen und Abgleichdetails](identities_latest.json) | [Spielerstatus](players_latest.md)
 
@@ -32,9 +32,11 @@ Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 23
 | 2026-12-26 CHA ATL ATL | Newell, Asa | Asa Newell | 1642854 | unique_exact_name_and_prior_team_reference | 2026-12-25 |
 | 2026-12-26 CHA ATL ATL | Veesaar, Henri | Henri Veesaar | 1643539 | unique_exact_name_and_prior_team_reference | 2026-12-25 |
 | 2026-12-26 CHA ATL ATL | Wiggins, Aaron | Aaron Wiggins | 1630598 | unique_exact_name_and_prior_team_reference | 2026-12-25 |
+| 2026-12-26 IND UTA IND | Brown, Kobe | Kobe Brown | 1641738 | unique_exact_name_and_prior_team_reference | 2026-12-25 |
 | 2026-12-26 IND UTA IND | Haliburton, Tyrese | Tyrese Haliburton | 1630169 | unique_exact_name_and_prior_team_reference | 2026-12-25 |
 | 2026-12-26 IND UTA IND | Jackson, Quenton | Quenton Jackson | 1631245 | unique_exact_name_and_prior_team_reference | 2026-12-25 |
 | 2026-12-26 IND UTA IND | Sheppard, Ben | Ben Sheppard | 1641767 | unique_exact_name_and_prior_team_reference | 2026-12-25 |
+| 2026-12-26 IND UTA IND | Smith, Braden | Braden Smith | 1643552 | unique_exact_name_and_prior_team_reference | 2026-12-25 |
 | 2026-12-26 IND UTA UTA | Aidoo, Jonas | Jonas Aidoo | 1643265 | unique_exact_name_and_prior_team_reference | 2026-12-25 |
 | 2026-12-26 IND UTA UTA | Bufkin, Kobe | Kobe Bufkin | 1641723 | unique_exact_name_and_prior_team_reference | 2026-12-25 |
 | 2026-12-26 IND UTA UTA | Green, Josh | Josh Green | 1630182 | unique_exact_name_and_prior_team_reference | 2026-12-25 |

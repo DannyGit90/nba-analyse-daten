@@ -1,6 +1,6 @@
 {
   "schema": "personnel-identities-v1",
-  "generated_at_utc": "2026-12-26T20:08:27.590992+00:00",
+  "generated_at_utc": "2026-12-26T21:04:41.639656+00:00",
   "execution_ok": true,
   "database_source": "https://basketball-data.billmill.org/nba/nba.duckdb",
   "database_read_only": true,
@@ -10,9 +10,9 @@
     {
       "season": 2027,
       "cutoff_exclusive": "2026-12-26",
-      "player_ids_requested": 84,
-      "rows_read": 83,
-      "rows_sha256": "522f5d5058d33cbb2a68d7bf919669390bd0738c56cd30dc14fe4df32b010b0e"
+      "player_ids_requested": 86,
+      "rows_read": 85,
+      "rows_sha256": "485059a31930996eb442145da50278c5f8f230559e0a9573bb78fc25eb25d986"
     }
   ],
   "records": [
@@ -725,6 +725,38 @@
       "team": "IND",
       "section_index": 4,
       "source_record_index": 0,
+      "name_candidate": "Brown, Kobe",
+      "status": "Out",
+      "match": {
+        "player_id": "1641738",
+        "match_verified": true,
+        "match_status": "unique_exact_name_and_prior_team_reference",
+        "lookup_name": "kobe brown",
+        "database_name": "Kobe Brown",
+        "name_match_count": 1,
+        "candidate_player_ids": [
+          "1641738"
+        ],
+        "roster_as_of_date": "2026-12-25",
+        "roster_team_id": "1610612754",
+        "roster_cutoff_date_exclusive": "2026-12-26",
+        "normalization_policy": "NFKC; casefold; whitespace; typographic apostrophe/hyphen equivalents; periods removed. No accents, suffixes or name components removed; no fuzzy or nickname matching.",
+        "match_scope": "Supplied complete database catalog and supplied dated team references only.",
+        "reference_provenance_verified": false,
+        "historical_publication_verified": false,
+        "model_input_approved": false,
+        "betting_release": false
+      },
+      "team_mapping_status": "unique",
+      "expected_team_id": "1610612754"
+    },
+    {
+      "game_date_et": "2026-12-26",
+      "away": "IND",
+      "home": "UTA",
+      "team": "IND",
+      "section_index": 4,
+      "source_record_index": 1,
       "name_candidate": "Haliburton, Tyrese",
       "status": "Out",
       "match": {
@@ -756,7 +788,7 @@
       "home": "UTA",
       "team": "IND",
       "section_index": 4,
-      "source_record_index": 1,
+      "source_record_index": 2,
       "name_candidate": "Jackson, Quenton",
       "status": "Out",
       "match": {
@@ -788,7 +820,7 @@
       "home": "UTA",
       "team": "IND",
       "section_index": 4,
-      "source_record_index": 2,
+      "source_record_index": 3,
       "name_candidate": "Sheppard, Ben",
       "status": "Out",
       "match": {
@@ -800,6 +832,38 @@
         "name_match_count": 1,
         "candidate_player_ids": [
           "1641767"
+        ],
+        "roster_as_of_date": "2026-12-25",
+        "roster_team_id": "1610612754",
+        "roster_cutoff_date_exclusive": "2026-12-26",
+        "normalization_policy": "NFKC; casefold; whitespace; typographic apostrophe/hyphen equivalents; periods removed. No accents, suffixes or name components removed; no fuzzy or nickname matching.",
+        "match_scope": "Supplied complete database catalog and supplied dated team references only.",
+        "reference_provenance_verified": false,
+        "historical_publication_verified": false,
+        "model_input_approved": false,
+        "betting_release": false
+      },
+      "team_mapping_status": "unique",
+      "expected_team_id": "1610612754"
+    },
+    {
+      "game_date_et": "2026-12-26",
+      "away": "IND",
+      "home": "UTA",
+      "team": "IND",
+      "section_index": 4,
+      "source_record_index": 4,
+      "name_candidate": "Smith, Braden",
+      "status": "Out",
+      "match": {
+        "player_id": "1643552",
+        "match_verified": true,
+        "match_status": "unique_exact_name_and_prior_team_reference",
+        "lookup_name": "braden smith",
+        "database_name": "Braden Smith",
+        "name_match_count": 1,
+        "candidate_player_ids": [
+          "1643552"
         ],
         "roster_as_of_date": "2026-12-25",
         "roster_team_id": "1610612754",
@@ -2923,21 +2987,21 @@
       "expected_team_id": "1610612739"
     }
   ],
-  "record_count": 91,
-  "matched_records": 83,
+  "record_count": 93,
+  "matched_records": 85,
   "unmatched_records": 8,
   "all_reported_records_matched": false,
   "match_status_counts": {
     "unique_explicit_alias_and_prior_team_reference": 1,
-    "unique_exact_name_and_prior_team_reference": 82,
+    "unique_exact_name_and_prior_team_reference": 84,
     "name_not_found": 5,
     "ambiguous_name": 2,
     "prior_roster_missing": 1
   },
   "unresolved_source_sections": 0,
   "not_submitted_source_sections": 23,
-  "source_published_at_utc": "2026-12-26T20:00:00+00:00",
-  "parser_generated_at_utc": "2026-12-26T20:08:25.287660+00:00",
+  "source_published_at_utc": "2026-12-26T21:00:00+00:00",
+  "parser_generated_at_utc": "2026-12-26T21:04:39.846252+00:00",
   "historical_publication_verified": false,
   "player_level_assessment_complete": false,
   "model_input_approved": false,
@@ -2947,10 +3011,10 @@
     "Database matches use the exact policy from 5a and earlier dated team references; not independent identity-registry or historical publication verification.",
     "Resource limits reject the lookup instead of silently omitting records. No probabilities, injury weights or recommendations."
   ],
-  "source": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-26_03_00PM.pdf",
-  "source_pdf_sha256": "16c085f3a12022ddbd7867adbc55241fe7dda28293cf890989f20f79c574c7b2",
-  "source_checked_at_utc": "2026-12-26T20:08:23.984155+00:00",
-  "raw_snapshot_sha256": "2dd5bd907aad0cc8b9e45634b6e3f4a7cc9bdce63cb3deee538eb3e39e085f3f",
-  "player_snapshot_sha256": "c90dbff91ac3f00025377131f05290376db18bd666c54ba5ca7fdbf508a7b267",
+  "source": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-26_04_00PM.pdf",
+  "source_pdf_sha256": "7e2fbec6899252a00e2585c1e302869f3a6e07968ab30075bb877defcf619613",
+  "source_checked_at_utc": "2026-12-26T21:04:38.939332+00:00",
+  "raw_snapshot_sha256": "f50854807e397e776d623ab48c9dd32822dd7e516a2f8df14b0eef631d4639e6",
+  "player_snapshot_sha256": "757c74a70fc25b1e2aa1cdaaed159bef07309a9d8806f27bf0777c285191bb97",
   "player_report_linked": true
 }
