@@ -1,11 +1,11 @@
 # Spieler-ID-Zuordnungen
 
-Verarbeitungszeit UTC: 2026-12-26T15:52:48.781382+00:00
+Verarbeitungszeit UTC: 2026-12-26T20:08:27.590992+00:00
 Ausfuehrung erfolgreich: True
 Datenbankabgleich, keine sportliche Bewertung und keine Wettfreigabe.
 
-Datensaetze: 84; zugeordnet: 76; offen: 8
-Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 24
+Datensaetze: 91; zugeordnet: 83; offen: 8
+Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 23
 [Quellen und Abgleichdetails](identities_latest.json) | [Spielerstatus](players_latest.md)
 
 | Spieltag ET / Partie / Team | Namenskandidat | Datenbankname | Spieler-ID (DB) | Abgleichstatus | Kaderdatum |
@@ -15,6 +15,7 @@ Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 24
 | 2026-12-26 POR WAS POR | Morant, Ja | Ja Morant | 1629630 | unique_exact_name_and_prior_team_reference | 2026-12-25 |
 | 2026-12-26 POR WAS POR | Sharpe, Shaedon | Shaedon Sharpe | 1631101 | unique_exact_name_and_prior_team_reference | 2026-12-25 |
 | 2026-12-26 POR WAS POR | Youngblood, Chris | Chris Youngblood | 1642959 | unique_exact_name_and_prior_team_reference | 2026-12-25 |
+| 2026-12-26 POR WAS WAS | Ayton, Deandre | Deandre Ayton | 1629028 | unique_exact_name_and_prior_team_reference | 2026-12-25 |
 | 2026-12-26 POR WAS WAS | Champagnie, Justin | Justin Champagnie | 1630551 | unique_exact_name_and_prior_team_reference | 2026-12-25 |
 | 2026-12-26 POR WAS WAS | Davis, Anthony | Anthony Davis | 203076 | unique_exact_name_and_prior_team_reference | 2026-12-25 |
 | 2026-12-26 POR WAS WAS | George, Kyshawn | Kyshawn George | 1642273 | unique_exact_name_and_prior_team_reference | 2026-12-25 |
@@ -66,6 +67,7 @@ Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 24
 | 2026-12-26 TOR ORL ORL | Wagner, Franz | Franz Wagner | 1630532 | unique_exact_name_and_prior_team_reference | 2026-12-25 |
 | 2026-12-26 DET CHI DET | Cunningham, Cade | Cade Cunningham | 1630595 | unique_exact_name_and_prior_team_reference | 2026-12-25 |
 | 2026-12-26 DET CHI DET | Duren, Jalen | Jalen Duren | 1631105 | unique_exact_name_and_prior_team_reference | 2026-12-25 |
+| 2026-12-26 DET CHI DET | Harkless, Elijah | Elijah Harkless | 1641989 | unique_exact_name_and_prior_team_reference | 2026-12-25 |
 | 2026-12-26 DET CHI DET | Jones, Isaac | Isaac Jones | 1642403 | unique_exact_name_and_prior_team_reference | 2026-12-25 |
 | 2026-12-26 DET CHI DET | Onyenso, Ugonna | Ugonna Onyenso | 1642391 | unique_exact_name_and_prior_team_reference | 2026-12-25 |
 | 2026-12-26 DET CHI DET | Prince, Taurean | Taurean Prince | 1627752 | unique_exact_name_and_prior_team_reference | 2026-12-25 |
@@ -94,6 +96,11 @@ Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 24
 | 2026-12-26 MEM LAC LAC | Garland, Darius | Darius Garland | 1629636 | unique_exact_name_and_prior_team_reference | 2026-12-25 |
 | 2026-12-26 MEM LAC LAC | Jackson, Isaiah | Isaiah Jackson | 1630543 | unique_exact_name_and_prior_team_reference | 2026-12-25 |
 | 2026-12-26 MEM LAC LAC | Miller, Jordan | Jordan Miller | 1641757 | unique_exact_name_and_prior_team_reference | 2026-12-25 |
+| 2026-12-27 WAS CLE CLE | Austin, Zack | Zack Austin | 1643113 | unique_exact_name_and_prior_team_reference | 2026-12-25 |
+| 2026-12-27 WAS CLE CLE | Omier, Norchad | Norchad Omier | 1641807 | unique_exact_name_and_prior_team_reference | 2026-12-25 |
+| 2026-12-27 WAS CLE CLE | Tomlin, Nae&#x27;Qwan | Nae&#x27;Qwan Tomlin | 1641772 | unique_exact_name_and_prior_team_reference | 2026-12-25 |
+| 2026-12-27 WAS CLE CLE | Tyson, Jaylon | Jaylon Tyson | 1642281 | unique_exact_name_and_prior_team_reference | 2026-12-25 |
+| 2026-12-27 WAS CLE CLE | Udeh Jr., Ernest | Ernest Udeh Jr. | 1643640 | unique_exact_name_and_prior_team_reference | 2026-12-25 |
 
 Only named source records are matched, not all roster players. Missing source entries do not mean healthy.
 Database matches use the exact policy from 5a and earlier dated team references; not independent identity-registry or historical publication verification.

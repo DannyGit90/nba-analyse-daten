@@ -1,6 +1,6 @@
 # Automatischer offizieller Personalstand
 
-Pruefzeit UTC: 2026-12-26T15:52:45.423632+00:00
+Pruefzeit UTC: 2026-12-26T20:08:23.984155+00:00
 Erfassung: captured_raw
 Keine Personalkorrektur, Empfehlung oder Wettfreigabe.
 
@@ -8,8 +8,8 @@ Tagesbericht ergaenzt: True
 
 [Letzter gesicherter Stand, nicht als neuer Abruf zu verstehen](last_good.json)
 
-Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-26_10_45AM.pdf
-Berichtszeit UTC: 2026-12-26T15:45:00+00:00
+Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-26_03_00PM.pdf
+Berichtszeit UTC: 2026-12-26T20:00:00+00:00
 
 ## 2026-12-26 POR@WAS POR
 Quellenstatus: reported_raw
@@ -58,7 +58,13 @@ Way</pre>
 ## 2026-12-26 POR@WAS WAS
 Quellenstatus: reported_raw
 
-<pre>Champagnie,
+<pre>Ayton,
+Deandre
+Available
+Injury/Illness
+-
+Illness
+Champagnie,
 Justin
 Out
 Injury/Illness
@@ -68,7 +74,7 @@ Foot
 Surgery
 Davis,
 Anthony
-Questionable
+Out
 Injury/Illness
 -
 Mid
@@ -76,7 +82,7 @@ back
 soreness
 George,
 Kyshawn
-Questionable
+Out
 Injury/Illness
 -
 Right
@@ -106,7 +112,7 @@ Quellenstatus: reported_raw
 
 <pre>Allen,
 Grayson
-Questionable
+Out
 Injury/Illness
 -
 Right
@@ -128,6 +134,9 @@ Injury/Illness
 Left
 Hamstring
 Strain
+
+
+
 White,
 Coby
 Out
@@ -142,7 +151,7 @@ Quellenstatus: reported_raw
 
 <pre>Castro,
 Rafael
-Questionable
+Out
 G
 League
 -
@@ -285,6 +294,9 @@ Right
 Foot
 injury
 management
+
+
+
 Peterson,
 Darryn
 Out
@@ -315,7 +327,7 @@ On
 Assignment
 Mathurin,
 Bennedict
-Questionable
+Available
 Injury/Illness
 -
 Left
@@ -323,7 +335,7 @@ Plantar
 Fasciitis
 Matkovic,
 Karlo
-Questionable
+Available
 Injury/Illness
 -
 Left
@@ -456,10 +468,10 @@ Injury/Illness
 Left
 Ruptured
 pectoral
+
+
+
 tendon
-
-
-
 Isaac,
 Jonathan
 Out
@@ -489,7 +501,7 @@ torn
 hamstring
 Richardson,
 Jase
-Questionable
+Out
 Injury/Illness
 -
 Concussion
@@ -523,6 +535,14 @@ Right
 Hamstring
 Injury
 Management
+Harkless,
+Elijah
+Out
+G
+League
+-
+Two-
+Way
 Jones,
 Isaac
 Out
@@ -553,7 +573,7 @@ Quellenstatus: reported_raw
 
 <pre>Essengue,
 Noa
-Questionable
+Probable
 Injury/Illness
 -
 Left
@@ -569,7 +589,7 @@ Calf
 Strain
 Williams,
 Patrick
-Questionable
+Out
 Injury/Illness
 -
 Right
@@ -577,9 +597,12 @@ Hamstring
 Tightness
 /
 Soreness
+
+
+
 Wilson,
 Caleb
-Questionable
+Probable
 Injury/Illness
 -
 Right
@@ -629,7 +652,7 @@ Quellenstatus: reported_raw
 
 <pre>Biberovic,
 Tarik
-Questionable
+Probable
 Injury/Illness
 -
 Right
@@ -654,7 +677,7 @@ Injury
 Management
 Lawal,
 Tobi
-Questionable
+Doubtful
 Injury/Illness
 -
 Right
@@ -671,7 +694,7 @@ Foot
 Surgery
 Marshall,
 Naji
-Questionable
+Probable
 Injury/Illness
 -
 Right
@@ -715,6 +738,9 @@ Injury/Illness
 Right
 Hamstring
 Strain
+
+
+
 Lopez,
 Karim
 Out
@@ -731,9 +757,6 @@ Injury/Illness
 Left
 Ankle
 Sprain
-
-
-
 Saunders,
 Richie
 Out
@@ -835,9 +858,51 @@ Quellenstatus: not_submitted
 <pre>NOT YET SUBMITTED</pre>
 
 ## 2026-12-27 WAS@CLE CLE
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Austin,
+Zack
+Out
+G
+League
+-
+Two-
+Way
+Omier,
+Norchad
+Out
+G
+League
+-
+Two-
+Way
+Tomlin,
+Nae&#x27;Qwan
+Out
+Injury/Illness
+-
+Low
+Back
+Stress
+Reaction
+Tyson,
+Jaylon
+Out
+Injury/Illness
+-
+Right
+Ankle
+Injury
+Management
+Udeh
+Jr.,
+Ernest
+Out
+G
+League
+-
+Two-
+Way</pre>
 
 ## 2026-12-27 ATL@SAS ATL
 Quellenstatus: not_submitted
