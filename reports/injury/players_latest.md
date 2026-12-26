@@ -1,11 +1,11 @@
 # Strukturierte Spielerstatus-Daten
 
-Verarbeitungszeit UTC: 2026-12-26T01:18:40.420001+00:00
+Verarbeitungszeit UTC: 2026-12-26T01:36:21.426474+00:00
 Ausfuehrung erfolgreich: True
 Namenskandidaten ohne verifizierte Spieler-ID. Keine Rollenbewertung oder Wettfreigabe.
 
-Quellenzeit UTC: 2026-12-26T01:15:00+00:00
-Datensaetze: 118; ungeklaerte Abschnitte: 0
+Quellenzeit UTC: 2026-12-26T01:30:00+00:00
+Datensaetze: 122; ungeklaerte Abschnitte: 0
 [Vollstaendige Datensaetze und Originaltext](players_latest.json) | [Quellbericht](latest.json)
 
 ## 2026-12-25 MIA BOS MIA
@@ -302,11 +302,15 @@ Offene Parserbefunde: keine
 | Saunders, Richie | Out | Injury/Illness -Right Knee Surgery |
 
 ## 2026-12-26 MEM LAC LAC
-Quellenstatus: not_submitted; Parser vollstaendig: True
+Quellenstatus: reported_raw; Parser vollstaendig: True
 Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Beal, Bradley | Out | Injury/Illness -Right Knee Injury Management |
+| Garland, Darius | Out | Injury/Illness -Left Ankle Sprain |
+| Jackson, Isaiah | Out | Injury/Illness -Illness |
+| Miller, Jordan | Out | Injury/Illness -Left Rotator Cuff Surgery |
 ## Spieler-ID-Abgleich
 
 [Zuordnungsbericht](identities_latest.md) | [Abgleichdaten](identities_latest.json)

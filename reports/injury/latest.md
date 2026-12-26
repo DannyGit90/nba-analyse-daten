@@ -1,6 +1,6 @@
 # Automatischer offizieller Personalstand
 
-Pruefzeit UTC: 2026-12-26T01:18:39.363606+00:00
+Pruefzeit UTC: 2026-12-26T01:36:20.549448+00:00
 Erfassung: captured_raw
 Keine Personalkorrektur, Empfehlung oder Wettfreigabe.
 
@@ -8,8 +8,8 @@ Tagesbericht ergaenzt: True
 
 [Letzter gesicherter Stand, nicht als neuer Abruf zu verstehen](last_good.json)
 
-Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_08_15PM.pdf
-Berichtszeit UTC: 2026-12-26T01:15:00+00:00
+Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_08_30PM.pdf
+Berichtszeit UTC: 2026-12-26T01:30:00+00:00
 
 ## 2026-12-25 MIA@BOS MIA
 Quellenstatus: reported_raw
@@ -1118,9 +1118,40 @@ Knee
 Surgery</pre>
 
 ## 2026-12-26 MEM@LAC LAC
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Beal,
+Bradley
+Out
+Injury/Illness
+-
+Right
+Knee
+Injury
+Management
+Garland,
+Darius
+Out
+Injury/Illness
+-
+Left
+Ankle
+Sprain
+Jackson,
+Isaiah
+Out
+Injury/Illness
+-
+Illness
+Miller,
+Jordan
+Out
+Injury/Illness
+-
+Left
+Rotator
+Cuff
+Surgery</pre>
 ## Strukturierte Spielerstatus-Daten
 
 [Spielerstatus-Bericht](players_latest.md) | [Datensaetze](players_latest.json)

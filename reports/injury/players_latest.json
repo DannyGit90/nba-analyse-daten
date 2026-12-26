@@ -1,12 +1,12 @@
 {
   "schema": "personnel-records-v1",
-  "generated_at_utc": "2026-12-26T01:18:40.420001+00:00",
+  "generated_at_utc": "2026-12-26T01:36:21.426474+00:00",
   "execution_ok": true,
-  "source": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_08_15PM.pdf",
-  "source_checked_at_utc": "2026-12-26T01:18:39.363606+00:00",
-  "source_published_at_utc": "2026-12-26T01:15:00+00:00",
-  "source_retrieved_at_utc": "2026-12-26T01:18:39.363606+00:00",
-  "source_pdf_sha256": "4f5398aa8ab6a93a370a43df7eb81b0e765cc660a600fe8f67924f974820eac4",
+  "source": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_08_30PM.pdf",
+  "source_checked_at_utc": "2026-12-26T01:36:20.549448+00:00",
+  "source_published_at_utc": "2026-12-26T01:30:00+00:00",
+  "source_retrieved_at_utc": "2026-12-26T01:36:20.549448+00:00",
+  "source_pdf_sha256": "3e7fc31a44c8a5a0e43070200e95bf2fdf5645f58907c942cb21b0db04612d8e",
   "sections": [
     {
       "game_date_et": "2026-12-25",
@@ -1990,18 +1990,75 @@
       "away": "MEM",
       "home": "LAC",
       "team": "LAC",
-      "status": "not_submitted",
-      "raw_text": "NOT YET SUBMITTED",
-      "players": [],
+      "status": "reported_raw",
+      "raw_text": "Beal,\nBradley\nOut\nInjury/Illness\n-\nRight\nKnee\nInjury\nManagement\nGarland,\nDarius\nOut\nInjury/Illness\n-\nLeft\nAnkle\nSprain\nJackson,\nIsaiah\nOut\nInjury/Illness\n-\nIllness\nMiller,\nJordan\nOut\nInjury/Illness\n-\nLeft\nRotator\nCuff\nSurgery",
+      "players": [
+        {
+          "name_candidate": "Beal, Bradley",
+          "status": "Out",
+          "status_raw": "Out",
+          "reason_text": "Injury/Illness -Right Knee Injury Management",
+          "source_line_start": 1,
+          "source_status_line": 3,
+          "source_line_end": 9,
+          "raw_name_text": "Beal,\nBradley",
+          "raw_reason_text": "Injury/Illness\n-\nRight\nKnee\nInjury\nManagement",
+          "player_id": null,
+          "identity_verified": false,
+          "usable_for_identity_lookup": true
+        },
+        {
+          "name_candidate": "Garland, Darius",
+          "status": "Out",
+          "status_raw": "Out",
+          "reason_text": "Injury/Illness -Left Ankle Sprain",
+          "source_line_start": 10,
+          "source_status_line": 12,
+          "source_line_end": 17,
+          "raw_name_text": "Garland,\nDarius",
+          "raw_reason_text": "Injury/Illness\n-\nLeft\nAnkle\nSprain",
+          "player_id": null,
+          "identity_verified": false,
+          "usable_for_identity_lookup": true
+        },
+        {
+          "name_candidate": "Jackson, Isaiah",
+          "status": "Out",
+          "status_raw": "Out",
+          "reason_text": "Injury/Illness -Illness",
+          "source_line_start": 18,
+          "source_status_line": 20,
+          "source_line_end": 23,
+          "raw_name_text": "Jackson,\nIsaiah",
+          "raw_reason_text": "Injury/Illness\n-\nIllness",
+          "player_id": null,
+          "identity_verified": false,
+          "usable_for_identity_lookup": true
+        },
+        {
+          "name_candidate": "Miller, Jordan",
+          "status": "Out",
+          "status_raw": "Out",
+          "reason_text": "Injury/Illness -Left Rotator Cuff Surgery",
+          "source_line_start": 24,
+          "source_status_line": 26,
+          "source_line_end": 32,
+          "raw_name_text": "Miller,\nJordan",
+          "raw_reason_text": "Injury/Illness\n-\nLeft\nRotator\nCuff\nSurgery",
+          "player_id": null,
+          "identity_verified": false,
+          "usable_for_identity_lookup": true
+        }
+      ],
       "errors": [],
       "parsing_complete": true,
       "player_level_assessment_complete": false
     }
   ],
   "section_count": 26,
-  "player_record_count": 118,
+  "player_record_count": 122,
   "unresolved_section_count": 0,
-  "not_submitted_section_count": 1,
+  "not_submitted_section_count": 0,
   "parsing_complete": true,
   "identity_resolution_complete": false,
   "player_level_assessment_complete": false,
@@ -2011,6 +2068,6 @@
     "Parsing completeness is not roster coverage, verified identity, personal impact assessment or recommendation.",
     "Only statuses explicitly present in the official source are represented. An omitted player is not inferred healthy."
   ],
-  "source_snapshot_sha256": "289a6d806a2085071f745e6a1a424bce2135cff2bcc303d6190f4955738ac1f8",
+  "source_snapshot_sha256": "5cad28b0c543949d32930d680f4bc18f84263b25a08a87101b05474ae4622bb1",
   "raw_report_linked": true
 }

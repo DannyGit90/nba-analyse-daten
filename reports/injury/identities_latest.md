@@ -1,11 +1,11 @@
 # Spieler-ID-Zuordnungen
 
-Verarbeitungszeit UTC: 2026-12-26T01:18:42.269581+00:00
+Verarbeitungszeit UTC: 2026-12-26T01:36:23.420143+00:00
 Ausfuehrung erfolgreich: True
 Datenbankabgleich, keine sportliche Bewertung und keine Wettfreigabe.
 
-Datensaetze: 118; zugeordnet: 108; offen: 10
-Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 1
+Datensaetze: 122; zugeordnet: 112; offen: 10
+Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 0
 [Quellen und Abgleichdetails](identities_latest.json) | [Spielerstatus](players_latest.md)
 
 | Spieltag ET / Partie / Team | Namenskandidat | Datenbankname | Spieler-ID (DB) | Abgleichstatus | Kaderdatum |
@@ -128,6 +128,10 @@ Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 1
 | 2026-12-26 MEM LAC MEM | Lopez, Karim | Karim Lopez | - | prior_roster_missing | - |
 | 2026-12-26 MEM LAC MEM | Post, Quinten | Quinten Post | 1642366 | unique_exact_name_and_prior_team_reference | 2026-12-24 |
 | 2026-12-26 MEM LAC MEM | Saunders, Richie | Richie Saunders | 1643563 | unique_exact_name_and_prior_team_reference | 2026-12-24 |
+| 2026-12-26 MEM LAC LAC | Beal, Bradley | Bradley Beal | 203078 | unique_exact_name_and_prior_team_reference | 2026-12-24 |
+| 2026-12-26 MEM LAC LAC | Garland, Darius | Darius Garland | 1629636 | unique_exact_name_and_prior_team_reference | 2026-12-24 |
+| 2026-12-26 MEM LAC LAC | Jackson, Isaiah | Isaiah Jackson | 1630543 | unique_exact_name_and_prior_team_reference | 2026-12-24 |
+| 2026-12-26 MEM LAC LAC | Miller, Jordan | Jordan Miller | 1641757 | unique_exact_name_and_prior_team_reference | 2026-12-24 |
 
 Only named source records are matched, not all roster players. Missing source entries do not mean healthy.
 Database matches use the exact policy from 5a and earlier dated team references; not independent identity-registry or historical publication verification.
