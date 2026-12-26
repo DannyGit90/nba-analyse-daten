@@ -1,17 +1,17 @@
 # Zeilen mit Papier-p mindestens 65 %
 
-Stand Berechnung: 2026-12-25T19:27:16.919557+00:00 UTC; Tabelle erzeugt: 2026-12-25T19:28:15.167525+00:00 UTC.
+Stand Berechnung: 2026-12-26T15:51:43.811395+00:00 UTC; Tabelle erzeugt: 2026-12-26T15:52:28.168763+00:00 UTC.
 
-Berechnete Angebote: 24 von 24 (nicht berechnet: 0).
+Berechnete Angebote: 48 von 48 (nicht berechnet: 0).
 Papier-p ist unkalibriert; keine Empfehlung, keine Freigabe.
 
-Hoechstes berechnetes p im Bestand: 72,5 % (MIA@BOS, Sieger inkl. OT, BOS).
+Hoechstes berechnetes p im Bestand: 71,5 % (MEM@LAC, Sieger inkl. OT, MEM).
 
 | Beginn Berlin | Spiel | Markt | Auswahl | p Papier | Quote jetzt | Anbieter | Quote fuer EV > 0 | Abstand | Quote fuer +3 % EV | EV bei Quote | Stand / Hinweise |
 |---|---|---|---|---:|---:|---|---:|---:|---:|---:|---|
-| 25.12. 20:30 | MIA bei BOS | Sieger inkl. OT | BOS | 72,5 % | 1,435 | Draft Kings (1 Anbieter) | 1,380 | +0,055 | 1,421 | +4,0 % | Preiszeit unbekannt; Alter seit Abruf 0 min; Regeln ungeprueft; ein Anbieter |
-| 25.12. 23:00 | PHI bei LAL | Sieger inkl. OT | LAL | 72,3 % | 1,855 | Draft Kings (1 Anbieter) | 1,383 | +0,472 | 1,424 | +34,1 % | Preiszeit unbekannt; Alter seit Abruf 0 min; Regeln ungeprueft; ein Anbieter |
-| 25.12. 23:00 | PHI bei LAL | Handicap | LAL -1.5 | 69,1 % | 1,935 | Draft Kings (1 Anbieter) | 1,447 | +0,488 | 1,490 | +33,7 % | Preiszeit unbekannt; Alter seit Abruf 0 min; Regeln ungeprueft; ein Anbieter |
+| 27.12. 04:30 | MEM bei LAC | Sieger inkl. OT | MEM | 71,5 % | 1,279 | Draft Kings (1 Anbieter) | 1,399 | -0,121 | 1,441 | -8,6 % | Preiszeit unbekannt; Alter seit Abruf 0 min; Regeln ungeprueft; ein Anbieter |
+| 27.12. 00:00 | NOP bei BKN | Gesamtpunkte | Unter 225.5 | 68,1 % | 1,893 | Draft Kings (1 Anbieter) | 1,468 | +0,424 | 1,513 | +28,9 % | Preiszeit unbekannt; Alter seit Abruf 0 min; Regeln ungeprueft; ein Anbieter |
+| 26.12. 23:00 | IND bei UTA | Sieger inkl. OT | IND | 66,3 % | 1,676 | Draft Kings (1 Anbieter) | 1,508 | +0,168 | 1,553 | +11,1 % | Preiszeit unbekannt; Alter seit Abruf 0 min; Regeln ungeprueft; ein Anbieter |
 
 Abstand = beste Quote minus Quote fuer EV > 0; positiv heisst: Papier-EV positiv, bleibt aber unvalidiert.
 
