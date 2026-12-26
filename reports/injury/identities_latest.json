@@ -1,6 +1,6 @@
 {
   "schema": "personnel-identities-v1",
-  "generated_at_utc": "2026-12-26T07:21:28.746006+00:00",
+  "generated_at_utc": "2026-12-26T07:47:34.439048+00:00",
   "execution_ok": true,
   "database_source": "https://basketball-data.billmill.org/nba/nba.duckdb",
   "database_read_only": true,
@@ -2712,8 +2712,8 @@
   },
   "unresolved_source_sections": 0,
   "not_submitted_source_sections": 24,
-  "source_published_at_utc": "2026-12-26T07:15:00+00:00",
-  "parser_generated_at_utc": "2026-12-26T07:21:26.719190+00:00",
+  "source_published_at_utc": "2026-12-26T07:45:00+00:00",
+  "parser_generated_at_utc": "2026-12-26T07:47:32.187876+00:00",
   "historical_publication_verified": false,
   "player_level_assessment_complete": false,
   "model_input_approved": false,
@@ -2723,10 +2723,10 @@
     "Database matches use the exact policy from 5a and earlier dated team references; not independent identity-registry or historical publication verification.",
     "Resource limits reject the lookup instead of silently omitting records. No probabilities, injury weights or recommendations."
   ],
-  "source": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-26_02_15AM.pdf",
-  "source_pdf_sha256": "a45cf789345d6064a9171e398dafbfc5903ade9115b25884f609f53e61c03d7a",
-  "source_checked_at_utc": "2026-12-26T07:21:25.728818+00:00",
-  "raw_snapshot_sha256": "6d6482a054805b9328e3c427c61518bdc5ec0b006109ed81ba337d91ed37ec9e",
-  "player_snapshot_sha256": "04f04c35cd71dfe9360a5192861994309e666e8220cabb930ad18cba90d1536b",
+  "source": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-26_02_45AM.pdf",
+  "source_pdf_sha256": "928d54ecd5973a31bf9d55212f45044eeb7db7a65605f00875af1daa249ccb51",
+  "source_checked_at_utc": "2026-12-26T07:47:30.167292+00:00",
+  "raw_snapshot_sha256": "6382f942b10d3772a2043287fa584952acd4ddd0b30e550308ec6152e039d034",
+  "player_snapshot_sha256": "70e59448bb806a26413f4cd2c962af4d2540e241ab4414ea4c5a9c109da00ec3",
   "player_report_linked": true
 }
