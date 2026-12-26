@@ -1,11 +1,11 @@
 # Spieler-ID-Zuordnungen
 
-Verarbeitungszeit UTC: 2026-12-26T21:04:41.639656+00:00
+Verarbeitungszeit UTC: 2026-12-26T23:40:34.799812+00:00
 Ausfuehrung erfolgreich: True
 Datenbankabgleich, keine sportliche Bewertung und keine Wettfreigabe.
 
-Datensaetze: 93; zugeordnet: 85; offen: 8
-Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 23
+Datensaetze: 125; zugeordnet: 117; offen: 8
+Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 16
 [Quellen und Abgleichdetails](identities_latest.json) | [Spielerstatus](players_latest.md)
 
 | Spieltag ET / Partie / Team | Namenskandidat | Datenbankname | Spieler-ID (DB) | Abgleichstatus | Kaderdatum |
@@ -98,11 +98,43 @@ Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 23
 | 2026-12-26 MEM LAC LAC | Garland, Darius | Darius Garland | 1629636 | unique_exact_name_and_prior_team_reference | 2026-12-25 |
 | 2026-12-26 MEM LAC LAC | Jackson, Isaiah | Isaiah Jackson | 1630543 | unique_exact_name_and_prior_team_reference | 2026-12-25 |
 | 2026-12-26 MEM LAC LAC | Miller, Jordan | Jordan Miller | 1641757 | unique_exact_name_and_prior_team_reference | 2026-12-25 |
+| 2026-12-27 OKC HOU OKC | Caruso, Alex | Alex Caruso | 1627936 | unique_exact_name_and_prior_team_reference | 2026-12-25 |
+| 2026-12-27 OKC HOU OKC | Gilgeous-Alexander, Shai | Shai Gilgeous-Alexander | 1628983 | unique_exact_name_and_prior_team_reference | 2026-12-25 |
+| 2026-12-27 OKC HOU OKC | Hartenstein, Isaiah | Isaiah Hartenstein | 1628392 | unique_exact_name_and_prior_team_reference | 2026-12-25 |
+| 2026-12-27 OKC HOU OKC | Holmgren, Chet | Chet Holmgren | 1631096 | unique_exact_name_and_prior_team_reference | 2026-12-25 |
+| 2026-12-27 OKC HOU OKC | Mitchell, Ajay | Ajay Mitchell | 1642349 | unique_exact_name_and_prior_team_reference | 2026-12-25 |
+| 2026-12-27 OKC HOU OKC | Sorber, Thomas | Thomas Sorber | 1642850 | unique_exact_name_and_prior_team_reference | 2026-12-25 |
+| 2026-12-27 OKC HOU OKC | Wallace, Cason | Cason Wallace | 1641717 | unique_exact_name_and_prior_team_reference | 2026-12-25 |
+| 2026-12-27 OKC HOU OKC | Williams, Jalen | Jalen Williams | 1631114 | unique_exact_name_and_prior_team_reference | 2026-12-25 |
+| 2026-12-27 OKC HOU OKC | Williams, Jaylin | Jaylin Williams | 1631119 | unique_exact_name_and_prior_team_reference | 2026-12-25 |
+| 2026-12-27 OKC HOU HOU | Copeland, Quadir | Quadir Copeland | 1643595 | unique_exact_name_and_prior_team_reference | 2026-12-25 |
+| 2026-12-27 OKC HOU HOU | Phillips, Julian | Julian Phillips | 1641763 | unique_exact_name_and_prior_team_reference | 2026-12-25 |
+| 2026-12-27 OKC HOU HOU | Smith Jr., Jabari | Jabari Smith Jr. | 1631095 | unique_exact_name_and_prior_team_reference | 2026-12-25 |
+| 2026-12-27 OKC HOU HOU | Thornton, Bruce | Bruce Thornton | 1643570 | unique_exact_name_and_prior_team_reference | 2026-12-25 |
+| 2026-12-27 BKN NYK NYK | Diawara, Mohamed | Mohamed Diawara | 1642885 | unique_exact_name_and_prior_team_reference | 2026-12-25 |
+| 2026-12-27 BKN NYK NYK | McBride, Miles | Miles McBride | 1630540 | unique_exact_name_and_prior_team_reference | 2026-12-25 |
+| 2026-12-27 BKN NYK NYK | Shamet, Landry | Landry Shamet | 1629013 | unique_exact_name_and_prior_team_reference | 2026-12-25 |
+| 2026-12-27 MIL ORL MIL | Dieng, Ousmane | Ousmane Dieng | 1631172 | unique_exact_name_and_prior_team_reference | 2026-12-25 |
+| 2026-12-27 MIL ORL MIL | Jaquez Jr., Jaime | Jaime Jaquez Jr. | 1631170 | unique_exact_name_and_prior_team_reference | 2026-12-25 |
+| 2026-12-27 MIL ORL MIL | Jones, Kam | Kam Jones | 1642880 | unique_exact_name_and_prior_team_reference | 2026-12-25 |
+| 2026-12-27 MIL ORL MIL | Kuzma, Kyle | Kyle Kuzma | 1628398 | unique_exact_name_and_prior_team_reference | 2026-12-25 |
+| 2026-12-27 MIL ORL MIL | LeVert, Caris | Caris LeVert | 1627747 | unique_exact_name_and_prior_team_reference | 2026-12-25 |
+| 2026-12-27 MIL ORL MIL | Turner, Myles | Myles Turner | 1626167 | unique_exact_name_and_prior_team_reference | 2026-12-25 |
+| 2026-12-27 MIL ORL MIL | Ware, Kel&#x27;el | Kel&#x27;el Ware | 1642276 | unique_exact_name_and_prior_team_reference | 2026-12-25 |
+| 2026-12-27 UTA SAC SAC | Black, Leaky | Leaky Black | 1641778 | unique_exact_name_and_prior_team_reference | 2026-12-25 |
+| 2026-12-27 UTA SAC SAC | Mogbo, Jonathan | Jonathan Mogbo | 1642367 | unique_exact_name_and_prior_team_reference | 2026-12-25 |
+| 2026-12-27 UTA SAC SAC | Murray, Keegan | Keegan Murray | 1631099 | unique_exact_name_and_prior_team_reference | 2026-12-25 |
+| 2026-12-27 UTA SAC SAC | Pedulla, Sean | Sean Pedulla | 1642951 | unique_exact_name_and_prior_team_reference | 2026-12-25 |
+| 2026-12-27 UTA SAC SAC | Simmons, Ben | Ben Simmons | 1627732 | unique_exact_name_and_prior_team_reference | 2026-12-25 |
 | 2026-12-27 WAS CLE CLE | Austin, Zack | Zack Austin | 1643113 | unique_exact_name_and_prior_team_reference | 2026-12-25 |
 | 2026-12-27 WAS CLE CLE | Omier, Norchad | Norchad Omier | 1641807 | unique_exact_name_and_prior_team_reference | 2026-12-25 |
 | 2026-12-27 WAS CLE CLE | Tomlin, Nae&#x27;Qwan | Nae&#x27;Qwan Tomlin | 1641772 | unique_exact_name_and_prior_team_reference | 2026-12-25 |
 | 2026-12-27 WAS CLE CLE | Tyson, Jaylon | Jaylon Tyson | 1642281 | unique_exact_name_and_prior_team_reference | 2026-12-25 |
 | 2026-12-27 WAS CLE CLE | Udeh Jr., Ernest | Ernest Udeh Jr. | 1643640 | unique_exact_name_and_prior_team_reference | 2026-12-25 |
+| 2026-12-27 ATL SAS SAS | Fox, De&#x27;Aaron | De&#x27;Aaron Fox | 1628368 | unique_exact_name_and_prior_team_reference | 2026-12-25 |
+| 2026-12-27 ATL SAS SAS | Johnson, Keldon | Keldon Johnson | 1629640 | unique_exact_name_and_prior_team_reference | 2026-12-25 |
+| 2026-12-27 ATL SAS SAS | Quaintance, Jayden | Jayden Quaintance | 1643519 | unique_exact_name_and_prior_team_reference | 2026-12-25 |
+| 2026-12-27 ATL SAS SAS | Wembanyama, Victor | Victor Wembanyama | 1641705 | unique_exact_name_and_prior_team_reference | 2026-12-25 |
 
 Only named source records are matched, not all roster players. Missing source entries do not mean healthy.
 Database matches use the exact policy from 5a and earlier dated team references; not independent identity-registry or historical publication verification.
