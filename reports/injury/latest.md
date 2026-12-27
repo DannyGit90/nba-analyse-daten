@@ -1,6 +1,6 @@
 # Automatischer offizieller Personalstand
 
-Pruefzeit UTC: 2026-12-27T10:17:48.732963+00:00
+Pruefzeit UTC: 2026-12-27T16:33:17.063062+00:00
 Erfassung: captured_raw
 Keine Personalkorrektur, Empfehlung oder Wettfreigabe.
 
@@ -8,8 +8,8 @@ Tagesbericht ergaenzt: True
 
 [Letzter gesicherter Stand, nicht als neuer Abruf zu verstehen](last_good.json)
 
-Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-27_05_15AM.pdf
-Berichtszeit UTC: 2026-12-27T10:15:00+00:00
+Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-27_11_30AM.pdf
+Berichtszeit UTC: 2026-12-27T16:30:00+00:00
 
 ## 2026-12-27 OKC@HOU OKC
 Quellenstatus: reported_raw
