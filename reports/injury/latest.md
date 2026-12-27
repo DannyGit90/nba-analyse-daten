@@ -1,6 +1,6 @@
 # Automatischer offizieller Personalstand
 
-Pruefzeit UTC: 2026-12-26T23:40:31.366857+00:00
+Pruefzeit UTC: 2026-12-27T01:02:00.243116+00:00
 Erfassung: captured_raw
 Keine Personalkorrektur, Empfehlung oder Wettfreigabe.
 
@@ -8,8 +8,8 @@ Tagesbericht ergaenzt: True
 
 [Letzter gesicherter Stand, nicht als neuer Abruf zu verstehen](last_good.json)
 
-Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-26_06_30PM.pdf
-Berichtszeit UTC: 2026-12-26T23:30:00+00:00
+Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-26_08_00PM.pdf
+Berichtszeit UTC: 2026-12-27T01:00:00+00:00
 
 ## 2026-12-26 POR@WAS POR
 Quellenstatus: reported_raw
@@ -589,12 +589,8 @@ Quellenstatus: reported_raw
 
 <pre>Essengue,
 Noa
-Probable
-Injury/Illness
+Available
 -
-Left
-Hip
-Contusion
 Smith,
 Jalen
 Out
@@ -618,12 +614,8 @@ Tightness
 Soreness
 Wilson,
 Caleb
-Probable
-Injury/Illness
--
-Right
-Metacarpal
-Fracture</pre>
+Available
+-</pre>
 
 ## 2026-12-26 PHX@DAL PHX
 Quellenstatus: reported_raw
@@ -639,7 +631,7 @@ Tendon
 Strain
 Gillespie,
 Collin
-Questionable
+Available
 Injury/Illness
 -
 Right
@@ -654,6 +646,22 @@ Left
 Ankle
 Boney
 Edema
+Spencer,
+Pat
+Out
+G
+League
+-
+Two-
+Way
+Timme,
+Drew
+Out
+G
+League
+-
+Two-
+Way
 Williams,
 Mark
 Out
@@ -668,7 +676,7 @@ Quellenstatus: reported_raw
 
 <pre>Biberovic,
 Tarik
-Probable
+Available
 Injury/Illness
 -
 Right
@@ -693,7 +701,7 @@ Injury
 Management
 Lawal,
 Tobi
-Doubtful
+Out
 Injury/Illness
 -
 Right
@@ -710,7 +718,7 @@ Foot
 Surgery
 Marshall,
 Naji
-Probable
+Available
 Injury/Illness
 -
 Right
@@ -745,9 +753,6 @@ Injury/Illness
 Left
 5th
 Metatarsal
-
-
-
 Fracture
 Jerome,
 Ty
@@ -881,6 +886,9 @@ Injury/Illness
 Left
 Shoulder
 Surgery
+
+
+
 Williams,
 Jalen
 Out
@@ -889,9 +897,6 @@ Injury/Illness
 Left
 Ankle
 Surgery
-
-
-
 Williams,
 Jaylin
 Out
@@ -1178,6 +1183,9 @@ Injury/Illness
 Right
 Knee
 Surgery
+
+
+
 Wembanyama,
 Victor
 Doubtful
@@ -1203,19 +1211,153 @@ Quellenstatus: not_submitted
 <pre>NOT YET SUBMITTED</pre>
 
 ## 2026-12-27 IND@DEN DEN
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Brazile,
+Trevon
+Out
+Injury/Illness
+-
+Right
+Thumb
+Sprain
+DeRozan,
+DeMar
+Out
+Personal
+Reasons
+Hachimura,
+Rui
+Doubtful
+Injury/Illness
+-
+Illness
+Jones,
+Spencer
+Out
+Injury/Illness
+-
+Left
+Thumb
+Sprain</pre>
 
 ## 2026-12-27 MIN@GSW MIN
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Beringer,
+Joan
+Out
+Injury/Illness
+-
+Left
+Knee
+Sprain
+Clark,
+Jaylen
+Out
+Injury/Illness
+-
+Right
+Hamstring
+Strain
+DiVincenzo,
+Donte
+Out
+Injury/Illness
+-
+Right
+Achilles
+Injury
+Management
+Edwards,
+Anthony
+Out
+Injury/Illness
+-
+Right
+Knee
+Arthroscopy
+Hyland,
+Bones
+Out
+Injury/Illness
+-
+Right
+Ankle
+Sprain
+Kuminga,
+Jonathan
+Questionable
+Injury/Illness
+-
+Right
+Foot
+/
+Heel
+Injury
+Management
+Shannon
+Jr,
+Terrence
+Out
+Injury/Illness
+-
+Left
+Wrist
+Contusion</pre>
 
 ## 2026-12-27 MIN@GSW GSW
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Butler
+III,
+Jimmy
+Out
+Injury/Illness
+-
+Right
+ACL
+Repair
+/
+Surgery
+Curry,
+Stephen
+Probable
+Injury/Illness
+-
+Right
+Elbow
+Injury
+
+
+
+Management
+Melton,
+De&#x27;Anthony
+Out
+Injury/Illness
+-
+Left
+Knee
+Injury
+Management
+Moody,
+Moses
+Out
+Injury/Illness
+-
+Left
+Patellar
+Tendon
+Repair
+/
+Surgery
+Porzingis,
+Kristaps
+Out
+Not
+With
+Team</pre>
 
 ## 2026-12-27 MEM@LAL MEM
 Quellenstatus: not_submitted
@@ -1223,14 +1365,63 @@ Quellenstatus: not_submitted
 <pre>NOT YET SUBMITTED</pre>
 
 ## 2026-12-27 MEM@LAL LAL
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Carr,
+Cameron
+Questionable
+Injury/Illness
+-
+Right
+Hip
+Contusion
+Doncic,
+Luka
+Doubtful
+Injury/Illness
+-
+Right
+Quadriceps
+Contusion
+Grimes,
+Quentin
+Available
+Injury/Illness
+-
+Right
+Finger
+Splint
+Thiero,
+Adou
+Available
+Injury/Illness
+-
+Face
+Mask</pre>
 
 ## 2026-12-27 PHI@LAC PHI
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Embiid,
+Joel
+Doubtful
+Injury/Illness
+-
+Left
+Ankle
+Sprain/Bone
+Bruise
+Hukporti,
+Ariel
+Out
+Injury/Illness
+-
+Right
+Achilles
+Tendon
+Rupture
+/
+Tear</pre>
 
 ## 2026-12-27 PHI@LAC LAC
 Quellenstatus: not_submitted

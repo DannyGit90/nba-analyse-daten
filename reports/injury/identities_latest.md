@@ -1,11 +1,11 @@
 # Spieler-ID-Zuordnungen
 
-Verarbeitungszeit UTC: 2026-12-26T23:40:34.799812+00:00
+Verarbeitungszeit UTC: 2026-12-27T01:02:03.294686+00:00
 Ausfuehrung erfolgreich: True
 Datenbankabgleich, keine sportliche Bewertung und keine Wettfreigabe.
 
-Datensaetze: 125; zugeordnet: 117; offen: 8
-Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 16
+Datensaetze: 149; zugeordnet: 139; offen: 10
+Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 11
 [Quellen und Abgleichdetails](identities_latest.json) | [Spielerstatus](players_latest.md)
 
 | Spieltag ET / Partie / Team | Namenskandidat | Datenbankname | Spieler-ID (DB) | Abgleichstatus | Kaderdatum |
@@ -80,6 +80,8 @@ Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 16
 | 2026-12-26 PHX DAL PHX | Brooks, Dillon | Dillon Brooks | 1628415 | unique_exact_name_and_prior_team_reference | 2026-12-25 |
 | 2026-12-26 PHX DAL PHX | Gillespie, Collin | Collin Gillespie | 1631221 | unique_exact_name_and_prior_team_reference | 2026-12-25 |
 | 2026-12-26 PHX DAL PHX | Peat, Koa | Koa Peat | 1643520 | unique_exact_name_and_prior_team_reference | 2026-12-25 |
+| 2026-12-26 PHX DAL PHX | Spencer, Pat | Pat Spencer | 1630311 | unique_exact_name_and_prior_team_reference | 2026-12-25 |
+| 2026-12-26 PHX DAL PHX | Timme, Drew | Drew Timme | 1631166 | unique_exact_name_and_prior_team_reference | 2026-12-25 |
 | 2026-12-26 PHX DAL PHX | Williams, Mark | Mark Williams | 1631109 | unique_exact_name_and_prior_team_reference | 2026-12-25 |
 | 2026-12-26 PHX DAL DAL | Biberovic, Tarik | - | - | name_not_found | - |
 | 2026-12-26 PHX DAL DAL | Howard, Jett | Jett Howard | 1641724 | unique_exact_name_and_prior_team_reference | 2026-12-25 |
@@ -135,6 +137,28 @@ Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 16
 | 2026-12-27 ATL SAS SAS | Johnson, Keldon | Keldon Johnson | 1629640 | unique_exact_name_and_prior_team_reference | 2026-12-25 |
 | 2026-12-27 ATL SAS SAS | Quaintance, Jayden | Jayden Quaintance | 1643519 | unique_exact_name_and_prior_team_reference | 2026-12-25 |
 | 2026-12-27 ATL SAS SAS | Wembanyama, Victor | Victor Wembanyama | 1641705 | unique_exact_name_and_prior_team_reference | 2026-12-25 |
+| 2026-12-27 IND DEN DEN | Brazile, Trevon | Trevon Brazile | 1642350 | unique_exact_name_and_prior_team_reference | 2026-12-25 |
+| 2026-12-27 IND DEN DEN | DeRozan, DeMar | DeMar DeRozan | 201942 | unique_exact_name_and_prior_team_reference | 2026-12-25 |
+| 2026-12-27 IND DEN DEN | Hachimura, Rui | Rui Hachimura | 1629060 | unique_exact_name_and_prior_team_reference | 2026-12-25 |
+| 2026-12-27 IND DEN DEN | Jones, Spencer | Spencer Jones | 1642461 | unique_exact_name_and_prior_team_reference | 2026-12-25 |
+| 2026-12-27 MIN GSW MIN | Beringer, Joan | Joan Beringer | 1642866 | unique_exact_name_and_prior_team_reference | 2026-12-25 |
+| 2026-12-27 MIN GSW MIN | Clark, Jaylen | Jaylen Clark | 1641740 | unique_exact_name_and_prior_team_reference | 2026-12-25 |
+| 2026-12-27 MIN GSW MIN | DiVincenzo, Donte | Donte DiVincenzo | 1628978 | unique_exact_name_and_prior_team_reference | 2026-12-25 |
+| 2026-12-27 MIN GSW MIN | Edwards, Anthony | Anthony Edwards | 1630162 | unique_exact_name_and_prior_team_reference | 2026-12-25 |
+| 2026-12-27 MIN GSW MIN | Hyland, Bones | Bones Hyland | 1630538 | unique_exact_name_and_prior_team_reference | 2026-12-25 |
+| 2026-12-27 MIN GSW MIN | Kuminga, Jonathan | Jonathan Kuminga | 1630228 | unique_exact_name_and_prior_team_reference | 2026-12-25 |
+| 2026-12-27 MIN GSW MIN | Shannon Jr, Terrence | Terrence Shannon Jr | 1630545 | unique_exact_name_and_prior_team_reference | 2026-12-25 |
+| 2026-12-27 MIN GSW GSW | Butler III, Jimmy | Jimmy Butler III | 202710 | unique_exact_name_and_prior_team_reference | 2026-12-25 |
+| 2026-12-27 MIN GSW GSW | Curry, Stephen | Stephen Curry | 201939 | unique_exact_name_and_prior_team_reference | 2026-12-25 |
+| 2026-12-27 MIN GSW GSW | Melton, De&#x27;Anthony | De&#x27;Anthony Melton | 1629001 | unique_exact_name_and_prior_team_reference | 2026-12-25 |
+| 2026-12-27 MIN GSW GSW | Moody, Moses | Moses Moody | 1630541 | unique_exact_name_and_prior_team_reference | 2026-12-25 |
+| 2026-12-27 MIN GSW GSW | Porzingis, Kristaps | - | - | name_not_found | - |
+| 2026-12-27 MEM LAL LAL | Carr, Cameron | Cameron Carr | 1643418 | unique_exact_name_and_prior_team_reference | 2026-12-25 |
+| 2026-12-27 MEM LAL LAL | Doncic, Luka | - | - | ambiguous_name | - |
+| 2026-12-27 MEM LAL LAL | Grimes, Quentin | Quentin Grimes | 1629656 | unique_exact_name_and_prior_team_reference | 2026-12-25 |
+| 2026-12-27 MEM LAL LAL | Thiero, Adou | Adou Thiero | 1642876 | unique_exact_name_and_prior_team_reference | 2026-12-25 |
+| 2026-12-27 PHI LAC PHI | Embiid, Joel | Joel Embiid | 203954 | unique_exact_name_and_prior_team_reference | 2026-12-25 |
+| 2026-12-27 PHI LAC PHI | Hukporti, Ariel | Ariel Hukporti | 1630574 | unique_exact_name_and_prior_team_reference | 2026-12-25 |
 
 Only named source records are matched, not all roster players. Missing source entries do not mean healthy.
 Database matches use the exact policy from 5a and earlier dated team references; not independent identity-registry or historical publication verification.
