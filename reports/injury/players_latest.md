@@ -1,11 +1,11 @@
 # Strukturierte Spielerstatus-Daten
 
-Verarbeitungszeit UTC: 2026-12-27T01:02:01.096342+00:00
+Verarbeitungszeit UTC: 2026-12-27T02:53:15.768332+00:00
 Ausfuehrung erfolgreich: True
 Namenskandidaten ohne verifizierte Spieler-ID. Keine Rollenbewertung oder Wettfreigabe.
 
-Quellenzeit UTC: 2026-12-27T01:00:00+00:00
-Datensaetze: 149; ungeklaerte Abschnitte: 0
+Quellenzeit UTC: 2026-12-27T02:45:00+00:00
+Datensaetze: 150; ungeklaerte Abschnitte: 0
 [Vollstaendige Datensaetze und Originaltext](players_latest.json) | [Quellbericht](latest.json)
 
 ## 2026-12-26 POR WAS POR
@@ -196,6 +196,7 @@ Offene Parserbefunde: keine
 | Jackson, GG | Out | Injury/Illness -Left 5th Metatarsal Fracture |
 | Jerome, Ty | Out | Injury/Illness -Right Hamstring Strain |
 | Lopez, Karim | Out | Injury/Illness -Right Hamstring Strain |
+| Mashack, Jahmai | Out | G League -Two-Way |
 | Post, Quinten | Out | Injury/Illness -Left Ankle Sprain |
 | Saunders, Richie | Out | Injury/Illness -Right Knee Surgery |
 

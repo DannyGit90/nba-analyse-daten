@@ -1,10 +1,10 @@
 # Spieler-ID-Zuordnungen
 
-Verarbeitungszeit UTC: 2026-12-27T01:02:03.294686+00:00
+Verarbeitungszeit UTC: 2026-12-27T02:53:18.057707+00:00
 Ausfuehrung erfolgreich: True
 Datenbankabgleich, keine sportliche Bewertung und keine Wettfreigabe.
 
-Datensaetze: 149; zugeordnet: 139; offen: 10
+Datensaetze: 150; zugeordnet: 140; offen: 10
 Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 11
 [Quellen und Abgleichdetails](identities_latest.json) | [Spielerstatus](players_latest.md)
 
@@ -94,6 +94,7 @@ Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 11
 | 2026-12-26 MEM LAC MEM | Jackson, GG | GG Jackson | 1641713 | unique_exact_name_and_prior_team_reference | 2026-12-25 |
 | 2026-12-26 MEM LAC MEM | Jerome, Ty | Ty Jerome | 1629660 | unique_exact_name_and_prior_team_reference | 2026-12-25 |
 | 2026-12-26 MEM LAC MEM | Lopez, Karim | Karim Lopez | - | prior_roster_missing | - |
+| 2026-12-26 MEM LAC MEM | Mashack, Jahmai | Jahmai Mashack | 1642942 | unique_exact_name_and_prior_team_reference | 2026-12-25 |
 | 2026-12-26 MEM LAC MEM | Post, Quinten | Quinten Post | 1642366 | unique_exact_name_and_prior_team_reference | 2026-12-25 |
 | 2026-12-26 MEM LAC MEM | Saunders, Richie | Richie Saunders | 1643563 | unique_exact_name_and_prior_team_reference | 2026-12-25 |
 | 2026-12-26 MEM LAC LAC | Beal, Bradley | Bradley Beal | 203078 | unique_exact_name_and_prior_team_reference | 2026-12-25 |

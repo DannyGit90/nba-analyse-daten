@@ -1,6 +1,6 @@
 # Automatischer offizieller Personalstand
 
-Pruefzeit UTC: 2026-12-27T01:02:00.243116+00:00
+Pruefzeit UTC: 2026-12-27T02:53:15.365954+00:00
 Erfassung: captured_raw
 Keine Personalkorrektur, Empfehlung oder Wettfreigabe.
 
@@ -8,8 +8,8 @@ Tagesbericht ergaenzt: True
 
 [Letzter gesicherter Stand, nicht als neuer Abruf zu verstehen](last_good.json)
 
-Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-26_08_00PM.pdf
-Berichtszeit UTC: 2026-12-27T01:00:00+00:00
+Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-26_09_45PM.pdf
+Berichtszeit UTC: 2026-12-27T02:45:00+00:00
 
 ## 2026-12-26 POR@WAS POR
 Quellenstatus: reported_raw
@@ -770,6 +770,14 @@ Injury/Illness
 Right
 Hamstring
 Strain
+Mashack,
+Jahmai
+Out
+G
+League
+-
+Two-
+Way
 Post,
 Quinten
 Out
@@ -878,6 +886,9 @@ Injury/Illness
 Right
 Knee
 Surgery
+
+
+
 Wallace,
 Cason
 Out
@@ -886,9 +897,6 @@ Injury/Illness
 Left
 Shoulder
 Surgery
-
-
-
 Williams,
 Jalen
 Out
@@ -1032,6 +1040,9 @@ Injury/Illness
 Right
 MCL
 Sprain
+
+
+
 Ware,
 Kel&#x27;el
 Questionable
@@ -1167,6 +1178,9 @@ Injury/Illness
 Right
 Hamstring
 Strain
+
+
+
 Johnson,
 Keldon
 Out
@@ -1183,9 +1197,6 @@ Injury/Illness
 Right
 Knee
 Surgery
-
-
-
 Wembanyama,
 Victor
 Doubtful
@@ -1319,6 +1330,9 @@ Right
 ACL
 Repair
 /
+
+
+
 Surgery
 Curry,
 Stephen
@@ -1328,9 +1342,6 @@ Injury/Illness
 Right
 Elbow
 Injury
-
-
-
 Management
 Melton,
 De&#x27;Anthony
