@@ -1,11 +1,11 @@
 # Strukturierte Spielerstatus-Daten
 
-Verarbeitungszeit UTC: 2026-12-27T20:40:12.213957+00:00
+Verarbeitungszeit UTC: 2026-12-27T21:35:29.155934+00:00
 Ausfuehrung erfolgreich: True
 Namenskandidaten ohne verifizierte Spieler-ID. Keine Rollenbewertung oder Wettfreigabe.
 
-Quellenzeit UTC: 2026-12-27T20:30:00+00:00
-Datensaetze: 117; ungeklaerte Abschnitte: 0
+Quellenzeit UTC: 2026-12-27T21:30:00+00:00
+Datensaetze: 137; ungeklaerte Abschnitte: 0
 [Vollstaendige Datensaetze und Originaltext](players_latest.json) | [Quellbericht](latest.json)
 
 ## 2026-12-27 OKC HOU OKC
@@ -54,7 +54,7 @@ Offene Parserbefunde: keine
 |---|---|---|
 | Diawara, Mohamed | Out | Injury/Illness -Left Calf Strain |
 | McBride, Miles | Out | Injury/Illness -Left Athletic Pubalgia |
-| Shamet, Landry | Questionable | Injury/Illness -Right Calf Strain |
+| Shamet, Landry | Available | Injury/Illness -Right Calf Strain |
 
 ## 2026-12-27 CHA MIA CHA
 Quellenstatus: reported_raw; Parser vollstaendig: True
@@ -165,9 +165,10 @@ Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Castle, Stephon | Questionable | Injury/Illness -Right Biceps Contusion |
 | Fox, De&#x27;Aaron | Out | Injury/Illness -Right Hamstring Strain |
 | Johnson, Keldon | Out | Injury/Illness -Right Hamstring Strain |
-| McLaughlin, Jordan | Doubtful | Injury/Illness -Illness |
+| McLaughlin, Jordan | Out | Injury/Illness -Illness |
 | Quaintance, Jayden | Out | Injury/Illness -Right Knee Surgery |
 | Wembanyama, Victor | Out | Injury/Illness -Left Ankle Sprain |
 
@@ -249,11 +250,18 @@ Offene Parserbefunde: keine
 | Porzingis, Kristaps | Out | Not With Team |
 
 ## 2026-12-27 MEM LAL MEM
-Quellenstatus: not_submitted; Parser vollstaendig: True
+Quellenstatus: reported_raw; Parser vollstaendig: True
 Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Jackson, GG | Out | Injury/Illness -Left 5th Metatarsal Fracture |
+| Jerome, Ty | Out | Injury/Illness -Right Hamstring Strain |
+| Lopez, Karim | Out | Injury/Illness -Right Hamstring Strain |
+| Murray, Kris | Questionable | Injury/Illness -Low Back Soreness |
+| Pippen Jr., Scotty | Questionable | Injury/Illness -Low Back Soreness |
+| Post, Quinten | Out | Injury/Illness -Left Ankle Sprain |
+| Saunders, Richie | Out | Injury/Illness -Right Knee Surgery |
 
 ## 2026-12-27 MEM LAL LAL
 Quellenstatus: reported_raw; Parser vollstaendig: True
@@ -274,13 +282,20 @@ Offene Parserbefunde: keine
 |---|---|---|
 | Embiid, Joel | Doubtful | Injury/Illness -Left Ankle Sprain/Bone Bruise |
 | Hukporti, Ariel | Out | Injury/Illness -Right Achilles Tendon Rupture / Tear |
+| James, LeBron | Out | Injury/Illness -Low Back/Sciatica Management |
 
 ## 2026-12-27 PHI LAC LAC
-Quellenstatus: not_submitted; Parser vollstaendig: True
+Quellenstatus: reported_raw; Parser vollstaendig: True
 Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Beal, Bradley | Out | Injury/Illness -Right Knee Injury Management |
+| Garland, Darius | Out | Injury/Illness -Left Ankle Sprain |
+| Ingram, Brandon | Out | Injury/Illness -Right Foot / Heel Injury Management |
+| Jackson, Isaiah | Out | Injury/Illness -Illness |
+| Miller, Baba | Questionable | Injury/Illness -Right Foot Inflammation / Soreness |
+| Miller, Jordan | Out | Injury/Illness -Left Rotator Cuff Surgery |
 
 ## 2026-12-28 NOP TOR NOP
 Quellenstatus: reported_raw; Parser vollstaendig: True
@@ -294,11 +309,16 @@ Offene Parserbefunde: keine
 | Reese, Julian | Out | G League -Two-Way |
 
 ## 2026-12-28 NOP TOR TOR
-Quellenstatus: not_submitted; Parser vollstaendig: True
+Quellenstatus: reported_raw; Parser vollstaendig: True
 Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Barnes, Scottie | Out | Injury/Illness -Right Knee Strain |
+| Battle, Jamison | Questionable | Injury/Illness -Left Ankle Sprain |
+| Jackson-Davis, Trayce | Out | Injury/Illness -Left Ankle Sprain |
+| Key, Tyreke | Out | G League -Two-Way |
+| Leonard, Kawhi | Out | Injury/Illness -Left Knee Surgery |
 
 ## 2026-12-28 CLE BOS CLE
 Quellenstatus: not_submitted; Parser vollstaendig: True

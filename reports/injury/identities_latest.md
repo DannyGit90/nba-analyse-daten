@@ -1,11 +1,11 @@
 # Spieler-ID-Zuordnungen
 
-Verarbeitungszeit UTC: 2026-12-27T20:40:13.931180+00:00
+Verarbeitungszeit UTC: 2026-12-27T21:35:31.156631+00:00
 Ausfuehrung erfolgreich: True
 Datenbankabgleich, keine sportliche Bewertung und keine Wettfreigabe.
 
-Datensaetze: 117; zugeordnet: 110; offen: 7
-Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 9
+Datensaetze: 137; zugeordnet: 129; offen: 8
+Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 6
 [Quellen und Abgleichdetails](identities_latest.json) | [Spielerstatus](players_latest.md)
 
 | Spieltag ET / Partie / Team | Namenskandidat | Datenbankname | Spieler-ID (DB) | Abgleichstatus | Kaderdatum |
@@ -77,6 +77,7 @@ Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 9
 | 2026-12-27 ATL SAS ATL | Newell, Asa | Asa Newell | 1642854 | unique_exact_name_and_prior_team_reference | 2026-12-26 |
 | 2026-12-27 ATL SAS ATL | Veesaar, Henri | Henri Veesaar | 1643539 | unique_exact_name_and_prior_team_reference | 2026-12-26 |
 | 2026-12-27 ATL SAS ATL | Wiggins, Aaron | Aaron Wiggins | 1630598 | unique_exact_name_and_prior_team_reference | 2026-12-26 |
+| 2026-12-27 ATL SAS SAS | Castle, Stephon | Stephon Castle | 1642264 | unique_exact_name_and_prior_team_reference | 2026-12-26 |
 | 2026-12-27 ATL SAS SAS | Fox, De&#x27;Aaron | De&#x27;Aaron Fox | 1628368 | unique_exact_name_and_prior_team_reference | 2026-12-26 |
 | 2026-12-27 ATL SAS SAS | Johnson, Keldon | Keldon Johnson | 1629640 | unique_exact_name_and_prior_team_reference | 2026-12-26 |
 | 2026-12-27 ATL SAS SAS | McLaughlin, Jordan | Jordan McLaughlin | 1629162 | unique_exact_name_and_prior_team_reference | 2026-12-26 |
@@ -117,16 +118,35 @@ Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 9
 | 2026-12-27 MIN GSW GSW | Melton, De&#x27;Anthony | De&#x27;Anthony Melton | 1629001 | unique_exact_name_and_prior_team_reference | 2026-12-26 |
 | 2026-12-27 MIN GSW GSW | Moody, Moses | Moses Moody | 1630541 | unique_exact_name_and_prior_team_reference | 2026-12-26 |
 | 2026-12-27 MIN GSW GSW | Porzingis, Kristaps | - | - | name_not_found | - |
+| 2026-12-27 MEM LAL MEM | Jackson, GG | GG Jackson | 1641713 | unique_exact_name_and_prior_team_reference | 2026-12-26 |
+| 2026-12-27 MEM LAL MEM | Jerome, Ty | Ty Jerome | 1629660 | unique_exact_name_and_prior_team_reference | 2026-12-26 |
+| 2026-12-27 MEM LAL MEM | Lopez, Karim | Karim Lopez | - | prior_roster_missing | - |
+| 2026-12-27 MEM LAL MEM | Murray, Kris | Kris Murray | 1631200 | unique_exact_name_and_prior_team_reference | 2026-12-26 |
+| 2026-12-27 MEM LAL MEM | Pippen Jr., Scotty | Scotty Pippen Jr. | 1630590 | unique_exact_name_and_prior_team_reference | 2026-12-26 |
+| 2026-12-27 MEM LAL MEM | Post, Quinten | Quinten Post | 1642366 | unique_exact_name_and_prior_team_reference | 2026-12-26 |
+| 2026-12-27 MEM LAL MEM | Saunders, Richie | Richie Saunders | 1643563 | unique_exact_name_and_prior_team_reference | 2026-12-26 |
 | 2026-12-27 MEM LAL LAL | Carr, Cameron | Cameron Carr | 1643418 | unique_exact_name_and_prior_team_reference | 2026-12-26 |
 | 2026-12-27 MEM LAL LAL | Doncic, Luka | - | - | ambiguous_name | - |
 | 2026-12-27 MEM LAL LAL | Grimes, Quentin | Quentin Grimes | 1629656 | unique_exact_name_and_prior_team_reference | 2026-12-26 |
 | 2026-12-27 MEM LAL LAL | Thiero, Adou | Adou Thiero | 1642876 | unique_exact_name_and_prior_team_reference | 2026-12-26 |
 | 2026-12-27 PHI LAC PHI | Embiid, Joel | Joel Embiid | 203954 | unique_exact_name_and_prior_team_reference | 2026-12-26 |
 | 2026-12-27 PHI LAC PHI | Hukporti, Ariel | Ariel Hukporti | 1630574 | unique_exact_name_and_prior_team_reference | 2026-12-26 |
+| 2026-12-27 PHI LAC PHI | James, LeBron | LeBron James | 2544 | unique_exact_name_and_prior_team_reference | 2026-12-26 |
+| 2026-12-27 PHI LAC LAC | Beal, Bradley | Bradley Beal | 203078 | unique_exact_name_and_prior_team_reference | 2026-12-26 |
+| 2026-12-27 PHI LAC LAC | Garland, Darius | Darius Garland | 1629636 | unique_exact_name_and_prior_team_reference | 2026-12-26 |
+| 2026-12-27 PHI LAC LAC | Ingram, Brandon | Brandon Ingram | 1627742 | unique_exact_name_and_prior_team_reference | 2026-12-26 |
+| 2026-12-27 PHI LAC LAC | Jackson, Isaiah | Isaiah Jackson | 1630543 | unique_exact_name_and_prior_team_reference | 2026-12-26 |
+| 2026-12-27 PHI LAC LAC | Miller, Baba | Baba Miller | 1642394 | unique_exact_name_and_prior_team_reference | 2026-12-26 |
+| 2026-12-27 PHI LAC LAC | Miller, Jordan | Jordan Miller | 1641757 | unique_exact_name_and_prior_team_reference | 2026-12-26 |
 | 2026-12-28 NOP TOR NOP | Dia, Malik | Malik Dia | 1643738 | unique_exact_name_and_prior_team_reference | 2026-12-26 |
 | 2026-12-28 NOP TOR NOP | Johnson, AJ | AJ Johnson | 1642358 | unique_exact_name_and_prior_team_reference | 2026-12-26 |
 | 2026-12-28 NOP TOR NOP | Pierre Jr., Jaron | Jaron Pierre Jr. | 1643555 | unique_exact_name_and_prior_team_reference | 2026-12-26 |
 | 2026-12-28 NOP TOR NOP | Reese, Julian | Julian Reese | 1642882 | unique_exact_name_and_prior_team_reference | 2026-12-26 |
+| 2026-12-28 NOP TOR TOR | Barnes, Scottie | Scottie Barnes | 1630567 | unique_exact_name_and_prior_team_reference | 2026-12-26 |
+| 2026-12-28 NOP TOR TOR | Battle, Jamison | Jamison Battle | 1642419 | unique_exact_name_and_prior_team_reference | 2026-12-26 |
+| 2026-12-28 NOP TOR TOR | Jackson-Davis, Trayce | Trayce Jackson-Davis | 1631218 | unique_exact_name_and_prior_team_reference | 2026-12-26 |
+| 2026-12-28 NOP TOR TOR | Key, Tyreke | Tyreke Key | 1642615 | unique_exact_name_and_prior_team_reference | 2026-12-26 |
+| 2026-12-28 NOP TOR TOR | Leonard, Kawhi | Kawhi Leonard | 202695 | unique_exact_name_and_prior_team_reference | 2026-12-26 |
 
 Only named source records are matched, not all roster players. Missing source entries do not mean healthy.
 Database matches use the exact policy from 5a and earlier dated team references; not independent identity-registry or historical publication verification.

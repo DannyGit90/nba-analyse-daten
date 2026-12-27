@@ -1,6 +1,6 @@
 # Automatischer offizieller Personalstand
 
-Pruefzeit UTC: 2026-12-27T20:40:11.020669+00:00
+Pruefzeit UTC: 2026-12-27T21:35:28.091836+00:00
 Erfassung: captured_raw
 Keine Personalkorrektur, Empfehlung oder Wettfreigabe.
 
@@ -8,8 +8,8 @@ Tagesbericht ergaenzt: True
 
 [Letzter gesicherter Stand, nicht als neuer Abruf zu verstehen](last_good.json)
 
-Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-27_03_30PM.pdf
-Berichtszeit UTC: 2026-12-27T20:30:00+00:00
+Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-27_04_30PM.pdf
+Berichtszeit UTC: 2026-12-27T21:30:00+00:00
 
 ## 2026-12-27 OKC@HOU OKC
 Quellenstatus: reported_raw
@@ -186,7 +186,7 @@ Athletic
 Pubalgia
 Shamet,
 Landry
-Questionable
+Available
 Injury/Illness
 -
 Right
@@ -632,7 +632,15 @@ Tendinopathy</pre>
 ## 2026-12-27 ATL@SAS SAS
 Quellenstatus: reported_raw
 
-<pre>Fox,
+<pre>Castle,
+Stephon
+Questionable
+Injury/Illness
+-
+Right
+Biceps
+Contusion
+Fox,
 De&#x27;Aaron
 Out
 Injury/Illness
@@ -650,7 +658,7 @@ Hamstring
 Strain
 McLaughlin,
 Jordan
-Doubtful
+Out
 Injury/Illness
 -
 Illness
@@ -740,6 +748,9 @@ Injury/Illness
 Right
 Hamstring
 Injury
+
+
+
 Management
 Onyenso,
 Ugonna
@@ -749,9 +760,6 @@ League
 -
 Two-
 Way
-
-
-
 Prince,
 Taurean
 Out
@@ -881,6 +889,9 @@ Injury/Illness
 Right
 Hamstring
 Strain
+
+
+
 DiVincenzo,
 Donte
 Out
@@ -890,9 +901,6 @@ Right
 Achilles
 Injury
 Management
-
-
-
 Edwards,
 Anthony
 Out
@@ -989,9 +997,69 @@ With
 Team</pre>
 
 ## 2026-12-27 MEM@LAL MEM
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Jackson,
+GG
+Out
+Injury/Illness
+-
+Left
+5th
+Metatarsal
+Fracture
+Jerome,
+Ty
+Out
+Injury/Illness
+-
+Right
+Hamstring
+Strain
+Lopez,
+Karim
+Out
+Injury/Illness
+-
+Right
+Hamstring
+Strain
+Murray,
+Kris
+Questionable
+Injury/Illness
+-
+Low
+Back
+Soreness
+
+
+
+Pippen
+Jr.,
+Scotty
+Questionable
+Injury/Illness
+-
+Low
+Back
+Soreness
+Post,
+Quinten
+Out
+Injury/Illness
+-
+Left
+Ankle
+Sprain
+Saunders,
+Richie
+Out
+Injury/Illness
+-
+Right
+Knee
+Surgery</pre>
 
 ## 2026-12-27 MEM@LAL LAL
 Quellenstatus: reported_raw
@@ -1050,12 +1118,75 @@ Achilles
 Tendon
 Rupture
 /
-Tear</pre>
+Tear
+James,
+LeBron
+Out
+Injury/Illness
+-
+Low
+Back/Sciatica
+Management</pre>
 
 ## 2026-12-27 PHI@LAC LAC
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Beal,
+Bradley
+Out
+Injury/Illness
+-
+Right
+Knee
+Injury
+Management
+Garland,
+Darius
+Out
+Injury/Illness
+-
+Left
+Ankle
+Sprain
+Ingram,
+Brandon
+Out
+Injury/Illness
+-
+Right
+Foot
+/
+Heel
+Injury
+Management
+Jackson,
+Isaiah
+Out
+Injury/Illness
+-
+Illness
+Miller,
+Baba
+Questionable
+Injury/Illness
+-
+Right
+Foot
+Inflammation
+/
+Soreness
+
+
+
+Miller,
+Jordan
+Out
+Injury/Illness
+-
+Left
+Rotator
+Cuff
+Surgery</pre>
 
 ## 2026-12-28 NOP@TOR NOP
 Quellenstatus: reported_raw
@@ -1095,9 +1226,49 @@ Two-
 Way</pre>
 
 ## 2026-12-28 NOP@TOR TOR
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Barnes,
+Scottie
+Out
+Injury/Illness
+-
+Right
+Knee
+Strain
+Battle,
+Jamison
+Questionable
+Injury/Illness
+-
+Left
+Ankle
+Sprain
+Jackson-
+Davis,
+Trayce
+Out
+Injury/Illness
+-
+Left
+Ankle
+Sprain
+Key,
+Tyreke
+Out
+G
+League
+-
+Two-
+Way
+Leonard,
+Kawhi
+Out
+Injury/Illness
+-
+Left
+Knee
+Surgery</pre>
 
 ## 2026-12-28 CLE@BOS CLE
 Quellenstatus: not_submitted
