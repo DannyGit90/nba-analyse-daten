@@ -1,11 +1,11 @@
 # Spieler-ID-Zuordnungen
 
-Verarbeitungszeit UTC: 2026-12-27T21:35:31.156631+00:00
+Verarbeitungszeit UTC: 2026-12-28T00:18:35.864513+00:00
 Ausfuehrung erfolgreich: True
 Datenbankabgleich, keine sportliche Bewertung und keine Wettfreigabe.
 
-Datensaetze: 137; zugeordnet: 129; offen: 8
-Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 6
+Datensaetze: 144; zugeordnet: 135; offen: 9
+Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 4
 [Quellen und Abgleichdetails](identities_latest.json) | [Spielerstatus](players_latest.md)
 
 | Spieltag ET / Partie / Team | Namenskandidat | Datenbankname | Spieler-ID (DB) | Abgleichstatus | Kaderdatum |
@@ -128,6 +128,7 @@ Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 6
 | 2026-12-27 MEM LAL LAL | Carr, Cameron | Cameron Carr | 1643418 | unique_exact_name_and_prior_team_reference | 2026-12-26 |
 | 2026-12-27 MEM LAL LAL | Doncic, Luka | - | - | ambiguous_name | - |
 | 2026-12-27 MEM LAL LAL | Grimes, Quentin | Quentin Grimes | 1629656 | unique_exact_name_and_prior_team_reference | 2026-12-26 |
+| 2026-12-27 MEM LAL LAL | Reaves, Austin | Austin Reaves | 1630559 | unique_exact_name_and_prior_team_reference | 2026-12-26 |
 | 2026-12-27 MEM LAL LAL | Thiero, Adou | Adou Thiero | 1642876 | unique_exact_name_and_prior_team_reference | 2026-12-26 |
 | 2026-12-27 PHI LAC PHI | Embiid, Joel | Joel Embiid | 203954 | unique_exact_name_and_prior_team_reference | 2026-12-26 |
 | 2026-12-27 PHI LAC PHI | Hukporti, Ariel | Ariel Hukporti | 1630574 | unique_exact_name_and_prior_team_reference | 2026-12-26 |
@@ -147,6 +148,12 @@ Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 6
 | 2026-12-28 NOP TOR TOR | Jackson-Davis, Trayce | Trayce Jackson-Davis | 1631218 | unique_exact_name_and_prior_team_reference | 2026-12-26 |
 | 2026-12-28 NOP TOR TOR | Key, Tyreke | Tyreke Key | 1642615 | unique_exact_name_and_prior_team_reference | 2026-12-26 |
 | 2026-12-28 NOP TOR TOR | Leonard, Kawhi | Kawhi Leonard | 202695 | unique_exact_name_and_prior_team_reference | 2026-12-26 |
+| 2026-12-28 CLE BOS BOS | Cenac Jr., Christopher | - | - | name_not_found | - |
+| 2026-12-28 CLE BOS BOS | Mitchell, Dillon | Dillon Mitchell | 1641759 | unique_exact_name_and_prior_team_reference | 2026-12-26 |
+| 2026-12-28 CLE BOS BOS | Williams, Amari | Amari Williams | 1642873 | unique_exact_name_and_prior_team_reference | 2026-12-26 |
+| 2026-12-28 GSW PHX PHX | Brooks, Dillon | Dillon Brooks | 1628415 | unique_exact_name_and_prior_team_reference | 2026-12-26 |
+| 2026-12-28 GSW PHX PHX | Peat, Koa | Koa Peat | 1643520 | unique_exact_name_and_prior_team_reference | 2026-12-26 |
+| 2026-12-28 GSW PHX PHX | Williams, Mark | Mark Williams | 1631109 | unique_exact_name_and_prior_team_reference | 2026-12-26 |
 
 Only named source records are matched, not all roster players. Missing source entries do not mean healthy.
 Database matches use the exact policy from 5a and earlier dated team references; not independent identity-registry or historical publication verification.

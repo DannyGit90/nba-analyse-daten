@@ -1,6 +1,6 @@
 # Automatischer offizieller Personalstand
 
-Pruefzeit UTC: 2026-12-27T21:35:28.091836+00:00
+Pruefzeit UTC: 2026-12-28T00:18:32.984528+00:00
 Erfassung: captured_raw
 Keine Personalkorrektur, Empfehlung oder Wettfreigabe.
 
@@ -8,8 +8,8 @@ Tagesbericht ergaenzt: True
 
 [Letzter gesicherter Stand, nicht als neuer Abruf zu verstehen](last_good.json)
 
-Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-27_04_30PM.pdf
-Berichtszeit UTC: 2026-12-27T21:30:00+00:00
+Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-27_07_15PM.pdf
+Berichtszeit UTC: 2026-12-28T00:15:00+00:00
 
 ## 2026-12-27 OKC@HOU OKC
 Quellenstatus: reported_raw
@@ -345,7 +345,7 @@ hamstring
 Porter
 Jr.,
 Kevin
-Questionable
+Available
 Injury/Illness
 -
 Right
@@ -494,7 +494,7 @@ Groin
 Soreness
 Riley,
 Will
-Questionable
+Available
 Injury/Illness
 -
 Migraine
@@ -634,12 +634,8 @@ Quellenstatus: reported_raw
 
 <pre>Castle,
 Stephon
-Questionable
-Injury/Illness
+Available
 -
-Right
-Biceps
-Contusion
 Fox,
 De&#x27;Aaron
 Out
@@ -748,10 +744,10 @@ Injury/Illness
 Right
 Hamstring
 Injury
-
-
-
 Management
+
+
+
 Onyenso,
 Ugonna
 Out
@@ -770,10 +766,10 @@ Knee
 Arthroscopy
 Smith,
 Tolu
-Questionable
+Out
 Injury/Illness
 -
-Left
+Right
 Knee
 Sprain</pre>
 
@@ -782,7 +778,7 @@ Quellenstatus: reported_raw
 
 <pre>Furphy,
 Johnny
-Questionable
+Out
 Injury/Illness
 -
 Right
@@ -810,7 +806,7 @@ Fracture
 Fracture)
 McConnell,
 T.J.
-Questionable
+Available
 Injury/Illness
 -
 Left
@@ -857,7 +853,7 @@ Personal
 Reasons
 Hachimura,
 Rui
-Doubtful
+Out
 Injury/Illness
 -
 Illness
@@ -889,9 +885,6 @@ Injury/Illness
 Right
 Hamstring
 Strain
-
-
-
 DiVincenzo,
 Donte
 Out
@@ -900,6 +893,9 @@ Injury/Illness
 Right
 Achilles
 Injury
+
+
+
 Management
 Edwards,
 Anthony
@@ -1066,7 +1062,7 @@ Quellenstatus: reported_raw
 
 <pre>Carr,
 Cameron
-Questionable
+Out
 Injury/Illness
 -
 Right
@@ -1074,7 +1070,7 @@ Hip
 Contusion
 Doncic,
 Luka
-Doubtful
+Out
 Injury/Illness
 -
 Right
@@ -1088,6 +1084,12 @@ Injury/Illness
 Right
 Finger
 Splint
+Reaves,
+Austin
+Questionable
+Injury/Illness
+-
+Illness
 Thiero,
 Adou
 Available
@@ -1172,12 +1174,12 @@ Injury/Illness
 -
 Right
 Foot
+
+
+
 Inflammation
 /
 Soreness
-
-
-
 Miller,
 Jordan
 Out
@@ -1276,9 +1278,33 @@ Quellenstatus: not_submitted
 <pre>NOT YET SUBMITTED</pre>
 
 ## 2026-12-28 CLE@BOS BOS
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Cenac
+Jr.,
+Christopher
+Questionable
+G
+League
+-
+On
+Assignment
+Mitchell,
+Dillon
+Questionable
+G
+League
+-
+Two-
+Way
+Williams,
+Amari
+Questionable
+G
+League
+-
+Two-
+Way</pre>
 
 ## 2026-12-28 GSW@PHX GSW
 Quellenstatus: not_submitted
@@ -1286,9 +1312,37 @@ Quellenstatus: not_submitted
 <pre>NOT YET SUBMITTED</pre>
 
 ## 2026-12-28 GSW@PHX PHX
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Brooks,
+Dillon
+Out
+Injury/Illness
+-
+Left
+Knee
+Tendon
+Strain
+Peat,
+Koa
+Out
+Injury/Illness
+-
+Left
+Ankle
+Boney
+Edema
+
+
+
+Williams,
+Mark
+Out
+Injury/Illness
+-
+Left
+Shoulder
+Surgery</pre>
 
 ## 2026-12-28 MIN@DEN MIN
 Quellenstatus: not_submitted

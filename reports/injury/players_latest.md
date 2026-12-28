@@ -1,11 +1,11 @@
 # Strukturierte Spielerstatus-Daten
 
-Verarbeitungszeit UTC: 2026-12-27T21:35:29.155934+00:00
+Verarbeitungszeit UTC: 2026-12-28T00:18:33.756812+00:00
 Ausfuehrung erfolgreich: True
 Namenskandidaten ohne verifizierte Spieler-ID. Keine Rollenbewertung oder Wettfreigabe.
 
-Quellenzeit UTC: 2026-12-27T21:30:00+00:00
-Datensaetze: 137; ungeklaerte Abschnitte: 0
+Quellenzeit UTC: 2026-12-28T00:15:00+00:00
+Datensaetze: 144; ungeklaerte Abschnitte: 0
 [Vollstaendige Datensaetze und Originaltext](players_latest.json) | [Quellbericht](latest.json)
 
 ## 2026-12-27 OKC HOU OKC
@@ -92,7 +92,7 @@ Offene Parserbefunde: keine
 | Isaac, Jonathan | Out | Injury/Illness -Left Knee Injury Management |
 | Nelson, Izaiyah | Out | Injury/Illness -Left Ankle injury recovery |
 | Penda, Noah | Out | Injury/Illness -Right Partially torn hamstring |
-| Porter Jr., Kevin | Questionable | Injury/Illness -Right Hip soreness |
+| Porter Jr., Kevin | Available | Injury/Illness -Right Hip soreness |
 | Richardson, Jase | Out | Injury/Illness -Concussion Protocol |
 | Wagner, Franz | Out | Injury/Illness -Left Ankle Sprain |
 
@@ -129,7 +129,7 @@ Offene Parserbefunde: keine
 |---|---|---|
 | Champagnie, Justin | Out | Injury/Illness -Right Foot Surgery |
 | George, Kyshawn | Out | Injury/Illness -Right Groin Soreness |
-| Riley, Will | Questionable | Injury/Illness -Migraine |
+| Riley, Will | Available | Injury/Illness -Migraine |
 | Vukcevic, Tristan | Out | Injury/Illness -Left Hip Impingement |
 | Watkins, Jamir | Out | Injury/Illness -Left ACL Repair / Surgery |
 
@@ -165,7 +165,7 @@ Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
-| Castle, Stephon | Questionable | Injury/Illness -Right Biceps Contusion |
+| Castle, Stephon | Available | - |
 | Fox, De&#x27;Aaron | Out | Injury/Illness -Right Hamstring Strain |
 | Johnson, Keldon | Out | Injury/Illness -Right Hamstring Strain |
 | McLaughlin, Jordan | Out | Injury/Illness -Illness |
@@ -195,7 +195,7 @@ Offene Parserbefunde: keine
 | Duren, Jalen | Out | Injury/Illness -Right Hamstring Injury Management |
 | Onyenso, Ugonna | Out | G League -Two-Way |
 | Prince, Taurean | Out | Injury/Illness -Right Knee Arthroscopy |
-| Smith, Tolu | Questionable | Injury/Illness -Left Knee Sprain |
+| Smith, Tolu | Out | Injury/Illness -Right Knee Sprain |
 
 ## 2026-12-27 IND DEN IND
 Quellenstatus: reported_raw; Parser vollstaendig: True
@@ -203,10 +203,10 @@ Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
-| Furphy, Johnny | Questionable | Injury/Illness -Right Knee Injury Management |
+| Furphy, Johnny | Out | Injury/Illness -Right Knee Injury Management |
 | Haliburton, Tyrese | Out | Injury/Illness -Left Hamstring Strain |
 | Jackson, Quenton | Out | Injury/Illness -Left 5th Metatarsal Fracture (Jones Fracture) |
-| McConnell, T.J. | Questionable | Injury/Illness -Left Hamstring Injury Management |
+| McConnell, T.J. | Available | Injury/Illness -Left Hamstring Injury Management |
 | Nesmith, Aaron | Out | Injury/Illness -Right Ankle Soreness |
 | Sheppard, Ben | Out | Injury/Illness -Left Meniscus Tear |
 | Siakam, Pascal | Out | Personal Reasons |
@@ -219,7 +219,7 @@ Offene Parserbefunde: keine
 |---|---|---|
 | Brazile, Trevon | Out | Injury/Illness -Right Thumb Sprain |
 | DeRozan, DeMar | Out | Personal Reasons |
-| Hachimura, Rui | Doubtful | Injury/Illness -Illness |
+| Hachimura, Rui | Out | Injury/Illness -Illness |
 | Jones, Spencer | Out | Injury/Illness -Left Thumb Sprain |
 
 ## 2026-12-27 MIN GSW MIN
@@ -269,9 +269,10 @@ Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
-| Carr, Cameron | Questionable | Injury/Illness -Right Hip Contusion |
-| Doncic, Luka | Doubtful | Injury/Illness -Right Quadriceps Contusion |
+| Carr, Cameron | Out | Injury/Illness -Right Hip Contusion |
+| Doncic, Luka | Out | Injury/Illness -Right Quadriceps Contusion |
 | Grimes, Quentin | Available | Injury/Illness -Right Finger Splint |
+| Reaves, Austin | Questionable | Injury/Illness -Illness |
 | Thiero, Adou | Available | Injury/Illness -Face Mask |
 
 ## 2026-12-27 PHI LAC PHI
@@ -328,11 +329,14 @@ Offene Parserbefunde: keine
 |---|---|---|
 
 ## 2026-12-28 CLE BOS BOS
-Quellenstatus: not_submitted; Parser vollstaendig: True
+Quellenstatus: reported_raw; Parser vollstaendig: True
 Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Cenac Jr., Christopher | Questionable | G League -On Assignment |
+| Mitchell, Dillon | Questionable | G League -Two-Way |
+| Williams, Amari | Questionable | G League -Two-Way |
 
 ## 2026-12-28 GSW PHX GSW
 Quellenstatus: not_submitted; Parser vollstaendig: True
@@ -342,11 +346,14 @@ Offene Parserbefunde: keine
 |---|---|---|
 
 ## 2026-12-28 GSW PHX PHX
-Quellenstatus: not_submitted; Parser vollstaendig: True
+Quellenstatus: reported_raw; Parser vollstaendig: True
 Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Brooks, Dillon | Out | Injury/Illness -Left Knee Tendon Strain |
+| Peat, Koa | Out | Injury/Illness -Left Ankle Boney Edema |
+| Williams, Mark | Out | Injury/Illness -Left Shoulder Surgery |
 
 ## 2026-12-28 MIN DEN MIN
 Quellenstatus: not_submitted; Parser vollstaendig: True
