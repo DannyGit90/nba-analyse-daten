@@ -1,10 +1,10 @@
 # Strukturierte Spielerstatus-Daten
 
-Verarbeitungszeit UTC: 2026-12-28T00:18:33.756812+00:00
+Verarbeitungszeit UTC: 2026-12-28T01:36:55.352600+00:00
 Ausfuehrung erfolgreich: True
 Namenskandidaten ohne verifizierte Spieler-ID. Keine Rollenbewertung oder Wettfreigabe.
 
-Quellenzeit UTC: 2026-12-28T00:15:00+00:00
+Quellenzeit UTC: 2026-12-28T01:30:00+00:00
 Datensaetze: 144; ungeklaerte Abschnitte: 0
 [Vollstaendige Datensaetze und Originaltext](players_latest.json) | [Quellbericht](latest.json)
 
@@ -233,7 +233,7 @@ Offene Parserbefunde: keine
 | DiVincenzo, Donte | Out | Injury/Illness -Right Achilles Injury Management |
 | Edwards, Anthony | Out | Injury/Illness -Right Knee Arthroscopy |
 | Hyland, Bones | Out | Injury/Illness -Right Ankle Sprain |
-| Kuminga, Jonathan | Questionable | Injury/Illness -Right Foot / Heel Injury Management |
+| Kuminga, Jonathan | Available | Injury/Illness -Right Foot / Heel Injury Management |
 | Shannon Jr, Terrence | Out | Injury/Illness -Left Wrist Contusion |
 | Zikarsky, Rocco | Out | G League -Two-Way |
 
@@ -244,7 +244,7 @@ Offene Parserbefunde: keine
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
 | Butler III, Jimmy | Out | Injury/Illness -Right ACL Repair / Surgery |
-| Curry, Stephen | Probable | Injury/Illness -Right Elbow Injury Management |
+| Curry, Stephen | Available | Injury/Illness -Right Elbow Injury Management |
 | Melton, De&#x27;Anthony | Out | Injury/Illness -Left Knee Injury Management |
 | Moody, Moses | Out | Injury/Illness -Left Patellar Tendon Repair / Surgery |
 | Porzingis, Kristaps | Out | Not With Team |
@@ -258,8 +258,8 @@ Offene Parserbefunde: keine
 | Jackson, GG | Out | Injury/Illness -Left 5th Metatarsal Fracture |
 | Jerome, Ty | Out | Injury/Illness -Right Hamstring Strain |
 | Lopez, Karim | Out | Injury/Illness -Right Hamstring Strain |
-| Murray, Kris | Questionable | Injury/Illness -Low Back Soreness |
-| Pippen Jr., Scotty | Questionable | Injury/Illness -Low Back Soreness |
+| Murray, Kris | Out | Injury/Illness -Low Back Soreness |
+| Pippen Jr., Scotty | Available | Injury/Illness -Low Back Soreness |
 | Post, Quinten | Out | Injury/Illness -Left Ankle Sprain |
 | Saunders, Richie | Out | Injury/Illness -Right Knee Surgery |
 
@@ -272,7 +272,7 @@ Offene Parserbefunde: keine
 | Carr, Cameron | Out | Injury/Illness -Right Hip Contusion |
 | Doncic, Luka | Out | Injury/Illness -Right Quadriceps Contusion |
 | Grimes, Quentin | Available | Injury/Illness -Right Finger Splint |
-| Reaves, Austin | Questionable | Injury/Illness -Illness |
+| Reaves, Austin | Available | Injury/Illness -Illness |
 | Thiero, Adou | Available | Injury/Illness -Face Mask |
 
 ## 2026-12-27 PHI LAC PHI
@@ -281,7 +281,7 @@ Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
-| Embiid, Joel | Doubtful | Injury/Illness -Left Ankle Sprain/Bone Bruise |
+| Embiid, Joel | Available | Injury/Illness -Left Ankle Sprain/Bone Bruise |
 | Hukporti, Ariel | Out | Injury/Illness -Right Achilles Tendon Rupture / Tear |
 | James, LeBron | Out | Injury/Illness -Low Back/Sciatica Management |
 
@@ -295,7 +295,7 @@ Offene Parserbefunde: keine
 | Garland, Darius | Out | Injury/Illness -Left Ankle Sprain |
 | Ingram, Brandon | Out | Injury/Illness -Right Foot / Heel Injury Management |
 | Jackson, Isaiah | Out | Injury/Illness -Illness |
-| Miller, Baba | Questionable | Injury/Illness -Right Foot Inflammation / Soreness |
+| Miller, Baba | Out | Injury/Illness -Right Foot Inflammation / Soreness |
 | Miller, Jordan | Out | Injury/Illness -Left Rotator Cuff Surgery |
 
 ## 2026-12-28 NOP TOR NOP

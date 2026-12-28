@@ -1,6 +1,6 @@
 # Automatischer offizieller Personalstand
 
-Pruefzeit UTC: 2026-12-28T00:18:32.984528+00:00
+Pruefzeit UTC: 2026-12-28T01:36:54.471739+00:00
 Erfassung: captured_raw
 Keine Personalkorrektur, Empfehlung oder Wettfreigabe.
 
@@ -8,8 +8,8 @@ Tagesbericht ergaenzt: True
 
 [Letzter gesicherter Stand, nicht als neuer Abruf zu verstehen](last_good.json)
 
-Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-27_07_15PM.pdf
-Berichtszeit UTC: 2026-12-28T00:15:00+00:00
+Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-27_08_30PM.pdf
+Berichtszeit UTC: 2026-12-28T01:30:00+00:00
 
 ## 2026-12-27 OKC@HOU OKC
 Quellenstatus: reported_raw
@@ -915,7 +915,7 @@ Ankle
 Sprain
 Kuminga,
 Jonathan
-Questionable
+Available
 Injury/Illness
 -
 Right
@@ -958,7 +958,7 @@ Repair
 Surgery
 Curry,
 Stephen
-Probable
+Available
 Injury/Illness
 -
 Right
@@ -1022,7 +1022,7 @@ Hamstring
 Strain
 Murray,
 Kris
-Questionable
+Out
 Injury/Illness
 -
 Low
@@ -1034,7 +1034,7 @@ Soreness
 Pippen
 Jr.,
 Scotty
-Questionable
+Available
 Injury/Illness
 -
 Low
@@ -1086,7 +1086,7 @@ Finger
 Splint
 Reaves,
 Austin
-Questionable
+Available
 Injury/Illness
 -
 Illness
@@ -1103,7 +1103,7 @@ Quellenstatus: reported_raw
 
 <pre>Embiid,
 Joel
-Doubtful
+Available
 Injury/Illness
 -
 Left
@@ -1169,7 +1169,7 @@ Injury/Illness
 Illness
 Miller,
 Baba
-Questionable
+Out
 Injury/Illness
 -
 Right

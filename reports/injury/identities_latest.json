@@ -1,6 +1,6 @@
 {
   "schema": "personnel-identities-v1",
-  "generated_at_utc": "2026-12-28T00:18:35.864513+00:00",
+  "generated_at_utc": "2026-12-28T01:36:57.637811+00:00",
   "execution_ok": true,
   "database_source": "https://basketball-data.billmill.org/nba/nba.duckdb",
   "database_read_only": true,
@@ -3221,7 +3221,7 @@
       "section_index": 17,
       "source_record_index": 5,
       "name_candidate": "Kuminga, Jonathan",
-      "status": "Questionable",
+      "status": "Available",
       "match": {
         "player_id": "1630228",
         "match_verified": true,
@@ -3349,7 +3349,7 @@
       "section_index": 18,
       "source_record_index": 1,
       "name_candidate": "Curry, Stephen",
-      "status": "Probable",
+      "status": "Available",
       "match": {
         "player_id": "201939",
         "match_verified": true,
@@ -3571,7 +3571,7 @@
       "section_index": 19,
       "source_record_index": 3,
       "name_candidate": "Murray, Kris",
-      "status": "Questionable",
+      "status": "Out",
       "match": {
         "player_id": "1631200",
         "match_verified": true,
@@ -3603,7 +3603,7 @@
       "section_index": 19,
       "source_record_index": 4,
       "name_candidate": "Pippen Jr., Scotty",
-      "status": "Questionable",
+      "status": "Available",
       "match": {
         "player_id": "1630590",
         "match_verified": true,
@@ -3796,7 +3796,7 @@
       "section_index": 20,
       "source_record_index": 3,
       "name_candidate": "Reaves, Austin",
-      "status": "Questionable",
+      "status": "Available",
       "match": {
         "player_id": "1630559",
         "match_verified": true,
@@ -3860,7 +3860,7 @@
       "section_index": 21,
       "source_record_index": 0,
       "name_candidate": "Embiid, Joel",
-      "status": "Doubtful",
+      "status": "Available",
       "match": {
         "player_id": "203954",
         "match_verified": true,
@@ -4084,7 +4084,7 @@
       "section_index": 22,
       "source_record_index": 4,
       "name_candidate": "Miller, Baba",
-      "status": "Questionable",
+      "status": "Out",
       "match": {
         "player_id": "1642394",
         "match_verified": true,
@@ -4632,8 +4632,8 @@
   },
   "unresolved_source_sections": 0,
   "not_submitted_source_sections": 4,
-  "source_published_at_utc": "2026-12-28T00:15:00+00:00",
-  "parser_generated_at_utc": "2026-12-28T00:18:33.756812+00:00",
+  "source_published_at_utc": "2026-12-28T01:30:00+00:00",
+  "parser_generated_at_utc": "2026-12-28T01:36:55.352600+00:00",
   "historical_publication_verified": false,
   "player_level_assessment_complete": false,
   "model_input_approved": false,
@@ -4643,10 +4643,10 @@
     "Database matches use the exact policy from 5a and earlier dated team references; not independent identity-registry or historical publication verification.",
     "Resource limits reject the lookup instead of silently omitting records. No probabilities, injury weights or recommendations."
   ],
-  "source": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-27_07_15PM.pdf",
-  "source_pdf_sha256": "d93cc8add9c8cc989ef774a3a325398b55890acc6b9d3ac2d29c0d9c691f0ffa",
-  "source_checked_at_utc": "2026-12-28T00:18:32.984528+00:00",
-  "raw_snapshot_sha256": "d97b4a2bc0eb225fe113a0aa64496801907059b8d8f92cdbe9ba5388bfb93387",
-  "player_snapshot_sha256": "a0754de92244c978cfa725878ce4f2b8d88410d5f78733a01a1ac04e3cfe8b1a",
+  "source": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-27_08_30PM.pdf",
+  "source_pdf_sha256": "3976620e1a7cb90d77c42a49966587799e9b298729309c815996d9e3e6148752",
+  "source_checked_at_utc": "2026-12-28T01:36:54.471739+00:00",
+  "raw_snapshot_sha256": "933b4170b9f93062d52e38af5edbb305e7761c2bbdf40b25567726d2c79bbf82",
+  "player_snapshot_sha256": "30d6edf2974ed4e5603c2af95cc12a9ded5d6e20373b31cf54fdc80923b6d3ab",
   "player_report_linked": true
 }
