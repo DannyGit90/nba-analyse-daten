@@ -1,11 +1,11 @@
 # Spieler-ID-Zuordnungen
 
-Verarbeitungszeit UTC: 2026-12-29T22:13:39.229159+00:00
+Verarbeitungszeit UTC: 2026-12-29T22:50:43.762419+00:00
 Ausfuehrung erfolgreich: True
 Datenbankabgleich, keine sportliche Bewertung und keine Wettfreigabe.
 
-Datensaetze: 119; zugeordnet: 113; offen: 6
-Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 7
+Datensaetze: 122; zugeordnet: 116; offen: 6
+Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 6
 [Quellen und Abgleichdetails](identities_latest.json) | [Spielerstatus](players_latest.md)
 
 | Spieltag ET / Partie / Team | Namenskandidat | Datenbankname | Spieler-ID (DB) | Abgleichstatus | Kaderdatum |
@@ -129,6 +129,9 @@ Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 7
 | 2026-12-30 WAS TOR TOR | Leonard, Kawhi | Kawhi Leonard | 202695 | unique_exact_name_and_prior_team_reference | 2026-12-28 |
 | 2026-12-30 WAS TOR TOR | Quickley, Immanuel | Immanuel Quickley | 1630193 | unique_exact_name_and_prior_team_reference | 2026-12-28 |
 | 2026-12-30 BOS CHI BOS | Carter, Devin | Devin Carter | 1642269 | unique_exact_name_and_prior_team_reference | 2026-12-28 |
+| 2026-12-30 NYK UTA NYK | Diawara, Mohamed | Mohamed Diawara | 1642885 | unique_exact_name_and_prior_team_reference | 2026-12-28 |
+| 2026-12-30 NYK UTA NYK | McBride, Miles | Miles McBride | 1630540 | unique_exact_name_and_prior_team_reference | 2026-12-28 |
+| 2026-12-30 NYK UTA NYK | Shamet, Landry | Landry Shamet | 1629013 | unique_exact_name_and_prior_team_reference | 2026-12-28 |
 
 Only named source records are matched, not all roster players. Missing source entries do not mean healthy.
 Database matches use the exact policy from 5a and earlier dated team references; not independent identity-registry or historical publication verification.

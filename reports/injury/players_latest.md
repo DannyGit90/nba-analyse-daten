@@ -1,11 +1,11 @@
 # Strukturierte Spielerstatus-Daten
 
-Verarbeitungszeit UTC: 2026-12-29T22:13:37.000039+00:00
+Verarbeitungszeit UTC: 2026-12-29T22:50:41.879474+00:00
 Ausfuehrung erfolgreich: True
 Namenskandidaten ohne verifizierte Spieler-ID. Keine Rollenbewertung oder Wettfreigabe.
 
-Quellenzeit UTC: 2026-12-29T22:00:00+00:00
-Datensaetze: 119; ungeklaerte Abschnitte: 0
+Quellenzeit UTC: 2026-12-29T22:45:00+00:00
+Datensaetze: 122; ungeklaerte Abschnitte: 0
 [Vollstaendige Datensaetze und Originaltext](players_latest.json) | [Quellbericht](latest.json)
 
 ## 2026-12-29 CHI ATL CHI
@@ -15,8 +15,8 @@ Offene Parserbefunde: keine
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
 | Awaka, Tobe | Out | G League -Two-Way |
-| Claxton, Nic | Probable | Injury/Illness -Left Midfoot Sprain |
-| Collins, Zach | Questionable | Injury/Illness -Illness |
+| Claxton, Nic | Available | - |
+| Collins, Zach | Available | - |
 | Sellers, Jaylin | Out | G League -Two-Way |
 | Smith, Jalen | Out | Injury/Illness -Left Calf Strain |
 | Swain, Dailyn | Out | G League -On Assignment |
@@ -30,8 +30,8 @@ Offene Parserbefunde: keine
 | Castro, Rafael | Doubtful | G League -Two-Way |
 | Gueye, Mouhamed | Out | Injury/Illness -Left Foot Fracture |
 | Johnson, Jalen | Out | Injury/Illness -Left Ankle Sprain |
-| Kispert, Corey | Questionable | Personal Reasons |
-| McCollum, CJ | Probable | Injury/Illness -Left Calf Strain |
+| Kispert, Corey | Available | Personal Reasons |
+| McCollum, CJ | Available | Injury/Illness -Left Calf Strain |
 | Newell, Asa | Out | Injury/Illness -Left Great Toe Surgery |
 | Veesaar, Henri | Out | Injury/Illness -Right ACL Repair / Surgery |
 | Wiggins, Aaron | Out | Injury/Illness -Left Achilles Tendinitis / Tendinopathy |
@@ -43,10 +43,10 @@ Offene Parserbefunde: keine
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
 | Beal, Bradley | Out | Injury/Illness -Right Knee Injury Management |
-| Garland, Darius | Doubtful | Injury/Illness -Left Ankle Sprain |
-| Jackson, Isaiah | Probable | Injury/Illness -Illness |
+| Garland, Darius | Out | Injury/Illness -Left Ankle Sprain |
+| Jackson, Isaiah | Available | Injury/Illness -Illness |
 | Martinelli, Nick | Out | G League -Two-Way |
-| Miller, Baba | Probable | Injury/Illness -Right Foot Inflammation / Soreness |
+| Miller, Baba | Available | Injury/Illness -Right Foot Inflammation / Soreness |
 | Miller, Jordan | Out | Injury/Illness -Left Rotator Cuff Surgery |
 
 ## 2026-12-29 LAC IND IND
@@ -58,8 +58,8 @@ Offene Parserbefunde: keine
 | Haliburton, Tyrese | Out | Injury/Illness -Left Hamstring Strain |
 | Jackson, Quenton | Out | Injury/Illness -Left 5th Metatarsal Fracture (Jones Fracture) |
 | Sheppard, Ben | Out | Injury/Illness -Left Meniscus Surgery |
-| Siakam, Pascal | Questionable | Personal Reasons |
-| Walker, Jarace | Questionable | Injury/Illness -Illness |
+| Siakam, Pascal | Available | Personal Reasons |
+| Walker, Jarace | Available | Injury/Illness -Illness |
 
 ## 2026-12-29 ORL CHA ORL
 Quellenstatus: reported_raw; Parser vollstaendig: True
@@ -81,9 +81,9 @@ Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
-| Diabate, Moussa | Probable | Injury/Illness -Concussion-like symptoms |
+| Diabate, Moussa | Available | Injury/Illness -Concussion-like symptoms |
 | Knueppel, Kon | Out | Injury/Illness -Left Hamstring Strain |
-| Reid, Naz | Probable | Injury/Illness -Right Patellar Tendinopathy |
+| Reid, Naz | Available | Injury/Illness -Right Patellar Tendinopathy |
 | White, Coby | Out | Injury/Illness -Left Groin Strain |
 
 ## 2026-12-29 MIA DAL MIA
@@ -296,11 +296,14 @@ Offene Parserbefunde: keine
 |---|---|---|
 
 ## 2026-12-30 NYK UTA NYK
-Quellenstatus: not_submitted; Parser vollstaendig: True
+Quellenstatus: reported_raw; Parser vollstaendig: True
 Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Diawara, Mohamed | Out | Injury/Illness -Left Calf Strain |
+| McBride, Miles | Out | Injury/Illness -Left Athletic Pubalgia |
+| Shamet, Landry | Probable | Injury/Illness -Right Calf Strain |
 
 ## 2026-12-30 NYK UTA UTA
 Quellenstatus: not_submitted; Parser vollstaendig: True

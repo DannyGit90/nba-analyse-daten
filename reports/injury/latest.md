@@ -1,17 +1,15 @@
 # Automatischer offizieller Personalstand
 
-Pruefzeit UTC: 2026-12-29T22:13:36.134683+00:00
+Pruefzeit UTC: 2026-12-29T22:50:41.070916+00:00
 Erfassung: captured_raw
 Keine Personalkorrektur, Empfehlung oder Wettfreigabe.
 
-Tagesbericht ergaenzt: False
-
-Tagesanhang-Fehler: Base report stale or future
+Tagesbericht ergaenzt: True
 
 [Letzter gesicherter Stand, nicht als neuer Abruf zu verstehen](last_good.json)
 
-Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-29_05_00PM.pdf
-Berichtszeit UTC: 2026-12-29T22:00:00+00:00
+Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-29_05_45PM.pdf
+Berichtszeit UTC: 2026-12-29T22:45:00+00:00
 
 ## 2026-12-29 CHI@ATL CHI
 Quellenstatus: reported_raw
@@ -26,18 +24,12 @@ Two-
 Way
 Claxton,
 Nic
-Probable
-Injury/Illness
+Available
 -
-Left
-Midfoot
-Sprain
 Collins,
 Zach
-Questionable
-Injury/Illness
+Available
 -
-Illness
 Sellers,
 Jaylin
 Out
@@ -92,12 +84,12 @@ Ankle
 Sprain
 Kispert,
 Corey
-Questionable
+Available
 Personal
 Reasons
 McCollum,
 CJ
-Probable
+Available
 Injury/Illness
 -
 Left
@@ -147,7 +139,7 @@ Injury
 Management
 Garland,
 Darius
-Doubtful
+Out
 Injury/Illness
 -
 Left
@@ -158,7 +150,7 @@ Sprain
 
 Jackson,
 Isaiah
-Probable
+Available
 Injury/Illness
 -
 Illness
@@ -172,7 +164,7 @@ Two-
 Way
 Miller,
 Baba
-Probable
+Available
 Injury/Illness
 -
 Right
@@ -222,12 +214,12 @@ Meniscus
 Surgery
 Siakam,
 Pascal
-Questionable
+Available
 Personal
 Reasons
 Walker,
 Jarace
-Questionable
+Available
 Injury/Illness
 -
 Illness</pre>
@@ -304,7 +296,7 @@ Quellenstatus: reported_raw
 
 <pre>Diabate,
 Moussa
-Probable
+Available
 Injury/Illness
 -
 Concussion-
@@ -320,7 +312,7 @@ Hamstring
 Strain
 Reid,
 Naz
-Probable
+Available
 Injury/Illness
 -
 Right
@@ -1107,9 +1099,32 @@ Quellenstatus: not_submitted
 <pre>NOT YET SUBMITTED</pre>
 
 ## 2026-12-30 NYK@UTA NYK
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Diawara,
+Mohamed
+Out
+Injury/Illness
+-
+Left
+Calf
+Strain
+McBride,
+Miles
+Out
+Injury/Illness
+-
+Left
+Athletic
+Pubalgia
+Shamet,
+Landry
+Probable
+Injury/Illness
+-
+Right
+Calf
+Strain</pre>
 
 ## 2026-12-30 NYK@UTA UTA
 Quellenstatus: not_submitted
