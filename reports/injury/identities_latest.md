@@ -1,11 +1,11 @@
 # Spieler-ID-Zuordnungen
 
-Verarbeitungszeit UTC: 2026-12-29T00:37:36.316730+00:00
+Verarbeitungszeit UTC: 2026-12-29T03:58:07.577633+00:00
 Ausfuehrung erfolgreich: True
 Datenbankabgleich, keine sportliche Bewertung und keine Wettfreigabe.
 
-Datensaetze: 105; zugeordnet: 100; offen: 5
-Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 5
+Datensaetze: 129; zugeordnet: 122; offen: 7
+Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 0
 [Quellen und Abgleichdetails](identities_latest.json) | [Spielerstatus](players_latest.md)
 
 | Spieltag ET / Partie / Team | Namenskandidat | Datenbankname | Spieler-ID (DB) | Abgleichstatus | Kaderdatum |
@@ -37,6 +37,8 @@ Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 5
 | 2026-12-28 GSW PHX GSW | Porzingis, Kristaps | - | - | name_not_found | - |
 | 2026-12-28 GSW PHX PHX | Brooks, Dillon | Dillon Brooks | 1628415 | unique_exact_name_and_prior_team_reference | 2026-12-27 |
 | 2026-12-28 GSW PHX PHX | Peat, Koa | Koa Peat | 1643520 | unique_exact_name_and_prior_team_reference | 2026-12-27 |
+| 2026-12-28 GSW PHX PHX | Reath, Duop | Duop Reath | 1641871 | unique_exact_name_and_prior_team_reference | 2026-12-27 |
+| 2026-12-28 GSW PHX PHX | Timme, Drew | Drew Timme | 1631166 | unique_exact_name_and_prior_team_reference | 2026-12-27 |
 | 2026-12-28 GSW PHX PHX | Williams, Mark | Mark Williams | 1631109 | unique_exact_name_and_prior_team_reference | 2026-12-27 |
 | 2026-12-28 MIN DEN MIN | Beringer, Joan | Joan Beringer | 1642866 | unique_exact_name_and_prior_team_reference | 2026-12-27 |
 | 2026-12-28 MIN DEN MIN | Clark, Jaylen | Jaylen Clark | 1641740 | unique_exact_name_and_prior_team_reference | 2026-12-27 |
@@ -115,6 +117,28 @@ Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 5
 | 2026-12-29 BKN POR BKN | Powell, Drake | Drake Powell | 1642962 | unique_exact_name_and_prior_team_reference | 2026-12-27 |
 | 2026-12-29 BKN POR BKN | Saraf, Ben | - | - | ambiguous_name | - |
 | 2026-12-29 BKN POR BKN | Traore, Nolan | Nolan Traore | 1642849 | unique_exact_name_and_prior_team_reference | 2026-12-27 |
+| 2026-12-29 BKN POR POR | Clingan, Donovan | Donovan Clingan | 1642270 | unique_exact_name_and_prior_team_reference | 2026-12-27 |
+| 2026-12-29 BKN POR POR | Krejci, Vit | Vít Krejčí | 1630249 | unique_explicit_alias_and_prior_team_reference | 2026-12-27 |
+| 2026-12-29 BKN POR POR | Lillard, Damian | Damian Lillard | 203081 | unique_exact_name_and_prior_team_reference | 2026-12-27 |
+| 2026-12-29 BKN POR POR | Sharpe, Shaedon | Shaedon Sharpe | 1631101 | unique_exact_name_and_prior_team_reference | 2026-12-27 |
+| 2026-12-29 BKN POR POR | Tonje, John | John Tonje | 1642910 | unique_exact_name_and_prior_team_reference | 2026-12-27 |
+| 2026-12-29 BKN POR POR | Yang, Hansen | - | - | name_not_found | - |
+| 2026-12-29 BKN POR POR | Youngblood, Chris | Chris Youngblood | 1642959 | unique_exact_name_and_prior_team_reference | 2026-12-27 |
+| 2026-12-29 PHI SAC PHI | Embiid, Joel | Joel Embiid | 203954 | unique_exact_name_and_prior_team_reference | 2026-12-27 |
+| 2026-12-29 PHI SAC PHI | Hukporti, Ariel | Ariel Hukporti | 1630574 | unique_exact_name_and_prior_team_reference | 2026-12-27 |
+| 2026-12-29 PHI SAC PHI | James, LeBron | LeBron James | 2544 | unique_exact_name_and_prior_team_reference | 2026-12-27 |
+| 2026-12-29 PHI SAC SAC | Black, Leaky | Leaky Black | 1641778 | unique_exact_name_and_prior_team_reference | 2026-12-27 |
+| 2026-12-29 PHI SAC SAC | Mogbo, Jonathan | Jonathan Mogbo | 1642367 | unique_exact_name_and_prior_team_reference | 2026-12-27 |
+| 2026-12-29 PHI SAC SAC | Murray, Keegan | Keegan Murray | 1631099 | unique_exact_name_and_prior_team_reference | 2026-12-27 |
+| 2026-12-29 PHI SAC SAC | Pedulla, Sean | Sean Pedulla | 1642951 | unique_exact_name_and_prior_team_reference | 2026-12-27 |
+| 2026-12-29 PHI SAC SAC | Simmons, Ben | Ben Simmons | 1627732 | unique_exact_name_and_prior_team_reference | 2026-12-27 |
+| 2026-12-29 HOU LAL HOU | Copeland, Quadir | Quadir Copeland | 1643595 | unique_exact_name_and_prior_team_reference | 2026-12-27 |
+| 2026-12-29 HOU LAL HOU | Phillips, Julian | Julian Phillips | 1641763 | unique_exact_name_and_prior_team_reference | 2026-12-27 |
+| 2026-12-29 HOU LAL HOU | Thornton, Bruce | Bruce Thornton | 1643570 | unique_exact_name_and_prior_team_reference | 2026-12-27 |
+| 2026-12-29 HOU LAL LAL | Carr, Cameron | Cameron Carr | 1643418 | unique_exact_name_and_prior_team_reference | 2026-12-27 |
+| 2026-12-29 HOU LAL LAL | Doncic, Luka | - | - | ambiguous_name | - |
+| 2026-12-29 HOU LAL LAL | Grimes, Quentin | Quentin Grimes | 1629656 | unique_exact_name_and_prior_team_reference | 2026-12-27 |
+| 2026-12-29 HOU LAL LAL | Thiero, Adou | Adou Thiero | 1642876 | unique_exact_name_and_prior_team_reference | 2026-12-27 |
 
 Only named source records are matched, not all roster players. Missing source entries do not mean healthy.
 Database matches use the exact policy from 5a and earlier dated team references; not independent identity-registry or historical publication verification.

@@ -1,11 +1,11 @@
 # Strukturierte Spielerstatus-Daten
 
-Verarbeitungszeit UTC: 2026-12-29T00:37:34.031927+00:00
+Verarbeitungszeit UTC: 2026-12-29T03:58:04.923629+00:00
 Ausfuehrung erfolgreich: True
 Namenskandidaten ohne verifizierte Spieler-ID. Keine Rollenbewertung oder Wettfreigabe.
 
-Quellenzeit UTC: 2026-12-29T00:30:00+00:00
-Datensaetze: 105; ungeklaerte Abschnitte: 0
+Quellenzeit UTC: 2026-12-29T03:45:00+00:00
+Datensaetze: 129; ungeklaerte Abschnitte: 0
 [Vollstaendige Datensaetze und Originaltext](players_latest.json) | [Quellbericht](latest.json)
 
 ## 2026-12-28 NOP TOR NOP
@@ -76,6 +76,8 @@ Offene Parserbefunde: keine
 |---|---|---|
 | Brooks, Dillon | Out | Injury/Illness -Left Knee Tendon Strain |
 | Peat, Koa | Out | Injury/Illness -Left Ankle Boney Edema |
+| Reath, Duop | Out | G League -Two-Way |
+| Timme, Drew | Out | G League -Two-Way |
 | Williams, Mark | Out | Injury/Illness -Left Shoulder Surgery |
 
 ## 2026-12-28 MIN DEN MIN
@@ -99,7 +101,7 @@ Offene Parserbefunde: keine
 |---|---|---|
 | Brazile, Trevon | Out | Injury/Illness -Right Thumb Sprain |
 | DeRozan, DeMar | Out | Personal Reasons |
-| Hachimura, Rui | Doubtful | Injury/Illness -Illness |
+| Hachimura, Rui | Out | Injury/Illness -Illness |
 | Jones, Spencer | Out | Injury/Illness -Left Thumb Sprain |
 
 ## 2026-12-29 CHI ATL CHI
@@ -261,39 +263,61 @@ Offene Parserbefunde: keine
 | Traore, Nolan | Out | Injury/Illness -Right Hamstring Strain |
 
 ## 2026-12-29 BKN POR POR
-Quellenstatus: not_submitted; Parser vollstaendig: True
+Quellenstatus: reported_raw; Parser vollstaendig: True
 Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Clingan, Donovan | Questionable | Injury/Illness -Right Ankle Sprain |
+| Krejci, Vit | Out | Injury/Illness -Left Ankle Fracture |
+| Lillard, Damian | Questionable | Injury/Illness -Right Calf Injury Management |
+| Sharpe, Shaedon | Out | Injury/Illness -Right Meniscus Surgery |
+| Tonje, John | Questionable | G League -Two-Way |
+| Yang, Hansen | Questionable | G League -On Assignment |
+| Youngblood, Chris | Out | G League -Two-Way |
 
 ## 2026-12-29 PHI SAC PHI
-Quellenstatus: not_submitted; Parser vollstaendig: True
+Quellenstatus: reported_raw; Parser vollstaendig: True
 Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Embiid, Joel | Questionable | Injury/Illness -Left Ankle Sprain/Bone Bruise Injury Management |
+| Hukporti, Ariel | Out | Injury/Illness -Right Achilles Tendon Rupture / Tear |
+| James, LeBron | Questionable | Injury/Illness -Low Back/Sciatica Management |
 
 ## 2026-12-29 PHI SAC SAC
-Quellenstatus: not_submitted; Parser vollstaendig: True
+Quellenstatus: reported_raw; Parser vollstaendig: True
 Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Black, Leaky | Out | Injury/Illness -Left Plantar Fasciitis |
+| Mogbo, Jonathan | Out | G League -Two-Way |
+| Murray, Keegan | Out | Injury/Illness -Left Ankle Injury Management |
+| Pedulla, Sean | Out | G League -Two-Way |
+| Simmons, Ben | Out | Injury/Illness -Right Achilles Tendon Repair / Surgery |
 
 ## 2026-12-29 HOU LAL HOU
-Quellenstatus: not_submitted; Parser vollstaendig: True
+Quellenstatus: reported_raw; Parser vollstaendig: True
 Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Copeland, Quadir | Out | G League -Two-Way |
+| Phillips, Julian | Out | G League -Two-Way |
+| Thornton, Bruce | Out | G League -On Assignment |
 
 ## 2026-12-29 HOU LAL LAL
-Quellenstatus: not_submitted; Parser vollstaendig: True
+Quellenstatus: reported_raw; Parser vollstaendig: True
 Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Carr, Cameron | Out | Injury/Illness -Right Hip Contusion |
+| Doncic, Luka | Questionable | Injury/Illness -Right Quadriceps Contusion |
+| Grimes, Quentin | Available | Injury/Illness -Right Finger Splint |
+| Thiero, Adou | Available | Injury/Illness -Face Mask |
 ## Spieler-ID-Abgleich
 
 [Zuordnungsbericht](identities_latest.md) | [Abgleichdaten](identities_latest.json)
