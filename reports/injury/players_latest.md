@@ -1,108 +1,12 @@
 # Strukturierte Spielerstatus-Daten
 
-Verarbeitungszeit UTC: 2026-12-29T03:58:04.923629+00:00
+Verarbeitungszeit UTC: 2026-12-29T07:41:35.893405+00:00
 Ausfuehrung erfolgreich: True
 Namenskandidaten ohne verifizierte Spieler-ID. Keine Rollenbewertung oder Wettfreigabe.
 
-Quellenzeit UTC: 2026-12-29T03:45:00+00:00
-Datensaetze: 129; ungeklaerte Abschnitte: 0
+Quellenzeit UTC: 2026-12-29T07:30:00+00:00
+Datensaetze: 89; ungeklaerte Abschnitte: 0
 [Vollstaendige Datensaetze und Originaltext](players_latest.json) | [Quellbericht](latest.json)
-
-## 2026-12-28 NOP TOR NOP
-Quellenstatus: reported_raw; Parser vollstaendig: True
-Offene Parserbefunde: keine
-
-| Namenskandidat | Gemeldeter Status | Quellgrund |
-|---|---|---|
-| Dia, Malik | Out | G League -Two-Way |
-| Johnson, AJ | Out | G League -On Assignment |
-| Pierre Jr., Jaron | Out | G League -Two-Way |
-| Reese, Julian | Out | G League -Two-Way |
-
-## 2026-12-28 NOP TOR TOR
-Quellenstatus: reported_raw; Parser vollstaendig: True
-Offene Parserbefunde: keine
-
-| Namenskandidat | Gemeldeter Status | Quellgrund |
-|---|---|---|
-| Barnes, Scottie | Out | Injury/Illness -Right Knee Strain |
-| Battle, Jamison | Available | Injury/Illness -Left Ankle Sprain |
-| Bittle, Nate | Available | Injury/Illness -Right Shin / Tibia Inflammation |
-| Jackson-Davis, Trayce | Out | Injury/Illness -Left Ankle Sprain |
-| Key, Tyreke | Out | G League -Two-Way |
-| Leonard, Kawhi | Out | Injury/Illness -Left Knee Surgery |
-
-## 2026-12-28 CLE BOS CLE
-Quellenstatus: reported_raw; Parser vollstaendig: True
-Offene Parserbefunde: keine
-
-| Namenskandidat | Gemeldeter Status | Quellgrund |
-|---|---|---|
-| Austin, Zack | Out | G League -Two-Way |
-| Omier, Norchad | Out | G League -Two-Way |
-| Tomlin, Nae&#x27;Qwan | Out | Injury/Illness -Low Back Stress Reaction |
-| Tyson, Jaylon | Out | Injury/Illness -Right Ankle Injury Management |
-| Udeh Jr., Ernest | Out | G League -Two-Way |
-
-## 2026-12-28 CLE BOS BOS
-Quellenstatus: reported_raw; Parser vollstaendig: True
-Offene Parserbefunde: keine
-
-| Namenskandidat | Gemeldeter Status | Quellgrund |
-|---|---|---|
-| Cenac Jr., Christopher | Available | G League -On Assignment |
-| Mitchell, Dillon | Available | G League -Two-Way |
-| Williams, Amari | Available | G League -Two-Way |
-
-## 2026-12-28 GSW PHX GSW
-Quellenstatus: reported_raw; Parser vollstaendig: True
-Offene Parserbefunde: keine
-
-| Namenskandidat | Gemeldeter Status | Quellgrund |
-|---|---|---|
-| Butler III, Jimmy | Out | Injury/Illness -Right ACL Repair / Surgery |
-| Curry, Stephen | Out | Injury/Illness -Right Knee Soreness |
-| Green, Draymond | Out | Injury/Illness -Bilateral Low Back Injury Management |
-| Horford, Al | Out | Injury/Illness -Bilateral Low Back Injury Management |
-| Melton, De&#x27;Anthony | Out | Injury/Illness -Left Knee Injury Management |
-| Moody, Moses | Out | Injury/Illness -Left Patellar Tendon Repair / Surgery |
-| Porzingis, Kristaps | Out | Not With Team |
-
-## 2026-12-28 GSW PHX PHX
-Quellenstatus: reported_raw; Parser vollstaendig: True
-Offene Parserbefunde: keine
-
-| Namenskandidat | Gemeldeter Status | Quellgrund |
-|---|---|---|
-| Brooks, Dillon | Out | Injury/Illness -Left Knee Tendon Strain |
-| Peat, Koa | Out | Injury/Illness -Left Ankle Boney Edema |
-| Reath, Duop | Out | G League -Two-Way |
-| Timme, Drew | Out | G League -Two-Way |
-| Williams, Mark | Out | Injury/Illness -Left Shoulder Surgery |
-
-## 2026-12-28 MIN DEN MIN
-Quellenstatus: reported_raw; Parser vollstaendig: True
-Offene Parserbefunde: keine
-
-| Namenskandidat | Gemeldeter Status | Quellgrund |
-|---|---|---|
-| Beringer, Joan | Out | Injury/Illness -Left Knee Sprain |
-| Clark, Jaylen | Out | Injury/Illness -Right Hamstring Strain |
-| Edwards, Anthony | Out | Injury/Illness -Right Knee Arthroscopy |
-| Hyland, Bones | Out | Injury/Illness -Right Ankle Sprain |
-| Kuminga, Jonathan | Out | Injury/Illness -Right Shoulder Sprain |
-| Shannon Jr, Terrence | Out | Injury/Illness -Left Wrist Contusion |
-
-## 2026-12-28 MIN DEN DEN
-Quellenstatus: reported_raw; Parser vollstaendig: True
-Offene Parserbefunde: keine
-
-| Namenskandidat | Gemeldeter Status | Quellgrund |
-|---|---|---|
-| Brazile, Trevon | Out | Injury/Illness -Right Thumb Sprain |
-| DeRozan, DeMar | Out | Personal Reasons |
-| Hachimura, Rui | Out | Injury/Illness -Illness |
-| Jones, Spencer | Out | Injury/Illness -Left Thumb Sprain |
 
 ## 2026-12-29 CHI ATL CHI
 Quellenstatus: reported_raw; Parser vollstaendig: True
@@ -318,6 +222,90 @@ Offene Parserbefunde: keine
 | Doncic, Luka | Questionable | Injury/Illness -Right Quadriceps Contusion |
 | Grimes, Quentin | Available | Injury/Illness -Right Finger Splint |
 | Thiero, Adou | Available | Injury/Illness -Face Mask |
+
+## 2026-12-30 NOP DET NOP
+Quellenstatus: not_submitted; Parser vollstaendig: True
+Offene Parserbefunde: keine
+
+| Namenskandidat | Gemeldeter Status | Quellgrund |
+|---|---|---|
+
+## 2026-12-30 NOP DET DET
+Quellenstatus: not_submitted; Parser vollstaendig: True
+Offene Parserbefunde: keine
+
+| Namenskandidat | Gemeldeter Status | Quellgrund |
+|---|---|---|
+
+## 2026-12-30 WAS TOR WAS
+Quellenstatus: not_submitted; Parser vollstaendig: True
+Offene Parserbefunde: keine
+
+| Namenskandidat | Gemeldeter Status | Quellgrund |
+|---|---|---|
+
+## 2026-12-30 WAS TOR TOR
+Quellenstatus: not_submitted; Parser vollstaendig: True
+Offene Parserbefunde: keine
+
+| Namenskandidat | Gemeldeter Status | Quellgrund |
+|---|---|---|
+
+## 2026-12-30 BOS CHI BOS
+Quellenstatus: not_submitted; Parser vollstaendig: True
+Offene Parserbefunde: keine
+
+| Namenskandidat | Gemeldeter Status | Quellgrund |
+|---|---|---|
+
+## 2026-12-30 BOS CHI CHI
+Quellenstatus: not_submitted; Parser vollstaendig: True
+Offene Parserbefunde: keine
+
+| Namenskandidat | Gemeldeter Status | Quellgrund |
+|---|---|---|
+
+## 2026-12-30 NYK UTA NYK
+Quellenstatus: not_submitted; Parser vollstaendig: True
+Offene Parserbefunde: keine
+
+| Namenskandidat | Gemeldeter Status | Quellgrund |
+|---|---|---|
+
+## 2026-12-30 NYK UTA UTA
+Quellenstatus: not_submitted; Parser vollstaendig: True
+Offene Parserbefunde: keine
+
+| Namenskandidat | Gemeldeter Status | Quellgrund |
+|---|---|---|
+
+## 2026-12-30 PHI PHX PHI
+Quellenstatus: not_submitted; Parser vollstaendig: True
+Offene Parserbefunde: keine
+
+| Namenskandidat | Gemeldeter Status | Quellgrund |
+|---|---|---|
+
+## 2026-12-30 PHI PHX PHX
+Quellenstatus: not_submitted; Parser vollstaendig: True
+Offene Parserbefunde: keine
+
+| Namenskandidat | Gemeldeter Status | Quellgrund |
+|---|---|---|
+
+## 2026-12-30 HOU GSW HOU
+Quellenstatus: not_submitted; Parser vollstaendig: True
+Offene Parserbefunde: keine
+
+| Namenskandidat | Gemeldeter Status | Quellgrund |
+|---|---|---|
+
+## 2026-12-30 HOU GSW GSW
+Quellenstatus: not_submitted; Parser vollstaendig: True
+Offene Parserbefunde: keine
+
+| Namenskandidat | Gemeldeter Status | Quellgrund |
+|---|---|---|
 ## Spieler-ID-Abgleich
 
 [Zuordnungsbericht](identities_latest.md) | [Abgleichdaten](identities_latest.json)

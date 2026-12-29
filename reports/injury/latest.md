@@ -1,6 +1,6 @@
 # Automatischer offizieller Personalstand
 
-Pruefzeit UTC: 2026-12-29T03:58:03.981562+00:00
+Pruefzeit UTC: 2026-12-29T07:41:35.302245+00:00
 Erfassung: captured_raw
 Keine Personalkorrektur, Empfehlung oder Wettfreigabe.
 
@@ -8,381 +8,8 @@ Tagesbericht ergaenzt: True
 
 [Letzter gesicherter Stand, nicht als neuer Abruf zu verstehen](last_good.json)
 
-Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-28_10_45PM.pdf
-Berichtszeit UTC: 2026-12-29T03:45:00+00:00
-
-## 2026-12-28 NOP@TOR NOP
-Quellenstatus: reported_raw
-
-<pre>Dia,
-Malik
-Out
-G
-League
--
-Two-
-Way
-Johnson,
-AJ
-Out
-G
-League
--
-On
-Assignment
-Pierre
-Jr.,
-Jaron
-Out
-G
-League
--
-Two-
-Way
-Reese,
-Julian
-Out
-G
-League
--
-Two-
-Way</pre>
-
-## 2026-12-28 NOP@TOR TOR
-Quellenstatus: reported_raw
-
-<pre>Barnes,
-Scottie
-Out
-Injury/Illness
--
-Right
-Knee
-Strain
-Battle,
-Jamison
-Available
-Injury/Illness
--
-Left
-Ankle
-Sprain
-Bittle,
-Nate
-Available
-Injury/Illness
--
-Right
-Shin
-/
-Tibia
-Inflammation
-Jackson-
-Davis,
-Trayce
-Out
-Injury/Illness
--
-Left
-Ankle
-Sprain
-Key,
-Tyreke
-Out
-G
-League
--
-Two-
-Way
-Leonard,
-Kawhi
-Out
-Injury/Illness
--
-Left
-Knee
-Surgery</pre>
-
-## 2026-12-28 CLE@BOS CLE
-Quellenstatus: reported_raw
-
-<pre>Austin,
-Zack
-Out
-G
-League
--
-Two-
-Way
-Omier,
-Norchad
-Out
-G
-League
--
-Two-
-Way
-Tomlin,
-Nae&#x27;Qwan
-Out
-Injury/Illness
--
-Low
-Back
-Stress
-Reaction
-Tyson,
-Jaylon
-Out
-Injury/Illness
--
-Right
-Ankle
-Injury
-Management
-Udeh
-Jr.,
-Ernest
-Out
-G
-League
--
-Two-
-Way</pre>
-
-## 2026-12-28 CLE@BOS BOS
-Quellenstatus: reported_raw
-
-<pre>Cenac
-Jr.,
-Christopher
-Available
-G
-League
--
-On
-Assignment
-
-
-
-Mitchell,
-Dillon
-Available
-G
-League
--
-Two-
-Way
-Williams,
-Amari
-Available
-G
-League
--
-Two-
-Way</pre>
-
-## 2026-12-28 GSW@PHX GSW
-Quellenstatus: reported_raw
-
-<pre>Butler
-III,
-Jimmy
-Out
-Injury/Illness
--
-Right
-ACL
-Repair
-/
-Surgery
-Curry,
-Stephen
-Out
-Injury/Illness
--
-Right
-Knee
-Soreness
-Green,
-Draymond
-Out
-Injury/Illness
--
-Bilateral
-Low
-Back
-Injury
-Management
-Horford,
-Al
-Out
-Injury/Illness
--
-Bilateral
-Low
-Back
-Injury
-Management
-Melton,
-De&#x27;Anthony
-Out
-Injury/Illness
--
-Left
-Knee
-Injury
-Management
-Moody,
-Moses
-Out
-Injury/Illness
--
-Left
-Patellar
-Tendon
-Repair
-/
-Surgery
-Porzingis,
-Kristaps
-Out
-Not
-With
-Team</pre>
-
-## 2026-12-28 GSW@PHX PHX
-Quellenstatus: reported_raw
-
-<pre>Brooks,
-Dillon
-Out
-Injury/Illness
--
-Left
-Knee
-Tendon
-Strain
-Peat,
-Koa
-Out
-Injury/Illness
--
-Left
-Ankle
-Boney
-Edema
-Reath,
-Duop
-Out
-G
-League
--
-Two-
-Way
-Timme,
-Drew
-Out
-G
-League
--
-Two-
-Way
-Williams,
-Mark
-Out
-Injury/Illness
--
-Left
-Shoulder
-Surgery</pre>
-
-## 2026-12-28 MIN@DEN MIN
-Quellenstatus: reported_raw
-
-<pre>Beringer,
-Joan
-Out
-Injury/Illness
--
-Left
-Knee
-Sprain
-
-
-
-Clark,
-Jaylen
-Out
-Injury/Illness
--
-Right
-Hamstring
-Strain
-Edwards,
-Anthony
-Out
-Injury/Illness
--
-Right
-Knee
-Arthroscopy
-Hyland,
-Bones
-Out
-Injury/Illness
--
-Right
-Ankle
-Sprain
-Kuminga,
-Jonathan
-Out
-Injury/Illness
--
-Right
-Shoulder
-Sprain
-Shannon
-Jr,
-Terrence
-Out
-Injury/Illness
--
-Left
-Wrist
-Contusion</pre>
-
-## 2026-12-28 MIN@DEN DEN
-Quellenstatus: reported_raw
-
-<pre>Brazile,
-Trevon
-Out
-Injury/Illness
--
-Right
-Thumb
-Sprain
-DeRozan,
-DeMar
-Out
-Personal
-Reasons
-Hachimura,
-Rui
-Out
-Injury/Illness
--
-Illness
-Jones,
-Spencer
-Out
-Injury/Illness
--
-Left
-Thumb
-Sprain</pre>
+Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-29_02_30AM.pdf
+Berichtszeit UTC: 2026-12-29T07:30:00+00:00
 
 ## 2026-12-29 CHI@ATL CHI
 Quellenstatus: reported_raw
@@ -469,9 +96,6 @@ Left
 Great
 Toe
 Surgery
-
-
-
 Veesaar,
 Henri
 Out
@@ -527,6 +151,9 @@ League
 -
 Two-
 Way
+
+
+
 Miller,
 Baba
 Questionable
@@ -609,9 +236,6 @@ Injury/Illness
 Left
 Ruptured
 pectoral
-
-
-
 tendon
 Isaac,
 Jonathan
@@ -740,9 +364,6 @@ Injury/Illness
 Right
 Ankle
 Impingement
-
-
-
 Lively
 II,
 Dereck
@@ -895,9 +516,6 @@ Injury/Illness
 Right
 Knee
 Surgery
-
-
-
 Wembanyama,
 Victor
 Questionable
@@ -971,6 +589,9 @@ League
 -
 Two-
 Way
+
+
+
 Powell,
 Drake
 Out
@@ -1118,6 +739,9 @@ Injury/Illness
 Left
 Ankle
 Injury
+
+
+
 Management
 Pedulla,
 Sean
@@ -1201,6 +825,66 @@ Injury/Illness
 -
 Face
 Mask</pre>
+
+## 2026-12-30 NOP@DET NOP
+Quellenstatus: not_submitted
+
+<pre>NOT YET SUBMITTED</pre>
+
+## 2026-12-30 NOP@DET DET
+Quellenstatus: not_submitted
+
+<pre>NOT YET SUBMITTED</pre>
+
+## 2026-12-30 WAS@TOR WAS
+Quellenstatus: not_submitted
+
+<pre>NOT YET SUBMITTED</pre>
+
+## 2026-12-30 WAS@TOR TOR
+Quellenstatus: not_submitted
+
+<pre>NOT YET SUBMITTED</pre>
+
+## 2026-12-30 BOS@CHI BOS
+Quellenstatus: not_submitted
+
+<pre>NOT YET SUBMITTED</pre>
+
+## 2026-12-30 BOS@CHI CHI
+Quellenstatus: not_submitted
+
+<pre>NOT YET SUBMITTED</pre>
+
+## 2026-12-30 NYK@UTA NYK
+Quellenstatus: not_submitted
+
+<pre>NOT YET SUBMITTED</pre>
+
+## 2026-12-30 NYK@UTA UTA
+Quellenstatus: not_submitted
+
+<pre>NOT YET SUBMITTED</pre>
+
+## 2026-12-30 PHI@PHX PHI
+Quellenstatus: not_submitted
+
+<pre>NOT YET SUBMITTED</pre>
+
+## 2026-12-30 PHI@PHX PHX
+Quellenstatus: not_submitted
+
+<pre>NOT YET SUBMITTED</pre>
+
+## 2026-12-30 HOU@GSW HOU
+Quellenstatus: not_submitted
+
+<pre>NOT YET SUBMITTED</pre>
+
+## 2026-12-30 HOU@GSW GSW
+Quellenstatus: not_submitted
+
+<pre>NOT YET SUBMITTED</pre>
 ## Strukturierte Spielerstatus-Daten
 
 [Spielerstatus-Bericht](players_latest.md) | [Datensaetze](players_latest.json)
