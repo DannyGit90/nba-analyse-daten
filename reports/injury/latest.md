@@ -1,6 +1,6 @@
 # Automatischer offizieller Personalstand
 
-Pruefzeit UTC: 2026-12-30T09:54:38.329630+00:00
+Pruefzeit UTC: 2026-12-30T17:16:34.143142+00:00
 Erfassung: captured_raw
 Keine Personalkorrektur, Empfehlung oder Wettfreigabe.
 
@@ -8,15 +8,15 @@ Tagesbericht ergaenzt: True
 
 [Letzter gesicherter Stand, nicht als neuer Abruf zu verstehen](last_good.json)
 
-Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-30_04_45AM.pdf
-Berichtszeit UTC: 2026-12-30T09:45:00+00:00
+Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-30_12_15PM.pdf
+Berichtszeit UTC: 2026-12-30T17:15:00+00:00
 
 ## 2026-12-30 NOP@DET NOP
 Quellenstatus: reported_raw
 
 <pre>Bey,
 Saddiq
-Questionable
+Out
 Injury/Illness
 -
 Illness
@@ -45,6 +45,13 @@ League
 -
 Two-
 Way
+Porter
+Jr.,
+Michael
+Questionable
+Injury/Illness
+-
+Illness
 Reese,
 Julian
 Out
@@ -138,6 +145,9 @@ Questionable
 Injury/Illness
 -
 Migraine
+
+
+
 Vukcevic,
 Tristan
 Out
@@ -146,9 +156,6 @@ Injury/Illness
 Left
 Hip
 Impingement
-
-
-
 Watkins,
 Jamir
 Out
@@ -190,6 +197,14 @@ Injury/Illness
 Left
 Ankle
 Sprain
+Key,
+Tyreke
+Out
+G
+League
+-
+Two-
+Way
 Leonard,
 Kawhi
 Out
@@ -205,7 +220,15 @@ Injury/Illness
 -
 Right
 Finger
-Sprain</pre>
+Sprain
+Smith,
+Malachi
+Out
+G
+League
+-
+Two-
+Way</pre>
 
 ## 2026-12-30 BOS@CHI BOS
 Quellenstatus: reported_raw
@@ -245,7 +268,7 @@ Athletic
 Pubalgia
 Shamet,
 Landry
-Probable
+Available
 Injury/Illness
 -
 Right
@@ -287,6 +310,9 @@ League
 -
 Two-
 Way
+
+
+
 Nurkic,
 Jusuf
 Out

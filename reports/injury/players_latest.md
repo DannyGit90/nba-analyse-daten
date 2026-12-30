@@ -1,11 +1,11 @@
 # Strukturierte Spielerstatus-Daten
 
-Verarbeitungszeit UTC: 2026-12-30T09:54:38.793110+00:00
+Verarbeitungszeit UTC: 2026-12-30T17:16:35.203392+00:00
 Ausfuehrung erfolgreich: True
 Namenskandidaten ohne verifizierte Spieler-ID. Keine Rollenbewertung oder Wettfreigabe.
 
-Quellenzeit UTC: 2026-12-30T09:45:00+00:00
-Datensaetze: 42; ungeklaerte Abschnitte: 0
+Quellenzeit UTC: 2026-12-30T17:15:00+00:00
+Datensaetze: 45; ungeklaerte Abschnitte: 0
 [Vollstaendige Datensaetze und Originaltext](players_latest.json) | [Quellbericht](latest.json)
 
 ## 2026-12-30 NOP DET NOP
@@ -14,10 +14,11 @@ Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
-| Bey, Saddiq | Questionable | Injury/Illness -Illness |
+| Bey, Saddiq | Out | Injury/Illness -Illness |
 | Dia, Malik | Out | G League -Two-Way |
 | Johnson, AJ | Out | G League -On Assignment |
 | Pierre Jr., Jaron | Out | G League -Two-Way |
+| Porter Jr., Michael | Questionable | Injury/Illness -Illness |
 | Reese, Julian | Out | G League -Two-Way |
 
 ## 2026-12-30 NOP DET DET
@@ -55,8 +56,10 @@ Offene Parserbefunde: keine
 | Barnes, Scottie | Out | Injury/Illness -Right Knee Strain |
 | Bittle, Nate | Questionable | Injury/Illness -Right Shin / Tibia Inflammation |
 | Jackson-Davis, Trayce | Out | Injury/Illness -Left Ankle Sprain |
+| Key, Tyreke | Out | G League -Two-Way |
 | Leonard, Kawhi | Out | Injury/Illness -Left Knee Surgery |
 | Quickley, Immanuel | Questionable | Injury/Illness -Right Finger Sprain |
+| Smith, Malachi | Out | G League -Two-Way |
 
 ## 2026-12-30 BOS CHI BOS
 Quellenstatus: reported_raw; Parser vollstaendig: True
@@ -81,7 +84,7 @@ Offene Parserbefunde: keine
 |---|---|---|
 | Diawara, Mohamed | Out | Injury/Illness -Left Calf Strain |
 | McBride, Miles | Out | Injury/Illness -Left Athletic Pubalgia |
-| Shamet, Landry | Probable | Injury/Illness -Right Calf Strain |
+| Shamet, Landry | Available | Injury/Illness -Right Calf Strain |
 
 ## 2026-12-30 NYK UTA UTA
 Quellenstatus: reported_raw; Parser vollstaendig: True

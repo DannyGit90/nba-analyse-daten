@@ -1,10 +1,10 @@
 # Spieler-ID-Zuordnungen
 
-Verarbeitungszeit UTC: 2026-12-30T09:54:40.872985+00:00
+Verarbeitungszeit UTC: 2026-12-30T17:16:37.231549+00:00
 Ausfuehrung erfolgreich: True
 Datenbankabgleich, keine sportliche Bewertung und keine Wettfreigabe.
 
-Datensaetze: 42; zugeordnet: 39; offen: 3
+Datensaetze: 45; zugeordnet: 42; offen: 3
 Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 21
 [Quellen und Abgleichdetails](identities_latest.json) | [Spielerstatus](players_latest.md)
 
@@ -14,6 +14,7 @@ Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 21
 | 2026-12-30 NOP DET NOP | Dia, Malik | Malik Dia | 1643738 | unique_exact_name_and_prior_team_reference | 2026-12-29 |
 | 2026-12-30 NOP DET NOP | Johnson, AJ | AJ Johnson | 1642358 | unique_exact_name_and_prior_team_reference | 2026-12-29 |
 | 2026-12-30 NOP DET NOP | Pierre Jr., Jaron | Jaron Pierre Jr. | 1643555 | unique_exact_name_and_prior_team_reference | 2026-12-29 |
+| 2026-12-30 NOP DET NOP | Porter Jr., Michael | Michael Porter Jr. | 1629008 | unique_exact_name_and_prior_team_reference | 2026-12-29 |
 | 2026-12-30 NOP DET NOP | Reese, Julian | Julian Reese | 1642882 | unique_exact_name_and_prior_team_reference | 2026-12-29 |
 | 2026-12-30 NOP DET DET | Collins, John | John Collins | 1628381 | unique_exact_name_and_prior_team_reference | 2026-12-29 |
 | 2026-12-30 NOP DET DET | Cunningham, Cade | Cade Cunningham | 1630595 | unique_exact_name_and_prior_team_reference | 2026-12-29 |
@@ -30,8 +31,10 @@ Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 21
 | 2026-12-30 WAS TOR TOR | Barnes, Scottie | Scottie Barnes | 1630567 | unique_exact_name_and_prior_team_reference | 2026-12-29 |
 | 2026-12-30 WAS TOR TOR | Bittle, Nate | Nate Bittle | 1642927 | unique_exact_name_and_prior_team_reference | 2026-12-29 |
 | 2026-12-30 WAS TOR TOR | Jackson-Davis, Trayce | Trayce Jackson-Davis | 1631218 | unique_exact_name_and_prior_team_reference | 2026-12-29 |
+| 2026-12-30 WAS TOR TOR | Key, Tyreke | Tyreke Key | 1642615 | unique_exact_name_and_prior_team_reference | 2026-12-29 |
 | 2026-12-30 WAS TOR TOR | Leonard, Kawhi | Kawhi Leonard | 202695 | unique_exact_name_and_prior_team_reference | 2026-12-29 |
 | 2026-12-30 WAS TOR TOR | Quickley, Immanuel | Immanuel Quickley | 1630193 | unique_exact_name_and_prior_team_reference | 2026-12-29 |
+| 2026-12-30 WAS TOR TOR | Smith, Malachi | Malachi Smith | 1641869 | unique_exact_name_and_prior_team_reference | 2026-12-29 |
 | 2026-12-30 BOS CHI BOS | Carter, Devin | Devin Carter | 1642269 | unique_exact_name_and_prior_team_reference | 2026-12-29 |
 | 2026-12-30 NYK UTA NYK | Diawara, Mohamed | Mohamed Diawara | 1642885 | unique_exact_name_and_prior_team_reference | 2026-12-29 |
 | 2026-12-30 NYK UTA NYK | McBride, Miles | Miles McBride | 1630540 | unique_exact_name_and_prior_team_reference | 2026-12-29 |
