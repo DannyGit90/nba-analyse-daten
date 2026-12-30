@@ -1,11 +1,11 @@
 # Spieler-ID-Zuordnungen
 
-Verarbeitungszeit UTC: 2026-12-29T22:50:43.762419+00:00
+Verarbeitungszeit UTC: 2026-12-30T02:41:53.152294+00:00
 Ausfuehrung erfolgreich: True
 Datenbankabgleich, keine sportliche Bewertung und keine Wettfreigabe.
 
-Datensaetze: 122; zugeordnet: 116; offen: 6
-Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 6
+Datensaetze: 141; zugeordnet: 132; offen: 9
+Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 3
 [Quellen und Abgleichdetails](identities_latest.json) | [Spielerstatus](players_latest.md)
 
 | Spieltag ET / Partie / Team | Namenskandidat | Datenbankname | Spieler-ID (DB) | Abgleichstatus | Kaderdatum |
@@ -65,14 +65,17 @@ Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 6
 | 2026-12-29 MIL OKC OKC | Wallace, Cason | Cason Wallace | 1641717 | unique_exact_name_and_prior_team_reference | 2026-12-28 |
 | 2026-12-29 MIL OKC OKC | Williams, Jalen | Jalen Williams | 1631114 | unique_exact_name_and_prior_team_reference | 2026-12-28 |
 | 2026-12-29 MIL OKC OKC | Williams, Jaylin | Jaylin Williams | 1631119 | unique_exact_name_and_prior_team_reference | 2026-12-28 |
+| 2026-12-29 SAS MEM SAS | Brown, Maliq | Maliq Brown | 1643576 | unique_exact_name_and_prior_team_reference | 2026-12-28 |
 | 2026-12-29 SAS MEM SAS | Fox, De&#x27;Aaron | De&#x27;Aaron Fox | 1628368 | unique_exact_name_and_prior_team_reference | 2026-12-28 |
 | 2026-12-29 SAS MEM SAS | Johnson, Keldon | Keldon Johnson | 1629640 | unique_exact_name_and_prior_team_reference | 2026-12-28 |
+| 2026-12-29 SAS MEM SAS | Garcia, David | - | - | name_not_found | - |
 | 2026-12-29 SAS MEM SAS | McLaughlin, Jordan | Jordan McLaughlin | 1629162 | unique_exact_name_and_prior_team_reference | 2026-12-28 |
 | 2026-12-29 SAS MEM SAS | Quaintance, Jayden | Jayden Quaintance | 1643519 | unique_exact_name_and_prior_team_reference | 2026-12-28 |
 | 2026-12-29 SAS MEM SAS | Wembanyama, Victor | Victor Wembanyama | 1641705 | unique_exact_name_and_prior_team_reference | 2026-12-28 |
 | 2026-12-29 SAS MEM MEM | Jackson, GG | GG Jackson | 1641713 | unique_exact_name_and_prior_team_reference | 2026-12-28 |
 | 2026-12-29 SAS MEM MEM | Jerome, Ty | Ty Jerome | 1629660 | unique_exact_name_and_prior_team_reference | 2026-12-28 |
 | 2026-12-29 SAS MEM MEM | Lopez, Karim | Karim Lopez | - | prior_roster_missing | - |
+| 2026-12-29 SAS MEM MEM | Mashack, Jahmai | Jahmai Mashack | 1642942 | unique_exact_name_and_prior_team_reference | 2026-12-28 |
 | 2026-12-29 SAS MEM MEM | Murray, Kris | Kris Murray | 1631200 | unique_exact_name_and_prior_team_reference | 2026-12-28 |
 | 2026-12-29 SAS MEM MEM | Post, Quinten | Quinten Post | 1642366 | unique_exact_name_and_prior_team_reference | 2026-12-28 |
 | 2026-12-29 SAS MEM MEM | Saunders, Richie | Richie Saunders | 1643563 | unique_exact_name_and_prior_team_reference | 2026-12-28 |
@@ -132,6 +135,22 @@ Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 6
 | 2026-12-30 NYK UTA NYK | Diawara, Mohamed | Mohamed Diawara | 1642885 | unique_exact_name_and_prior_team_reference | 2026-12-28 |
 | 2026-12-30 NYK UTA NYK | McBride, Miles | Miles McBride | 1630540 | unique_exact_name_and_prior_team_reference | 2026-12-28 |
 | 2026-12-30 NYK UTA NYK | Shamet, Landry | Landry Shamet | 1629013 | unique_exact_name_and_prior_team_reference | 2026-12-28 |
+| 2026-12-30 NYK UTA UTA | Aidoo, Jonas | Jonas Aidoo | 1643265 | unique_exact_name_and_prior_team_reference | 2026-12-28 |
+| 2026-12-30 NYK UTA UTA | Green, Josh | Josh Green | 1630182 | unique_exact_name_and_prior_team_reference | 2026-12-28 |
+| 2026-12-30 NYK UTA UTA | Hepburn, Chucky | Chucky Hepburn | 1642935 | unique_exact_name_and_prior_team_reference | 2026-12-28 |
+| 2026-12-30 NYK UTA UTA | Ingram, Harrison | Harrison Ingram | 1631127 | unique_exact_name_and_prior_team_reference | 2026-12-28 |
+| 2026-12-30 NYK UTA UTA | Nurkic, Jusuf | - | - | name_not_found | - |
+| 2026-12-30 NYK UTA UTA | Peterson, Darryn | Darryn Peterson | 1643408 | unique_exact_name_and_prior_team_reference | 2026-12-28 |
+| 2026-12-30 PHI PHX PHX | Brooks, Dillon | Dillon Brooks | 1628415 | unique_exact_name_and_prior_team_reference | 2026-12-28 |
+| 2026-12-30 PHI PHX PHX | Peat, Koa | Koa Peat | 1643520 | unique_exact_name_and_prior_team_reference | 2026-12-28 |
+| 2026-12-30 PHI PHX PHX | Williams, Mark | Mark Williams | 1631109 | unique_exact_name_and_prior_team_reference | 2026-12-28 |
+| 2026-12-30 HOU GSW GSW | Butler III, Jimmy | Jimmy Butler III | 202710 | unique_exact_name_and_prior_team_reference | 2026-12-28 |
+| 2026-12-30 HOU GSW GSW | Curry, Stephen | Stephen Curry | 201939 | unique_exact_name_and_prior_team_reference | 2026-12-28 |
+| 2026-12-30 HOU GSW GSW | Green, Draymond | Draymond Green | 203110 | unique_exact_name_and_prior_team_reference | 2026-12-28 |
+| 2026-12-30 HOU GSW GSW | Melton, De&#x27;Anthony | De&#x27;Anthony Melton | 1629001 | unique_exact_name_and_prior_team_reference | 2026-12-28 |
+| 2026-12-30 HOU GSW GSW | Moody, Moses | Moses Moody | 1630541 | unique_exact_name_and_prior_team_reference | 2026-12-28 |
+| 2026-12-30 HOU GSW GSW | Porzingis, Kristaps | - | - | name_not_found | - |
+| 2026-12-30 HOU GSW GSW | Richard, Will | Will Richard | 1642954 | unique_exact_name_and_prior_team_reference | 2026-12-28 |
 
 Only named source records are matched, not all roster players. Missing source entries do not mean healthy.
 Database matches use the exact policy from 5a and earlier dated team references; not independent identity-registry or historical publication verification.

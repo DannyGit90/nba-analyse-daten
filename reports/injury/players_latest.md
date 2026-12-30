@@ -1,11 +1,11 @@
 # Strukturierte Spielerstatus-Daten
 
-Verarbeitungszeit UTC: 2026-12-29T22:50:41.879474+00:00
+Verarbeitungszeit UTC: 2026-12-30T02:41:51.129992+00:00
 Ausfuehrung erfolgreich: True
 Namenskandidaten ohne verifizierte Spieler-ID. Keine Rollenbewertung oder Wettfreigabe.
 
-Quellenzeit UTC: 2026-12-29T22:45:00+00:00
-Datensaetze: 122; ungeklaerte Abschnitte: 0
+Quellenzeit UTC: 2026-12-30T02:30:00+00:00
+Datensaetze: 141; ungeklaerte Abschnitte: 0
 [Vollstaendige Datensaetze und Originaltext](players_latest.json) | [Quellbericht](latest.json)
 
 ## 2026-12-29 CHI ATL CHI
@@ -27,7 +27,7 @@ Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
-| Castro, Rafael | Doubtful | G League -Two-Way |
+| Castro, Rafael | Out | G League -Two-Way |
 | Gueye, Mouhamed | Out | Injury/Illness -Left Foot Fracture |
 | Johnson, Jalen | Out | Injury/Illness -Left Ankle Sprain |
 | Kispert, Corey | Available | Personal Reasons |
@@ -139,11 +139,13 @@ Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Brown, Maliq | Out | G League -Two-Way |
 | Fox, De&#x27;Aaron | Out | Injury/Illness -Right Hamstring Strain |
-| Johnson, Keldon | Out | Injury/Illness -Right Hamstring Strain |
-| McLaughlin, Jordan | Questionable | Injury/Illness -Illness |
+| Johnson, Keldon | Out | Injury/Illness -Right Hamstring Strain Jones |
+| Garcia, David | Out | G League -Two-Way |
+| McLaughlin, Jordan | Available | - |
 | Quaintance, Jayden | Out | Injury/Illness -Right Knee Surgery |
-| Wembanyama, Victor | Questionable | Injury/Illness -Left Ankle Sprain |
+| Wembanyama, Victor | Available | - |
 
 ## 2026-12-29 SAS MEM MEM
 Quellenstatus: reported_raw; Parser vollstaendig: True
@@ -154,7 +156,8 @@ Offene Parserbefunde: keine
 | Jackson, GG | Out | Injury/Illness -Left 5th Metatarsal Fracture |
 | Jerome, Ty | Out | Injury/Illness -Right Hamstring Strain |
 | Lopez, Karim | Out | Injury/Illness -Right Hamstring Strain |
-| Murray, Kris | Questionable | Injury/Illness -Low Back Soreness |
+| Mashack, Jahmai | Out | G League -Two-Way |
+| Murray, Kris | Out | Injury/Illness -Low Back Soreness |
 | Post, Quinten | Out | Injury/Illness -Left Ankle Sprain |
 | Saunders, Richie | Out | Injury/Illness -Right Knee Surgery |
 
@@ -175,14 +178,14 @@ Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
-| Carlson, Branden | Questionable | G League -On Assignment |
-| Clingan, Donovan | Questionable | Injury/Illness -Right Ankle Sprain |
-| Kent, Jayson | Questionable | G League -Two-Way |
+| Carlson, Branden | Available | G League -On Assignment |
+| Clingan, Donovan | Available | Injury/Illness -Right Ankle Sprain |
+| Kent, Jayson | Out | G League -Two-Way |
 | Krejci, Vit | Out | Injury/Illness -Left Ankle Fracture |
 | Lillard, Damian | Available | Injury/Illness -Right Calf Injury Management |
 | Sharpe, Shaedon | Out | Injury/Illness -Right Meniscus Surgery |
-| Tonje, John | Questionable | G League -Two-Way |
-| Yang, Hansen | Questionable | G League -On Assignment |
+| Tonje, John | Out | G League -Two-Way |
+| Yang, Hansen | Available | G League -On Assignment |
 | Youngblood, Chris | Out | G League -Two-Way |
 
 ## 2026-12-29 PHI SAC PHI
@@ -192,9 +195,9 @@ Offene Parserbefunde: keine
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
 | Brown, Jaylen | Out | Injury/Illness -Left Hamstring Injury Management |
-| Embiid, Joel | Questionable | Injury/Illness -Left Ankle Sprain/Bone Bruise Injury Management |
+| Embiid, Joel | Available | Injury/Illness -Left Ankle Sprain/Bone Bruise Injury Management |
 | Hukporti, Ariel | Out | Injury/Illness -Right Achilles Tendon Rupture / Tear |
-| James, LeBron | Questionable | Injury/Illness -Low Back/Sciatica Management |
+| James, LeBron | Available | Injury/Illness -Low Back/Sciatica Management |
 
 ## 2026-12-29 PHI SAC SAC
 Quellenstatus: reported_raw; Parser vollstaendig: True
@@ -306,11 +309,17 @@ Offene Parserbefunde: keine
 | Shamet, Landry | Probable | Injury/Illness -Right Calf Strain |
 
 ## 2026-12-30 NYK UTA UTA
-Quellenstatus: not_submitted; Parser vollstaendig: True
+Quellenstatus: reported_raw; Parser vollstaendig: True
 Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Aidoo, Jonas | Out | G League -Two-Way |
+| Green, Josh | Out | Injury/Illness -Right Ankle Sprain |
+| Hepburn, Chucky | Out | G League -Two-Way |
+| Ingram, Harrison | Out | G League -Two-Way |
+| Nurkic, Jusuf | Out | Injury/Illness -Right Foot / Heel Injury Management |
+| Peterson, Darryn | Out | Injury/Illness -Right Adductor Strain |
 
 ## 2026-12-30 PHI PHX PHI
 Quellenstatus: not_submitted; Parser vollstaendig: True
@@ -320,11 +329,14 @@ Offene Parserbefunde: keine
 |---|---|---|
 
 ## 2026-12-30 PHI PHX PHX
-Quellenstatus: not_submitted; Parser vollstaendig: True
+Quellenstatus: reported_raw; Parser vollstaendig: True
 Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Brooks, Dillon | Out | Injury/Illness -Left Knee Tendon Strain |
+| Peat, Koa | Out | Injury/Illness -Left Ankle Boney Edema |
+| Williams, Mark | Out | Injury/Illness -Left Shoulder Surgery |
 
 ## 2026-12-30 HOU GSW HOU
 Quellenstatus: not_submitted; Parser vollstaendig: True
@@ -334,11 +346,18 @@ Offene Parserbefunde: keine
 |---|---|---|
 
 ## 2026-12-30 HOU GSW GSW
-Quellenstatus: not_submitted; Parser vollstaendig: True
+Quellenstatus: reported_raw; Parser vollstaendig: True
 Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Butler III, Jimmy | Out | Injury/Illness -Right ACL Repair / Surgery |
+| Curry, Stephen | Out | Injury/Illness -Right Knee Contusion / Bone Bruise |
+| Green, Draymond | Out | Not With Team |
+| Melton, De&#x27;Anthony | Out | Injury/Illness -Left Knee Injury Management |
+| Moody, Moses | Out | Not With Team |
+| Porzingis, Kristaps | Out | Not With Team |
+| Richard, Will | Questionable | Injury/Illness -Left Low Back Soreness |
 ## Spieler-ID-Abgleich
 
 [Zuordnungsbericht](identities_latest.md) | [Abgleichdaten](identities_latest.json)

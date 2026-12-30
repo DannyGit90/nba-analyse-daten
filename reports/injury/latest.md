@@ -1,6 +1,6 @@
 # Automatischer offizieller Personalstand
 
-Pruefzeit UTC: 2026-12-29T22:50:41.070916+00:00
+Pruefzeit UTC: 2026-12-30T02:41:50.059156+00:00
 Erfassung: captured_raw
 Keine Personalkorrektur, Empfehlung oder Wettfreigabe.
 
@@ -8,8 +8,8 @@ Tagesbericht ergaenzt: True
 
 [Letzter gesicherter Stand, nicht als neuer Abruf zu verstehen](last_good.json)
 
-Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-29_05_45PM.pdf
-Berichtszeit UTC: 2026-12-29T22:45:00+00:00
+Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-29_09_30PM.pdf
+Berichtszeit UTC: 2026-12-30T02:30:00+00:00
 
 ## 2026-12-29 CHI@ATL CHI
 Quellenstatus: reported_raw
@@ -60,7 +60,7 @@ Quellenstatus: reported_raw
 
 <pre>Castro,
 Rafael
-Doubtful
+Out
 G
 League
 -
@@ -508,7 +508,15 @@ Illness</pre>
 ## 2026-12-29 SAS@MEM SAS
 Quellenstatus: reported_raw
 
-<pre>Fox,
+<pre>Brown,
+Maliq
+Out
+G
+League
+-
+Two-
+Way
+Fox,
 De&#x27;Aaron
 Out
 Injury/Illness
@@ -524,12 +532,19 @@ Injury/Illness
 Right
 Hamstring
 Strain
+Jones
+Garcia,
+David
+Out
+G
+League
+-
+Two-
+Way
 McLaughlin,
 Jordan
-Questionable
-Injury/Illness
+Available
 -
-Illness
 Quaintance,
 Jayden
 Out
@@ -540,12 +555,8 @@ Knee
 Surgery
 Wembanyama,
 Victor
-Questionable
-Injury/Illness
--
-Left
-Ankle
-Sprain</pre>
+Available
+-</pre>
 
 ## 2026-12-29 SAS@MEM MEM
 Quellenstatus: reported_raw
@@ -575,9 +586,20 @@ Injury/Illness
 Right
 Hamstring
 Strain
+
+
+
+Mashack,
+Jahmai
+Out
+G
+League
+-
+Two-
+Way
 Murray,
 Kris
-Questionable
+Out
 Injury/Illness
 -
 Low
@@ -591,9 +613,6 @@ Injury/Illness
 Left
 Ankle
 Sprain
-
-
-
 Saunders,
 Richie
 Out
@@ -644,7 +663,7 @@ Quellenstatus: reported_raw
 
 <pre>Carlson,
 Branden
-Questionable
+Available
 G
 League
 -
@@ -652,7 +671,7 @@ On
 Assignment
 Clingan,
 Donovan
-Questionable
+Available
 Injury/Illness
 -
 Right
@@ -660,7 +679,7 @@ Ankle
 Sprain
 Kent,
 Jayson
-Questionable
+Out
 G
 League
 -
@@ -693,7 +712,7 @@ Meniscus
 Surgery
 Tonje,
 John
-Questionable
+Out
 G
 League
 -
@@ -701,7 +720,7 @@ Two-
 Way
 Yang,
 Hansen
-Questionable
+Available
 G
 League
 -
@@ -728,9 +747,12 @@ Left
 Hamstring
 Injury
 Management
+
+
+
 Embiid,
 Joel
-Questionable
+Available
 Injury/Illness
 -
 Left
@@ -739,9 +761,6 @@ Sprain/Bone
 Bruise
 Injury
 Management
-
-
-
 Hukporti,
 Ariel
 Out
@@ -755,7 +774,7 @@ Rupture
 Tear
 James,
 LeBron
-Questionable
+Available
 Injury/Illness
 -
 Low
@@ -874,6 +893,9 @@ Injury/Illness
 Right
 Finger
 Splint
+
+
+
 Thiero,
 Adou
 Available
@@ -891,9 +913,6 @@ Questionable
 Injury/Illness
 -
 Illness
-
-
-
 Dia,
 Malik
 Out
@@ -1029,6 +1048,9 @@ Left
 ACL
 Repair
 /
+
+
+
 Surgery</pre>
 
 ## 2026-12-30 WAS@TOR TOR
@@ -1042,9 +1064,6 @@ Injury/Illness
 Right
 Knee
 Strain
-
-
-
 Bittle,
 Nate
 Questionable
@@ -1127,9 +1146,59 @@ Calf
 Strain</pre>
 
 ## 2026-12-30 NYK@UTA UTA
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Aidoo,
+Jonas
+Out
+G
+League
+-
+Two-
+Way
+Green,
+Josh
+Out
+Injury/Illness
+-
+Right
+Ankle
+Sprain
+Hepburn,
+Chucky
+Out
+G
+League
+-
+Two-
+Way
+Ingram,
+Harrison
+Out
+G
+League
+-
+Two-
+Way
+Nurkic,
+Jusuf
+Out
+Injury/Illness
+-
+Right
+Foot
+/
+Heel
+Injury
+Management
+Peterson,
+Darryn
+Out
+Injury/Illness
+-
+Right
+Adductor
+Strain</pre>
 
 ## 2026-12-30 PHI@PHX PHI
 Quellenstatus: not_submitted
@@ -1137,9 +1206,34 @@ Quellenstatus: not_submitted
 <pre>NOT YET SUBMITTED</pre>
 
 ## 2026-12-30 PHI@PHX PHX
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Brooks,
+Dillon
+Out
+Injury/Illness
+-
+Left
+Knee
+Tendon
+Strain
+Peat,
+Koa
+Out
+Injury/Illness
+-
+Left
+Ankle
+Boney
+Edema
+Williams,
+Mark
+Out
+Injury/Illness
+-
+Left
+Shoulder
+Surgery</pre>
 
 ## 2026-12-30 HOU@GSW HOU
 Quellenstatus: not_submitted
@@ -1147,9 +1241,66 @@ Quellenstatus: not_submitted
 <pre>NOT YET SUBMITTED</pre>
 
 ## 2026-12-30 HOU@GSW GSW
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Butler
+III,
+Jimmy
+Out
+Injury/Illness
+-
+Right
+ACL
+Repair
+/
+Surgery
+Curry,
+Stephen
+Out
+Injury/Illness
+-
+Right
+Knee
+Contusion
+/
+Bone
+Bruise
+Green,
+Draymond
+Out
+Not
+With
+Team
+Melton,
+De&#x27;Anthony
+Out
+Injury/Illness
+-
+Left
+Knee
+Injury
+Management
+Moody,
+Moses
+Out
+Not
+With
+Team
+Porzingis,
+Kristaps
+Out
+Not
+With
+Team
+Richard,
+Will
+Questionable
+Injury/Illness
+-
+Left
+Low
+Back
+Soreness</pre>
 ## Strukturierte Spielerstatus-Daten
 
 [Spielerstatus-Bericht](players_latest.md) | [Datensaetze](players_latest.json)
