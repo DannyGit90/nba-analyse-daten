@@ -1,6 +1,6 @@
 # Automatischer offizieller Personalstand
 
-Pruefzeit UTC: 2026-12-30T22:05:51.463793+00:00
+Pruefzeit UTC: 2026-12-30T22:55:57.606789+00:00
 Erfassung: captured_raw
 Keine Personalkorrektur, Empfehlung oder Wettfreigabe.
 
@@ -8,8 +8,8 @@ Tagesbericht ergaenzt: True
 
 [Letzter gesicherter Stand, nicht als neuer Abruf zu verstehen](last_good.json)
 
-Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-30_05_00PM.pdf
-Berichtszeit UTC: 2026-12-30T22:00:00+00:00
+Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-30_05_45PM.pdf
+Berichtszeit UTC: 2026-12-30T22:45:00+00:00
 
 ## 2026-12-30 NOP@DET NOP
 Quellenstatus: reported_raw
@@ -255,7 +255,7 @@ Two-
 Way
 Claxton,
 Nic
-Probable
+Available
 Injury/Illness
 -
 Left
@@ -263,10 +263,8 @@ Midfoot
 Sprain
 Collins,
 Zach
-Probable
-Injury/Illness
+Available
 -
-Illness
 Sellers,
 Jaylin
 Out
@@ -569,9 +567,32 @@ Back
 Soreness</pre>
 
 ## 2026-12-31 SAS@CHA SAS
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Fox,
+De&#x27;Aaron
+Out
+Injury/Illness
+-
+Right
+Hamstring
+Strain
+Johnson,
+Keldon
+Out
+Injury/Illness
+-
+Right
+Hamstring
+Strain
+Quaintance,
+Jayden
+Out
+Injury/Illness
+-
+Right
+Knee
+Surgery</pre>
 
 ## 2026-12-31 SAS@CHA CHA
 Quellenstatus: reported_raw
@@ -584,6 +605,9 @@ League
 -
 Two-
 Way
+
+
+
 Hall,
 PJ
 Out
@@ -600,9 +624,6 @@ Injury/Illness
 Left
 Hamstring
 Strain
-
-
-
 White,
 Coby
 Out
@@ -734,6 +755,9 @@ League
 -
 Two-
 Way
+
+
+
 Kuzma,
 Kyle
 Out
@@ -744,9 +768,6 @@ External
 oblique
 muscle
 strain
-
-
-
 Rollins,
 Ryan
 Out
@@ -876,6 +897,9 @@ Left
 ankle
 injury
 recovery
+
+
+
 Penda,
 Noah
 Out
@@ -885,9 +909,6 @@ Right
 partially
 torn
 hamstring
-
-
-
 Wagner,
 Franz
 Out
@@ -938,14 +959,92 @@ Meniscus
 Surgery</pre>
 
 ## 2026-12-31 DEN@MIN DEN
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Brazile,
+Trevon
+Out
+Injury/Illness
+-
+Right
+Thumb
+Sprain
+Hachimura,
+Rui
+Out
+Injury/Illness
+-
+Illness
+Jones
+Jr.,
+Derrick
+Out
+Injury/Illness
+-
+Right
+Adductor
+Strain
+Jones,
+Spencer
+Out
+Injury/Illness
+-
+Left
+Thumb
+Sprain</pre>
 
 ## 2026-12-31 DEN@MIN MIN
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Beringer,
+Joan
+Out
+Injury/Illness
+-
+Left
+Knee
+Sprain
+Clark,
+Jaylen
+Out
+Injury/Illness
+-
+Right
+Hamstring
+Strain
+Edwards,
+Anthony
+Out
+Injury/Illness
+-
+Right
+Knee
+Arthroscopy
+Hyland,
+Bones
+Out
+Injury/Illness
+-
+Right
+Ankle
+Sprain
+Kuminga,
+Jonathan
+Out
+Injury/Illness
+-
+Right
+Shoulder
+Sprain
+Shannon
+Jr,
+Terrence
+Out
+Injury/Illness
+-
+Left
+Wrist
+Contusion</pre>
 
 ## 2026-12-31 BKN@SAC BKN
 Quellenstatus: not_submitted
@@ -968,9 +1067,24 @@ Quellenstatus: not_submitted
 <pre>NOT YET SUBMITTED</pre>
 
 ## 2026-12-31 MIA@OKC MIA
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Donaldson,
+Tre
+Out
+G
+League
+-
+Two-
+Way
+Goldin,
+Vladislav
+Out
+G
+League
+-
+Two-
+Way</pre>
 
 ## 2026-12-31 MIA@OKC OKC
 Quellenstatus: not_submitted

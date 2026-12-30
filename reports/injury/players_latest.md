@@ -1,11 +1,11 @@
 # Strukturierte Spielerstatus-Daten
 
-Verarbeitungszeit UTC: 2026-12-30T22:05:52.315955+00:00
+Verarbeitungszeit UTC: 2026-12-30T22:55:58.942135+00:00
 Ausfuehrung erfolgreich: True
 Namenskandidaten ohne verifizierte Spieler-ID. Keine Rollenbewertung oder Wettfreigabe.
 
-Quellenzeit UTC: 2026-12-30T22:00:00+00:00
-Datensaetze: 99; ungeklaerte Abschnitte: 0
+Quellenzeit UTC: 2026-12-30T22:45:00+00:00
+Datensaetze: 114; ungeklaerte Abschnitte: 0
 [Vollstaendige Datensaetze und Originaltext](players_latest.json) | [Quellbericht](latest.json)
 
 ## 2026-12-30 NOP DET NOP
@@ -76,8 +76,8 @@ Offene Parserbefunde: keine
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
 | Awaka, Tobe | Out | G League -Two-Way |
-| Claxton, Nic | Probable | Injury/Illness -Left Midfoot Sprain |
-| Collins, Zach | Probable | Injury/Illness -Illness |
+| Claxton, Nic | Available | Injury/Illness -Left Midfoot Sprain |
+| Collins, Zach | Available | - |
 | Sellers, Jaylin | Out | G League -Two-Way |
 | Smith, Jalen | Out | Injury/Illness -Left Calf Strain |
 | Swain, Dailyn | Out | G League -On Assignment |
@@ -154,11 +154,14 @@ Offene Parserbefunde: keine
 | Richard, Will | Questionable | Injury/Illness -Left Low Back Soreness |
 
 ## 2026-12-31 SAS CHA SAS
-Quellenstatus: not_submitted; Parser vollstaendig: True
+Quellenstatus: reported_raw; Parser vollstaendig: True
 Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Fox, De&#x27;Aaron | Out | Injury/Illness -Right Hamstring Strain |
+| Johnson, Keldon | Out | Injury/Illness -Right Hamstring Strain |
+| Quaintance, Jayden | Out | Injury/Illness -Right Knee Surgery |
 
 ## 2026-12-31 SAS CHA CHA
 Quellenstatus: reported_raw; Parser vollstaendig: True
@@ -248,18 +251,28 @@ Offene Parserbefunde: keine
 | Sheppard, Ben | Out | Injury/Illness -Left Meniscus Surgery |
 
 ## 2026-12-31 DEN MIN DEN
-Quellenstatus: not_submitted; Parser vollstaendig: True
+Quellenstatus: reported_raw; Parser vollstaendig: True
 Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Brazile, Trevon | Out | Injury/Illness -Right Thumb Sprain |
+| Hachimura, Rui | Out | Injury/Illness -Illness |
+| Jones Jr., Derrick | Out | Injury/Illness -Right Adductor Strain |
+| Jones, Spencer | Out | Injury/Illness -Left Thumb Sprain |
 
 ## 2026-12-31 DEN MIN MIN
-Quellenstatus: not_submitted; Parser vollstaendig: True
+Quellenstatus: reported_raw; Parser vollstaendig: True
 Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Beringer, Joan | Out | Injury/Illness -Left Knee Sprain |
+| Clark, Jaylen | Out | Injury/Illness -Right Hamstring Strain |
+| Edwards, Anthony | Out | Injury/Illness -Right Knee Arthroscopy |
+| Hyland, Bones | Out | Injury/Illness -Right Ankle Sprain |
+| Kuminga, Jonathan | Out | Injury/Illness -Right Shoulder Sprain |
+| Shannon Jr, Terrence | Out | Injury/Illness -Left Wrist Contusion |
 
 ## 2026-12-31 BKN SAC BKN
 Quellenstatus: not_submitted; Parser vollstaendig: True
@@ -290,11 +303,13 @@ Offene Parserbefunde: keine
 |---|---|---|
 
 ## 2026-12-31 MIA OKC MIA
-Quellenstatus: not_submitted; Parser vollstaendig: True
+Quellenstatus: reported_raw; Parser vollstaendig: True
 Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Donaldson, Tre | Out | G League -Two-Way |
+| Goldin, Vladislav | Out | G League -Two-Way |
 
 ## 2026-12-31 MIA OKC OKC
 Quellenstatus: not_submitted; Parser vollstaendig: True

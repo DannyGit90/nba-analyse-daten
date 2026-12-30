@@ -1,11 +1,11 @@
 # Spieler-ID-Zuordnungen
 
-Verarbeitungszeit UTC: 2026-12-30T22:05:54.805885+00:00
+Verarbeitungszeit UTC: 2026-12-30T22:56:01.142151+00:00
 Ausfuehrung erfolgreich: True
 Datenbankabgleich, keine sportliche Bewertung und keine Wettfreigabe.
 
-Datensaetze: 99; zugeordnet: 96; offen: 3
-Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 11
+Datensaetze: 114; zugeordnet: 111; offen: 3
+Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 7
 [Quellen und Abgleichdetails](identities_latest.json) | [Spielerstatus](players_latest.md)
 
 | Spieltag ET / Partie / Team | Namenskandidat | Datenbankname | Spieler-ID (DB) | Abgleichstatus | Kaderdatum |
@@ -71,6 +71,9 @@ Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 11
 | 2026-12-30 HOU GSW GSW | Payton II, Gary | Gary Payton II | 1627780 | unique_exact_name_and_prior_team_reference | 2026-12-29 |
 | 2026-12-30 HOU GSW GSW | Porzingis, Kristaps | - | - | name_not_found | - |
 | 2026-12-30 HOU GSW GSW | Richard, Will | Will Richard | 1642954 | unique_exact_name_and_prior_team_reference | 2026-12-29 |
+| 2026-12-31 SAS CHA SAS | Fox, De&#x27;Aaron | De&#x27;Aaron Fox | 1628368 | unique_exact_name_and_prior_team_reference | 2026-12-29 |
+| 2026-12-31 SAS CHA SAS | Johnson, Keldon | Keldon Johnson | 1629640 | unique_exact_name_and_prior_team_reference | 2026-12-29 |
+| 2026-12-31 SAS CHA SAS | Quaintance, Jayden | Jayden Quaintance | 1643519 | unique_exact_name_and_prior_team_reference | 2026-12-29 |
 | 2026-12-31 SAS CHA CHA | Ajayi, Michael | Michael Ajayi | 1642369 | unique_exact_name_and_prior_team_reference | 2026-12-29 |
 | 2026-12-31 SAS CHA CHA | Hall, PJ | PJ Hall | 1641790 | unique_exact_name_and_prior_team_reference | 2026-12-29 |
 | 2026-12-31 SAS CHA CHA | Knueppel, Kon | Kon Knueppel | 1642851 | unique_exact_name_and_prior_team_reference | 2026-12-29 |
@@ -109,6 +112,18 @@ Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 11
 | 2026-12-31 ORL IND IND | Jackson, Quenton | Quenton Jackson | 1631245 | unique_exact_name_and_prior_team_reference | 2026-12-29 |
 | 2026-12-31 ORL IND IND | McConnell, T.J. | T.J. McConnell | 204456 | unique_exact_name_and_prior_team_reference | 2026-12-29 |
 | 2026-12-31 ORL IND IND | Sheppard, Ben | Ben Sheppard | 1641767 | unique_exact_name_and_prior_team_reference | 2026-12-29 |
+| 2026-12-31 DEN MIN DEN | Brazile, Trevon | Trevon Brazile | 1642350 | unique_exact_name_and_prior_team_reference | 2026-12-29 |
+| 2026-12-31 DEN MIN DEN | Hachimura, Rui | Rui Hachimura | 1629060 | unique_exact_name_and_prior_team_reference | 2026-12-29 |
+| 2026-12-31 DEN MIN DEN | Jones Jr., Derrick | Derrick Jones Jr. | 1627884 | unique_exact_name_and_prior_team_reference | 2026-12-29 |
+| 2026-12-31 DEN MIN DEN | Jones, Spencer | Spencer Jones | 1642461 | unique_exact_name_and_prior_team_reference | 2026-12-29 |
+| 2026-12-31 DEN MIN MIN | Beringer, Joan | Joan Beringer | 1642866 | unique_exact_name_and_prior_team_reference | 2026-12-29 |
+| 2026-12-31 DEN MIN MIN | Clark, Jaylen | Jaylen Clark | 1641740 | unique_exact_name_and_prior_team_reference | 2026-12-29 |
+| 2026-12-31 DEN MIN MIN | Edwards, Anthony | Anthony Edwards | 1630162 | unique_exact_name_and_prior_team_reference | 2026-12-29 |
+| 2026-12-31 DEN MIN MIN | Hyland, Bones | Bones Hyland | 1630538 | unique_exact_name_and_prior_team_reference | 2026-12-29 |
+| 2026-12-31 DEN MIN MIN | Kuminga, Jonathan | Jonathan Kuminga | 1630228 | unique_exact_name_and_prior_team_reference | 2026-12-29 |
+| 2026-12-31 DEN MIN MIN | Shannon Jr, Terrence | Terrence Shannon Jr | 1630545 | unique_exact_name_and_prior_team_reference | 2026-12-29 |
+| 2026-12-31 MIA OKC MIA | Donaldson, Tre | Tre Donaldson | 1643621 | unique_exact_name_and_prior_team_reference | 2026-12-29 |
+| 2026-12-31 MIA OKC MIA | Goldin, Vladislav | Vladislav Goldin | 1642884 | unique_exact_name_and_prior_team_reference | 2026-12-29 |
 
 Only named source records are matched, not all roster players. Missing source entries do not mean healthy.
 Database matches use the exact policy from 5a and earlier dated team references; not independent identity-registry or historical publication verification.
