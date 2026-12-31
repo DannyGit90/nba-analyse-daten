@@ -1,11 +1,11 @@
 # Spieler-ID-Zuordnungen
 
-Verarbeitungszeit UTC: 2026-12-30T22:56:01.142151+00:00
+Verarbeitungszeit UTC: 2026-12-31T02:42:56.091378+00:00
 Ausfuehrung erfolgreich: True
 Datenbankabgleich, keine sportliche Bewertung und keine Wettfreigabe.
 
-Datensaetze: 114; zugeordnet: 111; offen: 3
-Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 7
+Datensaetze: 134; zugeordnet: 130; offen: 4
+Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 3
 [Quellen und Abgleichdetails](identities_latest.json) | [Spielerstatus](players_latest.md)
 
 | Spieltag ET / Partie / Team | Namenskandidat | Datenbankname | Spieler-ID (DB) | Abgleichstatus | Kaderdatum |
@@ -57,6 +57,7 @@ Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 7
 | 2026-12-30 PHI PHX PHI | James, LeBron | LeBron James | 2544 | unique_exact_name_and_prior_team_reference | 2026-12-29 |
 | 2026-12-30 PHI PHX PHX | Brooks, Dillon | Dillon Brooks | 1628415 | unique_exact_name_and_prior_team_reference | 2026-12-29 |
 | 2026-12-30 PHI PHX PHX | Peat, Koa | Koa Peat | 1643520 | unique_exact_name_and_prior_team_reference | 2026-12-29 |
+| 2026-12-30 PHI PHX PHX | Reath, Duop | Duop Reath | 1641871 | unique_exact_name_and_prior_team_reference | 2026-12-29 |
 | 2026-12-30 PHI PHX PHX | Williams, Mark | Mark Williams | 1631109 | unique_exact_name_and_prior_team_reference | 2026-12-29 |
 | 2026-12-30 HOU GSW HOU | Durant, Kevin | Kevin Durant | 201142 | unique_exact_name_and_prior_team_reference | 2026-12-29 |
 | 2026-12-30 HOU GSW HOU | Eason, Tari | Tari Eason | 1631106 | unique_exact_name_and_prior_team_reference | 2026-12-29 |
@@ -122,8 +123,27 @@ Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 7
 | 2026-12-31 DEN MIN MIN | Hyland, Bones | Bones Hyland | 1630538 | unique_exact_name_and_prior_team_reference | 2026-12-29 |
 | 2026-12-31 DEN MIN MIN | Kuminga, Jonathan | Jonathan Kuminga | 1630228 | unique_exact_name_and_prior_team_reference | 2026-12-29 |
 | 2026-12-31 DEN MIN MIN | Shannon Jr, Terrence | Terrence Shannon Jr | 1630545 | unique_exact_name_and_prior_team_reference | 2026-12-29 |
+| 2026-12-31 BKN SAC BKN | Johnson, Chaney | Chaney Johnson | 1643052 | unique_exact_name_and_prior_team_reference | 2026-12-29 |
+| 2026-12-31 BKN SAC BKN | Powell, Drake | Drake Powell | 1642962 | unique_exact_name_and_prior_team_reference | 2026-12-29 |
+| 2026-12-31 BKN SAC BKN | Saraf, Ben | - | - | ambiguous_name | - |
+| 2026-12-31 BKN SAC BKN | Traore, Nolan | Nolan Traore | 1642849 | unique_exact_name_and_prior_team_reference | 2026-12-29 |
+| 2026-12-31 BKN SAC SAC | Black, Leaky | Leaky Black | 1641778 | unique_exact_name_and_prior_team_reference | 2026-12-29 |
+| 2026-12-31 BKN SAC SAC | Hunter, De&#x27;Andre | De&#x27;Andre Hunter | 1629631 | unique_exact_name_and_prior_team_reference | 2026-12-29 |
+| 2026-12-31 BKN SAC SAC | Mogbo, Jonathan | Jonathan Mogbo | 1642367 | unique_exact_name_and_prior_team_reference | 2026-12-29 |
+| 2026-12-31 BKN SAC SAC | Murray, Keegan | Keegan Murray | 1631099 | unique_exact_name_and_prior_team_reference | 2026-12-29 |
+| 2026-12-31 BKN SAC SAC | Pedulla, Sean | Sean Pedulla | 1642951 | unique_exact_name_and_prior_team_reference | 2026-12-29 |
+| 2026-12-31 BKN SAC SAC | Simmons, Ben | Ben Simmons | 1627732 | unique_exact_name_and_prior_team_reference | 2026-12-29 |
+| 2026-12-31 BKN SAC SAC | Vincent, Gabe | Gabe Vincent | 1629216 | unique_exact_name_and_prior_team_reference | 2026-12-29 |
+| 2026-12-31 LAL NOP LAL | Carr, Cameron | Cameron Carr | 1643418 | unique_exact_name_and_prior_team_reference | 2026-12-29 |
+| 2026-12-31 LAL NOP LAL | Grimes, Quentin | Quentin Grimes | 1629656 | unique_exact_name_and_prior_team_reference | 2026-12-29 |
+| 2026-12-31 LAL NOP LAL | Thiero, Adou | Adou Thiero | 1642876 | unique_exact_name_and_prior_team_reference | 2026-12-29 |
 | 2026-12-31 MIA OKC MIA | Donaldson, Tre | Tre Donaldson | 1643621 | unique_exact_name_and_prior_team_reference | 2026-12-29 |
 | 2026-12-31 MIA OKC MIA | Goldin, Vladislav | Vladislav Goldin | 1642884 | unique_exact_name_and_prior_team_reference | 2026-12-29 |
+| 2026-12-31 MIA OKC OKC | Holmgren, Chet | Chet Holmgren | 1631096 | unique_exact_name_and_prior_team_reference | 2026-12-29 |
+| 2026-12-31 MIA OKC OKC | Mitchell, Ajay | Ajay Mitchell | 1642349 | unique_exact_name_and_prior_team_reference | 2026-12-29 |
+| 2026-12-31 MIA OKC OKC | Sorber, Thomas | Thomas Sorber | 1642850 | unique_exact_name_and_prior_team_reference | 2026-12-29 |
+| 2026-12-31 MIA OKC OKC | Wallace, Cason | Cason Wallace | 1641717 | unique_exact_name_and_prior_team_reference | 2026-12-29 |
+| 2026-12-31 MIA OKC OKC | Williams, Jalen | Jalen Williams | 1631114 | unique_exact_name_and_prior_team_reference | 2026-12-29 |
 
 Only named source records are matched, not all roster players. Missing source entries do not mean healthy.
 Database matches use the exact policy from 5a and earlier dated team references; not independent identity-registry or historical publication verification.

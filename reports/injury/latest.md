@@ -1,6 +1,6 @@
 # Automatischer offizieller Personalstand
 
-Pruefzeit UTC: 2026-12-30T22:55:57.606789+00:00
+Pruefzeit UTC: 2026-12-31T02:42:52.753154+00:00
 Erfassung: captured_raw
 Keine Personalkorrektur, Empfehlung oder Wettfreigabe.
 
@@ -8,8 +8,8 @@ Tagesbericht ergaenzt: True
 
 [Letzter gesicherter Stand, nicht als neuer Abruf zu verstehen](last_good.json)
 
-Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-30_05_45PM.pdf
-Berichtszeit UTC: 2026-12-30T22:45:00+00:00
+Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-30_09_30PM.pdf
+Berichtszeit UTC: 2026-12-31T02:30:00+00:00
 
 ## 2026-12-30 NOP@DET NOP
 Quellenstatus: reported_raw
@@ -82,7 +82,7 @@ Knee
 Tendinopathy
 Duren,
 Jalen
-Questionable
+Available
 Injury/Illness
 -
 Right
@@ -107,7 +107,7 @@ Knee
 Arthroscopy
 Smith,
 Tolu
-Questionable
+Available
 Injury/Illness
 -
 Right
@@ -180,7 +180,7 @@ Knee
 Strain
 Bittle,
 Nate
-Questionable
+Available
 Injury/Illness
 -
 Right
@@ -215,7 +215,7 @@ Knee
 Surgery
 Quickley,
 Immanuel
-Questionable
+Out
 Injury/Illness
 -
 Right
@@ -342,7 +342,7 @@ Ankle
 Sprain
 Hayes,
 Jaxson
-Questionable
+Out
 Injury/Illness
 -
 Left
@@ -439,6 +439,14 @@ Left
 Ankle
 Boney
 Edema
+Reath,
+Duop
+Out
+G
+League
+-
+Two-
+Way
 Williams,
 Mark
 Out
@@ -455,12 +463,9 @@ Quellenstatus: reported_raw
 Kevin
 Out
 Rest
-
-
-
 Eason,
 Tari
-Questionable
+Out
 Injury/Illness
 -
 Left
@@ -477,7 +482,7 @@ Two-
 Way
 Sengun,
 Alperen
-Questionable
+Available
 Injury/Illness
 -
 Right
@@ -542,7 +547,7 @@ Team
 Payton
 II,
 Gary
-Questionable
+Out
 Injury/Illness
 -
 Left
@@ -558,7 +563,7 @@ With
 Team
 Richard,
 Will
-Questionable
+Available
 Injury/Illness
 -
 Left
@@ -605,9 +610,6 @@ League
 -
 Two-
 Way
-
-
-
 Hall,
 PJ
 Out
@@ -747,6 +749,9 @@ Injury/Illness
 Left
 Ankle
 Synovitis
+
+
+
 Jones,
 Kam
 Out
@@ -755,9 +760,6 @@ League
 -
 Two-
 Way
-
-
-
 Kuzma,
 Kyle
 Out
@@ -896,10 +898,10 @@ Injury/Illness
 Left
 ankle
 injury
+
+
+
 recovery
-
-
-
 Penda,
 Noah
 Out
@@ -1047,19 +1049,133 @@ Wrist
 Contusion</pre>
 
 ## 2026-12-31 BKN@SAC BKN
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Johnson,
+Chaney
+Out
+G
+League
+-
+Two-
+Way
+Powell,
+Drake
+Out
+G
+League
+-
+On
+Assignment
+Saraf,
+Ben
+Out
+G
+League
+-
+On
+Assignment
+Traore,
+Nolan
+Out
+Injury/Illness
+-
+Right
+Hamstring
+Strain</pre>
 
 ## 2026-12-31 BKN@SAC SAC
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Black,
+Leaky
+Out
+Injury/Illness
+-
+Left
+Plantar
+Fasciitis
+Hunter,
+De&#x27;Andre
+Questionable
+Injury/Illness
+-
+Right
+Hip
+Soreness
+/
+Tightness
+Mogbo,
+Jonathan
+Out
+G
+League
+-
+Two-
+Way
+Murray,
+Keegan
+Questionable
+Injury/Illness
+-
+Left
+Ankle
+Injury
+Management
+Pedulla,
+Sean
+Out
+G
+League
+-
+Two-
+Way
+Simmons,
+Ben
+Out
+Injury/Illness
+-
+Right
+Achilles
+Tendon
+Repair
+/
+Surgery
+Vincent,
+Gabe
+Out
+Injury/Illness
+-
+Right
+MCL
+Sprain</pre>
 
 ## 2026-12-31 LAL@NOP LAL
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Carr,
+Cameron
+Probable
+Injury/Illness
+-
+Right
+Hip
+Contusion
+Grimes,
+Quentin
+Available
+Injury/Illness
+-
+Right
+Finger
+Splint
+Thiero,
+Adou
+Available
+Injury/Illness
+-
+Face
+Mask</pre>
 
 ## 2026-12-31 LAL@NOP NOP
 Quellenstatus: not_submitted
@@ -1087,9 +1203,54 @@ Two-
 Way</pre>
 
 ## 2026-12-31 MIA@OKC OKC
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Holmgren,
+Chet
+Out
+Injury/Illness
+-
+Right
+Knee/
+Injury
+
+
+
+Recovery
+Mitchell,
+Ajay
+Out
+Injury/Illness
+-
+Left
+Knee/
+Torn
+ACL-
+MCL
+Sorber,
+Thomas
+Out
+Injury/Illness
+-
+Right
+Knee
+Surgery
+Wallace,
+Cason
+Out
+Injury/Illness
+-
+Left
+Shoulder
+Surgery
+Williams,
+Jalen
+Out
+Injury/Illness
+-
+Left
+Ankle
+Surgery</pre>
 
 ## 2026-12-31 NYK@PHX NYK
 Quellenstatus: not_submitted

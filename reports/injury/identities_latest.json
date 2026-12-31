@@ -1,6 +1,6 @@
 {
   "schema": "personnel-identities-v1",
-  "generated_at_utc": "2026-12-30T22:56:01.142151+00:00",
+  "generated_at_utc": "2026-12-31T02:42:56.091378+00:00",
   "execution_ok": true,
   "database_source": "https://basketball-data.billmill.org/nba/nba.duckdb",
   "database_read_only": true,
@@ -10,9 +10,9 @@
     {
       "season": 2027,
       "cutoff_exclusive": "2026-12-30",
-      "player_ids_requested": 111,
-      "rows_read": 111,
-      "rows_sha256": "a671a2af2ff6aa9d1015d33ebede338ae6341acf86631127b9cf88112d0390df"
+      "player_ids_requested": 130,
+      "rows_read": 130,
+      "rows_sha256": "a4266868f404233fc3cc3064295cd854ebca1221e0cdf2e3eda2dbaeb9b9ab1b"
     }
   ],
   "records": [
@@ -280,7 +280,7 @@
       "section_index": 1,
       "source_record_index": 2,
       "name_candidate": "Duren, Jalen",
-      "status": "Questionable",
+      "status": "Available",
       "match": {
         "player_id": "1631105",
         "match_verified": true,
@@ -376,7 +376,7 @@
       "section_index": 1,
       "source_record_index": 5,
       "name_candidate": "Smith, Tolu",
-      "status": "Questionable",
+      "status": "Available",
       "match": {
         "player_id": "1642449",
         "match_verified": true,
@@ -630,7 +630,7 @@
       "section_index": 3,
       "source_record_index": 1,
       "name_candidate": "Bittle, Nate",
-      "status": "Questionable",
+      "status": "Available",
       "match": {
         "player_id": "1642927",
         "match_verified": true,
@@ -758,7 +758,7 @@
       "section_index": 3,
       "source_record_index": 5,
       "name_candidate": "Quickley, Immanuel",
-      "status": "Questionable",
+      "status": "Out",
       "match": {
         "player_id": "1630193",
         "match_verified": true,
@@ -1206,7 +1206,7 @@
       "section_index": 7,
       "source_record_index": 2,
       "name_candidate": "Hayes, Jaxson",
-      "status": "Questionable",
+      "status": "Out",
       "match": {
         "player_id": "1629637",
         "match_verified": true,
@@ -1523,6 +1523,38 @@
       "team": "PHX",
       "section_index": 9,
       "source_record_index": 2,
+      "name_candidate": "Reath, Duop",
+      "status": "Out",
+      "match": {
+        "player_id": "1641871",
+        "match_verified": true,
+        "match_status": "unique_exact_name_and_prior_team_reference",
+        "lookup_name": "duop reath",
+        "database_name": "Duop Reath",
+        "name_match_count": 1,
+        "candidate_player_ids": [
+          "1641871"
+        ],
+        "roster_as_of_date": "2026-12-29",
+        "roster_team_id": "1610612756",
+        "roster_cutoff_date_exclusive": "2026-12-30",
+        "normalization_policy": "NFKC; casefold; whitespace; typographic apostrophe/hyphen equivalents; periods removed. No accents, suffixes or name components removed; no fuzzy or nickname matching.",
+        "match_scope": "Supplied complete database catalog and supplied dated team references only.",
+        "reference_provenance_verified": false,
+        "historical_publication_verified": false,
+        "model_input_approved": false,
+        "betting_release": false
+      },
+      "team_mapping_status": "unique",
+      "expected_team_id": "1610612756"
+    },
+    {
+      "game_date_et": "2026-12-30",
+      "away": "PHI",
+      "home": "PHX",
+      "team": "PHX",
+      "section_index": 9,
+      "source_record_index": 3,
       "name_candidate": "Williams, Mark",
       "status": "Out",
       "match": {
@@ -1588,7 +1620,7 @@
       "section_index": 10,
       "source_record_index": 1,
       "name_candidate": "Eason, Tari",
-      "status": "Questionable",
+      "status": "Out",
       "match": {
         "player_id": "1631106",
         "match_verified": true,
@@ -1652,7 +1684,7 @@
       "section_index": 10,
       "source_record_index": 3,
       "name_candidate": "Sengun, Alperen",
-      "status": "Questionable",
+      "status": "Available",
       "match": {
         "player_id": "1630578",
         "match_verified": true,
@@ -1876,7 +1908,7 @@
       "section_index": 11,
       "source_record_index": 5,
       "name_candidate": "Payton II, Gary",
-      "status": "Questionable",
+      "status": "Out",
       "match": {
         "player_id": "1627780",
         "match_verified": true,
@@ -1938,7 +1970,7 @@
       "section_index": 11,
       "source_record_index": 7,
       "name_candidate": "Richard, Will",
-      "status": "Questionable",
+      "status": "Available",
       "match": {
         "player_id": "1642954",
         "match_verified": true,
@@ -3596,6 +3628,455 @@
     },
     {
       "game_date_et": "2026-12-31",
+      "away": "BKN",
+      "home": "SAC",
+      "team": "BKN",
+      "section_index": 22,
+      "source_record_index": 0,
+      "name_candidate": "Johnson, Chaney",
+      "status": "Out",
+      "match": {
+        "player_id": "1643052",
+        "match_verified": true,
+        "match_status": "unique_exact_name_and_prior_team_reference",
+        "lookup_name": "chaney johnson",
+        "database_name": "Chaney Johnson",
+        "name_match_count": 1,
+        "candidate_player_ids": [
+          "1643052"
+        ],
+        "roster_as_of_date": "2026-12-29",
+        "roster_team_id": "1610612751",
+        "roster_cutoff_date_exclusive": "2026-12-30",
+        "normalization_policy": "NFKC; casefold; whitespace; typographic apostrophe/hyphen equivalents; periods removed. No accents, suffixes or name components removed; no fuzzy or nickname matching.",
+        "match_scope": "Supplied complete database catalog and supplied dated team references only.",
+        "reference_provenance_verified": false,
+        "historical_publication_verified": false,
+        "model_input_approved": false,
+        "betting_release": false
+      },
+      "team_mapping_status": "unique",
+      "expected_team_id": "1610612751"
+    },
+    {
+      "game_date_et": "2026-12-31",
+      "away": "BKN",
+      "home": "SAC",
+      "team": "BKN",
+      "section_index": 22,
+      "source_record_index": 1,
+      "name_candidate": "Powell, Drake",
+      "status": "Out",
+      "match": {
+        "player_id": "1642962",
+        "match_verified": true,
+        "match_status": "unique_exact_name_and_prior_team_reference",
+        "lookup_name": "drake powell",
+        "database_name": "Drake Powell",
+        "name_match_count": 1,
+        "candidate_player_ids": [
+          "1642962"
+        ],
+        "roster_as_of_date": "2026-12-29",
+        "roster_team_id": "1610612751",
+        "roster_cutoff_date_exclusive": "2026-12-30",
+        "normalization_policy": "NFKC; casefold; whitespace; typographic apostrophe/hyphen equivalents; periods removed. No accents, suffixes or name components removed; no fuzzy or nickname matching.",
+        "match_scope": "Supplied complete database catalog and supplied dated team references only.",
+        "reference_provenance_verified": false,
+        "historical_publication_verified": false,
+        "model_input_approved": false,
+        "betting_release": false
+      },
+      "team_mapping_status": "unique",
+      "expected_team_id": "1610612751"
+    },
+    {
+      "game_date_et": "2026-12-31",
+      "away": "BKN",
+      "home": "SAC",
+      "team": "BKN",
+      "section_index": 22,
+      "source_record_index": 2,
+      "name_candidate": "Saraf, Ben",
+      "status": "Out",
+      "match": {
+        "player_id": null,
+        "match_verified": false,
+        "match_status": "ambiguous_name",
+        "lookup_name": "ben saraf",
+        "database_name": null,
+        "name_match_count": 2,
+        "candidate_player_ids": [
+          "1642879",
+          "196295100"
+        ],
+        "roster_as_of_date": null,
+        "roster_team_id": null,
+        "roster_cutoff_date_exclusive": "2026-12-30",
+        "normalization_policy": "NFKC; casefold; whitespace; typographic apostrophe/hyphen equivalents; periods removed. No accents, suffixes or name components removed; no fuzzy or nickname matching.",
+        "match_scope": "Supplied complete database catalog and supplied dated team references only.",
+        "reference_provenance_verified": false,
+        "historical_publication_verified": false,
+        "model_input_approved": false,
+        "betting_release": false
+      },
+      "team_mapping_status": "unique",
+      "expected_team_id": "1610612751"
+    },
+    {
+      "game_date_et": "2026-12-31",
+      "away": "BKN",
+      "home": "SAC",
+      "team": "BKN",
+      "section_index": 22,
+      "source_record_index": 3,
+      "name_candidate": "Traore, Nolan",
+      "status": "Out",
+      "match": {
+        "player_id": "1642849",
+        "match_verified": true,
+        "match_status": "unique_exact_name_and_prior_team_reference",
+        "lookup_name": "nolan traore",
+        "database_name": "Nolan Traore",
+        "name_match_count": 1,
+        "candidate_player_ids": [
+          "1642849"
+        ],
+        "roster_as_of_date": "2026-12-29",
+        "roster_team_id": "1610612751",
+        "roster_cutoff_date_exclusive": "2026-12-30",
+        "normalization_policy": "NFKC; casefold; whitespace; typographic apostrophe/hyphen equivalents; periods removed. No accents, suffixes or name components removed; no fuzzy or nickname matching.",
+        "match_scope": "Supplied complete database catalog and supplied dated team references only.",
+        "reference_provenance_verified": false,
+        "historical_publication_verified": false,
+        "model_input_approved": false,
+        "betting_release": false
+      },
+      "team_mapping_status": "unique",
+      "expected_team_id": "1610612751"
+    },
+    {
+      "game_date_et": "2026-12-31",
+      "away": "BKN",
+      "home": "SAC",
+      "team": "SAC",
+      "section_index": 23,
+      "source_record_index": 0,
+      "name_candidate": "Black, Leaky",
+      "status": "Out",
+      "match": {
+        "player_id": "1641778",
+        "match_verified": true,
+        "match_status": "unique_exact_name_and_prior_team_reference",
+        "lookup_name": "leaky black",
+        "database_name": "Leaky Black",
+        "name_match_count": 1,
+        "candidate_player_ids": [
+          "1641778"
+        ],
+        "roster_as_of_date": "2026-12-29",
+        "roster_team_id": "1610612758",
+        "roster_cutoff_date_exclusive": "2026-12-30",
+        "normalization_policy": "NFKC; casefold; whitespace; typographic apostrophe/hyphen equivalents; periods removed. No accents, suffixes or name components removed; no fuzzy or nickname matching.",
+        "match_scope": "Supplied complete database catalog and supplied dated team references only.",
+        "reference_provenance_verified": false,
+        "historical_publication_verified": false,
+        "model_input_approved": false,
+        "betting_release": false
+      },
+      "team_mapping_status": "unique",
+      "expected_team_id": "1610612758"
+    },
+    {
+      "game_date_et": "2026-12-31",
+      "away": "BKN",
+      "home": "SAC",
+      "team": "SAC",
+      "section_index": 23,
+      "source_record_index": 1,
+      "name_candidate": "Hunter, De'Andre",
+      "status": "Questionable",
+      "match": {
+        "player_id": "1629631",
+        "match_verified": true,
+        "match_status": "unique_exact_name_and_prior_team_reference",
+        "lookup_name": "de'andre hunter",
+        "database_name": "De'Andre Hunter",
+        "name_match_count": 1,
+        "candidate_player_ids": [
+          "1629631"
+        ],
+        "roster_as_of_date": "2026-12-29",
+        "roster_team_id": "1610612758",
+        "roster_cutoff_date_exclusive": "2026-12-30",
+        "normalization_policy": "NFKC; casefold; whitespace; typographic apostrophe/hyphen equivalents; periods removed. No accents, suffixes or name components removed; no fuzzy or nickname matching.",
+        "match_scope": "Supplied complete database catalog and supplied dated team references only.",
+        "reference_provenance_verified": false,
+        "historical_publication_verified": false,
+        "model_input_approved": false,
+        "betting_release": false
+      },
+      "team_mapping_status": "unique",
+      "expected_team_id": "1610612758"
+    },
+    {
+      "game_date_et": "2026-12-31",
+      "away": "BKN",
+      "home": "SAC",
+      "team": "SAC",
+      "section_index": 23,
+      "source_record_index": 2,
+      "name_candidate": "Mogbo, Jonathan",
+      "status": "Out",
+      "match": {
+        "player_id": "1642367",
+        "match_verified": true,
+        "match_status": "unique_exact_name_and_prior_team_reference",
+        "lookup_name": "jonathan mogbo",
+        "database_name": "Jonathan Mogbo",
+        "name_match_count": 1,
+        "candidate_player_ids": [
+          "1642367"
+        ],
+        "roster_as_of_date": "2026-12-29",
+        "roster_team_id": "1610612758",
+        "roster_cutoff_date_exclusive": "2026-12-30",
+        "normalization_policy": "NFKC; casefold; whitespace; typographic apostrophe/hyphen equivalents; periods removed. No accents, suffixes or name components removed; no fuzzy or nickname matching.",
+        "match_scope": "Supplied complete database catalog and supplied dated team references only.",
+        "reference_provenance_verified": false,
+        "historical_publication_verified": false,
+        "model_input_approved": false,
+        "betting_release": false
+      },
+      "team_mapping_status": "unique",
+      "expected_team_id": "1610612758"
+    },
+    {
+      "game_date_et": "2026-12-31",
+      "away": "BKN",
+      "home": "SAC",
+      "team": "SAC",
+      "section_index": 23,
+      "source_record_index": 3,
+      "name_candidate": "Murray, Keegan",
+      "status": "Questionable",
+      "match": {
+        "player_id": "1631099",
+        "match_verified": true,
+        "match_status": "unique_exact_name_and_prior_team_reference",
+        "lookup_name": "keegan murray",
+        "database_name": "Keegan Murray",
+        "name_match_count": 1,
+        "candidate_player_ids": [
+          "1631099"
+        ],
+        "roster_as_of_date": "2026-12-29",
+        "roster_team_id": "1610612758",
+        "roster_cutoff_date_exclusive": "2026-12-30",
+        "normalization_policy": "NFKC; casefold; whitespace; typographic apostrophe/hyphen equivalents; periods removed. No accents, suffixes or name components removed; no fuzzy or nickname matching.",
+        "match_scope": "Supplied complete database catalog and supplied dated team references only.",
+        "reference_provenance_verified": false,
+        "historical_publication_verified": false,
+        "model_input_approved": false,
+        "betting_release": false
+      },
+      "team_mapping_status": "unique",
+      "expected_team_id": "1610612758"
+    },
+    {
+      "game_date_et": "2026-12-31",
+      "away": "BKN",
+      "home": "SAC",
+      "team": "SAC",
+      "section_index": 23,
+      "source_record_index": 4,
+      "name_candidate": "Pedulla, Sean",
+      "status": "Out",
+      "match": {
+        "player_id": "1642951",
+        "match_verified": true,
+        "match_status": "unique_exact_name_and_prior_team_reference",
+        "lookup_name": "sean pedulla",
+        "database_name": "Sean Pedulla",
+        "name_match_count": 1,
+        "candidate_player_ids": [
+          "1642951"
+        ],
+        "roster_as_of_date": "2026-12-29",
+        "roster_team_id": "1610612758",
+        "roster_cutoff_date_exclusive": "2026-12-30",
+        "normalization_policy": "NFKC; casefold; whitespace; typographic apostrophe/hyphen equivalents; periods removed. No accents, suffixes or name components removed; no fuzzy or nickname matching.",
+        "match_scope": "Supplied complete database catalog and supplied dated team references only.",
+        "reference_provenance_verified": false,
+        "historical_publication_verified": false,
+        "model_input_approved": false,
+        "betting_release": false
+      },
+      "team_mapping_status": "unique",
+      "expected_team_id": "1610612758"
+    },
+    {
+      "game_date_et": "2026-12-31",
+      "away": "BKN",
+      "home": "SAC",
+      "team": "SAC",
+      "section_index": 23,
+      "source_record_index": 5,
+      "name_candidate": "Simmons, Ben",
+      "status": "Out",
+      "match": {
+        "player_id": "1627732",
+        "match_verified": true,
+        "match_status": "unique_exact_name_and_prior_team_reference",
+        "lookup_name": "ben simmons",
+        "database_name": "Ben Simmons",
+        "name_match_count": 1,
+        "candidate_player_ids": [
+          "1627732"
+        ],
+        "roster_as_of_date": "2026-12-29",
+        "roster_team_id": "1610612758",
+        "roster_cutoff_date_exclusive": "2026-12-30",
+        "normalization_policy": "NFKC; casefold; whitespace; typographic apostrophe/hyphen equivalents; periods removed. No accents, suffixes or name components removed; no fuzzy or nickname matching.",
+        "match_scope": "Supplied complete database catalog and supplied dated team references only.",
+        "reference_provenance_verified": false,
+        "historical_publication_verified": false,
+        "model_input_approved": false,
+        "betting_release": false
+      },
+      "team_mapping_status": "unique",
+      "expected_team_id": "1610612758"
+    },
+    {
+      "game_date_et": "2026-12-31",
+      "away": "BKN",
+      "home": "SAC",
+      "team": "SAC",
+      "section_index": 23,
+      "source_record_index": 6,
+      "name_candidate": "Vincent, Gabe",
+      "status": "Out",
+      "match": {
+        "player_id": "1629216",
+        "match_verified": true,
+        "match_status": "unique_exact_name_and_prior_team_reference",
+        "lookup_name": "gabe vincent",
+        "database_name": "Gabe Vincent",
+        "name_match_count": 1,
+        "candidate_player_ids": [
+          "1629216"
+        ],
+        "roster_as_of_date": "2026-12-29",
+        "roster_team_id": "1610612758",
+        "roster_cutoff_date_exclusive": "2026-12-30",
+        "normalization_policy": "NFKC; casefold; whitespace; typographic apostrophe/hyphen equivalents; periods removed. No accents, suffixes or name components removed; no fuzzy or nickname matching.",
+        "match_scope": "Supplied complete database catalog and supplied dated team references only.",
+        "reference_provenance_verified": false,
+        "historical_publication_verified": false,
+        "model_input_approved": false,
+        "betting_release": false
+      },
+      "team_mapping_status": "unique",
+      "expected_team_id": "1610612758"
+    },
+    {
+      "game_date_et": "2026-12-31",
+      "away": "LAL",
+      "home": "NOP",
+      "team": "LAL",
+      "section_index": 24,
+      "source_record_index": 0,
+      "name_candidate": "Carr, Cameron",
+      "status": "Probable",
+      "match": {
+        "player_id": "1643418",
+        "match_verified": true,
+        "match_status": "unique_exact_name_and_prior_team_reference",
+        "lookup_name": "cameron carr",
+        "database_name": "Cameron Carr",
+        "name_match_count": 1,
+        "candidate_player_ids": [
+          "1643418"
+        ],
+        "roster_as_of_date": "2026-12-29",
+        "roster_team_id": "1610612747",
+        "roster_cutoff_date_exclusive": "2026-12-30",
+        "normalization_policy": "NFKC; casefold; whitespace; typographic apostrophe/hyphen equivalents; periods removed. No accents, suffixes or name components removed; no fuzzy or nickname matching.",
+        "match_scope": "Supplied complete database catalog and supplied dated team references only.",
+        "reference_provenance_verified": false,
+        "historical_publication_verified": false,
+        "model_input_approved": false,
+        "betting_release": false
+      },
+      "team_mapping_status": "unique",
+      "expected_team_id": "1610612747"
+    },
+    {
+      "game_date_et": "2026-12-31",
+      "away": "LAL",
+      "home": "NOP",
+      "team": "LAL",
+      "section_index": 24,
+      "source_record_index": 1,
+      "name_candidate": "Grimes, Quentin",
+      "status": "Available",
+      "match": {
+        "player_id": "1629656",
+        "match_verified": true,
+        "match_status": "unique_exact_name_and_prior_team_reference",
+        "lookup_name": "quentin grimes",
+        "database_name": "Quentin Grimes",
+        "name_match_count": 1,
+        "candidate_player_ids": [
+          "1629656"
+        ],
+        "roster_as_of_date": "2026-12-29",
+        "roster_team_id": "1610612747",
+        "roster_cutoff_date_exclusive": "2026-12-30",
+        "normalization_policy": "NFKC; casefold; whitespace; typographic apostrophe/hyphen equivalents; periods removed. No accents, suffixes or name components removed; no fuzzy or nickname matching.",
+        "match_scope": "Supplied complete database catalog and supplied dated team references only.",
+        "reference_provenance_verified": false,
+        "historical_publication_verified": false,
+        "model_input_approved": false,
+        "betting_release": false
+      },
+      "team_mapping_status": "unique",
+      "expected_team_id": "1610612747"
+    },
+    {
+      "game_date_et": "2026-12-31",
+      "away": "LAL",
+      "home": "NOP",
+      "team": "LAL",
+      "section_index": 24,
+      "source_record_index": 2,
+      "name_candidate": "Thiero, Adou",
+      "status": "Available",
+      "match": {
+        "player_id": "1642876",
+        "match_verified": true,
+        "match_status": "unique_exact_name_and_prior_team_reference",
+        "lookup_name": "adou thiero",
+        "database_name": "Adou Thiero",
+        "name_match_count": 1,
+        "candidate_player_ids": [
+          "1642876"
+        ],
+        "roster_as_of_date": "2026-12-29",
+        "roster_team_id": "1610612747",
+        "roster_cutoff_date_exclusive": "2026-12-30",
+        "normalization_policy": "NFKC; casefold; whitespace; typographic apostrophe/hyphen equivalents; periods removed. No accents, suffixes or name components removed; no fuzzy or nickname matching.",
+        "match_scope": "Supplied complete database catalog and supplied dated team references only.",
+        "reference_provenance_verified": false,
+        "historical_publication_verified": false,
+        "model_input_approved": false,
+        "betting_release": false
+      },
+      "team_mapping_status": "unique",
+      "expected_team_id": "1610612747"
+    },
+    {
+      "game_date_et": "2026-12-31",
       "away": "MIA",
       "home": "OKC",
       "team": "MIA",
@@ -3657,20 +4138,181 @@
       },
       "team_mapping_status": "unique",
       "expected_team_id": "1610612748"
+    },
+    {
+      "game_date_et": "2026-12-31",
+      "away": "MIA",
+      "home": "OKC",
+      "team": "OKC",
+      "section_index": 27,
+      "source_record_index": 0,
+      "name_candidate": "Holmgren, Chet",
+      "status": "Out",
+      "match": {
+        "player_id": "1631096",
+        "match_verified": true,
+        "match_status": "unique_exact_name_and_prior_team_reference",
+        "lookup_name": "chet holmgren",
+        "database_name": "Chet Holmgren",
+        "name_match_count": 1,
+        "candidate_player_ids": [
+          "1631096"
+        ],
+        "roster_as_of_date": "2026-12-29",
+        "roster_team_id": "1610612760",
+        "roster_cutoff_date_exclusive": "2026-12-30",
+        "normalization_policy": "NFKC; casefold; whitespace; typographic apostrophe/hyphen equivalents; periods removed. No accents, suffixes or name components removed; no fuzzy or nickname matching.",
+        "match_scope": "Supplied complete database catalog and supplied dated team references only.",
+        "reference_provenance_verified": false,
+        "historical_publication_verified": false,
+        "model_input_approved": false,
+        "betting_release": false
+      },
+      "team_mapping_status": "unique",
+      "expected_team_id": "1610612760"
+    },
+    {
+      "game_date_et": "2026-12-31",
+      "away": "MIA",
+      "home": "OKC",
+      "team": "OKC",
+      "section_index": 27,
+      "source_record_index": 1,
+      "name_candidate": "Mitchell, Ajay",
+      "status": "Out",
+      "match": {
+        "player_id": "1642349",
+        "match_verified": true,
+        "match_status": "unique_exact_name_and_prior_team_reference",
+        "lookup_name": "ajay mitchell",
+        "database_name": "Ajay Mitchell",
+        "name_match_count": 1,
+        "candidate_player_ids": [
+          "1642349"
+        ],
+        "roster_as_of_date": "2026-12-29",
+        "roster_team_id": "1610612760",
+        "roster_cutoff_date_exclusive": "2026-12-30",
+        "normalization_policy": "NFKC; casefold; whitespace; typographic apostrophe/hyphen equivalents; periods removed. No accents, suffixes or name components removed; no fuzzy or nickname matching.",
+        "match_scope": "Supplied complete database catalog and supplied dated team references only.",
+        "reference_provenance_verified": false,
+        "historical_publication_verified": false,
+        "model_input_approved": false,
+        "betting_release": false
+      },
+      "team_mapping_status": "unique",
+      "expected_team_id": "1610612760"
+    },
+    {
+      "game_date_et": "2026-12-31",
+      "away": "MIA",
+      "home": "OKC",
+      "team": "OKC",
+      "section_index": 27,
+      "source_record_index": 2,
+      "name_candidate": "Sorber, Thomas",
+      "status": "Out",
+      "match": {
+        "player_id": "1642850",
+        "match_verified": true,
+        "match_status": "unique_exact_name_and_prior_team_reference",
+        "lookup_name": "thomas sorber",
+        "database_name": "Thomas Sorber",
+        "name_match_count": 1,
+        "candidate_player_ids": [
+          "1642850"
+        ],
+        "roster_as_of_date": "2026-12-29",
+        "roster_team_id": "1610612760",
+        "roster_cutoff_date_exclusive": "2026-12-30",
+        "normalization_policy": "NFKC; casefold; whitespace; typographic apostrophe/hyphen equivalents; periods removed. No accents, suffixes or name components removed; no fuzzy or nickname matching.",
+        "match_scope": "Supplied complete database catalog and supplied dated team references only.",
+        "reference_provenance_verified": false,
+        "historical_publication_verified": false,
+        "model_input_approved": false,
+        "betting_release": false
+      },
+      "team_mapping_status": "unique",
+      "expected_team_id": "1610612760"
+    },
+    {
+      "game_date_et": "2026-12-31",
+      "away": "MIA",
+      "home": "OKC",
+      "team": "OKC",
+      "section_index": 27,
+      "source_record_index": 3,
+      "name_candidate": "Wallace, Cason",
+      "status": "Out",
+      "match": {
+        "player_id": "1641717",
+        "match_verified": true,
+        "match_status": "unique_exact_name_and_prior_team_reference",
+        "lookup_name": "cason wallace",
+        "database_name": "Cason Wallace",
+        "name_match_count": 1,
+        "candidate_player_ids": [
+          "1641717"
+        ],
+        "roster_as_of_date": "2026-12-29",
+        "roster_team_id": "1610612760",
+        "roster_cutoff_date_exclusive": "2026-12-30",
+        "normalization_policy": "NFKC; casefold; whitespace; typographic apostrophe/hyphen equivalents; periods removed. No accents, suffixes or name components removed; no fuzzy or nickname matching.",
+        "match_scope": "Supplied complete database catalog and supplied dated team references only.",
+        "reference_provenance_verified": false,
+        "historical_publication_verified": false,
+        "model_input_approved": false,
+        "betting_release": false
+      },
+      "team_mapping_status": "unique",
+      "expected_team_id": "1610612760"
+    },
+    {
+      "game_date_et": "2026-12-31",
+      "away": "MIA",
+      "home": "OKC",
+      "team": "OKC",
+      "section_index": 27,
+      "source_record_index": 4,
+      "name_candidate": "Williams, Jalen",
+      "status": "Out",
+      "match": {
+        "player_id": "1631114",
+        "match_verified": true,
+        "match_status": "unique_exact_name_and_prior_team_reference",
+        "lookup_name": "jalen williams",
+        "database_name": "Jalen Williams",
+        "name_match_count": 1,
+        "candidate_player_ids": [
+          "1631114"
+        ],
+        "roster_as_of_date": "2026-12-29",
+        "roster_team_id": "1610612760",
+        "roster_cutoff_date_exclusive": "2026-12-30",
+        "normalization_policy": "NFKC; casefold; whitespace; typographic apostrophe/hyphen equivalents; periods removed. No accents, suffixes or name components removed; no fuzzy or nickname matching.",
+        "match_scope": "Supplied complete database catalog and supplied dated team references only.",
+        "reference_provenance_verified": false,
+        "historical_publication_verified": false,
+        "model_input_approved": false,
+        "betting_release": false
+      },
+      "team_mapping_status": "unique",
+      "expected_team_id": "1610612760"
     }
   ],
-  "record_count": 114,
-  "matched_records": 111,
-  "unmatched_records": 3,
+  "record_count": 134,
+  "matched_records": 130,
+  "unmatched_records": 4,
   "all_reported_records_matched": false,
   "match_status_counts": {
-    "unique_exact_name_and_prior_team_reference": 111,
-    "name_not_found": 3
+    "unique_exact_name_and_prior_team_reference": 130,
+    "name_not_found": 3,
+    "ambiguous_name": 1
   },
   "unresolved_source_sections": 0,
-  "not_submitted_source_sections": 7,
-  "source_published_at_utc": "2026-12-30T22:45:00+00:00",
-  "parser_generated_at_utc": "2026-12-30T22:55:58.942135+00:00",
+  "not_submitted_source_sections": 3,
+  "source_published_at_utc": "2026-12-31T02:30:00+00:00",
+  "parser_generated_at_utc": "2026-12-31T02:42:53.499732+00:00",
   "historical_publication_verified": false,
   "player_level_assessment_complete": false,
   "model_input_approved": false,
@@ -3680,10 +4322,10 @@
     "Database matches use the exact policy from 5a and earlier dated team references; not independent identity-registry or historical publication verification.",
     "Resource limits reject the lookup instead of silently omitting records. No probabilities, injury weights or recommendations."
   ],
-  "source": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-30_05_45PM.pdf",
-  "source_pdf_sha256": "9dc468cd1582ccb56c71eef883d3e1f558910948884231ceaace014bdcebe029",
-  "source_checked_at_utc": "2026-12-30T22:55:57.606789+00:00",
-  "raw_snapshot_sha256": "caf0a27ef9cb7b0e10fa8f723d5e8c69bbfcb6d996c8934b988522dae5686695",
-  "player_snapshot_sha256": "938ad967444f301e3ff4a4b0e2b2e1d389bf8e39743ee6f8491e1ac84378ea0b",
+  "source": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-30_09_30PM.pdf",
+  "source_pdf_sha256": "b5ce0dc7be491acb289638a50fda89f79b8ae7f679dfd973a64119755ed6fb52",
+  "source_checked_at_utc": "2026-12-31T02:42:52.753154+00:00",
+  "raw_snapshot_sha256": "9ba9470d97233ca2d7a53b7d21bd5cdb0c23a31154244340fe3e4844156e1714",
+  "player_snapshot_sha256": "91e452316f1c71d490eef5b0eb6966299b0fc11594e9e468516382ed55e9b0da",
   "player_report_linked": true
 }
