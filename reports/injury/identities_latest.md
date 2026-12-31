@@ -1,11 +1,11 @@
 # Spieler-ID-Zuordnungen
 
-Verarbeitungszeit UTC: 2026-12-31T17:30:02.247642+00:00
+Verarbeitungszeit UTC: 2026-12-31T21:52:19.471176+00:00
 Ausfuehrung erfolgreich: True
 Datenbankabgleich, keine sportliche Bewertung und keine Wettfreigabe.
 
-Datensaetze: 75; zugeordnet: 73; offen: 2
-Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 15
+Datensaetze: 111; zugeordnet: 108; offen: 3
+Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 9
 [Quellen und Abgleichdetails](identities_latest.json) | [Spielerstatus](players_latest.md)
 
 | Spieltag ET / Partie / Team | Namenskandidat | Datenbankname | Spieler-ID (DB) | Abgleichstatus | Kaderdatum |
@@ -40,6 +40,7 @@ Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 15
 | 2026-12-31 MIL ATL ATL | Dennis, RayJ | RayJ Dennis | 1642484 | unique_exact_name_and_prior_team_reference | 2026-12-30 |
 | 2026-12-31 MIL ATL ATL | Gueye, Mouhamed | Mouhamed Gueye | 1631243 | unique_exact_name_and_prior_team_reference | 2026-12-30 |
 | 2026-12-31 MIL ATL ATL | Johnson, Jalen | Jalen Johnson | 1630552 | unique_exact_name_and_prior_team_reference | 2026-12-30 |
+| 2026-12-31 MIL ATL ATL | Landale, Jock | Jock Landale | 1629111 | unique_exact_name_and_prior_team_reference | 2026-12-30 |
 | 2026-12-31 MIL ATL ATL | Newell, Asa | Asa Newell | 1642854 | unique_exact_name_and_prior_team_reference | 2026-12-30 |
 | 2026-12-31 MIL ATL ATL | Veesaar, Henri | Henri Veesaar | 1643539 | unique_exact_name_and_prior_team_reference | 2026-12-30 |
 | 2026-12-31 MIL ATL ATL | Wiggins, Aaron | Aaron Wiggins | 1630598 | unique_exact_name_and_prior_team_reference | 2026-12-30 |
@@ -77,14 +78,49 @@ Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 15
 | 2026-12-31 BKN SAC SAC | Vincent, Gabe | Gabe Vincent | 1629216 | unique_exact_name_and_prior_team_reference | 2026-12-30 |
 | 2026-12-31 LAL NOP LAL | Carr, Cameron | Cameron Carr | 1643418 | unique_exact_name_and_prior_team_reference | 2026-12-30 |
 | 2026-12-31 LAL NOP LAL | Grimes, Quentin | Quentin Grimes | 1629656 | unique_exact_name_and_prior_team_reference | 2026-12-30 |
+| 2026-12-31 LAL NOP LAL | Kessler, Walker | Walker Kessler | 1631117 | unique_exact_name_and_prior_team_reference | 2026-12-30 |
 | 2026-12-31 LAL NOP LAL | Thiero, Adou | Adou Thiero | 1642876 | unique_exact_name_and_prior_team_reference | 2026-12-30 |
+| 2026-12-31 LAL NOP NOP | Bey, Saddiq | Saddiq Bey | 1630180 | unique_exact_name_and_prior_team_reference | 2026-12-30 |
+| 2026-12-31 LAL NOP NOP | Dia, Malik | Malik Dia | 1643738 | unique_exact_name_and_prior_team_reference | 2026-12-30 |
+| 2026-12-31 LAL NOP NOP | Johnson, AJ | AJ Johnson | 1642358 | unique_exact_name_and_prior_team_reference | 2026-12-30 |
+| 2026-12-31 LAL NOP NOP | Jones, Herbert | Herbert Jones | 1630529 | unique_exact_name_and_prior_team_reference | 2026-12-30 |
+| 2026-12-31 LAL NOP NOP | Pierre Jr., Jaron | Jaron Pierre Jr. | 1643555 | unique_exact_name_and_prior_team_reference | 2026-12-30 |
+| 2026-12-31 LAL NOP NOP | Porter Jr., Michael | Michael Porter Jr. | 1629008 | unique_exact_name_and_prior_team_reference | 2026-12-30 |
+| 2026-12-31 LAL NOP NOP | Reese, Julian | Julian Reese | 1642882 | unique_exact_name_and_prior_team_reference | 2026-12-30 |
+| 2026-12-31 LAL NOP NOP | Williamson, Zion | Zion Williamson | 1629627 | unique_exact_name_and_prior_team_reference | 2026-12-30 |
 | 2026-12-31 MIA OKC MIA | Donaldson, Tre | Tre Donaldson | 1643621 | unique_exact_name_and_prior_team_reference | 2026-12-30 |
 | 2026-12-31 MIA OKC MIA | Goldin, Vladislav | Vladislav Goldin | 1642884 | unique_exact_name_and_prior_team_reference | 2026-12-30 |
+| 2026-12-31 MIA OKC MIA | Hardaway Jr., Tim | Tim Hardaway Jr. | 203501 | unique_exact_name_and_prior_team_reference | 2026-12-30 |
 | 2026-12-31 MIA OKC OKC | Holmgren, Chet | Chet Holmgren | 1631096 | unique_exact_name_and_prior_team_reference | 2026-12-30 |
 | 2026-12-31 MIA OKC OKC | Mitchell, Ajay | Ajay Mitchell | 1642349 | unique_exact_name_and_prior_team_reference | 2026-12-30 |
 | 2026-12-31 MIA OKC OKC | Sorber, Thomas | Thomas Sorber | 1642850 | unique_exact_name_and_prior_team_reference | 2026-12-30 |
 | 2026-12-31 MIA OKC OKC | Wallace, Cason | Cason Wallace | 1641717 | unique_exact_name_and_prior_team_reference | 2026-12-30 |
 | 2026-12-31 MIA OKC OKC | Williams, Jalen | Jalen Williams | 1631114 | unique_exact_name_and_prior_team_reference | 2026-12-30 |
+| 2026-12-31 NYK PHX NYK | Anunoby, OG | OG Anunoby | 1628384 | unique_exact_name_and_prior_team_reference | 2026-12-30 |
+| 2026-12-31 NYK PHX NYK | Brunson, Jalen | Jalen Brunson | 1628973 | unique_exact_name_and_prior_team_reference | 2026-12-30 |
+| 2026-12-31 NYK PHX NYK | Diawara, Mohamed | Mohamed Diawara | 1642885 | unique_exact_name_and_prior_team_reference | 2026-12-30 |
+| 2026-12-31 NYK PHX NYK | McBride, Miles | Miles McBride | 1630540 | unique_exact_name_and_prior_team_reference | 2026-12-30 |
+| 2026-12-31 NYK PHX NYK | Shamet, Landry | Landry Shamet | 1629013 | unique_exact_name_and_prior_team_reference | 2026-12-30 |
+| 2026-12-31 NYK PHX PHX | Brooks, Dillon | Dillon Brooks | 1628415 | unique_exact_name_and_prior_team_reference | 2026-12-30 |
+| 2026-12-31 NYK PHX PHX | Peat, Koa | Koa Peat | 1643520 | unique_exact_name_and_prior_team_reference | 2026-12-30 |
+| 2026-12-31 NYK PHX PHX | Williams, Mark | Mark Williams | 1631109 | unique_exact_name_and_prior_team_reference | 2026-12-30 |
+| 2027-01-01 SAS WAS WAS | Champagnie, Justin | Justin Champagnie | 1630551 | unique_exact_name_and_prior_team_reference | 2026-12-30 |
+| 2027-01-01 SAS WAS WAS | Davis, Anthony | Anthony Davis | 203076 | unique_exact_name_and_prior_team_reference | 2026-12-30 |
+| 2027-01-01 SAS WAS WAS | George, Kyshawn | Kyshawn George | 1642273 | unique_exact_name_and_prior_team_reference | 2026-12-30 |
+| 2027-01-01 SAS WAS WAS | Riley, Will | Will Riley | 1642860 | unique_exact_name_and_prior_team_reference | 2026-12-30 |
+| 2027-01-01 SAS WAS WAS | Sarr, Alex | Alex Sarr | 1642259 | unique_exact_name_and_prior_team_reference | 2026-12-30 |
+| 2027-01-01 SAS WAS WAS | Vukcevic, Tristan | - | - | name_not_found | - |
+| 2027-01-01 SAS WAS WAS | Watkins, Jamir | Jamir Watkins | 1642364 | unique_exact_name_and_prior_team_reference | 2026-12-30 |
+| 2027-01-01 LAC TOR TOR | Barnes, Scottie | Scottie Barnes | 1630567 | unique_exact_name_and_prior_team_reference | 2026-12-30 |
+| 2027-01-01 LAC TOR TOR | Jackson-Davis, Trayce | Trayce Jackson-Davis | 1631218 | unique_exact_name_and_prior_team_reference | 2026-12-30 |
+| 2027-01-01 LAC TOR TOR | Leonard, Kawhi | Kawhi Leonard | 202695 | unique_exact_name_and_prior_team_reference | 2026-12-30 |
+| 2027-01-01 LAC TOR TOR | Poeltl, Jakob | Jakob Poeltl | 1627751 | unique_exact_name_and_prior_team_reference | 2026-12-30 |
+| 2027-01-01 LAC TOR TOR | Quickley, Immanuel | Immanuel Quickley | 1630193 | unique_exact_name_and_prior_team_reference | 2026-12-30 |
+| 2027-01-01 ORL DET DET | Collins, John | John Collins | 1628381 | unique_exact_name_and_prior_team_reference | 2026-12-30 |
+| 2027-01-01 ORL DET DET | Cunningham, Cade | Cade Cunningham | 1630595 | unique_exact_name_and_prior_team_reference | 2026-12-30 |
+| 2027-01-01 ORL DET DET | Harkless, Elijah | Elijah Harkless | 1641989 | unique_exact_name_and_prior_team_reference | 2026-12-30 |
+| 2027-01-01 ORL DET DET | Onyenso, Ugonna | Ugonna Onyenso | 1642391 | unique_exact_name_and_prior_team_reference | 2026-12-30 |
+| 2027-01-01 ORL DET DET | Prince, Taurean | Taurean Prince | 1627752 | unique_exact_name_and_prior_team_reference | 2026-12-30 |
 
 Only named source records are matched, not all roster players. Missing source entries do not mean healthy.
 Database matches use the exact policy from 5a and earlier dated team references; not independent identity-registry or historical publication verification.

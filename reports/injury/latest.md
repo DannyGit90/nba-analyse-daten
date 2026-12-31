@@ -1,6 +1,6 @@
 # Automatischer offizieller Personalstand
 
-Pruefzeit UTC: 2026-12-31T17:29:59.053780+00:00
+Pruefzeit UTC: 2026-12-31T21:52:16.287698+00:00
 Erfassung: captured_raw
 Keine Personalkorrektur, Empfehlung oder Wettfreigabe.
 
@@ -8,8 +8,8 @@ Tagesbericht ergaenzt: True
 
 [Letzter gesicherter Stand, nicht als neuer Abruf zu verstehen](last_good.json)
 
-Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-31_12_15PM.pdf
-Berichtszeit UTC: 2026-12-31T17:15:00+00:00
+Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-31_04_45PM.pdf
+Berichtszeit UTC: 2026-12-31T21:45:00+00:00
 
 ## 2026-12-31 SAS@CHA SAS
 Quellenstatus: reported_raw
@@ -111,7 +111,7 @@ Injury
 Management
 Garland,
 Darius
-Questionable
+Available
 Injury/Illness
 -
 Left
@@ -127,7 +127,7 @@ Two-
 Way
 Miller,
 Baba
-Questionable
+Out
 Injury/Illness
 -
 Right
@@ -145,7 +145,7 @@ Cuff
 Surgery
 Wagler,
 Keaton
-Questionable
+Available
 Injury/Illness
 -
 Left
@@ -254,7 +254,7 @@ Quellenstatus: reported_raw
 
 <pre>Castro,
 Rafael
-Questionable
+Available
 G
 League
 -
@@ -262,7 +262,7 @@ Two-
 Way
 Dennis,
 RayJ
-Questionable
+Available
 G
 League
 -
@@ -284,6 +284,14 @@ Injury/Illness
 Left
 Ankle
 Sprain
+Landale,
+Jock
+Out
+Injury/Illness
+-
+Left
+Knee
+Inflammation
 Newell,
 Asa
 Out
@@ -293,6 +301,9 @@ Left
 Great
 Toe
 Surgery
+
+
+
 Veesaar,
 Henri
 Out
@@ -303,9 +314,6 @@ ACL
 Repair
 /
 Surgery
-
-
-
 Wiggins,
 Aaron
 Out
@@ -318,7 +326,7 @@ Tendinitis
 Tendinopathy
 Wilson,
 Jalen
-Questionable
+Available
 G
 League
 -
@@ -406,7 +414,7 @@ Fracture
 Fracture)
 McConnell,
 T.J.
-Questionable
+Available
 Injury/Illness
 -
 Left
@@ -433,15 +441,15 @@ Injury/Illness
 Right
 Thumb
 Sprain
+
+
+
 Hachimura,
 Rui
 Out
 Injury/Illness
 -
 Illness
-
-
-
 Jones
 Jr.,
 Derrick
@@ -562,7 +570,7 @@ Plantar
 Fasciitis
 Hunter,
 De&#x27;Andre
-Questionable
+Out
 Injury/Illness
 -
 Right
@@ -572,7 +580,7 @@ Soreness
 Tightness
 Mogbo,
 Jonathan
-Out
+Available
 G
 League
 -
@@ -580,7 +588,7 @@ Two-
 Way
 Murray,
 Keegan
-Questionable
+Available
 Injury/Illness
 -
 Left
@@ -589,12 +597,15 @@ Injury
 Management
 Pedulla,
 Sean
-Out
+Available
 G
 League
 -
 Two-
 Way
+
+
+
 Simmons,
 Ben
 Out
@@ -603,9 +614,6 @@ Injury/Illness
 Right
 Achilles
 Tendon
-
-
-
 Repair
 /
 Surgery
@@ -623,7 +631,7 @@ Quellenstatus: reported_raw
 
 <pre>Carr,
 Cameron
-Probable
+Available
 Injury/Illness
 -
 Right
@@ -637,6 +645,12 @@ Injury/Illness
 Right
 Finger
 Splint
+Kessler,
+Walker
+Questionable
+Injury/Illness
+-
+Illness
 Thiero,
 Adou
 Available
@@ -646,9 +660,70 @@ Face
 Mask</pre>
 
 ## 2026-12-31 LAL@NOP NOP
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Bey,
+Saddiq
+Questionable
+Injury/Illness
+-
+Illness
+Dia,
+Malik
+Out
+G
+League
+-
+Two-
+Way
+Johnson,
+AJ
+Out
+G
+League
+-
+On
+Assignment
+Jones,
+Herbert
+Questionable
+Injury/Illness
+-
+Right
+Ankle
+Soreness
+Pierre
+Jr.,
+Jaron
+Probable
+G
+League
+-
+Two-
+Way
+Porter
+Jr.,
+Michael
+Questionable
+Injury/Illness
+-
+Illness
+Reese,
+Julian
+Out
+G
+League
+-
+Two-
+Way
+Williamson,
+Zion
+Out
+Injury/Illness
+-
+Lower
+Back
+Pain</pre>
 
 ## 2026-12-31 MIA@OKC MIA
 Quellenstatus: reported_raw
@@ -668,7 +743,15 @@ G
 League
 -
 Two-
-Way</pre>
+Way
+Hardaway
+Jr.,
+Tim
+Questionable
+Injury/Illness
+-
+Head
+illness</pre>
 
 ## 2026-12-31 MIA@OKC OKC
 Quellenstatus: reported_raw
@@ -682,6 +765,9 @@ Right
 Knee/
 Injury
 Recovery
+
+
+
 Mitchell,
 Ajay
 Out
@@ -718,14 +804,79 @@ Ankle
 Surgery</pre>
 
 ## 2026-12-31 NYK@PHX NYK
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Anunoby,
+OG
+Out
+Injury/Illness
+-
+Left
+Toe
+Sprain
+Brunson,
+Jalen
+Questionable
+Injury/Illness
+-
+Right
+Cervical
+Compression
+Diawara,
+Mohamed
+Out
+Injury/Illness
+-
+Left
+Calf
+Strain
+McBride,
+Miles
+Out
+Injury/Illness
+-
+Left
+Athletic
+Pubalgia
+Shamet,
+Landry
+Out
+Injury/Illness
+-
+Right
+Calf
+Injury
+Recovery</pre>
 
 ## 2026-12-31 NYK@PHX PHX
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Brooks,
+Dillon
+Out
+Injury/Illness
+-
+Left
+Knee
+Tendon
+Strain
+Peat,
+Koa
+Out
+Injury/Illness
+-
+Left
+Ankle
+Boney
+Edema
+Williams,
+Mark
+Out
+Injury/Illness
+-
+Left
+Shoulder
+Surgery</pre>
 
 ## 2027-01-01 SAS@WAS SAS
 Quellenstatus: not_submitted
@@ -733,9 +884,65 @@ Quellenstatus: not_submitted
 <pre>NOT YET SUBMITTED</pre>
 
 ## 2027-01-01 SAS@WAS WAS
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Champagnie,
+Justin
+Out
+Injury/Illness
+-
+Right
+Foot
+Surgery
+Davis,
+Anthony
+Out
+Not
+With
+Team
+George,
+Kyshawn
+Out
+Injury/Illness
+-
+Right
+Groin
+Strain
+
+
+
+Riley,
+Will
+Questionable
+Injury/Illness
+-
+Migraine
+Sarr,
+Alex
+Questionable
+Injury/Illness
+-
+Right
+Thumb
+Sprain
+Vukcevic,
+Tristan
+Out
+Injury/Illness
+-
+Left
+Hip
+Impingement
+Watkins,
+Jamir
+Out
+Injury/Illness
+-
+Left
+ACL
+Repair
+/
+Surgery</pre>
 
 ## 2027-01-01 LAC@TOR LAC
 Quellenstatus: not_submitted
@@ -743,9 +950,49 @@ Quellenstatus: not_submitted
 <pre>NOT YET SUBMITTED</pre>
 
 ## 2027-01-01 LAC@TOR TOR
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Barnes,
+Scottie
+Out
+Injury/Illness
+-
+Right
+Knee
+Strain
+Jackson-
+Davis,
+Trayce
+Out
+Injury/Illness
+-
+Left
+Ankle
+Sprain
+Leonard,
+Kawhi
+Out
+Injury/Illness
+-
+Left
+Knee
+Surgery
+Poeltl,
+Jakob
+Questionable
+Injury/Illness
+-
+Right
+Rib
+Contusion
+Quickley,
+Immanuel
+Questionable
+Injury/Illness
+-
+Right
+Finger
+Sprain</pre>
 
 ## 2027-01-01 ORL@DET ORL
 Quellenstatus: not_submitted
@@ -753,9 +1000,48 @@ Quellenstatus: not_submitted
 <pre>NOT YET SUBMITTED</pre>
 
 ## 2027-01-01 ORL@DET DET
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Collins,
+John
+Out
+Injury/Illness
+-
+Left
+Ankle
+Sprain
+Cunningham,
+Cade
+Out
+Injury/Illness
+-
+Right
+Knee
+Tendinopathy
+Harkless,
+Elijah
+Questionable
+G
+League
+-
+Two-
+Way
+Onyenso,
+Ugonna
+Out
+G
+League
+-
+Two-
+Way
+Prince,
+Taurean
+Out
+Injury/Illness
+-
+Right
+Knee
+Arthroscopy</pre>
 
 ## 2027-01-01 PHI@MIL PHI
 Quellenstatus: not_submitted
