@@ -1,22 +1,25 @@
 # Spieler-ID-Zuordnungen
 
-Verarbeitungszeit UTC: 2026-12-31T09:52:30.438045+00:00
+Verarbeitungszeit UTC: 2026-12-31T17:30:02.247642+00:00
 Ausfuehrung erfolgreich: True
 Datenbankabgleich, keine sportliche Bewertung und keine Wettfreigabe.
 
-Datensaetze: 72; zugeordnet: 71; offen: 1
+Datensaetze: 75; zugeordnet: 73; offen: 2
 Ungeklaerte Quellabschnitte: 0; nicht eingereicht: 15
 [Quellen und Abgleichdetails](identities_latest.json) | [Spielerstatus](players_latest.md)
 
 | Spieltag ET / Partie / Team | Namenskandidat | Datenbankname | Spieler-ID (DB) | Abgleichstatus | Kaderdatum |
 |---|---|---|---|---|---|
+| 2026-12-31 SAS CHA SAS | Brown, Maliq | Maliq Brown | 1643576 | unique_exact_name_and_prior_team_reference | 2026-12-30 |
 | 2026-12-31 SAS CHA SAS | Fox, De&#x27;Aaron | De&#x27;Aaron Fox | 1628368 | unique_exact_name_and_prior_team_reference | 2026-12-30 |
 | 2026-12-31 SAS CHA SAS | Johnson, Keldon | Keldon Johnson | 1629640 | unique_exact_name_and_prior_team_reference | 2026-12-30 |
+| 2026-12-31 SAS CHA SAS | Garcia, David | - | - | name_not_found | - |
 | 2026-12-31 SAS CHA SAS | Quaintance, Jayden | Jayden Quaintance | 1643519 | unique_exact_name_and_prior_team_reference | 2026-12-30 |
 | 2026-12-31 SAS CHA CHA | Ajayi, Michael | Michael Ajayi | 1642369 | unique_exact_name_and_prior_team_reference | 2026-12-30 |
 | 2026-12-31 SAS CHA CHA | Hall, PJ | PJ Hall | 1641790 | unique_exact_name_and_prior_team_reference | 2026-12-30 |
 | 2026-12-31 SAS CHA CHA | Knueppel, Kon | Kon Knueppel | 1642851 | unique_exact_name_and_prior_team_reference | 2026-12-30 |
 | 2026-12-31 SAS CHA CHA | White, Coby | Coby White | 1629632 | unique_exact_name_and_prior_team_reference | 2026-12-30 |
+| 2026-12-31 SAS CHA CHA | Williams, Grant | Grant Williams | 1629684 | unique_exact_name_and_prior_team_reference | 2026-12-30 |
 | 2026-12-31 LAC CLE LAC | Beal, Bradley | Bradley Beal | 203078 | unique_exact_name_and_prior_team_reference | 2026-12-30 |
 | 2026-12-31 LAC CLE LAC | Garland, Darius | Darius Garland | 1629636 | unique_exact_name_and_prior_team_reference | 2026-12-30 |
 | 2026-12-31 LAC CLE LAC | Martinelli, Nick | Nick Martinelli | 1643568 | unique_exact_name_and_prior_team_reference | 2026-12-30 |

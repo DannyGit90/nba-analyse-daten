@@ -1,6 +1,6 @@
 # Automatischer offizieller Personalstand
 
-Pruefzeit UTC: 2026-12-31T09:52:28.087881+00:00
+Pruefzeit UTC: 2026-12-31T17:29:59.053780+00:00
 Erfassung: captured_raw
 Keine Personalkorrektur, Empfehlung oder Wettfreigabe.
 
@@ -8,13 +8,21 @@ Tagesbericht ergaenzt: True
 
 [Letzter gesicherter Stand, nicht als neuer Abruf zu verstehen](last_good.json)
 
-Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-31_04_45AM.pdf
-Berichtszeit UTC: 2026-12-31T09:45:00+00:00
+Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-31_12_15PM.pdf
+Berichtszeit UTC: 2026-12-31T17:15:00+00:00
 
 ## 2026-12-31 SAS@CHA SAS
 Quellenstatus: reported_raw
 
-<pre>Fox,
+<pre>Brown,
+Maliq
+Out
+G
+League
+-
+Two-
+Way
+Fox,
 De&#x27;Aaron
 Out
 Injury/Illness
@@ -30,6 +38,15 @@ Injury/Illness
 Right
 Hamstring
 Strain
+Jones
+Garcia,
+David
+Out
+G
+League
+-
+Two-
+Way
 Quaintance,
 Jayden
 Out
@@ -73,7 +90,12 @@ Injury/Illness
 -
 Left
 Groin
-Strain</pre>
+Strain
+Williams,
+Grant
+Out
+Personal
+Reasons</pre>
 
 ## 2026-12-31 LAC@CLE LAC
 Quellenstatus: reported_raw
@@ -128,6 +150,9 @@ Injury/Illness
 -
 Left
 Shoulder
+
+
+
 Soreness</pre>
 
 ## 2026-12-31 LAC@CLE CLE
@@ -149,9 +174,6 @@ League
 -
 Two-
 Way
-
-
-
 Tomlin,
 Nae&#x27;Qwan
 Out
@@ -281,6 +303,9 @@ ACL
 Repair
 /
 Surgery
+
+
+
 Wiggins,
 Aaron
 Out
@@ -414,6 +439,9 @@ Out
 Injury/Illness
 -
 Illness
+
+
+
 Jones
 Jr.,
 Derrick
@@ -443,9 +471,6 @@ Injury/Illness
 Left
 Knee
 Sprain
-
-
-
 Clark,
 Jaylen
 Out
@@ -578,6 +603,9 @@ Injury/Illness
 Right
 Achilles
 Tendon
+
+
+
 Repair
 /
 Surgery
@@ -601,9 +629,6 @@ Injury/Illness
 Right
 Hip
 Contusion
-
-
-
 Grimes,
 Quentin
 Available

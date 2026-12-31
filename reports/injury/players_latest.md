@@ -1,11 +1,11 @@
 # Strukturierte Spielerstatus-Daten
 
-Verarbeitungszeit UTC: 2026-12-31T09:52:28.693261+00:00
+Verarbeitungszeit UTC: 2026-12-31T17:30:00.020785+00:00
 Ausfuehrung erfolgreich: True
 Namenskandidaten ohne verifizierte Spieler-ID. Keine Rollenbewertung oder Wettfreigabe.
 
-Quellenzeit UTC: 2026-12-31T09:45:00+00:00
-Datensaetze: 72; ungeklaerte Abschnitte: 0
+Quellenzeit UTC: 2026-12-31T17:15:00+00:00
+Datensaetze: 75; ungeklaerte Abschnitte: 0
 [Vollstaendige Datensaetze und Originaltext](players_latest.json) | [Quellbericht](latest.json)
 
 ## 2026-12-31 SAS CHA SAS
@@ -14,8 +14,10 @@ Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Brown, Maliq | Out | G League -Two-Way |
 | Fox, De&#x27;Aaron | Out | Injury/Illness -Right Hamstring Strain |
-| Johnson, Keldon | Out | Injury/Illness -Right Hamstring Strain |
+| Johnson, Keldon | Out | Injury/Illness -Right Hamstring Strain Jones |
+| Garcia, David | Out | G League -Two-Way |
 | Quaintance, Jayden | Out | Injury/Illness -Right Knee Surgery |
 
 ## 2026-12-31 SAS CHA CHA
@@ -28,6 +30,7 @@ Offene Parserbefunde: keine
 | Hall, PJ | Out | G League -Two-Way |
 | Knueppel, Kon | Out | Injury/Illness -Left Hamstring Strain |
 | White, Coby | Out | Injury/Illness -Left Groin Strain |
+| Williams, Grant | Out | Personal Reasons |
 
 ## 2026-12-31 LAC CLE LAC
 Quellenstatus: reported_raw; Parser vollstaendig: True
