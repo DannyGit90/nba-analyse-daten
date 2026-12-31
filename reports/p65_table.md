@@ -1,18 +1,22 @@
 # Zeilen mit Papier-p mindestens 65 %
 
-Stand Berechnung: 2026-12-30T08:29:40.537948+00:00 UTC; Tabelle erzeugt: 2026-12-30T08:30:26.246979+00:00 UTC.
+Stand Berechnung: 2026-12-31T17:28:55.797918+00:00 UTC; Tabelle erzeugt: 2026-12-31T17:29:42.874860+00:00 UTC.
 
-Berechnete Angebote: 314 von 324 (nicht berechnet: 10).
+Berechnete Angebote: 54 von 54 (nicht berechnet: 0).
 Papier-p ist unkalibriert; keine Empfehlung, keine Freigabe.
 
-Hoechstes berechnetes p im Bestand: 77,1 % (BOS@CHI, Sieger inkl. OT, BOS).
+Hoechstes berechnetes p im Bestand: 79,4 % (MIL@ATL, Sieger inkl. OT, ATL).
 
 | Beginn Berlin | Spiel | Markt | Auswahl | p Papier | Quote jetzt | Anbieter | Quote fuer EV > 0 | Abstand | Quote fuer +3 % EV | EV bei Quote | Stand / Hinweise |
 |---|---|---|---|---:|---:|---|---:|---:|---:|---:|---|
-| 31.12. 02:00 | BOS bei CHI | Sieger inkl. OT | BOS | 77,1 % | 1,189 | BetRivers (9 Anbieter) | 1,298 | -0,109 | 1,337 | -8,4 % | Preiszeit unbekannt; Alter seit Abruf 0 min; Regeln ungeprueft |
-| 31.12. 01:00 | NOP bei DET | Sieger inkl. OT | DET | 76,5 % | 1,278 | bet365 (9 Anbieter) | 1,308 | -0,030 | 1,347 | -2,3 % | Preiszeit unbekannt; Alter seit Abruf 0 min; Regeln ungeprueft |
-| 31.12. 03:00 | NYK bei UTA | Sieger inkl. OT | NYK | 66,6 % | 1,476 | Hard Rock Bet (9 Anbieter) | 1,501 | -0,025 | 1,546 | -1,7 % | Preiszeit unbekannt; Alter seit Abruf 0 min; Regeln ungeprueft |
-| 31.12. 01:30 | WAS bei TOR | Sieger inkl. OT | TOR | 65,0 % | 1,357 | theScore Bet (9 Anbieter) | 1,538 | -0,181 | 1,584 | -11,8 % | Preiszeit unbekannt; Alter seit Abruf 0 min; Regeln ungeprueft |
+| 31.12. 21:00 | MIL bei ATL | Sieger inkl. OT | ATL | 79,4 % | 1,216 | Draft Kings (1 Anbieter) | 1,260 | -0,044 | 1,298 | -3,5 % | Preiszeit unbekannt; Alter seit Abruf 0 min; Regeln ungeprueft; ein Anbieter |
+| 01.01. 02:00 | MIA bei OKC | Sieger inkl. OT | OKC | 72,9 % | 1,769 | Draft Kings (1 Anbieter) | 1,372 | +0,397 | 1,413 | +29,0 % | Preiszeit unbekannt; Alter seit Abruf 0 min; Regeln ungeprueft; ein Anbieter |
+| 01.01. 02:00 | LAL bei NOP | Sieger inkl. OT | LAL | 72,1 % | 1,186 | Draft Kings (1 Anbieter) | 1,388 | -0,202 | 1,429 | -14,5 % | Preiszeit unbekannt; Alter seit Abruf 0 min; Regeln ungeprueft; ein Anbieter |
+| 31.12. 21:00 | LAC bei CLE | Sieger inkl. OT | CLE | 71,5 % | 1,186 | Draft Kings (1 Anbieter) | 1,398 | -0,212 | 1,440 | -15,2 % | Preiszeit unbekannt; Alter seit Abruf 0 min; Regeln ungeprueft; ein Anbieter |
+| 31.12. 19:00 | SAS bei CHA | Sieger inkl. OT | SAS | 67,9 % | 1,269 | Draft Kings (1 Anbieter) | 1,472 | -0,203 | 1,516 | -13,8 % | Preiszeit unbekannt; Alter seit Abruf 0 min; Regeln ungeprueft; ein Anbieter |
+| 01.01. 02:00 | MIA bei OKC | Handicap | OKC -2.5 | 67,4 % | 1,943 | Draft Kings (1 Anbieter) | 1,483 | +0,460 | 1,528 | +31,0 % | Preiszeit unbekannt; Alter seit Abruf 0 min; Regeln ungeprueft; ein Anbieter |
+| 31.12. 21:00 | MIL bei ATL | Gesamtpunkte | Unter 229.5 | 65,5 % | 1,870 | Draft Kings (1 Anbieter) | 1,527 | +0,343 | 1,573 | +22,4 % | Preiszeit unbekannt; Alter seit Abruf 0 min; Regeln ungeprueft; ein Anbieter |
+| 01.01. 00:00 | BKN bei SAC | Sieger inkl. OT | BKN | 65,3 % | 1,508 | Draft Kings (1 Anbieter) | 1,531 | -0,023 | 1,577 | -1,5 % | Preiszeit unbekannt; Alter seit Abruf 0 min; Regeln ungeprueft; ein Anbieter |
 
 Abstand = beste Quote minus Quote fuer EV > 0; positiv heisst: Papier-EV positiv, bleibt aber unvalidiert.
 
