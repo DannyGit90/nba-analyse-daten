@@ -43,3 +43,26 @@ Detaildaten: [Marktindex](../chat_index.json), [Pruefstand](../pipeline_readines
 
 Der Tagesbericht dokumentiert den gespeicherten Lauf, nicht die erfolgreiche Ausfuehrung noch fehlender Analyseschritte.
 Ein fehlerhafter Lauf bleibt fehlerhaft; die Veroeffentlichung setzt seinen Status nicht auf erfolgreich.
+
+## Automatischer Personalstand
+
+Separater Abruf UTC: 2026-12-31T08:33:05.129377+00:00; Quellenstatus: captured_raw.
+Berichtszeit UTC: 2026-12-31T08:30:00+00:00.
+Ergaenzt den bestehenden Berichtsstand; keine neue Prognose- oder Preispruefung.
+Berichtsabschnitte eingelesen; Teamzuordnung siehe Tabelle. Spielerbezogene Bewertung offen.
+[Personalbelege und Quellzeit](../injury/latest.md) | [Maschinenlesbare Belege](../injury/latest.json)
+
+| Begegnung | Auswaertsteam | Heimteam |
+|---|---|---|
+| SAS bei CHA | reported_raw | reported_raw |
+| MIL bei ATL | reported_raw | reported_raw |
+| LAC bei CLE | reported_raw | reported_raw |
+| ORL bei IND | reported_raw | reported_raw |
+| DEN bei MIN | reported_raw | reported_raw |
+| BKN bei SAC | reported_raw | reported_raw |
+| LAL bei NOP | reported_raw | not_submitted |
+| MIA bei OKC | reported_raw | reported_raw |
+| NYK bei PHX | not_submitted | not_submitted |
+
+not_submitted bedeutet nicht eingereicht, nicht gesund. reported_raw bedeutet nur Quelltext zugeordnet.
+Fehlende, alte oder nicht eindeutig zuordenbare Personalbelege sperren keine unabhaengige Quotenfassung.
