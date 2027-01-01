@@ -1,6 +1,6 @@
 # Spieler-ID-Zuordnungen
 
-Verarbeitungszeit UTC: 2027-01-01T08:53:42.529945+00:00
+Verarbeitungszeit UTC: 2027-01-01T10:16:01.049728+00:00
 Ausfuehrung erfolgreich: True
 Datenbankabgleich, keine sportliche Bewertung und keine Wettfreigabe.
 
