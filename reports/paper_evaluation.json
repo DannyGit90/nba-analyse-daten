@@ -1,6 +1,6 @@
 {
   "protocol": "season-prior10-paper-v1",
-  "checked_at_utc": "2026-12-31T22:50:08.127823+00:00",
+  "checked_at_utc": "2027-01-01T08:53:12.676695+00:00",
   "execution_ok": true,
   "status": "prospective_paper_only",
   "betting_release": false,
@@ -11,22 +11,22 @@
     "Results must have two internally consistent completed team-log rows.",
     "Archived scheduled tip-off is the timestamp check; historical actual tip-off changes are not independently reconstructed."
   ],
-  "unique_games_archived": 301,
+  "unique_games_archived": 306,
   "results_source": "local:nba-source-store",
   "results_source_files": [
     "data/nba/team_game_logs/season=2027.jsonl"
   ],
-  "results_rows_read": 994,
-  "games_scored": 292,
-  "games_waiting_for_results": 9,
+  "results_rows_read": 1010,
+  "games_scored": 300,
+  "games_waiting_for_results": 6,
   "invalid_result_pairs": [],
   "metrics": {
-    "model_brier": 0.22572325342691388,
-    "baseline_brier": 0.251547232335087,
-    "margin_abs_error": 10.936636149881847,
-    "total_abs_error": 14.394773656636735,
-    "margin_coverage80": 0.8116438356164384,
-    "total_coverage80": 0.8321917808219178
+    "model_brier": 0.22395532163938459,
+    "baseline_brier": 0.25156282751105224,
+    "margin_abs_error": 10.950783035777302,
+    "total_abs_error": 14.360145878033983,
+    "margin_coverage80": 0.8066666666666666,
+    "total_coverage80": 0.83
   },
   "calibration_home": [
     {
@@ -43,41 +43,41 @@
       "hi": 0.2
     },
     {
-      "n": 68,
-      "mean_probability": 0.32148648170019234,
-      "observed_win_rate": 0.27941176470588236,
-      "mean_probability_minus_observed": 0.04207471699430998,
+      "n": 70,
+      "mean_probability": 0.32124776259822435,
+      "observed_win_rate": 0.2714285714285714,
+      "mean_probability_minus_observed": 0.04981919116965294,
       "observed_rate_wilson95": [
-        0.18677947923800126,
-        0.3956343456973241
+        0.1811959968818828,
+        0.38544311736281056
       ],
-      "brier": 0.20145049954081512,
+      "brier": 0.19852862499481133,
       "lo": 0.2,
       "hi": 0.4
     },
     {
-      "n": 90,
-      "mean_probability": 0.5006181162556724,
-      "observed_win_rate": 0.4666666666666667,
-      "mean_probability_minus_observed": 0.033951449589005755,
+      "n": 93,
+      "mean_probability": 0.5010703139377525,
+      "observed_win_rate": 0.46236559139784944,
+      "mean_probability_minus_observed": 0.038704722539903036,
       "observed_rate_wilson95": [
-        0.3670842495769752,
-        0.5689781254606465
+        0.3645462130759074,
+        0.5631706957228254
       ],
-      "brier": 0.2508385194187522,
+      "brier": 0.2521917364974417,
       "lo": 0.4,
       "hi": 0.6
     },
     {
-      "n": 101,
-      "mean_probability": 0.6938568785718109,
-      "observed_win_rate": 0.6039603960396039,
-      "mean_probability_minus_observed": 0.08989648253220694,
+      "n": 104,
+      "mean_probability": 0.6953307995860766,
+      "observed_win_rate": 0.6153846153846154,
+      "mean_probability_minus_observed": 0.07994618420146116,
       "observed_rate_wilson95": [
-        0.5064566738465976,
-        0.6938457660108579
+        0.5193615482827892,
+        0.7031873699389527
       ],
-      "brier": 0.24481090181487358,
+      "brier": 0.23965935622137516,
       "lo": 0.6,
       "hi": 0.8
     },
@@ -126,58 +126,58 @@
       0.7,
       0.75
     ],
-    "games_scored": 292,
-    "games_below_profile": 140,
+    "games_scored": 300,
+    "games_below_profile": 143,
     "selected": {
-      "n": 152,
-      "mean_probability": 0.7419751688872086,
-      "observed_win_rate": 0.6842105263157895,
-      "mean_probability_minus_observed": 0.05776464257141911,
+      "n": 157,
+      "mean_probability": 0.7413300730305232,
+      "observed_win_rate": 0.6942675159235668,
+      "mean_probability_minus_observed": 0.04706255710695639,
       "observed_rate_wilson95": [
-        0.6065492505197002,
-        0.7527903015081828
+        0.6182761666318664,
+        0.7609792843399052
       ],
-      "brier": 0.21062273478376844
+      "brier": 0.20644393268608247
     },
     "bands": [
       {
-        "n": 54,
-        "mean_probability": 0.6762561598612791,
-        "observed_win_rate": 0.5925925925925926,
-        "mean_probability_minus_observed": 0.08366356726868651,
+        "n": 55,
+        "mean_probability": 0.675836932467413,
+        "observed_win_rate": 0.6,
+        "mean_probability_minus_observed": 0.07583693246741308,
         "observed_rate_wilson95": [
-          0.4596684934349057,
-          0.7132178791408542
+          0.46812799210121386,
+          0.7188150276753689
         ],
-        "brier": 0.2486018164902932,
+        "brier": 0.24626853208398294,
         "lo": 0.65,
         "hi": 0.7,
         "upper_inclusive": false
       },
       {
-        "n": 39,
-        "mean_probability": 0.7248567474237441,
-        "observed_win_rate": 0.6153846153846154,
-        "mean_probability_minus_observed": 0.10947213203912864,
+        "n": 42,
+        "mean_probability": 0.7245769092876991,
+        "observed_win_rate": 0.6428571428571429,
+        "mean_probability_minus_observed": 0.08171976643055623,
         "observed_rate_wilson95": [
-          0.45899061456925083,
-          0.7510862653443866
+          0.4916636571945582,
+          0.7701081168438123
         ],
-        "brier": 0.24449432395795112,
+        "brier": 0.23259586167554033,
         "lo": 0.7,
         "hi": 0.75,
         "upper_inclusive": false
       },
       {
-        "n": 26,
-        "mean_probability": 0.7768452835526545,
-        "observed_win_rate": 0.8076923076923077,
-        "mean_probability_minus_observed": -0.030847024139653234,
+        "n": 27,
+        "mean_probability": 0.7774280545759057,
+        "observed_win_rate": 0.8148148148148148,
+        "mean_probability_minus_observed": -0.03738676023890908,
         "observed_rate_wilson95": [
-          0.6212374288068301,
-          0.9149293885105758
+          0.6330131638145156,
+          0.9181929285702346
         ],
-        "brier": 0.15937272159243776,
+        "brier": 0.15506347317887773,
         "lo": 0.75,
         "hi": 0.8,
         "upper_inclusive": false
