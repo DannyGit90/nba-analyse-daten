@@ -1,11 +1,11 @@
 # Strukturierte Spielerstatus-Daten
 
-Verarbeitungszeit UTC: 2026-12-31T21:52:16.926363+00:00
+Verarbeitungszeit UTC: 2027-01-01T02:44:25.243627+00:00
 Ausfuehrung erfolgreich: True
 Namenskandidaten ohne verifizierte Spieler-ID. Keine Rollenbewertung oder Wettfreigabe.
 
-Quellenzeit UTC: 2026-12-31T21:45:00+00:00
-Datensaetze: 111; ungeklaerte Abschnitte: 0
+Quellenzeit UTC: 2027-01-01T02:30:00+00:00
+Datensaetze: 136; ungeklaerte Abschnitte: 0
 [Vollstaendige Datensaetze und Originaltext](players_latest.json) | [Quellbericht](latest.json)
 
 ## 2026-12-31 SAS CHA SAS
@@ -166,7 +166,7 @@ Offene Parserbefunde: keine
 |---|---|---|
 | Carr, Cameron | Available | Injury/Illness -Right Hip Contusion |
 | Grimes, Quentin | Available | Injury/Illness -Right Finger Splint |
-| Kessler, Walker | Questionable | Injury/Illness -Illness |
+| Kessler, Walker | Out | Injury/Illness -Illness |
 | Thiero, Adou | Available | Injury/Illness -Face Mask |
 
 ## 2026-12-31 LAL NOP NOP
@@ -175,12 +175,12 @@ Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
-| Bey, Saddiq | Questionable | Injury/Illness -Illness |
+| Bey, Saddiq | Available | Injury/Illness -Illness |
 | Dia, Malik | Out | G League -Two-Way |
 | Johnson, AJ | Out | G League -On Assignment |
-| Jones, Herbert | Questionable | Injury/Illness -Right Ankle Soreness |
-| Pierre Jr., Jaron | Probable | G League -Two-Way |
-| Porter Jr., Michael | Questionable | Injury/Illness -Illness |
+| Jones, Herbert | Out | Injury/Illness -Right Ankle Soreness |
+| Pierre Jr., Jaron | Available | G League -Two-Way |
+| Porter Jr., Michael | Out | Injury/Illness -Illness |
 | Reese, Julian | Out | G League -Two-Way |
 | Williamson, Zion | Out | Injury/Illness -Lower Back Pain |
 
@@ -192,7 +192,7 @@ Offene Parserbefunde: keine
 |---|---|---|
 | Donaldson, Tre | Out | G League -Two-Way |
 | Goldin, Vladislav | Out | G League -Two-Way |
-| Hardaway Jr., Tim | Questionable | Injury/Illness -Head illness |
+| Hardaway Jr., Tim | Out | Injury/Illness -Head illness |
 
 ## 2026-12-31 MIA OKC OKC
 Quellenstatus: reported_raw; Parser vollstaendig: True
@@ -213,7 +213,7 @@ Offene Parserbefunde: keine
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
 | Anunoby, OG | Out | Injury/Illness -Left Toe Sprain |
-| Brunson, Jalen | Questionable | Injury/Illness -Right Cervical Compression |
+| Brunson, Jalen | Available | Injury/Illness -Right Cervical Compression |
 | Diawara, Mohamed | Out | Injury/Illness -Left Calf Strain |
 | McBride, Miles | Out | Injury/Illness -Left Athletic Pubalgia |
 | Shamet, Landry | Out | Injury/Illness -Right Calf Injury Recovery |
@@ -225,6 +225,7 @@ Offene Parserbefunde: keine
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
 | Brooks, Dillon | Out | Injury/Illness -Left Knee Tendon Strain |
+| Murray, Dejounte | Out | Injury/Illness -Illness |
 | Peat, Koa | Out | Injury/Illness -Left Ankle Boney Edema |
 | Williams, Mark | Out | Injury/Illness -Left Shoulder Surgery |
 
@@ -288,11 +289,14 @@ Offene Parserbefunde: keine
 | Prince, Taurean | Out | Injury/Illness -Right Knee Arthroscopy |
 
 ## 2027-01-01 PHI MIL PHI
-Quellenstatus: not_submitted; Parser vollstaendig: True
+Quellenstatus: reported_raw; Parser vollstaendig: True
 Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Caldwell-Pope, Kentavious | Questionable | Injury/Illness -Left Toe Sprain |
+| Edgecombe, VJ | Questionable | Injury/Illness -Lumbar Spine Contusion |
+| Hukporti, Ariel | Out | Injury/Illness -Right Achilles Tendon Rupture / Tear |
 
 ## 2027-01-01 PHI MIL MIL
 Quellenstatus: not_submitted; Parser vollstaendig: True
@@ -302,32 +306,53 @@ Offene Parserbefunde: keine
 |---|---|---|
 
 ## 2027-01-01 DAL HOU DAL
-Quellenstatus: not_submitted; Parser vollstaendig: True
+Quellenstatus: reported_raw; Parser vollstaendig: True
 Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Flagg, Cooper | Doubtful | Injury/Illness -Right Arm Contusion |
+| Gafford, Daniel | Doubtful | Injury/Illness -Left Knee Sprain |
+| Howard, Jett | Out | Injury/Illness -Right Knee Sprain |
+| Irving, Kyrie | Out | Injury/Illness -Left Knee Injury Management |
+| Lawal, Tobi | Out | Injury/Illness -Right Ankle Impingement |
+| Lively II, Dereck | Out | Injury/Illness -Right Foot Surgery |
+| Martin, Caleb | Doubtful | Injury/Illness -Left Ankle Contusion |
+| Washington, P.J. | Out | Injury/Illness -Left Fourth Finger Sprain |
 
 ## 2027-01-01 DAL HOU HOU
-Quellenstatus: not_submitted; Parser vollstaendig: True
+Quellenstatus: reported_raw; Parser vollstaendig: True
 Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Eason, Tari | Questionable | Injury/Illness -Left IT Band Strain |
+| Phillips, Julian | Out | G League -Two-Way |
 
 ## 2027-01-01 BOS UTA BOS
-Quellenstatus: not_submitted; Parser vollstaendig: True
+Quellenstatus: reported_raw; Parser vollstaendig: True
 Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Carter, Devin | Doubtful | Injury/Illness -Right Wrist Sprain |
+| Robinson, Mitchell | Questionable | Rest |
+| Tatum, Jayson | Questionable | Rest |
 
 ## 2027-01-01 BOS UTA UTA
-Quellenstatus: not_submitted; Parser vollstaendig: True
+Quellenstatus: reported_raw; Parser vollstaendig: True
 Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Aidoo, Jonas | Questionable | G League -Two-Way |
+| Bailey, Ace | Out | Injury/Illness -Right Hip Soreness / Tightness |
+| Green, Josh | Out | Injury/Illness -Right Ankle Sprain |
+| Hayes, Jaxson | Out | Injury/Illness -Left Knee Tendinitis |
+| Hepburn, Chucky | Questionable | G League -Two-Way |
+| Ingram, Harrison | Questionable | G League -Two-Way |
+| Nurkic, Jusuf | Out | Injury/Illness -Right Foot / Heel Injury Management |
+| Peterson, Darryn | Out | Injury/Illness -Right Adductor Strain |
 ## Spieler-ID-Abgleich
 
 [Zuordnungsbericht](identities_latest.md) | [Abgleichdaten](identities_latest.json)

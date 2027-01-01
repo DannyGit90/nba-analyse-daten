@@ -1,6 +1,6 @@
 # Automatischer offizieller Personalstand
 
-Pruefzeit UTC: 2026-12-31T21:52:16.287698+00:00
+Pruefzeit UTC: 2027-01-01T02:44:24.539741+00:00
 Erfassung: captured_raw
 Keine Personalkorrektur, Empfehlung oder Wettfreigabe.
 
@@ -8,8 +8,8 @@ Tagesbericht ergaenzt: True
 
 [Letzter gesicherter Stand, nicht als neuer Abruf zu verstehen](last_good.json)
 
-Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-31_04_45PM.pdf
-Berichtszeit UTC: 2026-12-31T21:45:00+00:00
+Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-31_09_30PM.pdf
+Berichtszeit UTC: 2027-01-01T02:30:00+00:00
 
 ## 2026-12-31 SAS@CHA SAS
 Quellenstatus: reported_raw
@@ -647,7 +647,7 @@ Finger
 Splint
 Kessler,
 Walker
-Questionable
+Out
 Injury/Illness
 -
 Illness
@@ -664,7 +664,7 @@ Quellenstatus: reported_raw
 
 <pre>Bey,
 Saddiq
-Questionable
+Available
 Injury/Illness
 -
 Illness
@@ -686,7 +686,7 @@ On
 Assignment
 Jones,
 Herbert
-Questionable
+Out
 Injury/Illness
 -
 Right
@@ -695,7 +695,7 @@ Soreness
 Pierre
 Jr.,
 Jaron
-Probable
+Available
 G
 League
 -
@@ -704,7 +704,7 @@ Way
 Porter
 Jr.,
 Michael
-Questionable
+Out
 Injury/Illness
 -
 Illness
@@ -747,7 +747,7 @@ Way
 Hardaway
 Jr.,
 Tim
-Questionable
+Out
 Injury/Illness
 -
 Head
@@ -816,7 +816,7 @@ Toe
 Sprain
 Brunson,
 Jalen
-Questionable
+Available
 Injury/Illness
 -
 Right
@@ -860,6 +860,12 @@ Left
 Knee
 Tendon
 Strain
+Murray,
+Dejounte
+Out
+Injury/Illness
+-
+Illness
 Peat,
 Koa
 Out
@@ -900,6 +906,9 @@ Out
 Not
 With
 Team
+
+
+
 George,
 Kyshawn
 Out
@@ -908,9 +917,6 @@ Injury/Illness
 Right
 Groin
 Strain
-
-
-
 Riley,
 Will
 Questionable
@@ -1044,9 +1050,39 @@ Knee
 Arthroscopy</pre>
 
 ## 2027-01-01 PHI@MIL PHI
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Caldwell-
+Pope,
+Kentavious
+Questionable
+Injury/Illness
+-
+Left
+Toe
+Sprain
+
+
+
+Edgecombe,
+VJ
+Questionable
+Injury/Illness
+-
+Lumbar
+Spine
+Contusion
+Hukporti,
+Ariel
+Out
+Injury/Illness
+-
+Right
+Achilles
+Tendon
+Rupture
+/
+Tear</pre>
 
 ## 2027-01-01 PHI@MIL MIL
 Quellenstatus: not_submitted
@@ -1054,24 +1090,189 @@ Quellenstatus: not_submitted
 <pre>NOT YET SUBMITTED</pre>
 
 ## 2027-01-01 DAL@HOU DAL
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Flagg,
+Cooper
+Doubtful
+Injury/Illness
+-
+Right
+Arm
+Contusion
+Gafford,
+Daniel
+Doubtful
+Injury/Illness
+-
+Left
+Knee
+Sprain
+Howard,
+Jett
+Out
+Injury/Illness
+-
+Right
+Knee
+Sprain
+Irving,
+Kyrie
+Out
+Injury/Illness
+-
+Left
+Knee
+Injury
+Management
+Lawal,
+Tobi
+Out
+Injury/Illness
+-
+Right
+Ankle
+Impingement
+Lively
+II,
+Dereck
+Out
+Injury/Illness
+-
+Right
+Foot
+Surgery
+Martin,
+Caleb
+Doubtful
+Injury/Illness
+-
+Left
+Ankle
+Contusion
+Washington,
+P.J.
+Out
+Injury/Illness
+-
+Left
+Fourth
+Finger
+Sprain</pre>
 
 ## 2027-01-01 DAL@HOU HOU
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Eason,
+Tari
+Questionable
+Injury/Illness
+-
+Left
+IT
+Band
+Strain
+Phillips,
+Julian
+Out
+G
+League
+-
+Two-
+Way</pre>
 
 ## 2027-01-01 BOS@UTA BOS
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Carter,
+Devin
+Doubtful
+Injury/Illness
+-
+Right
+Wrist
+Sprain
+Robinson,
+Mitchell
+Questionable
+Rest
+Tatum,
+Jayson
+Questionable
+Rest</pre>
 
 ## 2027-01-01 BOS@UTA UTA
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Aidoo,
+Jonas
+Questionable
+G
+League
+-
+Two-
+Way
+Bailey,
+Ace
+Out
+Injury/Illness
+-
+Right
+Hip
+Soreness
+/
+Tightness
+Green,
+Josh
+Out
+Injury/Illness
+-
+Right
+Ankle
+Sprain
+Hayes,
+Jaxson
+Out
+Injury/Illness
+-
+Left
+Knee
+Tendinitis
+Hepburn,
+Chucky
+Questionable
+G
+League
+-
+Two-
+Way
+Ingram,
+Harrison
+Questionable
+G
+League
+-
+Two-
+Way
+Nurkic,
+Jusuf
+Out
+Injury/Illness
+-
+Right
+Foot
+/
+Heel
+Injury
+Management
+Peterson,
+Darryn
+Out
+Injury/Illness
+-
+Right
+Adductor
+Strain</pre>
 ## Strukturierte Spielerstatus-Daten
 
 [Spielerstatus-Bericht](players_latest.md) | [Datensaetze](players_latest.json)
