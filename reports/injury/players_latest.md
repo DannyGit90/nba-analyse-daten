@@ -1,19 +1,24 @@
 # Strukturierte Spielerstatus-Daten
 
-Verarbeitungszeit UTC: 2027-01-01T10:15:59.039648+00:00
+Verarbeitungszeit UTC: 2027-01-01T17:41:18.698236+00:00
 Ausfuehrung erfolgreich: True
 Namenskandidaten ohne verifizierte Spieler-ID. Keine Rollenbewertung oder Wettfreigabe.
 
-Quellenzeit UTC: 2027-01-01T10:15:00+00:00
-Datensaetze: 41; ungeklaerte Abschnitte: 0
+Quellenzeit UTC: 2027-01-01T17:30:00+00:00
+Datensaetze: 51; ungeklaerte Abschnitte: 0
 [Vollstaendige Datensaetze und Originaltext](players_latest.json) | [Quellbericht](latest.json)
 
 ## 2027-01-01 SAS WAS SAS
-Quellenstatus: not_submitted; Parser vollstaendig: True
+Quellenstatus: reported_raw; Parser vollstaendig: True
 Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Castle, Stephon | Out | Rest |
+| Champagnie, Julian | Out | Rest |
+| Fox, De&#x27;Aaron | Out | Injury/Illness -Right Hamstring Strain |
+| Johnson, Keldon | Out | Injury/Illness -Right Hamstring Strain |
+| Quaintance, Jayden | Out | Injury/Illness -Right Knee Surgery |
 
 ## 2027-01-01 SAS WAS WAS
 Quellenstatus: reported_raw; Parser vollstaendig: True
@@ -22,8 +27,11 @@ Offene Parserbefunde: keine
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
 | Champagnie, Justin | Out | Injury/Illness -Right Foot Surgery |
-| Davis, Anthony | Out | Not With Team |
 | George, Kyshawn | Out | Injury/Illness -Right Groin Strain |
+| Gill, Anthony | Out | Not With Team |
+| Green, Draymond | Out | Trade Pending |
+| Moody, Moses | Out | Trade Pending |
+| Porzingis, Kristaps | Out | Trade Pending |
 | Riley, Will | Questionable | Injury/Illness -Migraine |
 | Sarr, Alex | Questionable | Injury/Illness -Right Thumb Sprain |
 | Vukcevic, Tristan | Out | Injury/Illness -Left Hip Impingement |
@@ -105,8 +113,10 @@ Offene Parserbefunde: keine
 
 | Namenskandidat | Gemeldeter Status | Quellgrund |
 |---|---|---|
+| Copeland, Quadir | Out | G League -Two-Way |
 | Eason, Tari | Questionable | Injury/Illness -Left IT Band Strain |
 | Phillips, Julian | Out | G League -Two-Way |
+| Smart, Marcus | Questionable | Injury/Illness -Illness |
 
 ## 2027-01-01 BOS UTA BOS
 Quellenstatus: reported_raw; Parser vollstaendig: True

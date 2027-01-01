@@ -1,6 +1,6 @@
 # Automatischer offizieller Personalstand
 
-Pruefzeit UTC: 2027-01-01T10:15:57.760906+00:00
+Pruefzeit UTC: 2027-01-01T17:41:17.674812+00:00
 Erfassung: captured_raw
 Keine Personalkorrektur, Empfehlung oder Wettfreigabe.
 
@@ -8,13 +8,44 @@ Tagesbericht ergaenzt: True
 
 [Letzter gesicherter Stand, nicht als neuer Abruf zu verstehen](last_good.json)
 
-Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2027-01-01_05_15AM.pdf
-Berichtszeit UTC: 2027-01-01T10:15:00+00:00
+Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2027-01-01_12_30PM.pdf
+Berichtszeit UTC: 2027-01-01T17:30:00+00:00
 
 ## 2027-01-01 SAS@WAS SAS
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Castle,
+Stephon
+Out
+Rest
+Champagnie,
+Julian
+Out
+Rest
+Fox,
+De&#x27;Aaron
+Out
+Injury/Illness
+-
+Right
+Hamstring
+Strain
+Johnson,
+Keldon
+Out
+Injury/Illness
+-
+Right
+Hamstring
+Strain
+Quaintance,
+Jayden
+Out
+Injury/Illness
+-
+Right
+Knee
+Surgery</pre>
 
 ## 2027-01-01 SAS@WAS WAS
 Quellenstatus: reported_raw
@@ -27,12 +58,6 @@ Injury/Illness
 Right
 Foot
 Surgery
-Davis,
-Anthony
-Out
-Not
-With
-Team
 George,
 Kyshawn
 Out
@@ -41,6 +66,27 @@ Injury/Illness
 Right
 Groin
 Strain
+Gill,
+Anthony
+Out
+Not
+With
+Team
+Green,
+Draymond
+Out
+Trade
+Pending
+Moody,
+Moses
+Out
+Trade
+Pending
+Porzingis,
+Kristaps
+Out
+Trade
+Pending
 Riley,
 Will
 Questionable
@@ -90,6 +136,9 @@ Injury/Illness
 Right
 Knee
 Strain
+
+
+
 Jackson-
 Davis,
 Trayce
@@ -147,9 +196,6 @@ Injury/Illness
 -
 Right
 Knee
-
-
-
 Tendinopathy
 Harkless,
 Elijah
@@ -240,6 +286,9 @@ Injury/Illness
 Right
 Knee
 Sprain
+
+
+
 Irving,
 Kyrie
 Out
@@ -287,7 +336,15 @@ Sprain</pre>
 ## 2027-01-01 DAL@HOU HOU
 Quellenstatus: reported_raw
 
-<pre>Eason,
+<pre>Copeland,
+Quadir
+Out
+G
+League
+-
+Two-
+Way
+Eason,
 Tari
 Questionable
 Injury/Illness
@@ -303,7 +360,13 @@ G
 League
 -
 Two-
-Way</pre>
+Way
+Smart,
+Marcus
+Questionable
+Injury/Illness
+-
+Illness</pre>
 
 ## 2027-01-01 BOS@UTA BOS
 Quellenstatus: reported_raw
@@ -370,6 +433,9 @@ League
 -
 Two-
 Way
+
+
+
 Ingram,
 Harrison
 Questionable
