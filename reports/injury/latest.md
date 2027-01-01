@@ -1,6 +1,6 @@
 # Automatischer offizieller Personalstand
 
-Pruefzeit UTC: 2027-01-01T02:44:24.539741+00:00
+Pruefzeit UTC: 2027-01-01T08:53:39.809133+00:00
 Erfassung: captured_raw
 Keine Personalkorrektur, Empfehlung oder Wettfreigabe.
 
@@ -8,881 +8,8 @@ Tagesbericht ergaenzt: True
 
 [Letzter gesicherter Stand, nicht als neuer Abruf zu verstehen](last_good.json)
 
-Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-31_09_30PM.pdf
-Berichtszeit UTC: 2027-01-01T02:30:00+00:00
-
-## 2026-12-31 SAS@CHA SAS
-Quellenstatus: reported_raw
-
-<pre>Brown,
-Maliq
-Out
-G
-League
--
-Two-
-Way
-Fox,
-De&#x27;Aaron
-Out
-Injury/Illness
--
-Right
-Hamstring
-Strain
-Johnson,
-Keldon
-Out
-Injury/Illness
--
-Right
-Hamstring
-Strain
-Jones
-Garcia,
-David
-Out
-G
-League
--
-Two-
-Way
-Quaintance,
-Jayden
-Out
-Injury/Illness
--
-Right
-Knee
-Surgery</pre>
-
-## 2026-12-31 SAS@CHA CHA
-Quellenstatus: reported_raw
-
-<pre>Ajayi,
-Michael
-Out
-G
-League
--
-Two-
-Way
-Hall,
-PJ
-Out
-G
-League
--
-Two-
-Way
-Knueppel,
-Kon
-Out
-Injury/Illness
--
-Left
-Hamstring
-Strain
-White,
-Coby
-Out
-Injury/Illness
--
-Left
-Groin
-Strain
-Williams,
-Grant
-Out
-Personal
-Reasons</pre>
-
-## 2026-12-31 LAC@CLE LAC
-Quellenstatus: reported_raw
-
-<pre>Beal,
-Bradley
-Out
-Injury/Illness
--
-Right
-Knee
-Injury
-Management
-Garland,
-Darius
-Available
-Injury/Illness
--
-Left
-Ankle
-Sprain
-Martinelli,
-Nick
-Out
-G
-League
--
-Two-
-Way
-Miller,
-Baba
-Out
-Injury/Illness
--
-Right
-Foot
-Injury
-Management
-Miller,
-Jordan
-Out
-Injury/Illness
--
-Left
-Rotator
-Cuff
-Surgery
-Wagler,
-Keaton
-Available
-Injury/Illness
--
-Left
-Shoulder
-
-
-
-Soreness</pre>
-
-## 2026-12-31 LAC@CLE CLE
-Quellenstatus: reported_raw
-
-<pre>Austin,
-Zack
-Out
-G
-League
--
-Two-
-Way
-Omier,
-Norchad
-Out
-G
-League
--
-Two-
-Way
-Tomlin,
-Nae&#x27;Qwan
-Out
-Injury/Illness
--
-Low
-Back
-Stress
-Reaction
-Tyson,
-Jaylon
-Out
-Injury/Illness
--
-Right
-Ankle
-Injury
-Management
-Udeh
-Jr.,
-Ernest
-Out
-G
-League
--
-Two-
-Way</pre>
-
-## 2026-12-31 MIL@ATL MIL
-Quellenstatus: reported_raw
-
-<pre>Jaquez
-Jr.,
-Jaime
-Out
-Injury/Illness
--
-Left
-Ankle
-Synovitis
-Jones,
-Kam
-Out
-G
-League
--
-Two-
-Way
-Kuzma,
-Kyle
-Out
-Injury/Illness
--
-Right
-External
-oblique
-muscle
-strain
-Rollins,
-Ryan
-Out
-Injury/Illness
--
-Lumbar
-spine
-spasm
-Turner,
-Myles
-Out
-Injury/Illness
--
-Right
-MCL
-Sprain</pre>
-
-## 2026-12-31 MIL@ATL ATL
-Quellenstatus: reported_raw
-
-<pre>Castro,
-Rafael
-Available
-G
-League
--
-Two-
-Way
-Dennis,
-RayJ
-Available
-G
-League
--
-Two-
-Way
-Gueye,
-Mouhamed
-Out
-Injury/Illness
--
-Left
-Foot
-Fracture
-Johnson,
-Jalen
-Out
-Injury/Illness
--
-Left
-Ankle
-Sprain
-Landale,
-Jock
-Out
-Injury/Illness
--
-Left
-Knee
-Inflammation
-Newell,
-Asa
-Out
-Injury/Illness
--
-Left
-Great
-Toe
-Surgery
-
-
-
-Veesaar,
-Henri
-Out
-Injury/Illness
--
-Right
-ACL
-Repair
-/
-Surgery
-Wiggins,
-Aaron
-Out
-Injury/Illness
--
-Left
-Achilles
-Tendinitis
-/
-Tendinopathy
-Wilson,
-Jalen
-Available
-G
-League
--
-Two-
-Way</pre>
-
-## 2026-12-31 ORL@IND ORL
-Quellenstatus: reported_raw
-
-<pre>Banchero,
-Paolo
-Out
-Injury/Illness
--
-Right
-High
-Ankle
-Sprain
-Bitadze,
-Goga
-Out
-Injury/Illness
--
-Left
-ruptured
-pectoral
-tendon
-Isaac,
-Jonathan
-Out
-Injury/Illness
--
-Left
-Knee
-Injury
-Management
-Nelson,
-Izaiyah
-Out
-Injury/Illness
--
-Left
-ankle
-injury
-recovery
-Penda,
-Noah
-Out
-Injury/Illness
--
-Right
-partially
-torn
-hamstring
-Wagner,
-Franz
-Out
-Injury/Illness
--
-Left
-Ankle
-Sprain</pre>
-
-## 2026-12-31 ORL@IND IND
-Quellenstatus: reported_raw
-
-<pre>Haliburton,
-Tyrese
-Out
-Injury/Illness
--
-Left
-Hamstring
-Strain
-Jackson,
-Quenton
-Out
-Injury/Illness
--
-Left
-5th
-Metatarsal
-Fracture
-(Jones
-Fracture)
-McConnell,
-T.J.
-Available
-Injury/Illness
--
-Left
-Hamstring
-Injury
-Management
-Sheppard,
-Ben
-Out
-Injury/Illness
--
-Left
-Meniscus
-Surgery</pre>
-
-## 2026-12-31 DEN@MIN DEN
-Quellenstatus: reported_raw
-
-<pre>Brazile,
-Trevon
-Out
-Injury/Illness
--
-Right
-Thumb
-Sprain
-
-
-
-Hachimura,
-Rui
-Out
-Injury/Illness
--
-Illness
-Jones
-Jr.,
-Derrick
-Out
-Injury/Illness
--
-Right
-Adductor
-Strain
-Jones,
-Spencer
-Out
-Injury/Illness
--
-Left
-Thumb
-Sprain</pre>
-
-## 2026-12-31 DEN@MIN MIN
-Quellenstatus: reported_raw
-
-<pre>Beringer,
-Joan
-Out
-Injury/Illness
--
-Left
-Knee
-Sprain
-Clark,
-Jaylen
-Out
-Injury/Illness
--
-Right
-Hamstring
-Strain
-Edwards,
-Anthony
-Out
-Injury/Illness
--
-Right
-Knee
-Arthroscopy
-Hyland,
-Bones
-Out
-Injury/Illness
--
-Right
-Ankle
-Sprain
-Kuminga,
-Jonathan
-Out
-Injury/Illness
--
-Right
-Shoulder
-Sprain
-Shannon
-Jr,
-Terrence
-Out
-Injury/Illness
--
-Left
-Wrist
-Contusion</pre>
-
-## 2026-12-31 BKN@SAC BKN
-Quellenstatus: reported_raw
-
-<pre>Johnson,
-Chaney
-Out
-G
-League
--
-Two-
-Way
-Powell,
-Drake
-Out
-G
-League
--
-On
-Assignment
-Saraf,
-Ben
-Out
-G
-League
--
-On
-Assignment
-Traore,
-Nolan
-Out
-Injury/Illness
--
-Right
-Hamstring
-Strain</pre>
-
-## 2026-12-31 BKN@SAC SAC
-Quellenstatus: reported_raw
-
-<pre>Black,
-Leaky
-Out
-Injury/Illness
--
-Left
-Plantar
-Fasciitis
-Hunter,
-De&#x27;Andre
-Out
-Injury/Illness
--
-Right
-Hip
-Soreness
-/
-Tightness
-Mogbo,
-Jonathan
-Available
-G
-League
--
-Two-
-Way
-Murray,
-Keegan
-Available
-Injury/Illness
--
-Left
-Ankle
-Injury
-Management
-Pedulla,
-Sean
-Available
-G
-League
--
-Two-
-Way
-
-
-
-Simmons,
-Ben
-Out
-Injury/Illness
--
-Right
-Achilles
-Tendon
-Repair
-/
-Surgery
-Vincent,
-Gabe
-Out
-Injury/Illness
--
-Right
-MCL
-Sprain</pre>
-
-## 2026-12-31 LAL@NOP LAL
-Quellenstatus: reported_raw
-
-<pre>Carr,
-Cameron
-Available
-Injury/Illness
--
-Right
-Hip
-Contusion
-Grimes,
-Quentin
-Available
-Injury/Illness
--
-Right
-Finger
-Splint
-Kessler,
-Walker
-Out
-Injury/Illness
--
-Illness
-Thiero,
-Adou
-Available
-Injury/Illness
--
-Face
-Mask</pre>
-
-## 2026-12-31 LAL@NOP NOP
-Quellenstatus: reported_raw
-
-<pre>Bey,
-Saddiq
-Available
-Injury/Illness
--
-Illness
-Dia,
-Malik
-Out
-G
-League
--
-Two-
-Way
-Johnson,
-AJ
-Out
-G
-League
--
-On
-Assignment
-Jones,
-Herbert
-Out
-Injury/Illness
--
-Right
-Ankle
-Soreness
-Pierre
-Jr.,
-Jaron
-Available
-G
-League
--
-Two-
-Way
-Porter
-Jr.,
-Michael
-Out
-Injury/Illness
--
-Illness
-Reese,
-Julian
-Out
-G
-League
--
-Two-
-Way
-Williamson,
-Zion
-Out
-Injury/Illness
--
-Lower
-Back
-Pain</pre>
-
-## 2026-12-31 MIA@OKC MIA
-Quellenstatus: reported_raw
-
-<pre>Donaldson,
-Tre
-Out
-G
-League
--
-Two-
-Way
-Goldin,
-Vladislav
-Out
-G
-League
--
-Two-
-Way
-Hardaway
-Jr.,
-Tim
-Out
-Injury/Illness
--
-Head
-illness</pre>
-
-## 2026-12-31 MIA@OKC OKC
-Quellenstatus: reported_raw
-
-<pre>Holmgren,
-Chet
-Out
-Injury/Illness
--
-Right
-Knee/
-Injury
-Recovery
-
-
-
-Mitchell,
-Ajay
-Out
-Injury/Illness
--
-Left
-Knee/
-Torn
-ACL-
-MCL
-Sorber,
-Thomas
-Out
-Injury/Illness
--
-Right
-Knee
-Surgery
-Wallace,
-Cason
-Out
-Injury/Illness
--
-Left
-Shoulder
-Surgery
-Williams,
-Jalen
-Out
-Injury/Illness
--
-Left
-Ankle
-Surgery</pre>
-
-## 2026-12-31 NYK@PHX NYK
-Quellenstatus: reported_raw
-
-<pre>Anunoby,
-OG
-Out
-Injury/Illness
--
-Left
-Toe
-Sprain
-Brunson,
-Jalen
-Available
-Injury/Illness
--
-Right
-Cervical
-Compression
-Diawara,
-Mohamed
-Out
-Injury/Illness
--
-Left
-Calf
-Strain
-McBride,
-Miles
-Out
-Injury/Illness
--
-Left
-Athletic
-Pubalgia
-Shamet,
-Landry
-Out
-Injury/Illness
--
-Right
-Calf
-Injury
-Recovery</pre>
-
-## 2026-12-31 NYK@PHX PHX
-Quellenstatus: reported_raw
-
-<pre>Brooks,
-Dillon
-Out
-Injury/Illness
--
-Left
-Knee
-Tendon
-Strain
-Murray,
-Dejounte
-Out
-Injury/Illness
--
-Illness
-Peat,
-Koa
-Out
-Injury/Illness
--
-Left
-Ankle
-Boney
-Edema
-Williams,
-Mark
-Out
-Injury/Illness
--
-Left
-Shoulder
-Surgery</pre>
+Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2027-01-01_03_45AM.pdf
+Berichtszeit UTC: 2027-01-01T08:45:00+00:00
 
 ## 2027-01-01 SAS@WAS SAS
 Quellenstatus: not_submitted
@@ -906,9 +33,6 @@ Out
 Not
 With
 Team
-
-
-
 George,
 Kyshawn
 Out
@@ -1023,6 +147,9 @@ Injury/Illness
 -
 Right
 Knee
+
+
+
 Tendinopathy
 Harkless,
 Elijah
@@ -1061,9 +188,6 @@ Injury/Illness
 Left
 Toe
 Sprain
-
-
-
 Edgecombe,
 VJ
 Questionable
@@ -1273,6 +397,106 @@ Injury/Illness
 Right
 Adductor
 Strain</pre>
+
+## 2027-01-02 CLE@CHA CLE
+Quellenstatus: not_submitted
+
+<pre>NOT YET SUBMITTED</pre>
+
+## 2027-01-02 CLE@CHA CHA
+Quellenstatus: not_submitted
+
+<pre>NOT YET SUBMITTED</pre>
+
+## 2027-01-02 NYK@DEN NYK
+Quellenstatus: not_submitted
+
+<pre>NOT YET SUBMITTED</pre>
+
+## 2027-01-02 NYK@DEN DEN
+Quellenstatus: not_submitted
+
+<pre>NOT YET SUBMITTED</pre>
+
+## 2027-01-02 MIA@NOP MIA
+Quellenstatus: not_submitted
+
+<pre>NOT YET SUBMITTED</pre>
+
+## 2027-01-02 MIA@NOP NOP
+Quellenstatus: not_submitted
+
+<pre>NOT YET SUBMITTED</pre>
+
+## 2027-01-02 MIN@IND MIN
+Quellenstatus: not_submitted
+
+<pre>NOT YET SUBMITTED</pre>
+
+## 2027-01-02 MIN@IND IND
+Quellenstatus: not_submitted
+
+<pre>NOT YET SUBMITTED</pre>
+
+## 2027-01-02 DAL@ATL DAL
+Quellenstatus: not_submitted
+
+<pre>NOT YET SUBMITTED</pre>
+
+## 2027-01-02 DAL@ATL ATL
+Quellenstatus: not_submitted
+
+<pre>NOT YET SUBMITTED</pre>
+
+## 2027-01-02 LAL@CHI LAL
+Quellenstatus: not_submitted
+
+<pre>NOT YET SUBMITTED</pre>
+
+## 2027-01-02 LAL@CHI CHI
+Quellenstatus: not_submitted
+
+<pre>NOT YET SUBMITTED</pre>
+
+## 2027-01-02 UTA@OKC UTA
+Quellenstatus: not_submitted
+
+<pre>NOT YET SUBMITTED</pre>
+
+## 2027-01-02 UTA@OKC OKC
+Quellenstatus: not_submitted
+
+<pre>NOT YET SUBMITTED</pre>
+
+## 2027-01-02 BKN@GSW BKN
+Quellenstatus: not_submitted
+
+<pre>NOT YET SUBMITTED</pre>
+
+## 2027-01-02 BKN@GSW GSW
+Quellenstatus: not_submitted
+
+<pre>NOT YET SUBMITTED</pre>
+
+## 2027-01-02 SAC@PHX SAC
+Quellenstatus: not_submitted
+
+<pre>NOT YET SUBMITTED</pre>
+
+## 2027-01-02 SAC@PHX PHX
+Quellenstatus: not_submitted
+
+<pre>NOT YET SUBMITTED</pre>
+
+## 2027-01-02 BOS@POR BOS
+Quellenstatus: not_submitted
+
+<pre>NOT YET SUBMITTED</pre>
+
+## 2027-01-02 BOS@POR POR
+Quellenstatus: not_submitted
+
+<pre>NOT YET SUBMITTED</pre>
 ## Strukturierte Spielerstatus-Daten
 
 [Spielerstatus-Bericht](players_latest.md) | [Datensaetze](players_latest.json)
