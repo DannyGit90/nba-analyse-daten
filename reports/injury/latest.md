@@ -1,6 +1,6 @@
 # Automatischer offizieller Personalstand
 
-Pruefzeit UTC: 2027-01-01T22:15:39.776623+00:00
+Pruefzeit UTC: 2027-01-02T02:10:53.412877+00:00
 Erfassung: captured_raw
 Keine Personalkorrektur, Empfehlung oder Wettfreigabe.
 
@@ -8,8 +8,8 @@ Tagesbericht ergaenzt: True
 
 [Letzter gesicherter Stand, nicht als neuer Abruf zu verstehen](last_good.json)
 
-Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2027-01-01_05_15PM.pdf
-Berichtszeit UTC: 2027-01-01T22:15:00+00:00
+Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2027-01-01_09_00PM.pdf
+Berichtszeit UTC: 2027-01-02T02:00:00+00:00
 
 ## 2027-01-01 SAS@WAS SAS
 Quellenstatus: reported_raw
@@ -206,7 +206,7 @@ Knee
 Surgery
 Poeltl,
 Jakob
-Questionable
+Out
 Injury/Illness
 -
 Right
@@ -214,7 +214,7 @@ Rib
 Contusion
 Quickley,
 Immanuel
-Questionable
+Available
 Injury/Illness
 -
 Right
@@ -331,7 +331,7 @@ Quellenstatus: reported_raw
 <pre>Caldwell-
 Pope,
 Kentavious
-Questionable
+Out
 Injury/Illness
 -
 Left
@@ -339,7 +339,7 @@ Toe
 Sprain
 Edgecombe,
 VJ
-Questionable
+Out
 Injury/Illness
 -
 Lumbar
@@ -389,7 +389,7 @@ Muscle
 Strain
 Rollins,
 Ryan
-Questionable
+Out
 Injury/Illness
 -
 Lumbar
@@ -409,7 +409,7 @@ Quellenstatus: reported_raw
 
 <pre>Flagg,
 Cooper
-Doubtful
+Out
 Injury/Illness
 -
 Right
@@ -417,7 +417,7 @@ Arm
 Contusion
 Gafford,
 Daniel
-Doubtful
+Out
 Injury/Illness
 -
 Left
@@ -462,7 +462,7 @@ Foot
 Surgery
 Martin,
 Caleb
-Doubtful
+Out
 Injury/Illness
 -
 Left
@@ -491,7 +491,7 @@ Two-
 Way
 Eason,
 Tari
-Questionable
+Available
 Injury/Illness
 -
 Left
@@ -508,7 +508,7 @@ Two-
 Way
 Smart,
 Marcus
-Questionable
+Out
 Injury/Illness
 -
 Illness</pre>
@@ -583,7 +583,7 @@ Two-
 Way
 Ingram,
 Harrison
-Questionable
+Available
 G
 League
 -
@@ -702,24 +702,180 @@ Groin
 Strain</pre>
 
 ## 2027-01-02 NYK@DEN NYK
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Anunoby,
+OG
+Questionable
+Injury/Illness
+-
+Left
+Toe
+Sprain
+Clarkson,
+Jordan
+Out
+Injury/Illness
+-
+Right
+Foot
+Soreness
+Diawara,
+Mohamed
+Out
+Injury/Illness
+-
+Left
+Calf
+Strain
+
+
+
+McBride,
+Miles
+Out
+Injury/Illness
+-
+Left
+Athletic
+Pubalgia
+Shamet,
+Landry
+Doubtful
+Injury/Illness
+-
+Right
+Shoulder
+Soreness</pre>
 
 ## 2027-01-02 NYK@DEN DEN
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Hachimura,
+Rui
+Out
+Injury/Illness
+-
+Illness
+Jones
+Jr.,
+Derrick
+Out
+Injury/Illness
+-
+Right
+Adductor
+Strain
+Jones,
+Spencer
+Out
+Injury/Illness
+-
+Left
+Thumb
+Sprain</pre>
 
 ## 2027-01-02 MIA@NOP MIA
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Donaldson,
+Tre
+Out
+G
+League
+-
+Two-
+Way
+Goldin,
+Vladislav
+Out
+G
+League
+-
+Two-
+Way
+Hardaway
+Jr.,
+Tim
+Questionable
+Injury/Illness
+-
+Head
+Illness
+Larsson,
+Pelle
+Probable
+Injury/Illness
+-
+Left
+Ankle
+Soreness</pre>
 
 ## 2027-01-02 MIA@NOP NOP
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Bey,
+Saddiq
+Probable
+Injury/Illness
+-
+Illness
+Dia,
+Malik
+Out
+G
+League
+-
+Two-
+Way
+Johnson,
+AJ
+Out
+G
+League
+-
+On
+Assignment
+Jones,
+Herbert
+Questionable
+Injury/Illness
+-
+Right
+Ankle
+Sprain
+Pierre
+Jr.,
+Jaron
+Questionable
+G
+League
+-
+Two-
+Way
+Porter
+Jr.,
+Michael
+Questionable
+Injury/Illness
+-
+Illness
+Reese,
+Julian
+Out
+G
+League
+-
+Two-
+Way
+Williamson,
+Zion
+Probable
+Injury/Illness
+-
+Lower
+Back
+Pain</pre>
 
 ## 2027-01-02 MIN@IND MIN
 Quellenstatus: reported_raw
@@ -740,6 +896,9 @@ Injury/Illness
 Right
 Hamstring
 Strain
+
+
+
 Edwards,
 Anthony
 Out
@@ -871,9 +1030,6 @@ Right
 ACL
 Repair
 /
-
-
-
 Surgery
 Wiggins,
 Aaron
@@ -885,6 +1041,9 @@ Achilles
 Tendinitis
 /
 Tendinopathy
+
+
+
 Wilson,
 Jalen
 Questionable
@@ -895,9 +1054,29 @@ Two-
 Way</pre>
 
 ## 2027-01-02 LAL@CHI LAL
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Grimes,
+Quentin
+Available
+Injury/Illness
+-
+Right
+Finger
+Splint
+Kessler,
+Walker
+Questionable
+Injury/Illness
+-
+Illness
+Thiero,
+Adou
+Available
+Injury/Illness
+-
+Face
+Mask</pre>
 
 ## 2027-01-02 LAL@CHI CHI
 Quellenstatus: reported_raw
@@ -950,29 +1129,214 @@ Quellenstatus: not_submitted
 <pre>NOT YET SUBMITTED</pre>
 
 ## 2027-01-02 UTA@OKC OKC
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Holmgren,
+Chet
+Out
+Injury/Illness
+-
+Right
+Knee/
+Injury
+Recovery
+Mitchell,
+Ajay
+Out
+Injury/Illness
+-
+Left
+Knee/
+Torn
+ACL-
+MCL
+Sorber,
+Thomas
+Out
+Injury/Illness
+-
+Right
+Knee
+Surgery
+Wallace,
+Cason
+Out
+Injury/Illness
+-
+Left
+Shoulder
+Surgery
+Williams,
+Jalen
+Out
+Injury/Illness
+-
+Left
+Ankle
+Surgery</pre>
 
 ## 2027-01-02 BKN@GSW BKN
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Johnson,
+Chaney
+Out
+G
+League
+-
+Two-
+Way
+Powell,
+Drake
+Out
+G
+League
+-
+On
+Assignment
+Saraf,
+Ben
+Out
+G
+League
+-
+On
+Assignment
+
+
+
+Traore,
+Nolan
+Out
+Injury/Illness
+-
+Right
+Hamstring
+Strain</pre>
 
 ## 2027-01-02 BKN@GSW GSW
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Butler
+III,
+Jimmy
+Out
+Injury/Illness
+-
+Right
+ACL
+Repair
+/
+Surgery
+Curry,
+Stephen
+Probable
+Injury/Illness
+-
+Right
+Knee
+Contusion
+/
+Bone
+Bruise
+Melton,
+De&#x27;Anthony
+Out
+Injury/Illness
+-
+Left
+Knee
+Injury
+Management
+Payton
+II,
+Gary
+Out
+Injury/Illness
+-
+Left
+Knee
+Injury
+Management
+Podziemski,
+Brandin
+Out
+Injury/Illness
+-
+Left
+Oblique
+Tear</pre>
 
 ## 2027-01-02 SAC@PHX SAC
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Black,
+Leaky
+Out
+Injury/Illness
+-
+Left
+Plantar
+Fasciitis
+Hunter,
+De&#x27;Andre
+Questionable
+Injury/Illness
+-
+Right
+Hip
+Soreness
+/
+Tightness
+Simmons,
+Ben
+Out
+Injury/Illness
+-
+Right
+Achilles
+Tendon
+Repair
+/
+Surgery
+Vincent,
+Gabe
+Out
+Injury/Illness
+-
+Right
+MCL
+Sprain</pre>
 
 ## 2027-01-02 SAC@PHX PHX
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Brooks,
+Dillon
+Out
+Injury/Illness
+-
+Left
+Knee
+Tendon
+Strain
+Peat,
+Koa
+Out
+Injury/Illness
+-
+Left
+Ankle
+Boney
+Edema
+Williams,
+Mark
+Out
+Injury/Illness
+-
+Left
+Shoulder
+Surgery</pre>
 
 ## 2027-01-02 BOS@POR BOS
 Quellenstatus: not_submitted
@@ -980,9 +1344,70 @@ Quellenstatus: not_submitted
 <pre>NOT YET SUBMITTED</pre>
 
 ## 2027-01-02 BOS@POR POR
-Quellenstatus: not_submitted
+Quellenstatus: reported_raw
 
-<pre>NOT YET SUBMITTED</pre>
+<pre>Carlson,
+Branden
+Questionable
+G
+League
+-
+On
+Assignment
+Kent,
+Jayson
+Questionable
+G
+League
+-
+Two-
+Way
+Krejci,
+Vit
+Out
+Injury/Illness
+-
+Left
+Ankle
+Fracture
+Morant,
+Ja
+Questionable
+Injury/Illness
+-
+Illness
+Sharpe,
+Shaedon
+Out
+Injury/Illness
+-
+Right
+Meniscus
+Surgery
+Tonje,
+John
+Questionable
+G
+League
+-
+Two-
+Way
+Yang,
+Hansen
+Questionable
+G
+League
+-
+On
+Assignment
+Youngblood,
+Chris
+Out
+G
+League
+-
+Two-
+Way</pre>
 ## Strukturierte Spielerstatus-Daten
 
 [Spielerstatus-Bericht](players_latest.md) | [Datensaetze](players_latest.json)
