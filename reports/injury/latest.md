@@ -1,6 +1,6 @@
 # Automatischer offizieller Personalstand
 
-Pruefzeit UTC: 2027-01-02T02:10:53.412877+00:00
+Pruefzeit UTC: 2027-01-02T02:41:59.770283+00:00
 Erfassung: captured_raw
 Keine Personalkorrektur, Empfehlung oder Wettfreigabe.
 
@@ -8,8 +8,8 @@ Tagesbericht ergaenzt: True
 
 [Letzter gesicherter Stand, nicht als neuer Abruf zu verstehen](last_good.json)
 
-Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2027-01-01_09_00PM.pdf
-Berichtszeit UTC: 2027-01-02T02:00:00+00:00
+Quelle: https://ak-static.cms.nba.com/referee/injury/Injury-Report_2027-01-01_09_30PM.pdf
+Berichtszeit UTC: 2027-01-02T02:30:00+00:00
 
 ## 2027-01-01 SAS@WAS SAS
 Quellenstatus: reported_raw
